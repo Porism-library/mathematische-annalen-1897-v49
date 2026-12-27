@@ -1,0 +1,30 @@
+entry: bochert-1897
+decisions:
+  - pdf_page: 117
+    where: "part number 'III.' between byline and opening paragraph"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The part number is recorded in the XML comments (the 'Original:' title comment and the byline comment), which is how the book keeps byline material. The entry title in job.yml does not include it, and the conventions give it no rendered form."
+  - pdf_page: 130
+    where: "printed p. 126, first line of the three-line display (u_0' > 3(2^1 - 1))"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The full-size photograph (zoom/q130exp.png) shows the exponent plainly as a 4: a slanted stroke, a horizontal crossbar and a stem. It is unlike the 1 printed beside it in '−1)' and the subscript 1 in '(x_1)' (zoom/q130sub1.png), which are an upright stem with a flag and a foot serif. It matches the small 4s of '(x_4)' on p. 125 (zoom/q129sub4c.png). The exponents 2 and 3 on the next lines are clear (zoom/q130exp23.png). The mathematics requires 1 (the run 2^1, 2^2, 2^3 and 'aus u_0' > 3'), so this is a misprint. It is now kept as printed, 2^4, with a comment in place of the old 'worn' comment."
+  - pdf_page: 132
+    where: "printed p. 128, display after 'auch noch:', last exponent"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph does not settle it (zoom/q132last.png, q132lastmax.png). The letter is printed much lighter than the k_0 beside it. It shows an upright stroke with only a small separate mark at its lower right, and no arm or loop at x-height. That could be a faintly inked k of which only the stem and the foot of the leg printed, or an italic l with its foot. The clear superscript k's on the same page (zoom/q132exp1.png, q132expk.png, q132expk1.png) are heavy and have a plain arm and leg, which this letter lacks. The text keeps k + k_0 on the mathematics alone: k_0 factors 1! are added to k, and the same exponent stands just before it. The photograph does not show a k. A person should decide whether the page prints l, a misprint to keep as printed (l + k_0) with a comment."
+  - pdf_page: 133
+    where: "printed p. 129, line 4: 'in den multiplicirten h + 1 Ausdrücken'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page plainly prints 'multiplicirten', which is the period spelling. The 'multiplieirten' forms the check counted come from OCR damage in the text layer."
+summary: "Four findings checked on the scan. Two were rejected: the part number 'III.' is kept in comments, and 'multiplicirten' is printed as transcribed. On the full-size photograph the p. 126 exponent is plainly a printed 4, now kept as printed (2^4) with a misprint comment. The faint first letter of the last exponent on p. 128 is still not settled (k or l); it stays a question and the text keeps k + k_0, which the mathematics requires."
