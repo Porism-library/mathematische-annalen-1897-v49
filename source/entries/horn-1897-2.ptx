@@ -1,9 +1,1034 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. Verwendung asymptotischer Darstellungen zur Untersuchung der Integrale einer speciellen linearen Differentialgleichung. II -->
-<chapter xml:id="horn-1897-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- The article is in German: xml:lang sets PreTeXt's own words in German. -->
+<chapter xml:id="horn-1897-2" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 473 (PDF 477) -->
     <title>Verwendung asymptotischer Darstellungen zur Untersuchung der Integrale einer speciellen linearen Differentialgleichung. II</title>
+    <!-- The running head of the odd pages, "Asymptotische Darstellung der Integrale linearer Differentialgleichungen. II." -->
+    <shorttitle>Asymptotische Darstellung der Integrale linearer Differentialgleichungen. II</shorttitle>
+    <!-- Byline as printed: "Von J. Horn in Charlottenburg." -->
     <author>J. Horn</author>
-    <p>
-        Not yet transcribed (printed pages 473-496).
-    </p>
+
+    <introduction>
+        <!-- The letter kappa of the remainders (printed as an open kappa, clearly unlike the italic x beside it) is written \varkappa. -->
+        <p>
+            Im vorausgehenden Aufsatz (<xref ref="horn-1897" text="custom">Seite 453 ds. Bds.</xref>) wurde die asymptotische Darstellung der Integrale der Differentialgleichung
+            <!-- Original: (A) -->
+            <md xml:id="horn-1897-2-eq-A">
+                x \frac{d^2 y}{dx^2} + (\lambda_1 + \lambda_2 + 2) \frac{dy}{dx} + \bigl(x + (\lambda_1 - \lambda_2)\, i\bigr)\, y = 0 \tag{A}
+            </md>
+            <!-- Original: footnote *), its mark printed after "= 0" in the display; moved here, since a display cannot hold a footnote. -->
+            <fn xml:id="horn-1897-2-fn-form">Auf diese Form kann die lineare Differentialgleichung zweiter Ordnung mit linearen Coefficienten gebracht werden, wenn man von den Ausnahmefällen absieht. Der Fall ganzzahliger Werthe von <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_1 + \lambda_2</m> ist im Folgenden wie früher ausgeschlossen.</fn>
+            vermittelst der divergenten Reihen
+            <md>
+                <mrow>S_1 = e^{ix}\, x^{-\lambda_1 - 1} \Bigl(A_0 + \frac{A_1}{x} + \frac{A_2}{x^2} + \cdots\Bigr),</mrow>
+                <mrow>S_2 = e^{-ix} x^{-\lambda_2 - 1} \Bigl(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\Bigr),</mrow>
+            </md>
+            welche <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> formell befriedigen, für die ganze Umgebung der singulären Stelle <m>x = \infty</m> behandelt<!-- Original: footnote **) --><fn xml:id="horn-1897-2-fn-poincare">Es handelte sich darum, die Untersuchungen des Herrn Poincaré über allgemeinere lineare Differentialgleichungen sowie ältere Untersuchungen über Bessel'sche Functionen so weit zu ergänzen, dass sich das Verhalten der Integrale von <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> in der ganzen Umgebung der singulären Stelle<!-- "Stelle": the page shows "Slelle", the t broken. --> übersehen lässt.</fn>. Wir wollen nun auf Grund der früheren Entwicklungen die divergenten Reihen zur Untersuchung des Verhaltens der Integrale der Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> in der Umgebung von <m>x = \infty</m> benutzen.
+        </p>
+        <p>
+            In <xref ref="horn-1897-2-section-1" text="custom">§ 1</xref> und <xref ref="horn-1897-2-section-2" text="custom">§ 2</xref> werden die in der Umgebung der singulären Stelle gelegenen Nullstellen der Integrale betrachtet; in <xref ref="horn-1897-2-section-3" text="custom">§ 3</xref> werden die bei Integration der Differentialgleichung auftretenden ganzen transcendenten Functionen mit Rücksicht auf Productentwicklung und Geschlecht untersucht; <xref ref="horn-1897-2-section-4" text="custom">§ 4</xref> beschäftigt sich mit dem Verlauf der reellen Integrale einer Differentialgleichung mit reellen Coefficienten.
+        </p>
+        <p>
+            Uebrigens bleiben die folgenden wie die früheren Entwicklungen zum Theil für allgemeinere lineare Differentialgleichungen bestehen;
+            <!-- page 474 (PDF 478) -->
+            deswegen wird auch gewöhnlich von der Einsetzung der unserer speciellen Differentialgleichung entsprechenden Werthe der Reihencoefficienten abgesehen. Aehnliche Untersuchungen für allgemeinere Differentialgleichungen werde ich später führen.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="horn-1897-2-section-1">
+        <title/>
+        <p>
+            Die Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> besitzt zwei particuläre Integrale <m>\eta_1</m>, <m>\eta_2</m>, welche durch die Reihen <m>S_1</m>, <m>S_2</m> asymptotisch dargestellt werden; es ist
+            <md>
+                <mrow>\eta_1 = e^{ix}\, x^{\mu_1} \Bigl(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\Bigr),</mrow>
+                <mrow>\eta_2 = e^{-ix} x^{\mu_2} \Bigl(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\Bigr),</mrow>
+            </md>
+            wenn wir
+            <md>
+                \mu_1 = - \lambda_1 - 1, \quad \mu_2 = - \lambda_2 - 1
+            </md>
+            setzen; <m>\alpha_n</m> und <m>\beta_n</m> sind Functionen von <m>x</m>, welche zur Grenze Null convergiren, wenn <m>|x|</m> unendlich gross wird, und zwar <m>\alpha_n \Bigl(\text{sowie } x^{\nu} \dfrac{d^{\nu} \alpha_n}{dx^{\nu}}\Bigr)</m> gleichmässig für alle Argumente von <m>x</m> zwischen <m>- \pi + \delta</m> und <m>2\pi - \delta</m>, <m>\beta_n \Bigl(\text{sowie } x^{\nu} \dfrac{d^{\nu} \beta_n}{dx^{\nu}}\Bigr)</m> gleichmässig für alle Argumente von <m>x</m> zwischen <m>- 2\pi + \delta</m> und <m>\pi - \delta</m>, wobei <m>\delta</m> eine beliebig kleine positive Grösse bedeutet. Beschränkt man sich, unter <m>\omega</m> eine beliebige Grösse zwischen <m>0</m> und <m>\pi</m> verstehend, auf das Gebiet
+            <md>
+                - \omega \lt \arg x \lt \omega,
+            </md>
+            so convergiren beide Functionen <m>\alpha_n</m> und <m>\beta_n</m> gleichmässig zur Grenze Null, ebenso <m>x \dfrac{d\alpha_n}{dx}</m> und <m>x \dfrac{d\beta_n}{dx}</m>. Wie früher gezeigt wurde, <em>besitzen die Integrale <m>\eta_1</m> und <m>\eta_2</m> in dem Gebiet <m>- \omega \lt \arg x \lt \omega</m> keine Nullstelle, deren absoluter Betrag eine gewisse Grenze überschreitet.</em>
+        </p>
+        <p>
+            Ein beliebiges Integral <m>y = f(x)</m> von <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> hat die Form
+            <md>
+                y = c_1 \eta_1 + c_2 \eta_2
+            </md>
+            <!-- Original: footnote *), its mark printed after the display "y = c1 eta1 + c2 eta2"; moved here, since a display cannot hold a footnote. -->
+            <fn xml:id="horn-1897-2-fn-fixirt">In dem Gebiet <m>|x| \gt r</m>, <m>- \omega \lt \arg x \lt \omega</m> sollen alle betrachteten Functionen eindeutig fixirt sein.</fn>.
+            Wir setzen die Constanten <m>c_1</m>, <m>c_2</m> beide von Null verschieden voraus und <em>untersuchen die Lage der in der Nähe von <m>x = \infty</m> gelegenen Nullstellen, deren Argument zwischen <m>- \omega</m> und <m>\omega</m> liegt.</em>
+        </p>
+        <p>
+            Wir haben
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-1" number="yes">y = f(x) = {}\amp e^{ix}\, x^{\mu_1} c_1 \Bigl(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\Bigr)</mrow>
+                <mrow>\amp {} + e^{-ix} x^{\mu_2} c_2 \Bigl(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\Bigr).</mrow>
+            </md>
+        </p>
+        <!-- page 475 (PDF 479) -->
+        <p>
+            Die Gleichung <m>f(x) = 0</m> schreibt sich
+            <md>
+                e^{2ix} x^{\mu_1 - \mu_2} = - \frac{c_2}{c_1} \, \frac{\displaystyle\sum_{\nu = 0}^{n} \frac{B_\nu}{x^\nu} + \frac{\beta_n}{x^n}}{\displaystyle\sum_{\nu = 0}^{n} \frac{A_\nu}{x^\nu} + \frac{\alpha_n}{x^n}}
+            </md>
+            oder
+            <md>
+                <mrow>2ix + (\mu_1 - \mu_2) \log x = {}\amp \log \Bigl(- \frac{c_2}{c_1} \frac{B_0}{A_0}\Bigr)</mrow>
+                <mrow>\amp {} + \log \frac{1 + \dfrac{B_1}{B_0 x} + \cdots + \dfrac{B_n}{B_0 x^n} + \dfrac{\beta_n}{B_0 x^n}}{1 + \dfrac{A_1}{A_0 x} + \cdots + \dfrac{A_n}{A_0 x^n} + \dfrac{\alpha_n}{A_0 x^n}} + 2 k \pi i;</mrow>
+            </md>
+            hierbei ist <m>\log x</m> durch die Festsetzung <m>- \omega \lt \arg x \lt \omega</m> bestimmt, von <m>\log \Bigl(- \frac{c_2 B_0}{c_1 A_0}\Bigr)</m> ist ein beliebiger Werth zu nehmen, und <m>k</m> ist eine ganze positive Zahl; der zweite Logarithmus ist so fixirt, dass er für <m>x = \infty</m> verschwindet.
+        </p>
+        <p>
+            Wir führen die Bezeichnung ein:
+            <!-- Original: (2) -->
+            <md xml:id="horn-1897-2-eq-2" number="yes">
+                \mu = \frac{\mu_1 - \mu_2}{2i}, \quad c = \frac{1}{2i} \log \Bigl(- \frac{c_2 B_0}{c_1 A_0}\Bigr).
+            </md>
+            Setzt man
+            <md>
+                <mrow>\amp \frac{1}{2i} \log \Bigl(1 + \frac{B_1}{B_0 x} + \cdots + \frac{B_n}{B_0 x^n} + \frac{\beta_n}{B_0 x^n}\Bigr)</mrow>
+                <mrow>- \amp \frac{1}{2i} \log \Bigl(1 + \frac{A_1}{A_0 x} + \cdots + \frac{A_n}{A_0 x^n} + \frac{\alpha_n}{A_0 x^n}\Bigr)</mrow>
+                <mrow>= \amp \frac{K_1}{x} + \cdots + \frac{K_n}{x^n} + \frac{\varkappa_n}{x^n}</mrow>
+            </md>
+            <!-- Original: footnote *), its mark printed after the last line of the display; moved here, since a display cannot hold a footnote. -->
+            <fn xml:id="horn-1897-2-fn-K1">Dabei ist <m>K_1 = \dfrac{A_0 B_1 - A_1 B_0}{2i A_0 B_0}</m>.</fn>,
+            so convergiren <m>\varkappa_n</m> und <m>x \dfrac{d\varkappa_n}{dx}</m> für <m>\lim |x| = \infty</m> zur Grenze Null und zwar gleichmässig für <m>- \omega \lt \arg x \lt \omega</m>.
+        </p>
+        <p>
+            Die Gleichung <m>f(x) = 0</m> lautet jetzt
+            <!-- Original: (3) -->
+            <md xml:id="horn-1897-2-eq-3" number="yes">
+                \varphi_k(x) = x + \mu \log x - c - k\pi - \sum_{\nu = 1}^{n} \frac{K_\nu}{x^\nu} - \frac{\varkappa_n}{x^n} = 0.
+            </md>
+            Wenn man die Reihen
+            <md>
+                \sum_{\nu} \frac{A_\nu}{x^\nu}, \ \sum_{\nu} \frac{B_\nu}{x^\nu}, \ \sum \frac{K_\nu}{x^\nu}
+            </md>
+            ins Unendliche fortsetzt, <m>\alpha_n</m>, <m>\beta_n</m>, <m>\varkappa_n</m> weglässt und die Rechnungen ohne Rücksicht auf die Divergenz der auftretenden Reihen formell ausführt, so erhält man für die Nullstellen von
+            <!-- page 476 (PDF 480) -->
+            <md>
+                f(x) = e^{ix} x^{\mu_1} c_1 \sum_{\nu = 0}^{\infty} \frac{A_\nu}{x^\nu} + e^{-ix} x^{\mu_2} c_2 \sum_{\nu = 0}^{\infty} \frac{B_\nu}{x^\nu}
+            </md>
+            die Gleichung
+            <!-- Original: (4) -->
+            <md xml:id="horn-1897-2-eq-4" number="yes">
+                x + \mu \log x = c + k\pi + \frac{K_1}{x} + \frac{K_2}{x^2} + \cdots,
+            </md>
+            welche durch die Substitution
+            <md>
+                t = \frac{1}{c + k\pi}, \quad x = \frac{1}{t(1 + \xi)}
+            </md>
+            übergeht in
+            <md>
+                <mrow>\amp \frac{1}{1 + \xi} - \mu t \log t - \mu t \log (1 + \xi)</mrow>
+                <mrow>\amp \qquad = 1 + \sum_{\nu = 1}^{\infty} K_\nu t^{\nu + 1} (1 + \xi)^{\nu + 1};</mrow>
+            </md>
+            <m>\log t</m> und <m>\log (1 + \xi)</m> sind dadurch fixirt, dass für <m>k = \infty</m>
+            <md>
+                \arg t = \arg \frac{1}{c + k\pi} = 0
+            </md>
+            und für <m>\xi = 0</m>
+            <md>
+                \arg (1 + \xi) = 0
+            </md>
+            angenommen wird. Durch Einsetzen der für <m>|\xi| \lt 1</m> convergenten Reihen für <m>\frac{1}{1 + \xi}</m> und <m>\log (1 + \xi)</m> erhält man zur Bestimmung der Function <m>\xi</m> von <m>t</m> die Gleichung
+            <md>
+                <mrow>0 = {}\amp \mu t \log t + K_1 t^2 + K_2 t^3 + \cdots</mrow>
+                <mrow>\amp {} + \xi (1 + \mu t + K_1 t^2 + 2 K_2 t^3 + \cdots)</mrow>
+                <mrow>\amp {} + \xi^2 \bigl(- 1 - \tfrac{1}{2} \mu t + K_2 t^3 + 3 K_3 t^4 + \cdots\bigr) + \cdots.</mrow>
+            </md>
+            Ersetzt man im ersten Glied <m>t \log t</m> durch <m>z</m>, so wird die Gleichung durch eine Potenzreihe von <m>t</m> und <m>z</m>
+            <md>
+                \xi = \sum_{p + q \gt 0} C_{pq} t^p z^q
+            </md>
+            formell befriedigt. Durch Einsetzung der Reihe von <m>\xi</m> in die Gleichung, Entwicklung der rechten Seite nach Potenzen von <m>t</m> und <m>z</m> und Nullsetzung des Coefficienten von <m>t^p z^q</m> erhält man eine Gleichung, welche <m>C_{pq}</m> durch die Grössen <m>C_{p'q'}</m> (<m>p' \leq p</m>, <m>q' \leq q</m>, <m>p' + q' \lt p + q</m>) ausdrückt; ist <m>p \leq n + 1</m>, so kommen in dieser Gleichung nur <m>K_1, \ldots K_n</m>, nicht aber <m>K_{n+1}, K_{n+2}, \ldots</m> vor, d. h. <m>C_{pq}</m> hängt, so lange <m>p \leq n + 1</m> nur von <m>K_1, \ldots K_n</m> ab. Insbesondere erhält man
+            <!-- The signs here and in the rest of the article are printed with a double bar under the angle; written \leq (conventions). -->
+            <md>
+                <mrow>C_{10} = 0, \amp\quad C_{01} = - \mu,</mrow>
+                <mrow>C_{20} = - K_1, \amp\quad C_{11} = \mu^2, \quad C_{02} = \mu^2.</mrow>
+            </md>
+        </p>
+        <!-- page 477 (PDF 481) -->
+        <p>
+            Nun ist
+            <md>
+                <mrow>x_k = \frac{1}{t(1 + \xi)} \amp = \frac{1}{t\bigl(1 + \sum C_{pq} t^p z^q\bigr)}</mrow>
+                <mrow>\amp = \frac{1}{t(1 - \mu z - K_1 t^2 + \mu^2 t z + \mu^2 z^2 + \cdots)}</mrow>
+                <mrow>\amp = \frac{1 + \mu z + K_1 t^2 - \mu^2 t z + \cdots}{t} = \frac{\displaystyle\sum_{pq} A_{pq} t^p z^q}{t}.</mrow>
+            </md>
+            Hierbei ist <m>A_{pq}</m> (<m>p \leq n + 1</m>) nur von <m>K_1, \ldots K_n</m> abhängig, ferner <m>A_{0q} = 0</m> für <m>q \gt 1</m>. Um letzteres zu zeigen, bestimmen wir die Gesammtheit <m>\xi'</m> der von <m>t</m> freien Glieder in <m>\xi</m>; es ist
+            <md>
+                0 = z + \xi' - \xi'^2 + \xi'^3 - \cdots,
+            </md>
+            also
+            <md>
+                \xi' = - \frac{\mu z}{1 + \mu z}
+            </md>
+            und
+            <md>
+                \frac{1}{1 + \xi'} = 1 + \mu z.
+            </md>
+            Hiernach ist
+            <md>
+                <mrow>x_k \amp = \frac{1}{t} + \mu \log t + K_1 t - \mu^2 t \log t + \cdots</mrow>
+                <mrow>\amp = c + k\pi - \mu \log (c + k\pi) + \frac{K_1}{c + k\pi} + \mu^2 \frac{\log (c + k\pi)}{c + k\pi} + \cdots</mrow>
+            </md>
+            oder
+            <!-- Original: (5) -->
+            <!-- The sign under the sum is broken on the page (PDF 481); read as > (p + q > 0), as on p. 476. -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-5" number="yes">x_k = {}\amp c + k\pi - \mu \log (c + k\pi)</mrow>
+                <mrow>\amp {} + \sum_{p + q \gt 0} L_{pq} \Bigl(\frac{1}{c + k\pi}\Bigr)^p \Bigl(\frac{\log (c + k\pi)}{c + k\pi}\Bigr)^q;</mrow>
+            </md>
+            <m>L_{pq}</m> (<m>p \leq n</m>) ist nur von <m>K_1, \ldots K_n</m> abhängig; insbesondere ist
+            <md>
+                L_{10} = \frac{A_0 B_1 - A_1 B_0}{2i A_0 B_0}, \quad L_{01} = \mu^2.
+            </md>
+        </p>
+        <p>
+            Da wir bisher lediglich formale Rechnungen mit divergenten Reihen ausgeführt haben, so müssen wir beweisen, dass die Gleichung <xref ref="horn-1897-2-eq-3" text="custom">(3)</xref> wirklich für jeden hinreichend grossen positiven Werth von <m>k</m> eine Wurzel <m>x_k</m> besitzt, und untersuchen, welchen Aufschluss die Reihe <xref ref="horn-1897-2-eq-5" text="custom">(5)</xref> über den Werth dieser Wurzel giebt.
+        </p>
+        <p>
+            Ersetzt man in der formalen Gleichung <xref ref="horn-1897-2-eq-4" text="custom">(4)</xref> <m>K_{n+1}, K_{n+2}, \ldots</m> durch Null, oder, was dasselbe ist, ersetzt man in der Gleichung <xref ref="horn-1897-2-eq-3" text="custom">(3)</xref> <m>\varphi_k(x) = 0</m> <m>\varkappa_n</m> durch Null, so erhält man die Gleichung
+            <!-- Original: (6) -->
+            <md xml:id="horn-1897-2-eq-6" number="yes">
+                \Phi_k(x) = x + \mu \log x - c - k\pi - \sum_{\nu = 1}^{n} \frac{K_\nu}{x^\nu} = 0,
+            </md>
+            welche, wenn <m>k</m> hinreichend gross angenommen wird, eine folgendermassen zu bestimmende Wurzel <m>x_k</m><!-- As printed (lower-case x, PDF 481); the next page calls this root of (6) X_k. --> besitzt.
+        </p>
+        <!-- page 478 (PDF 482) -->
+        <p>
+            Setzt man
+            <md>
+                t = \frac{1}{c + k\pi}, \quad x = \frac{1}{t (1 + \bar{\xi})},
+            </md>
+            so erhält man zwischen <m>\bar{\xi}</m> und <m>t</m> eine Gleichung von der Form
+            <md>
+                0 = \mu t \log t + \mathfrak{P}(t, \bar{\xi}),
+            </md>
+            welche aus der obigen Gleichung zwischen <m>\xi</m> und <m>t</m> durch Nullsetzen von <m>K_{n+1}, K_{n+2}, \ldots</m> hervorgeht. Jetzt ist aber <m>\mathfrak{P}(t, \bar{\xi})</m> eine Potenzreihe, welche für hinreichend kleine Werthe von <m>|t|</m> und <m>|\bar{\xi}|</m> convergirt. Setzt man wieder <m>z = t \log t</m>, so ergiebt sich für <m>\bar{\xi}</m> eine Potenzreihe
+            <md>
+                \bar{\xi} = \sum_{p + q \gt 0} \bar{C}_{pq} t^p z^q,
+            </md>
+            welche für hinreichend kleine Werthe von <m>|t|</m> und <m>|z|</m> convergent ist. <m>\bar{C}_{pq}</m> geht aus <m>C_{pq}</m> durch Nullsetzen von <m>K_{n+1}, K_{n+2}, \ldots</m> hervor; d. h. es ist <m>\bar{C}_{pq} = C_{pq}</m> für <m>p \leq n + 1</m>. Nun ist
+            <md>
+                X_k = \frac{1}{t(1 + \bar{\xi})} = \frac{1}{t\bigl(1 + \sum \bar{C}_{pq} t^p z^q\bigr)} = \frac{\displaystyle\sum_{pq} \bar{A}_{pq} t^p z^q}{t},
+            </md>
+            und zwar ist
+            <md>
+                \bar{A}_{pq} = A_{pq} \quad (p \leq n + 1),
+            </md>
+            und schliesslich
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-7" number="yes">X_k = {}\amp c + k\pi - \mu \log (c + k\pi)</mrow>
+                <mrow>\amp {} + \sum_{p + q \gt 0} \bar{L}_{pq} \Bigl(\frac{1}{c + k\pi}\Bigr)^p \Bigl(\frac{\log (c + k\pi)}{c + k\pi}\Bigr)^q;</mrow>
+            </md>
+            letztere Reihe ist für hinreichend grosse Werthe von <m>k</m> convergent, und es ist
+            <md>
+                \bar{L}_{pq} = L_{pq} \quad (p \leq n).
+            </md>
+        </p>
+        <p>
+            Wir zeigen nun, dass der Wurzel <m>X_k</m> der Gleichung <m>\Phi_k(x) = 0</m>, wenn <m>k</m> hinreichend gross genommen wird, eine Wurzel <m>x_k</m> der Gleichung <m>\varphi_k(x) = 0</m> entspricht. Wir beschreiben, unter <m>\varepsilon</m> eine beliebig kleine positive Grösse verstehend, um <m>X_k</m> einen Kreis vom Radius <m>\frac{\varepsilon}{k^n}</m>, vom Umfang <m>\mathfrak{C}_k</m>, und zeigen, dass innerhalb <m>\mathfrak{C}_k</m> eine Wurzel der Gleichung <m>\varphi_k(x) = 0</m> liegt, wenn <m>k</m> hinreichend gross ist. Da die über den Kreisumfang <m>\mathfrak{C}_k</m> erstreckten Integrale
+            <md>
+                \frac{1}{2\pi i} \int_{\mathfrak{C}_k} d \log \varphi_k(x), \quad \frac{1}{2\pi i} \int_{\mathfrak{C}_k} d \log \Phi_k(x)
+            </md>
+            die Anzahl der innerhalb <m>\mathfrak{C}^k</m><!-- As printed (PDF 482): the k is a superscript here, a subscript everywhere else. --> gelegenen Wurzeln der Gleichungen
+            <!-- page 479 (PDF 483) -->
+            <m>\varphi_k(x) = 0</m> bezw. <m>\Phi_k(x) = 0</m> angeben, so brauchen wir nur nachzuweisen, dass
+            <md>
+                \frac{1}{2\pi i} \int_{\mathfrak{C}_k} \bigl(d \log \varphi_k(x) - d \log \Phi_k(x)\bigr)
+            </md>
+            verschwindet. Da dieses Integral aber nur einen ganzzahligen Werth haben kann, so genügt der Nachweis, dass
+            <md>
+                J_k = \int_{\mathfrak{C}_k} \Bigl(\frac{d \log \varphi_k(x)}{dx} - \frac{d \log \Phi_k(x)}{dx}\Bigr) dx
+            </md>
+            für hinreichend grosses <m>k</m> dem absoluten Betrage nach beliebig klein wird.
+        </p>
+        <p>
+            Nun ist
+            <md>
+                <mrow>F_k = {}\amp \frac{d \log \varphi_k(x)}{dx} - \frac{d \log \Phi_k(x)}{dx}</mrow>
+                <mrow>{} = {}\amp \frac{\varkappa_n \Bigl(1 + \dfrac{\mu}{x} - \displaystyle\sum_{\nu = 1}^{n} \frac{K_\nu}{x^\nu}\Bigr) + \Bigl(n \varkappa_n - x \dfrac{d\varkappa_n}{dx}\Bigr) \Bigl(1 + \mu \dfrac{\log x}{x} - \dfrac{c + k\pi}{x} - \displaystyle\sum_{\nu = 1}^{n} \frac{K_\nu}{x^{\nu + 1}}\Bigr)}{x^n \varphi_k(x)\, \Phi_k(x)}.</mrow>
+            </md>
+            Setzt man auf <m>\mathfrak{C}_k</m>
+            <md>
+                x = X_k + \frac{\varepsilon e^{i\varphi}}{k^n},
+            </md>
+            so ist
+            <md>
+                <mrow>\Phi_k(x) \amp = \Phi_k \Bigl(X_k + \frac{\varepsilon e^{i\varphi}}{k^n}\Bigr) - \Phi_k(X_k)</mrow>
+                <mrow>\amp = \frac{\varepsilon e^{i\varphi}}{k^n} + \mu \Bigl[\log \Bigl(X_k + \frac{\varepsilon e^{i\varphi}}{k^n}\Bigr) - \log X_k\Bigr]</mrow>
+                <mrow>\amp \qquad - \sum_{\nu = 1}^{n} K_\nu \Biggl[\frac{1}{\Bigl(X_k + \dfrac{\varepsilon e^{i\varphi}}{k^n}\Bigr)^{\nu}} - \frac{1}{X_k^\nu}\Biggr]</mrow>
+                <mrow>\amp = \frac{\varepsilon e^{i\varphi}}{k^n} + \mu \log \Bigl(1 + \frac{\varepsilon e^{i\varphi}}{k^n X_k}\Bigr)</mrow>
+                <mrow>\amp \qquad + \sum_{\nu = 1}^{n} \frac{K_\nu}{X_k^\nu} \Bigl[\frac{\nu \varepsilon e^{i\varphi}}{k^n X_k} + \cdots\Bigr],</mrow>
+            </md>
+            also
+            <md>
+                <mrow>\amp k^n \Phi_k(x) = \varepsilon e^{i\varphi} + \Bigl(\frac{\mu \varepsilon e^{i\varphi}}{X_k} + \cdots\Bigr),</mrow>
+                <mrow>\amp |k^n \Phi_k(x)| \gt \varepsilon - \Bigl|\frac{\mu \varepsilon e^{i\varphi}}{X_k} + \cdots\Bigr|.</mrow>
+            </md>
+        </p>
+        <!-- page 480 (PDF 484) -->
+        <p>
+            Nimmt man <m>k</m> so gross, dass der Subtrahend auf der rechten Seite kleiner als <m>\frac{\varepsilon}{2}</m> wird, so ist auf <m>\mathfrak{C}_k</m>
+            <md>
+                |k^n \Phi_k(x)| \gt \frac{\varepsilon}{2}.
+            </md>
+        </p>
+        <p>
+            Ferner ist
+            <md>
+                <mrow>\varphi_k(x) = \Phi_k(x) - \frac{\varkappa_n}{x^n},</mrow>
+                <mrow>|k^n \varphi_k(x)| \gt |k^n \Phi_k(x)| - \Bigl|\frac{k^n}{x^n} \varkappa_n\Bigr|;</mrow>
+            </md>
+            nun ist aber <m>\lim\limits_{k = \infty} \dfrac{X_k}{k} = \pi</m> und, wenn <m>x</m> auf <m>\mathfrak{C}_k</m> liegt, <m>\lim\limits_{k = \infty} \dfrac{x}{k} = \pi</m>; da auf <m>\mathfrak{C}_k</m> <m>|\varkappa_n|</m> beliebig klein wird<!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-gebiet">Wegen <m>\lim\limits_{k = \infty} \arg X_k = 0</m> gehört <m>\mathfrak{C}_k</m> dem Gebiet <m>- \omega \arg x \lt \omega</m><!-- As printed (PDF 484): no sign between "- omega" and "arg x". --> an.</fn>, wenn man <m>k</m> hinreichend gross nimmt, so kann man erreichen, dass
+            <md>
+                \Bigl|\frac{k^n}{x^n} \varkappa_n\Bigr| \lt \frac{\varepsilon}{4}
+            </md>
+            und demnach auf <m>\mathfrak{C}_k</m>
+            <md>
+                |k^n \varphi_k(x)| \gt \frac{\varepsilon}{4}
+            </md>
+            wird. Bedeutet <m>\delta</m> eine beliebig kleine positive Grösse, so ist für hinreichend grosses <m>k</m> der Zähler von <m>F_k</m> dem absoluten Betrage nach kleiner als <m>\frac{1}{8} \delta \varepsilon</m>, also da
+            <md>
+                k^{2n} |\varphi_k(x)\, \Phi_k(x)| \gt \frac{1}{8} \varepsilon^2
+            </md>
+            ist,
+            <md>
+                |F_k| \lt \frac{\delta k^n}{\varepsilon}.
+            </md>
+            Weiter ist
+            <md>
+                |J_k| = \Bigl|\int_{\mathfrak{C}_k} F_k\, dx\Bigr| \lt \frac{2\pi \varepsilon}{k^n} \cdot \frac{\delta k^n}{\varepsilon} = 2\pi \delta,
+            </md>
+            d. h. für hinreichend grosses <m>k</m> wird <m>|J_k|</m> beliebig klein, w. z. b. w.
+        </p>
+        <p>
+            Im Innern des Kreises vom Radius <m>\frac{\varepsilon}{k^n}</m> um <m>X_k</m> liegt eine Wurzel <m>x_k</m> von <m>\varphi_k(x) = 0</m>, es ist also
+            <md>
+                | x_k - X_k| \lt \frac{\varepsilon}{k^n}
+            </md>
+            oder
+            <md>
+                \lim_{k = \infty} k^n (x_k - X_k) = 0.
+            </md>
+        </p>
+        <p>
+            Wir hatten gefunden <xref ref="horn-1897-2-eq-7" text="custom">(7)</xref>
+            <!-- page 481 (PDF 485) -->
+            <md>
+                <mrow>X_k = {}\amp c + k\pi - \mu \log (c + k\pi) + \sum_{p + q \leq n} L_{pq} \Bigl(\frac{1}{c + k\pi}\Bigr)^p \Bigl(\frac{\log (c + k\pi)}{c + k\pi}\Bigr)^q</mrow>
+                <mrow>\amp {} + \sum_{p + q \gt n} \bar{L}_{pq} \Bigl(\frac{1}{c + k\pi}\Bigr)^p \Bigl(\frac{\log (c + k\pi)}{c + k\pi}\Bigr)^q;</mrow>
+            </md>
+            setzen wir nun
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-8" number="yes">x_k = {}\amp c + k\pi - \mu \log (c + k\pi) + \sum_{p + q \leq n} L_{pq} \Bigl(\frac{1}{c + k\pi}\Bigr)^p \Bigl(\frac{\log (c + k\pi)}{c + k\pi}\Bigr)^q</mrow>
+                <mrow>\amp {} + \frac{\varepsilon_n}{(c + k\pi)^n},</mrow>
+            </md>
+            so ist
+            <md>
+                x_k - X_k = \frac{\varepsilon_n}{(c + k\pi)^n} - \sum_{p + q \gt n} \bar{L}_{pq} \Bigl(\frac{1}{c + k\pi}\Bigr)^p \Bigl(\frac{\log (c + k\pi)}{c + k\pi}\Bigr)^q,
+            </md>
+            also
+            <md>
+                \lim_{k = \infty} k^n (x_k - X_k) = \frac{1}{\pi^n} \lim_{k = \infty} \varepsilon_n,
+            </md>
+            d. h.
+            <!-- Original: (8') -->
+            <md xml:id="horn-1897-2-eq-8p">
+                \lim_{k = \infty} \varepsilon_n = 0. \tag{8'}
+            </md>
+        </p>
+        <p>
+            Wir haben also den Satz:
+        </p>
+        <!-- Original: unnumbered theorem in italics, introduced by "Wir haben also den Satz:" -->
+        <theorem xml:id="horn-1897-2-thm-zeros-1">
+            <statement>
+                <p>
+                    Das Integral <m>y = c_1 \eta_1 + c_2 \eta_2</m><!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-c1c2"><m>c_1</m> und <m>c_2</m> sind von Null verschieden vorausgesetzt.</fn> der Differentialgleichung besitzt in der Nähe von <m>x = \infty</m> unendlich viele Nullstellen <m>x_k</m> (<m>\lim k = + \infty</m>), welche durch die Reihe <xref ref="horn-1897-2-eq-5" text="custom">(5)</xref> asymptotisch dargestellt werden, d. h. es bestehen die Gleichungen <xref ref="horn-1897-2-eq-8" text="custom">(8)</xref> und <xref ref="horn-1897-2-eq-8p" text="custom">(8')</xref>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Setzen wir in der Formel <xref ref="horn-1897-2-eq-8" text="custom">(8)</xref> <m>n = 0</m>, so haben wir, wenn wir <m>\chi_k</m> für <m>\varepsilon_0</m> schreiben,
+            <md>
+                x_k = c + k\pi - \mu \log (c + k\pi) + \chi_k, \quad \lim_{k = \infty} \chi_k = 0.
+            </md>
+            Setzen wir weiter
+            <md>
+                <mrow>x_k = \xi_k + i \eta_k,</mrow>
+                <mrow>c = a + ib, \quad \chi_k = \chi_k' + i \chi_k'', \quad \mu = \mu' + i \mu'',</mrow>
+            </md>
+            so haben wir
+            <md>
+                <mrow>\xi_k = {}\amp a + k\pi - \mu' \log \sqrt{(a + k\pi)^2 + b^2}</mrow>
+                <mrow>\amp {} + \mu'' \operatorname{arctg} \frac{b}{a + k\pi} + \chi_k',</mrow>
+                <mrow>\eta_k = {}\amp b - \mu'' \log \sqrt{(a + k\pi)^2 + b^2}</mrow>
+                <mrow>\amp {} - \mu' \operatorname{arctg} \frac{b}{a + k\pi} + \chi_k'';</mrow>
+                <mrow>\amp \arg x_k = \operatorname{arctg} \frac{\eta_k}{\xi_k}, \quad |x_k| = \sqrt{\xi_k^2 + \eta_k^2},</mrow>
+            </md>
+            <!-- page 482 (PDF 486) -->
+            Hieraus ergiebt sich
+            <md>
+                \lim_{k = \infty} |x_k| = \infty, \qquad \lim_{k = \infty} \arg x_k = 0;
+            </md>
+            ferner ist <m>\lim\limits_{k = \infty} \xi_k = \infty</m>, <m>\lim\limits_{k = \infty} \eta_k</m> hat den endlichen Werth <m>b</m>, wenn <m>\mu'' = 0</m>, also <m>\mu</m> reell ist, einen unendlich grossen Werth im Falle eines imaginären <m>\mu</m>. Aus der Gleichung
+            <md>
+                x_{k+1} - x_k = \pi - \mu \log \Bigl(1 + \frac{\pi}{c + k\pi}\Bigr) + \chi_{k+1} - \chi_k
+            </md>
+            folgt noch
+            <md>
+                \lim_{k = \infty} (x_{k+1} - x_k) = \pi.
+            </md>
+        </p>
+        <p>
+            Im Falle <m>\mu = 0</m> (bei der Differentialgleichung der Bessel'schen Functionen) fallen in der Reihe <xref ref="horn-1897-2-eq-5" text="custom">(5)</xref> die mit Logarithmen behafteten Glieder fort; denn da in der Gleichung zwischen <m>\xi</m> und <m>t</m> der Logarithmus nur in der Verbindung <m>\mu t \log t = \mu z</m> vorkommt, so erhält man für <m>\xi</m> eine Potenzreihe von <m>t</m> und <m>\mu z</m>, so dass die Reihe <xref ref="horn-1897-2-eq-5" text="custom">(5)</xref>, von den beiden ersten Gliedern abgesehen, nach Potenzen von <m>\dfrac{1}{c + k\pi}</m> und <m>\mu \dfrac{\log (c + k\pi)}{c + k\pi}</m> fortschreitet; es besteht demnach im Falle <m>\mu = 0</m> die asymptotische Gleichung
+            <md>
+                x_k = c + k\pi + \sum_{p = 1}^{\infty} \frac{L_p}{(c + k\pi)^p}
+            </md>
+            mit der Bedeutung
+            <md>
+                x_k = c + k\pi + \sum_{p = 1}^{n} \frac{L_p}{(c + k\pi)^p} + \frac{\varepsilon_n}{(c + k\pi)^n}, \quad \lim_{k = \infty} \varepsilon_n = 0
+            </md>
+            <!-- Original: footnote *), its mark printed after "= 0" in the display; moved here, since a display cannot hold a footnote. The footnote's own display (McMahon's equation, two lines) is set inline, since a footnote cannot hold a display. -->
+            <fn xml:id="horn-1897-2-fn-mcmahon">Im 9. Band der amerikanischen <pubtitle>Annals of Mathematics</pubtitle> (ich kenne nur das Referat im <pubtitle>Jahrbuch der Fortschritte der Mathematik</pubtitle>) hat Mc Mahon die Gleichung <m>\sqrt{\frac{1}{2} \pi x}\, J_n(x) = \cos \bigl(x - \frac{1}{4} \pi - \frac{1}{2} n\pi\bigr)\, \varphi_n(x) + \sin \bigl(x - \frac{1}{4} \pi - \frac{1}{2} n\pi\bigr)\, \psi_n(x) = 0</m>,<!-- A speck after the subscript of psi in the display (PDF 486), not a prime. --> wo <m>\varphi_n(x)</m>, <m>\psi_n(x)</m> die bekannten divergenten Potenzreihen von <m>\frac{1}{x}</m> sind, mit Benutzung der Lagrange'schen Umkehrungsformel aufgelöst und für <m>x_k</m> eine Reihe nach fallenden Potenzen von <m>\frac{\pi}{4} (2n - 1 + 4k)</m> aufgestellt. Die Arbeit enthält wohl nur die formale Ausführung der Rechnungen, denn das Referat bemerkt, dass sich nichts über die Convergenz der Reihen finde.</fn>.
+        </p>
+    </section>
+
+    <!-- page 483 (PDF 487) -->
+    <!-- Original: § 2. -->
+    <section xml:id="horn-1897-2-section-2">
+        <title/>
+        <p>
+            Wir haben uns bisher mit der Untersuchung derjenigen Nullstellen der Integrale der Differentialgleichung beschäftigt, deren absoluter Betrag gross ist und deren Argument zwischen <m>- \omega</m> und <m>\omega</m> (<m>\omega \lt \pi</m>) liegt. Wir betrachten jetzt ein Integral <m>y = \bar{f}(x)</m>, welches für <m>\pi - \omega \lt \arg x \lt \pi + \omega</m> eindeutig fixirt sei, und untersuchen die in diesem Gebiete in der Nähe von <m>x = \infty</m> gelegenen Nullstellen <m>\bar{x}_k</m>. Es giebt zwei particuläre Integrale <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m>, welche in dem jetzigen Gebiet durch die Reihen <m>\varrho_1 S_1</m>, <m>\varrho_2 S_2</m><!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-rho">Für unsere specielle Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> ist unter Beibehaltung der früheren Bezeichnung <m>\varrho_1 = e^{2\pi i \lambda_1}</m>, <m>\varrho_2 = 1</m>.</fn> asymptotisch dargestellt werden, d. h. es ist
+            <md>
+                <mrow>\bar{\eta}_1 = e^{ix}\, x^{\mu_1} \varrho_1 \Bigl(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\Bigr),</mrow>
+                <mrow>\bar{\eta}_2 = e^{-ix} x^{\mu_2} \varrho_2 \Bigl(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\Bigr);</mrow>
+            </md>
+            <m>\alpha</m><!-- As printed (PDF 487): alpha without the subscript n. --> und <m>\beta_n</m> convergiren für <m>\lim |x| = \infty</m> zur Grenze Null und zwar gleichmässig für alle Argumente von <m>x</m> zwischen <m>\pi - \omega</m> und <m>\pi + \omega</m> (<m>\omega \lt \pi</m>).
+        </p>
+        <p>
+            Um die Gleichung <m>\bar{f}(x) = 0</m> aufzulösen, haben wir an der Entwicklung von <xref ref="horn-1897-2-section-1" text="custom">§ 1</xref> nur einige Aenderungen anzubringen. Es sei
+            <md>
+                \bar{f}(x) = \bar{c}_1 \bar{\eta}_1 + \bar{c}_2 \bar{\eta}_2.
+            </md>
+            Die Gleichung
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-9" number="yes">\bar{f}(x) = {}\amp e^{ix}\, x^{\mu_1} \varrho_1 \bar{c}_1 \Bigl(\sum_{\nu = 0}^{n} \frac{A_\nu}{x^\nu} + \frac{\alpha_n}{x^n}\Bigr)</mrow>
+                <mrow>\amp {} + e^{-ix} x^{\mu_2} \varrho_2 \bar{c}_2 \Bigl(\sum_{\nu = 0}^{n} \frac{B_\nu}{x^\nu} + \frac{\beta_n}{x^n}\Bigr) = 0</mrow>
+            </md>
+            schreibt sich
+            <md>
+                x + \mu \log x = \bar{c} - k\pi + \sum_{\nu = 1}^{n} \frac{K_\nu}{x^\nu} + \frac{\varkappa_n}{x^n};
+            </md>
+            <m>\log x</m> ist durch die Festsetzung <m>\pi - \omega \lt \arg x \lt \pi + \omega</m> bestimmt, <m>k</m> ist eine positive ganze Zahl, während in
+            <!-- Original: (10) -->
+            <!-- As printed (PDF 487): rho_2 in the denominator as well as in the numerator. -->
+            <md xml:id="horn-1897-2-eq-10" number="yes">
+                \bar{c} = \frac{1}{2i} \log \Bigl(- \frac{\varrho_2 \bar{c}_2}{\varrho_2 \bar{c}_1} \frac{B_0}{A_0}\Bigr)
+            </md>
+            ein beliebiger Werth des Logarithmus zu nehmen ist. Um zunächst die Auflösung der Gleichung
+            <md>
+                x + \mu \log x = \bar{c} - k\pi + \frac{K_1}{x} + \frac{K_2}{x^2} + \cdots
+            </md>
+            <!-- page 484 (PDF 488) -->
+            formal auszuführen, setzen wir
+            <md>
+                t = \frac{1}{\bar{c} - k\pi}, \quad x = \frac{1}{t(1 + \xi)}
+            </md>
+            und erhalten
+            <!-- As printed (PDF 488): no K_nu in the sum, and (t + xi)^nu where the corresponding equation of p. 476 has K_nu t^(nu+1) (1 + xi)^(nu+1). -->
+            <md>
+                \frac{1}{1 + \xi} - \mu t \log t - \mu t \log (1 + \xi) = 1 + \sum_{\nu = 1}^{\infty} t^{\nu + 1} (t + \xi)^\nu;
+            </md>
+            für <m>k = + \infty</m> wird <m>\arg t = - \pi</m>, wodurch <m>\log t</m> fixirt ist; wegen <m>\arg x = \pi</m> für <m>k = \infty</m> und <m>\arg x = - \arg t - \arg (1 + \xi)</m> muss für <m>k = \infty</m> <m>\arg (1 + \xi) = 0</m> sein, so dass für <m>\log (1 + \xi)</m> die Logarithmenreihe zu setzen ist. Die frühere Rechnung liefert die Wurzel
+            <md>
+                \bar{x}_k = \frac{1}{t} + \mu \log t + \sum_{p + q \gt 0} L_{pq} t^p (- t \log t)^q.
+            </md>
+            Nun ist aber, da für <m>k = \infty</m> <m>\arg t = - \pi</m> sein soll,
+            <md>
+                \log t = - \pi i - \log (k\pi - \bar{c})
+            </md>
+            zu setzen, wenn <m>\log (k\pi - \bar{c})</m> durch die Bestimmung <m>\arg (k\pi - \bar{c}) = 0</m> für <m>k = \infty</m> fixirt wird. Demnach erhält man eine Reihenentwicklung von der Form
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-11" number="yes">\bar{x}_k = {}\amp \bar{c} - \mu \pi i - k\pi - \mu \log (k\pi - \bar{c})</mrow>
+                <mrow>\amp {} + \sum_{p + q \gt 0} \bar{L}_{pq} \Bigl(\frac{1}{k\pi - \bar{c}}\Bigr)^p \Bigl(\frac{\log (k\pi - \bar{c})}{k\pi - \bar{c}}\Bigr)^q</mrow>
+            </md>
+            mit der Bedeutung
+            <!-- Original: (12) -->
+            <!-- The sign under the sum is printed as a "greater than or equal" sign (PDF 488), where (8) has "less than or equal"; kept as printed. -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-12" number="yes">\bar{x}_k = {}\amp \bar{c} - \mu \pi i - k\pi - \mu \log (k\pi - \bar{c})</mrow>
+                <mrow>\amp {} + \sum_{p + q \geq n} \bar{L}_{pq} \Bigl(\frac{1}{k\pi - \bar{c}}\Bigr)^p \Bigl(\frac{\log (k\pi - \bar{c})}{k\pi - \bar{c}}\Bigr)^q</mrow>
+                <mrow>\amp {} + \frac{\bar{\varepsilon}_n}{(k\pi - \bar{c})^n}, \quad \lim_{k = \infty} \bar{\varepsilon}_n = 0.</mrow>
+            </md>
+        </p>
+        <!-- Original: unnumbered theorem in italics -->
+        <theorem xml:id="horn-1897-2-thm-zeros-2">
+            <statement>
+                <p>
+                    Das Integral <m>y = \bar{c}_1 \bar{\eta}_1 + \bar{c}_2 \bar{\eta}_2</m> besitzt<!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-c1c2-bar">Falls <m>\bar{c}_1</m> und <m>\bar{c}_2</m> von Null verschieden sind.</fn> in der Umgebung von <m>x = \infty</m> unendlich viele Nullstellen <m>\bar{x}_k</m> (<m>\lim k = + \infty</m>), welche durch die Reihe <xref ref="horn-1897-2-eq-11" text="custom">(11)</xref> asymptotisch dargestellt werden, d. h. es besteht die Gleichung <xref ref="horn-1897-2-eq-12" text="custom">(12)</xref>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Nach <xref ref="horn-1897-2-eq-12" text="custom">(12)</xref> ist <m>\lim\limits_{k = \infty} \arg \bar{x}_k = \pi</m>, während in <xref ref="horn-1897-2-section-1" text="custom">§ 1</xref> <m>\lim\limits_{k = \infty} \arg x_k = 0</m> war. Wir nehmen nun an, das Integral <m>\bar{f}(x)</m> der Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref>, welches für <m>\pi - \omega \lt \arg x \lt \pi + \omega</m> fixirt sein sollte, falle mit dem für <m>- \omega \lt \arg x \lt \omega</m> fixirten Integral <m>f(x)</m> für <m>\pi - \omega \lt \arg x \lt \omega</m> zusammen (wobei <m>\omega</m> zwischen <m>\frac{\pi}{2}</m> und <m>\pi</m> liegen soll). Zwischen den von der positiven reellen Axe zur negativen reellen Axe fortgesetzten
+            <!-- page 485 (PDF 489) -->
+            Functionen <m>\eta_1</m>, <m>\eta_2</m> und den auf der negativen reellen Axe definirten Functionen <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m> besteht der Zusammenhang:
+            <md>
+                \bar{\eta}_1 = e^{2\pi i \lambda_1} \eta_1, \qquad \bar{\eta}_2 = \eta_2 + (e^{2\pi i \lambda_2} - 1)\, \eta_1
+            </md>
+            oder
+            <md>
+                \eta_1 = e^{-2\pi i \lambda_1} \bar{\eta}_1, \quad \eta_2 = \bar{\eta}_2 - e^{-2\pi i \lambda_1} (e^{2\pi i \lambda_2} - 1)\, \bar{\eta}_1.
+            </md>
+            Die Fortsetzung des Integrals <m>f(x)</m> ist daher auf der negativen reellen Axe
+            <md>
+                \bar{f}(x) = c_1 \eta_1 + c_2 \eta_2 = e^{-2\pi i \lambda_1} \bigl((c_1 - c_2 (e^{2\pi i \lambda_2} - 1)\bigr)\, \bar{\eta}_1 + c_2 \bar{\eta}_2,
+            </md>
+            <!-- Brackets as printed (PDF 489): "((" opens, ")" closes before eta-bar_1; the outer pair is unbalanced on the page. -->
+            also durch Vergleichung mit <m>\bar{f}(x) = \bar{c}_1 \bar{\eta}_1 + \bar{c}_2 \bar{\eta}_2</m>
+            <md>
+                \bar{c}_1 = e^{-2\pi i \lambda_1} \bigl(c_1 - c_2 (e^{2\pi i \lambda_2} - 1)\bigr), \quad \bar{c}_2 = c_2.
+            </md>
+        </p>
+        <p>
+            Lässt man die Veränderliche eine volle positive Umdrehung um <m>x = 0</m> ausführen, so geht die Function <m>f(x)</m> über in
+            <md>
+                f_1(x) = c_1 \eta_1' + c_2 \eta_2'
+            </md>
+            oder, da
+            <md>
+                <mrow>\eta_1' = \alpha \eta_1 + \beta \eta_2,</mrow>
+                <mrow>\eta_2' = \gamma \eta_1 + \beta \eta_2</mrow>
+            </md>
+            <!-- As printed (PDF 489): beta in the second line too, where the next display has delta. -->
+            ist, wo die Coefficienten die früher bestimmten Werthe haben,
+            <md>
+                f_1(x) = (c_1 \alpha + c_2 \gamma)\, \eta_1 + (c_1 \beta + c_2 \delta)\, \eta_2 = c_1' \eta_1 + c_2' \eta_2,
+            </md>
+            so dass in den<!-- The n of "den" is broken and looks like u on the page (PDF 489). --> Formeln des <xref ref="horn-1897-2-section-1" text="custom">§ 1</xref> an Stelle von <m>c_1</m>, <m>c_2</m> die Werthe
+            <md>
+                <mrow>c_1' = c_1 \alpha + c_2 \gamma,</mrow>
+                <mrow>c_2' = c_1 \beta + c_2 \delta</mrow>
+            </md>
+            treten.
+        </p>
+        <p>
+            Um die in der Nähe von <m>x = \infty</m> gelegenen Nullstellen der ganzen transcendenten Functionen <m>G_1(x)</m> und <m>G_2(x)</m> zu finden, hat man in den Formeln von <xref ref="horn-1897-2-section-1" text="custom">§ 1</xref> und <xref ref="horn-1897-2-section-2" text="custom">§ 2</xref> zu setzen:
+            <!-- The subscript of lambda in the exponent of c-bar_1 (first pair, PDF 489) is blurred; read as 2, as in c_1 above it. -->
+            <md>
+                <mrow>c_1 = e^{2\pi i \lambda_2} - 1, \amp\qquad c_2 = - (e^{2\pi i \lambda_1} - 1),</mrow>
+                <mrow>\bar{c}_1 = e^{2\pi i \lambda_2} - 1, \amp\qquad \bar{c}_2 = - (e^{2\pi i \lambda_1} - 1)</mrow>
+            </md>
+            für <m>G_1(x)</m> und
+            <md>
+                <mrow>c_1 = e^{2\pi i \lambda_2}, \amp\quad c_2 = 1,</mrow>
+                <mrow>\bar{c}_1 = e^{-2\pi i \lambda_1}, \amp\quad \bar{c}_2 = 1</mrow>
+            </md>
+            für <m>G_2(x)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="horn-1897-2-section-3">
+        <title/>
+        <p>
+            Die Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> besitzt die Integrale
+            <!-- Original: (13) -->
+            <md xml:id="horn-1897-2-eq-13" number="yes">
+                y_1 = G_1(x), \qquad y_2 = x^{-\lambda_1 - \lambda_2 - 1} G_2(x),
+            </md>
+            wo <m>G_1(x)</m>, <m>G_2(x)</m> ganze transcendente Functionen sind. Wir stellen uns die Aufgabe, <em>mit Hülfe der asymptotischen Darstellungen das Geschlecht dieser ganzen Functionen zu bestimmen</em><!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-allgemeinere">Auch diese Untersuchung wird im Hinblick auf allgemeinere lineare Differentialgleichungen geführt.</fn>.
+        </p>
+        <!-- page 486 (PDF 490) -->
+        <p>
+            Die Differentialgleichung
+            <md>
+                x \frac{d^2 y}{dx^2} + (a_1 x + b_1) \frac{dy}{dx} + (a_2 x + b_2)\, y = 0
+            </md>
+            mit den Integralen
+            <md>
+                y_1 = F_1(x), \qquad y_2 = x^{1 - b_1} F_2(x),
+            </md>
+            wo <m>F_1(x)</m>, <m>F_2(x)</m> ganze transcendente Functionen sind, geht durch die Substitution
+            <!-- As printed (PDF 490): "y = e^(-a_1 x/2)," with no factor after the exponential. -->
+            <md>
+                y = e^{- \frac{a_1}{2} x}, \qquad x = \frac{2 \xi}{\sqrt{4 a_2 - a_1^2}}
+            </md>
+            über in
+            <md>
+                \xi \frac{d^2 \eta}{d\xi^2} + (\lambda_1 + \lambda_2 + 2) \frac{d\eta}{d\xi} + \bigl(\xi + (\lambda_1 - \lambda_2) i\bigr)\, \eta = 0,
+            </md>
+            wo
+            <md>
+                <mrow>\lambda_1 + \lambda_2 + 2 \amp = b_1,</mrow>
+                <mrow>(\lambda_1 - \lambda_2) i \amp = \frac{2 b_2 - a_1 b_1}{\sqrt{4 a_2 - a_1^2}}</mrow>
+            </md>
+            <!-- Original: footnote *), its mark printed at the end of the display; moved here, since a display cannot hold a footnote. -->
+            <fn xml:id="horn-1897-2-fn-voraussetzung">Es wird vorausgesetzt, dass <m>4 a_2 - a_1^2</m> von Null verschieden ist und dass <m>\lambda_1</m>, <m>\lambda_2</m> die früheren Bedingungen erfüllen.</fn>
+            ist, während man durch die Substitution
+            <!-- Fraktur x and y (PDF 490) are written \mathfrak{x}, \mathfrak{y}. -->
+            <md>
+                y = e^{\alpha x} \mathfrak{y}, \qquad x = - \frac{\mathfrak{x}}{2\alpha + a_1},
+            </md>
+            wo <m>\alpha</m> eine der beiden (als verschieden vorausgesetzten) Wurzeln der quadratischen Gleichung <m>\alpha^2 + a_1 \alpha + a_2 = 0</m> darstellt, die Gleichung
+            <!-- As printed (PDF 490): an italic x in the denominator of the first derivative on the right. -->
+            <md>
+                \mathfrak{x} \frac{d^2 \mathfrak{y}}{d\mathfrak{x}^2} = (\mathfrak{x} - q) \frac{d\mathfrak{y}}{dx} + p \mathfrak{y}
+            </md>
+            erhält, worin
+            <md>
+                q = b_1, \quad p = \frac{b_1 \alpha - b_2}{2\alpha + a_1}
+            </md>
+            gesetzt ist. Unter Einführung der ganzen transcendenten Function
+            <!-- Original: (14) -->
+            <md xml:id="horn-1897-2-eq-14" number="yes">
+                F(p, q, x) = 1 + \frac{p}{1 \,.\, q} x + \frac{p(p + 1)}{1 \,.\, 2 \,.\, q(q + 1)} x^2 + \cdots
+            </md>
+            erhält man für letztere Differentialgleichung die Integrale
+            <md>
+                <mrow>\mathfrak{y}_1 \amp = F(p, q, \mathfrak{x}),</mrow>
+                <mrow>\mathfrak{y}_2 \amp = \mathfrak{x}^{1 - q} F(p - q + 1, 2 - q, \mathfrak{x})</mrow>
+            </md>
+            <!-- Original: footnote **), its mark printed at the end of the display; moved here, since a display cannot hold a footnote. -->
+            <fn xml:id="horn-1897-2-fn-pochhammer">Pochhammer, <pubtitle>Math. Ann.</pubtitle> Bd. 36.<!-- XREF: Pochhammer, Math. Ann. Bd. 36, not in this book --></fn>.
+        </p>
+        <p>
+            Eine ganze transcendente Function <m>F(x)</m> mit den Nullstellen <m>\omega_\nu</m> (<m>\nu = 1, 2, \ldots \infty</m>) ist vom Geschlecht <m>m</m>, wenn die Reihe <m>\sum\limits_{\nu} |\omega_\nu|^{-m}</m> divergent, die Reihe <m>\sum\limits_{\nu} |\omega_\nu|^{-m-1}</m> convergent ist, so dass das Weierstrass'sche Product
+            <!-- page 487 (PDF 491) -->
+            <md>
+                \Pi(x) = \prod_{\nu} \Bigl(1 - \frac{x}{\omega_\nu}\Bigr)\, e^{\frac{x}{\omega_\nu} + \frac{1}{2} \left(\frac{x}{\omega_\nu}\right)^2 + \cdots + \frac{1}{m} \left(\frac{x}{\omega_\nu}\right)^m}
+            </md>
+            convergirt, und wenn weiter
+            <md>
+                F(x) = e^{g(x)}\, \Pi(x)
+            </md>
+            ist, wo <m>g(x)</m> eine ganze rationale Function bedeutet, deren Grad nicht grösser als <m>m</m> ist.
+        </p>
+        <p>
+            Die Function <m>G_1(x)</m> besitzt nach <xref ref="horn-1897-2-section-1" text="custom">§ 1</xref> und <xref ref="horn-1897-2-section-2" text="custom">§ 2</xref> unendlich viele Nullstellen
+            <md>
+                <mrow>x_k \amp = c + k\pi - \mu \log (c + k\pi) + \varepsilon_k, \amp \lim_{k = \infty} \varepsilon_k \amp = 0,</mrow>
+                <mrow>\bar{x}_k \amp = \bar{c} - \mu \pi i - k\pi - \mu \log (k\pi - \bar{c}) + \bar{\varepsilon}_k, \amp \lim_{k = \infty} \bar{\varepsilon}_k \amp = 0.</mrow>
+            </md>
+            Die Reihe
+            <md>
+                \sum_{k} \frac{1}{|x_k|}
+            </md>
+            ist divergent; denn es ist
+            <md>
+                x_k = k\pi (1 + \delta_k), \quad \lim_{k = \infty} \delta_k = 0,
+            </md>
+            also
+            <md>
+                \sum_{k} \frac{1}{|x_k|} = \frac{1}{\pi} \sum_{k} \frac{1}{k |1 + \delta_k|} \geq \frac{1}{\pi} \sum_{k} \frac{1}{k (1 + |\delta_k|)};
+            </md>
+            für <m>k \gt k'</m> ist <m>|\delta_k|</m> kleiner als die beliebig kleine positive Grösse <m>\delta</m>, also
+            <md>
+                \sum_{k \gt k'} \frac{1}{|x_k|} \gt \frac{1}{\pi (1 + \delta)} \sum_{k \gt k'} \frac{1}{k}.
+            </md>
+            Dagegen ist die Reihe
+            <md>
+                \sum_{k} \frac{1}{|x_k|^2}
+            </md>
+            convergent; denn es ist
+            <md>
+                \sum_{k} \frac{1}{|x_k|^2} = \frac{1}{\pi^2} \sum_{k} \frac{1}{k^2 \,.\, |1 + \delta_k|^2} \lt \frac{1}{\pi^2} \sum_{k} \frac{1}{k^2 \,.\, |1 - |\delta_k|^2|},
+            </md>
+            also
+            <md>
+                \sum_{k \gt k'} \frac{1}{|x_k|^2} \lt \frac{1}{\pi^2 (1 - \delta^2)} \sum_{k \gt k'} \frac{1}{k^2}.
+            </md>
+            Ebenso ist von den Reihen
+            <!-- UNREADABLE: PDF page 491, the denominator of the second sum is damaged in the print (the left bar and the bar over x are lost against the fraction line); \bar{x}_k supplied, since "Ebenso" refers to the zeros x-bar_k of the first sum. -->
+            <md>
+                \sum_{k} \frac{1}{|\bar{x}_k|}, \qquad \sum_{k} \frac{1}{|\bar{x}_k|^2}
+            </md>
+            die erste divergent, die zweite convergent. Wenn wir sämmtliche Nullstellen von <m>G_1(x)</m> mit <m>\omega_\nu</m> (<m>\nu = 1, 2, \cdots \infty</m>) bezeichnen, so convergirt das Product
+            <md>
+                \Pi(x) = \prod_{\nu} \Bigl(1 - \frac{x}{\omega_\nu}\Bigr)\, e^{\frac{x}{\omega_\nu}}
+            </md>
+            <!-- page 488 (PDF 492) -->
+            und es ist
+            <md>
+                G_1(x) = e^{g(x)}\, \Pi(x),
+            </md>
+            wo <m>g(x)</m> eine ganze rationale oder transcendente Function darstellt. Um zu zeigen, dass <m>G_1(x)</m> das Geschlecht 1 besitzt, bedarf es noch des Nachweises, dass <m>g(x)</m> eine ganze Function ersten Grades ist.
+        </p>
+        <p>
+            Nun haben wir für <m>G_1(x)</m> eine Darstellung von der Form
+            <md>
+                G_1(x) = c_1 e^{ix} x^{\mu_1} (A_0 + \alpha_0) + c_2 e^{-ix} x^{\mu_2} (B_0 + \beta_0),
+            </md>
+            wo <m>\alpha_0</m> und <m>\beta_0</m> für <m>\lim |x| = \infty</m> gleichmässig zur Grenze Null convergiren, wenn <m>\arg x</m> zwischen <m>- \pi + \delta</m> und <m>\pi - \delta</m> liegt, und eine Darstellung von derselben Form, nur mit theilweise anderen Coefficienten, welche für <m>\delta \lt \arg x \lt 2\pi - \delta</m> gilt. Dabei ist <m>\delta</m> eine beliebig kleine positive Grösse. Demnach ist für <m>- \pi + \delta \lt \arg x \lt \pi - \delta</m>
+            <!-- As printed (PDF 492): no closing bar after G_1(x) in the first line. -->
+            <md>
+                <mrow>|G_1(x) \amp \leq e^{|x|} \bigl\{e^{\mathfrak{R}(\mu_1 \log x)} |c_1 (A_0 + \alpha_0)| + \cdots\bigr\}</mrow>
+                <mrow>\amp \leq e^{|x|} \bigl\{e^{|\mu_1| \log |x| + |\mu_1| |\arg x|} |c_1 (A_0 + \alpha_0)| + \cdots\bigr\}</mrow>
+                <mrow>\amp = e^{|x|^{1 + \varepsilon}} \bigl\{e^{|\mu_1| \log |x| + |\mu_1| |\arg x| - |x|^{\varepsilon}} \cdot |c_1 (A_0 + \alpha_0)| + \cdots\bigr\}.</mrow>
+            </md>
+            Wenn man unter <m>\varepsilon</m> eine beliebige positive Grösse versteht, wird der Klammerausdruck für alle Argumente von <m>x</m> zwischen <m>- \pi + \delta</m> und <m>\pi - \delta</m> kleiner als 1, also
+            <md>
+                |G_1(x)| \lt e^{|x|^{1 + \varepsilon}},
+            </md>
+            wenn man nur <m>|x|</m> hinreichend gross nimmt. Dasselbe zeigt man für <m>\delta \lt \arg x \lt 2\pi - \delta</m>. Wenn also <m>\varepsilon</m> eine beliebig kleine positive Grösse darstellt, ist für alle Werthe von <m>x</m>, deren absoluter Betrag eine gewisse Grenze übersteigt,
+            <md>
+                |G_1(x)| \lt e^{|x|^{1 + \varepsilon}}.
+            </md>
+            Ferner lassen sich<!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-hadamard-204">Hadamard, <pubtitle>Liouv. Journ.</pubtitle> 1893, S. 204.</fn> um den Nullpunkt Kreise mit beliebig grossen Radien beschreiben, auf welchen
+            <md>
+                |\Pi(x)| \gt e^{-|x|^{1 + \varepsilon}}
+            </md>
+            ist. Auf diesen Kreisen ist also
+            <md>
+                |e^{g(x)}| = \Bigl|\frac{G_1(x)}{\Pi(x)}\Bigr| \lt e^{2 |x|^{1 + \varepsilon}}.
+            </md>
+            Wenn es aber beliebig grosse Werthe von <m>|x|</m> giebt, für welche
+            <!-- The exponent of |x| is too small in the scan to tell lambda from 2 (PDF 492); read as lambda, which the following "lambda-ten Grades" requires. -->
+            <md>
+                |e^{g(x)}| \lt e^{H |x|^{\lambda}}
+            </md>
+            ist<!-- Original: footnote **) --><fn xml:id="horn-1897-2-fn-hadamard-187">Hadamard, a. a. O. S. 187.</fn>, so ist <m>g(x)</m> eine ganze rationale Function höchstens <m>\lambda^{\text{ten}}</m> Grades. In unserem Falle ist also <m>g(x)</m> linear oder constant.
+        </p>
+        <p>
+            Dieselben Schlüsse gelten für <m>G_2(x)</m>.
+        </p>
+        <!-- Original: unnumbered theorem in italics (the "(A)" and the "1" upright) -->
+        <theorem xml:id="horn-1897-2-thm-genus">
+            <statement>
+                <p>
+                    Die Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> besitzt die Integrale
+                    <!-- page 489 (PDF 493) -->
+                    <!-- As printed (PDF 493): y, not x, as the base of the power in y_2 (compare (13)). -->
+                    <md>
+                        y_1 = G_1(x), \qquad y_2 = y^{-\lambda_1 - \lambda_2 - 1} G_2(x),
+                    </md>
+                    wo <m>G_1(x)</m>, <m>G_2(x)</m> ganze transcendente Functionen vom Geschlecht 1 sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ist die Function <m>F(x)</m> vom Geschlecht 1, so gilt das Gleiche für <m>e^{ax} F(bx)</m>; also sind auch die oben eingeführten Functionen <m>F_1(x)</m>, <m>F_2(x)</m> sowie <m>F(p, q, x)</m> vom Geschlecht 1<!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-bedingungen">Dabei nehmen wir an, dass die entsprechende Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> die früheren Bedingungen erfüllt.</fn>. Sind <m>\omega_\nu</m> (<m>\nu = 1, 2, \cdots \infty</m>) die Nullstellen von <m>F(p, q, x)</m>, so ist
+            <!-- Original: (15) -->
+            <md xml:id="horn-1897-2-eq-15" number="yes">
+                F(p, q, x) = e^{cx} \prod_{\nu = 1}^{\infty} \Bigl(1 - \frac{x}{\omega_\nu}\Bigr)\, e^{\frac{x}{\omega_\nu}};
+            </md>
+            durch Reihenentwicklung des Products und Coefficientenvergleichung findet man
+            <!-- Original: (15') -->
+            <md xml:id="horn-1897-2-eq-15p">
+                c = \frac{p}{q}. \tag{15'}
+            </md>
+        </p>
+        <p>
+            Die Bessel'sche Function<!-- Original: footnote **) --><fn xml:id="horn-1897-2-fn-ganzzahlig">Wenn auch der Fall eines ganzzahligen <m>n</m> zu den bisher ausgeschlossenen Fällen gehört, so besitzt <m>J_n(x)</m> doch eine asymptotische Darstellung, welche in der bisher betrachteten enthalten ist.</fn>
+            <md>
+                J_n(x) = \sum_{\nu = 0}^{\infty} \frac{(- 1)^\nu \left(\frac{x}{2}\right)^{n + 2\nu}}{\Gamma(n + \nu + 1)\, \Gamma(\nu + 1)}
+            </md>
+            habe die Nullstellen <m>\pm \omega_\nu</m> (<m>\nu = 1, 2 \cdots \infty</m>). Unter Einführung des convergenten Productes
+            <md>
+                \prod_{\nu} \Bigl(1 - \frac{x}{\omega_\nu}\Bigr)\, e^{\frac{x}{\omega_\nu}} \Bigl(1 + \frac{x}{\omega_\nu}\Bigr)\, e^{- \frac{x}{\omega_\nu}} = \prod_{\nu} \Bigl(1 - \frac{x^2}{\omega_\nu^2}\Bigr)
+            </md>
+            haben wir
+            <md>
+                J_n(x) = \frac{\left(\frac{x}{2}\right)^n}{\Gamma(n + 1)}\, e^{cx} \prod_{\nu} \Bigl(1 - \frac{x^2}{\omega_\nu^2}\Bigr);
+            </md>
+            die Coefficientenvergleichung ergiebt <m>c = 0</m>, also ist
+            <!-- Original: (16) -->
+            <md xml:id="horn-1897-2-eq-16" number="yes">
+                J_n(x) = \frac{\left(\frac{x}{2}\right)^n}{\Gamma(n + 1)} \prod_{\nu} \Bigl(1 - \frac{x^2}{\omega_\nu^2}\Bigr).
+            </md>
+            Demnach ist <m>x^{-n} J_n(x)</m> eine ganze transcendente Function von <m>x^2</m> vom Geschlecht 0.
+        </p>
+        <p>
+            Herr Hadamard stellte sich in seiner bereits angeführten Arbeit (zum Zweck der Untersuchung der Riemann'schen Function <m>\zeta(s)</m>) die Aufgabe, aus der Art, wie die Coefficienten einer beständig convergenten Potenzreihe abnehmen, das Geschlecht der ganzen transcendenten
+            <!-- page 490 (PDF 494) -->
+            Function zu bestimmen. Herr Poincaré<!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-poincare-bulletin"><pubtitle>Bulletin de la Société mathématique</pubtitle> 1883.</fn> hatte den Satz bewiesen:
+        </p>
+        <!-- The two quoted theorems are printed between German quotation marks (opening before "Ist" and "Wenn", closing after "= 0." and "lambda."); since each holds a display, which q cannot, they are set as blockquotes. -->
+        <blockquote>
+            <p>
+                Ist die ganze Function
+                <md>
+                    F(x) = \sum_{n = 0}^{\infty} a_n x^n
+                </md>
+                vom Geschlecht <m>m</m>, so ist
+                <!-- The vinculum covers only n (PDF 494); the root is of n!, as the sense requires. -->
+                <md>
+                    \lim_{n = \infty} a_n \sqrt[m+1]{n!} = 0.
+                </md>
+            </p>
+        </blockquote>
+        <p>
+            Herr Hadamard stellte den Satz auf:
+        </p>
+        <blockquote>
+            <p>
+                Wenn für grosse <m>n</m>
+                <!-- The vinculum covers only n (PDF 494); the root is of n!, as the sense requires. -->
+                <md>
+                    |a_n| \cdot \sqrt[\lambda]{n!} \lt 1
+                </md>
+                ist, so ist das Geschlecht der Function <m>F(x)</m> nicht grösser als <m>\lambda</m>.<!-- Original: footnote **), its mark after the closing quotation mark --><fn xml:id="horn-1897-2-fn-xi">Damit konnte gezeigt werden, dass die Riemann'sche Function <m>\xi(t)</m> eine ganze Function von <m>t^2</m> vom Geschlecht 0 ist.</fn>
+            </p>
+        </blockquote>
+        <p>
+            Wir versuchen, vermittelst dieses Satzes das Geschlecht der Function <m>F(p, q, x)</m> zu bestimmen; hier ist
+            <!-- Original: (17) -->
+            <md xml:id="horn-1897-2-eq-17" number="yes">
+                a_n = \frac{1}{n!} \frac{\Gamma(p + n)}{\Gamma(q + n)} \frac{\Gamma(q)}{\Gamma(p)},
+            </md>
+            also
+            <md>
+                \log (n!\, a_n) = \log \frac{\Gamma(q)}{\Gamma(p)} + \log \Gamma(p + n) - \log \Gamma(q + n).
+            </md>
+            Zur Entwicklung der beiden letzten Glieder benutzen wir die Stirling'sche Reihe
+            <md>
+                \log \Gamma(a) = \Bigl(a - \frac{1}{2}\Bigr) \log a - a + \log \sqrt{2\pi} + \frac{B_1}{1 \,.\, 2a} - \frac{B_2}{3 \,.\, 4 \,.\, a^3} + \cdots;
+            </md>
+            trotz der Divergenz der Reihe hat die Gleichung die folgende Bedeutung: setzt man
+            <md>
+                \log \Gamma(a) = \Bigl(a - \frac{1}{2}\Bigr) \log a - a + \log \sqrt{2\pi} + \frac{C_1}{a} + \frac{C_2}{a^2} + \cdots + \frac{C_\nu}{a^\nu} + \frac{\gamma_\nu}{a^\nu}
+            </md>
+            <!-- Original: footnote ***), its mark printed at the end of the display; moved here, since a display cannot hold a footnote. -->
+            <fn xml:id="horn-1897-2-fn-C1">Dabei ist zur Vereinfachung der Schreibweise <m>C_1 = \dfrac{B_1}{1 \,.\, 2}</m>, <m>C_2 = 0</m> u. s. w. gesetzt.</fn>,
+            so convergirt <m>\gamma_\nu</m> mit unendlich wachsendem <m>|a|</m> zur Grenze Null und zwar gleichmässig für alle Argumente von <m>a</m> zwischen <m>- \omega</m> und <m>\omega</m> (<m>\omega \lt \pi</m>)<!-- Original: footnote †) --><fn xml:id="horn-1897-2-fn-stieltjes">Für complexe <m>a</m> wurde die Reihe von Stieltjes, <pubtitle>Liouv. Journ.</pubtitle> 1889, behandelt.</fn>. Hiernach ist
+            <!-- page 491 (PDF 495) -->
+            <md>
+                <mrow>\amp \log (n!\, a_n) = \log \frac{\Gamma(q)}{\Gamma(p)}</mrow>
+                <mrow>\amp {} + n \log \frac{p + n}{q + n} + \Bigl(p - \frac{1}{2}\Bigr) \log (p + n) - \Bigl(q - \frac{1}{2}\Bigr) \log (q + n) - p + q</mrow>
+                <mrow>\amp {} + C_1 \Bigl(\frac{1}{p + n} - \frac{1}{q + n}\Bigr) + C_2 \Bigl(\frac{1}{(p + n)^2} - \frac{1}{(q + n)^2}\Bigr) + \cdots</mrow>
+                <mrow>\amp {} + C_\nu \Bigl(\frac{1}{(p + n)^\nu} - \frac{1}{(q + n)^\nu}\Bigr) + \frac{\gamma_\nu'}{(p + n)^\nu} - \frac{\gamma_\nu''}{(q + n)^\nu},</mrow>
+                <mrow>\amp \qquad \lim_{n = \infty} \gamma_\nu' = 0, \quad \lim_{n = \infty} \gamma_\nu'' = 0.</mrow>
+            </md>
+            Nun ist
+            <md>
+                <mrow>n \log \frac{p + n}{q + n} = p - q - \frac{p^2 - q^2}{2n} + \cdots \pm \frac{p^{\nu + 1} - q^{\nu + 1}}{(\nu + 1) n^\nu} + \frac{\alpha_\nu}{n^\nu},</mrow>
+                <mrow>\lim_{n = \infty} \alpha_\nu = 0;</mrow>
+            </md>
+            <md>
+                <mrow>\amp \Bigl(p - \frac{1}{2}\Bigr) \log (p + n) - \Bigl(q - \frac{1}{2}\Bigr) \log (q + n)</mrow>
+                <mrow>\amp \quad = (p - q) \log n + \frac{\bigl(p - \frac{1}{2}\bigr) p - \bigl(q - \frac{1}{2}\bigr) q}{n} + \cdots</mrow>
+                <mrow>\amp \quad \pm \frac{\bigl(p - \frac{1}{2}\bigr) p^\nu - \bigl(q - \frac{1}{2}\bigr) q^\nu}{\nu n^\nu} + \frac{\beta_\nu}{n^\nu}, \quad \lim_{n = \infty} \beta_\nu = 0;</mrow>
+            </md>
+            <md>
+                <mrow>\frac{1}{(p + n)^\mu} - \frac{1}{(q + n)^\mu} \amp = \frac{1}{n^\mu} \Bigl(\Bigl(1 + \frac{p}{n}\Bigr)^{-\mu} - \Bigl(1 + \frac{q}{n}\Bigr)^{-\mu}\Bigr)</mrow>
+                <mrow>\amp = \frac{1}{n^\mu} \Bigl(- \mu \frac{p - q}{n} + \cdots + \frac{\delta_{\mu\nu}}{n^{\nu - \mu}}\Bigr)</mrow>
+                <mrow>\amp = - \mu \frac{p - q}{n^{\mu + 1}} + \cdots + \frac{\delta_{\mu\nu}}{n^\nu}, \quad \lim_{n = \infty} \delta_{\mu\nu} = 0.</mrow>
+            </md>
+            Durch Einsetzung dieser Ausdrücke erhält man eine Entwickelung von der Form
+            <md>
+                <mrow>\log (n!\, a_n) = {}\amp \log \frac{\Gamma(q)}{\Gamma(p)} + (p - q) \log n</mrow>
+                <mrow>\amp {} + \frac{\varkappa_1}{n} + \frac{\varkappa_2}{n^2} + \cdots + \frac{\varkappa_\nu}{n^\nu} + \frac{\varepsilon_\nu}{n^\nu}, \quad \lim_{n = \infty} \varepsilon_\nu = 0</mrow>
+            </md>
+            oder die asymptotische Gleichung für grosse <m>n</m>
+            <md>
+                \log (n!\, a_n) \sim \log \frac{\Gamma(q)}{\Gamma(p)} + (p - q) \log n + \frac{\varkappa_1}{n} + \frac{\varkappa_2}{n^2} + \cdots,
+            </md>
+            woraus hervorgeht<!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-asymptotische-reihen">Ueber das Rechnen mit asymptotischen Reihen vgl. Poincaré, <pubtitle>Act. math.</pubtitle> Bd. 8 und <pubtitle>Méth. nouv. de la Méc. cél.</pubtitle> Bd. II.</fn>:
+            <!-- page 492 (PDF 496) -->
+            <!-- Original: (18) -->
+            <md xml:id="horn-1897-2-eq-18" number="yes">
+                n!\, a_n \sim \frac{\Gamma(q)}{\Gamma(p)} n^{p - q} \Bigl(1 + \frac{\gamma_1}{n} + \frac{\gamma_2}{n^2} + \cdots\Bigr).
+            </md>
+            Hiernach ist insbesondere
+            <md>
+                n!\, a_n = \frac{\Gamma(q)}{\Gamma(p)} n^{p - q} (1 + \varepsilon), \quad \lim_{n = \infty} \varepsilon = 0.
+            </md>
+        </p>
+        <p>
+            Bedeutet <m>\delta</m> eine beliebig kleine positive Grösse, so ist für grosse <m>n</m>
+            <!-- The vinculum covers only n (PDF 496); the root is of n!, as the sense requires. -->
+            <md>
+                |a_n| \cdot \sqrt[1+\delta]{n!} \lt 1,
+            </md>
+            so dass nach dem Hadamard'schen Satze das Geschlecht kleiner als <m>1 + \delta</m> ist, d. h. gleich 0 oder 1. Wäre unsere Function vom Geschlecht 0, so müsste nach dem Poincaré'schen Satze <m>\lim\limits_{n = \infty} a_n n! = 0</m> sein; im Falle <m>\mathfrak{R}(p - q) \geq 0</m> ist demnach das Geschlecht sicher gleich 1, während der Fall <m>\mathfrak{R}(p - q) \lt 0</m> noch unentschieden bleibt. Mit Hülfe des Aufschlusses, welchen die asymptotische Darstellung über die Nullstellen giebt, ersieht man, dass das Geschlecht 0 ausgeschlossen ist.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="horn-1897-2-section-4">
+        <title/>
+        <p>
+            Wir setzen jetzt die Coefficienten der Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> als reell, <m>\lambda_1</m> und <m>\lambda_2</m> als conjugirt complex voraus, so dass auch
+            <md>
+                <mrow>\mu_1 = - \lambda_1 - 1 = \varrho + i \sigma,</mrow>
+                <mrow>\mu_2 = - \lambda_2 - 1 = \varrho - i \sigma</mrow>
+            </md>
+            conjugirt complex sind. <em>Wir benutzen die asymptotischen Darstellungen zur Untersuchung der reellen Integrale für grosse reelle positive Werthe von <m>x</m>.</em> Die zu dem Integral <m>\eta_1</m> conjugirte Function ist, wie aus den früher aufgestellten bestimmten Integralen hervorgeht, <m>- e^{-2\pi i \lambda_1 - 4\pi i \lambda_2} \eta_2</m>. Wir wollen die frühere Bezeichnung insofern abändern, als wir <m>\eta_2</m> an Stelle von <m>- e^{-2\pi i \lambda_1 - 4\pi i \lambda_2} \eta_2</m> und entsprechend <m>B_n</m> an Stelle von <m>- e^{-2\pi i \lambda_1 - 4\pi i \lambda_2} B_n</m> setzen. Die Differentialgleichung besitzt dann zwei conjugirt complexe Integrale <m>\eta_1</m>, <m>\eta_2</m>, welche für grosse reelle positive <m>x</m> durch die Reihen
+            <md>
+                <mrow>S_1 = e^{ix}\, x^{\mu_1} \Bigl(A_0 + \frac{A_1}{x} + \frac{A_2}{x^2} + \cdots\Bigr),</mrow>
+                <mrow>S_2 = e^{-ix} x^{\mu_2} \Bigl(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\Bigr)</mrow>
+            </md>
+            asymptotisch dargestellt ist; die Coefficienten <m>A_n</m> und <m>B_n</m> sind conjugirt complex. Wenn die Constanten <m>c_1</m>, <m>c_2</m> conjugirt complex sind, stellt
+            <!-- As printed (PDF 496): y_2, not eta_2, in the second term. -->
+            <md>
+                y = f(x) = c_1 \eta_1 + c_2 y_2
+            </md>
+            ein reelles Integral der Differentialgleichung dar. Die Function <m>f(x)</m> besitzt nach <xref ref="horn-1897-2-section-1" text="custom">§ 1</xref> unendlich viele Nullstellen
+            <!-- page 493 (PDF 497) -->
+            <!-- As printed (PDF 497): "log c + k pi" in the numerator, without brackets. -->
+            <md>
+                <mrow>x_k = {}\amp c + k\pi - \mu \log (c + k\pi)</mrow>
+                <mrow>\amp {} + \sum_{p + q \leq n} L_{pq} \Bigl(\frac{1}{c + k\pi}\Bigr)^p \Bigl(\frac{\log c + k\pi}{c + k\pi}\Bigr)^q + \frac{\varepsilon_n}{(c + k\pi)^n},</mrow>
+                <mrow>\amp \qquad \lim_{k = \infty} \varepsilon_n = 0;</mrow>
+            </md>
+            die Coefficienten <m>L_{pq}</m> sind jetzt ebenso wie <m>c</m> reell. Es bedarf noch des Nachweises, <em>dass für hinreichend grosse <m>k</m> <m>x_k</m> selbst reell ist</em><!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-hurwitz">In Betreff sämmtlicher Nullstellen der Bessel'schen Function <m>J_n(x)</m> vgl. Hurwitz, <pubtitle>Math. Ann.</pubtitle> Bd. 33.<!-- XREF: Hurwitz, Math. Ann. Bd. 33, not in this book --></fn>. Man hat jetzt
+            <!-- A stray mark after the x under the first lim (PDF 497); not a character. -->
+            <md>
+                <mrow>f(x) = e^{ix} x^{\mu_1} (A_0 + \alpha_0) + e^{-ix} x^{\mu_2} (B_0 + \beta_0),</mrow>
+                <mrow>\lim_{x = + \infty} \alpha_0 = 0, \quad \lim_{x = + \infty} \beta_0 = 0</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>h(x) = x^{-\varrho} f(x) = {}\amp \cos (x + \sigma \log x) \cdot (P_0 + \varphi_0)</mrow>
+                <mrow>\amp {} - \sin (x + \sigma \log x) \cdot (Q_0 + \psi_0),</mrow>
+            </md>
+            wo <m>P_0</m>, <m>Q_0</m> reelle Constante und <m>\varphi_0</m>, <m>\psi_0</m> reelle Functionen von <m>x</m> sind, für welche
+            <md>
+                \lim_{x = \infty} \varphi_0 = 0, \qquad \lim_{x = \infty} \psi_0 = 0
+            </md>
+            ist. Setzt man
+            <md>
+                H(x) = P_0 \cos (x + \sigma \log x) - Q_0 \sin (x + \sigma \log x),
+            </md>
+            so ist
+            <md>
+                <mrow>h(x) = H(x) + \varepsilon_0,</mrow>
+                <mrow>\varepsilon_0 = \varphi_0 \cos (x + \sigma \log x) - \psi_0 \sin (x + \sigma \log x),</mrow>
+                <mrow>\lim_{x = \infty} \varepsilon_0 = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Gleichung <m>H(x) = 0</m> oder
+            <md>
+                x + \sigma \log x = \operatorname{arctg} \frac{P_0}{Q_0} + k\pi
+            </md>
+            hat, einem grossen positiven Werth von <m>k</m> entsprechend, eine grosse positive Wurzel <m>X_k</m>. Wenn <m>\delta</m> eine hinreichend kleine positive Grösse bedeutet, hat die Function <m>H(x)</m> für <m>x = X_k - \delta</m> und <m>x = X_k + \delta</m> verschiedene Vorzeichen; dasselbe gilt wegen <m>\lim\limits_{x = \infty} \varepsilon_0 = 0</m> für hinreichend grosse <m>k</m> für <m>h(x) = H(x) + \varepsilon_0</m>. Es liegt also zwischen <m>X_k - \delta</m> und <m>X_k + \delta</m> eine reelle Wurzel <m>x_k</m> der Gleichung <m>f(x) = 0</m>, wenn <m>k</m> hinreichend gross genommen wird<!-- Original: footnote **) --><fn xml:id="horn-1897-2-fn-kneser">Sämmtliche reellen Integrale besitzen unendlich viele reelle Nullstellen. Die Integrale <m>\eta_1</m>, <m>\eta_2</m> ohne Nullstellen in der Nähe von <m>x = \infty</m> sind nicht reell. Vgl. Kneser, <pubtitle>Math. Ann.</pubtitle> Bd. 42.<!-- XREF: Kneser, Math. Ann. Bd. 42, not in this book --></fn>.
+        </p>
+        <p>
+            Es wurde früher gezeigt, dass die asymptotische Gleichung
+            <!-- Original: (19) -->
+            <md xml:id="horn-1897-2-eq-19" number="yes">
+                f(x) \sim e^{ix} x^{\mu_1} c_1 \Bigl(A_0 + \frac{A_1}{x} + \cdots\Bigr) + e^{-ix} x^{\mu_2} c_2 \Bigl(B_0 + \frac{B_1}{x} + \cdots\Bigr)
+            </md>
+            <!-- page 494 (PDF 498) -->
+            differentiirt werden kann; es ist
+            <!-- Original: (20) -->
+            <md xml:id="horn-1897-2-eq-20" number="yes">
+                f'(x) \sim e^{ix} x^{\mu_1} c_1 \Bigl(A_0' + \frac{A_1'}{x} + \cdots\Bigr) + e^{-ix} x^{\mu_2} c_2 \Bigl(B_0' + \frac{B_1'}{x} + \cdots\Bigr),
+            </md>
+            <!-- Original: (21) -->
+            <md xml:id="horn-1897-2-eq-21" number="yes">
+                f''(x) \sim e^{ix} x^{\mu_1} c_1 \Bigl(A_0'' + \frac{A_1''}{x} + \cdots\Bigr) + e^{-ix} x^{\mu_2} c_2 \Bigl(B_0'' + \frac{B_1''}{x} + \cdots\Bigr),
+            </md>
+            wobei gesetzt ist:
+            <md>
+                <mrow>A_0' \amp = i A_0, \amp A_1' \amp = i A_1 + \mu_1 A_0, \cdots,</mrow>
+                <mrow>B_0' \amp = - i B_0, \amp B_1' \amp = - i B_1 + \mu_2 B_0, \cdots,</mrow>
+                <mrow>A_0'' \amp = - A_0, \amp A_1'' \amp = - A_1 + 2 i \mu_1 A_0, \cdots,</mrow>
+                <mrow>B_0'' \amp = - B_0, \amp B_1'' \amp = - B_1 - 2 i \mu_2 B_0, \cdots.</mrow>
+            </md>
+            Die Gleichungen <m>f'(x) = 0</m>, <m>f''(x) = 0</m> besitzen unendlich viele reelle positive Wurzeln <m>x_k'</m> bezw. <m>x_k''</m>:
+            <!-- Original: (22) -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-22" number="yes">x_k' = c' + k\pi - \mu \log (c' + k\pi) + \sum_{p + q \leq n} L_{pq}' \Bigl(\frac{1}{c' + k\pi}\Bigr)^p \Bigl(\frac{\log (c' + k\pi)}{c' + k\pi}\Bigr)^q \amp</mrow>
+                <mrow>{} + \frac{\varepsilon_n'}{(c' + k\pi)^n}, \quad \lim_{k = \infty} \varepsilon_n' = 0; \amp</mrow>
+            </md>
+            <!-- Original: (23) -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-23" number="yes">x_k'' = c'' + k\pi - \mu \log (c'' + k\pi) + \sum_{p + q \leq n} L_{pq}'' \Bigl(\frac{1}{c'' + k\pi}\Bigr)^p \Bigl(\frac{\log (c'' + k\pi)}{c'' + k\pi}\Bigr)^q \amp</mrow>
+                <mrow>{} + \frac{\varepsilon_n''}{(c'' + k\pi)^n}, \quad \lim_{k = \infty} \varepsilon_n'' = 0; \amp</mrow>
+            </md>
+            hierbei ist
+            <!-- Original: (24) -->
+            <md xml:id="horn-1897-2-eq-24" number="yes">
+                c' = c + \frac{\pi}{2}, \quad c'' = c.
+            </md>
+        </p>
+        <p>
+            Aus der obigen asymptotischen Darstellung lässt sich vermittelst einfacher Rechnungen das Verhalten der Curve <m>y = f(x)</m> für grosse reelle <m>x</m> ermitteln. Nachdem asymptotische Ausdrücke für die Abscissen <m>x_k'</m> und <m>x_k''</m> der Maxima und Minima bezw. der Wendepunkte gefunden sind, wollen wir noch die Maximal- und Minimalwerthe der Function untersuchen, d. h. eine asymptotische Darstellung für <m>f(x_k')</m> ableiten.
+        </p>
+        <p>
+            Aus <xref ref="horn-1897-2-eq-22" text="custom">(22)</xref> folgt, wenn wir vorübergehend
+            <md>
+                \frac{1}{c' + k\pi} = t, \quad \frac{\log (c' + k\pi)}{c' + k\pi} = z
+            </md>
+            setzen,
+            <!-- As printed (PDF 498): the base of the first power on the right is a c (no crossbar), beside the e on the left; e is evidently meant. -->
+            <md>
+                <mrow>e^{i x_k'} = c^{i(c' + k\pi)} (c' + k\pi)^{-\mu i} \Bigl(1 + \sum_{(0 \lt p + q \leq n)} A_{pq} t^p z^q + \gamma_n t^n\Bigr),</mrow>
+                <mrow>\lim_{k = \infty} \gamma_n = 0,</mrow>
+            </md>
+            sowie
+            <!-- page 495 (PDF 499) -->
+            <md>
+                <mrow>{x_k'}^{\mu_1} \amp = (c' + k\pi)^{\mu_1} (1 - \mu z + L_{10}' t^2 + L_{01}' t z + \cdots)^{\mu_1}</mrow>
+                <mrow>\amp = (c' + k\pi)^{\mu_1} \Bigl(1 + \sum_{(0 \lt p + q \leq n)} B_{pq} t^p z^q + \delta_n t^n\Bigr),</mrow>
+                <mrow>\amp \qquad \lim_{k = \infty} \delta_n = 0;</mrow>
+            </md>
+            ferner ist:
+            <md>
+                \frac{1}{x_k'} = \frac{1}{c' + k\pi} (1 + \mu z + \cdots) = t + \mu t z + \cdots
+            </md>
+            und nach Einsetzung dieser Reihe
+            <md>
+                <mrow>\amp A_0 + \frac{A_1}{x_k'} + \cdots + \frac{A_n}{{x_k'}^n} + \frac{\alpha_n}{{x_k'}^n}</mrow>
+                <mrow>\amp \quad = A_0 + \sum_{(0 \lt p + q \leq n)} C_{pq} t^p z^q + \zeta_n t^n, \qquad \lim_{k = \infty} \zeta_n = 0;</mrow>
+            </md>
+            also haben wir eine Entwickelung von der Form
+            <md>
+                <mrow>\amp e^{i x_k'} {x_k'}^{\mu_1} c_1 \Bigl(A_0 + \frac{A_1}{x_k'} + \cdots + \frac{A_n}{{x_k'}^n} + \frac{\alpha_n}{{x_k'}^n}\Bigr)</mrow>
+                <mrow>\amp \quad = (- 1)^k (c' + k\pi)^{\frac{\mu_1 + \mu_2}{2}} \Bigl[\sqrt{c_1 c_2 A_0 B_0} + \sum_{(0 \lt p + q \leq n)} R_{pq} t^p z^q + \varrho_n t^n\Bigr],</mrow>
+                <mrow>\amp \qquad \lim_{k = \infty} \varrho_n = 0</mrow>
+            </md>
+            <!-- Original: footnote *), its mark printed after "= 0" in the display; moved here, since a display cannot hold a footnote. -->
+            <fn xml:id="horn-1897-2-fn-gleichungen">Dabei ist auf die Gleichungen <m>\mu i = \dfrac{\mu_1 + \mu_2}{2}</m>, <m>c' = \dfrac{1}{2i} \log \dfrac{c_2 B_0}{c_1 A_0}</m> Rücksicht genommen.</fn>
+            und ähnlich
+            <md>
+                <mrow>\amp e^{-i x_k'} {x_k'}^{\mu_2} c_2 \Bigl(B_0 + \frac{B_1}{x_k'} + \cdots + \frac{B_n}{{x_k'}^n} + \frac{\beta_n}{{x_k'}^n}\Bigr)</mrow>
+                <mrow>\amp \quad = (- 1)^k (c' + k\pi)^{\frac{\mu_1 + \mu_2}{2}} \Bigl[\sqrt{c_1 c_2 A_0 B_0} + \sum_{(0 \lt p + q \leq n)} S_{pq} t^p z^q + \sigma_n t^n\Bigr],</mrow>
+                <mrow>\amp \qquad \lim_{k = \infty} \sigma_n = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Wir haben demnach
+            <!-- Original: (25) -->
+            <md>
+                <mrow xml:id="horn-1897-2-eq-25" number="yes">f(x_k') = (- 1)^k (c' + k\pi)^{\frac{\mu_1 + \mu_2}{2}} \Bigl[\amp 2 \sqrt{c_1 c_2 A_0 B_0}</mrow>
+                <mrow>\amp {} + \sum_{(0 \lt p + q \leq n)} T_{pq} \Bigl(\frac{1}{c' + k\pi}\Bigr)^p \Bigl(\frac{\log (c' + k\pi)}{c' + k\pi}\Bigr)^q + \frac{\tau_n}{(c' + k\pi)^n}\Bigr],</mrow>
+                <mrow>\amp \qquad \lim_{k = \infty} \tau_n = 0</mrow>
+            </md>
+            <!-- page 496 (PDF 500) -->
+            und insbesondere
+            <md>
+                <mrow>f(x_k') = (- 1)^k \bigl(2 \sqrt{c_1 c_2 A_0 B_0} + \tau_0\bigr) (c' + k\pi)^{\frac{\mu_1 + \mu_2}{2}},</mrow>
+                <mrow>\lim_{k = \infty} \tau_0 = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- As printed (PDF 500): "f(x) = 0", without a prime, though x_k' are the roots of f'(x) = 0. -->
+            Ersetzt man in der asymptotischen Reihe für <m>f(x)</m> <m>x</m> durch die asymptotische Reihe für die Wurzel <m>x_k'</m> der Gleichung <m>f(x) = 0</m> und führt man die Rechnungen nach den für convergente Reihen gültigen Regeln formal aus, so erhält man eine asymptotische Darstellung für <m>f(x_k')</m>.
+        </p>
+        <p>
+            Das Bisherige wird genügen, um zu zeigen, wie sich mit Hülfe der asymptotischen Darstellung der Integrale durch divergente Reihen das Verhalten der reellen Integralcurven im Unendlichen untersuchen lässt.
+        </p>
+        <!-- Place and date, letter-spaced "Charlottenburg" (typography). -->
+        <p>
+            Charlottenburg, 3. Februar 1897.
+        </p>
+    </section>
 </chapter>
