@@ -1,18 +1,10 @@
 entry: bochert-1897-2
 decisions:
-  - pdf_page: 137
-    pdf_pages: [137, 138]
-    where: "Satz (1) (bochert-1897-2-thm-1) on PDF 137 and Satz (2) (bochert-1897-2-thm-2) on PDF 138"
+  - pdf_page: 143
+    where: "printed p. 139, line before the display Σ_z m² − Σ_x m² ≥ …: \"zur Quadratsumme Σ_z m² − Σ_x m² haben\""
     reviewers: [claude]
-    severity: minor
-    verdict: fixed
-    cause: numbering
-    note: "The page opens both statements with the printed labels (1) and (2), part of the run that goes on to (3), (4), (17) and the tagged displays, which the transcription keeps. The theorem markup had dropped them, so readers saw only PreTeXt's own numbers. The labels are now restored as text at the start of each statement, the way (3), (4) and (17) are kept. The closing Satz on PDF 147-148 is printed without a number. PreTeXt numbers every theorem, so that block keeps its PreTeXt number (pretext-limit), and the existing comment records that it is unnumbered."
-  - pdf_page: 146
-    where: "Statement (17), foot of printed page 142"
-    reviewers: [codex]
-    severity: minor
+    severity: meaning
     verdict: rejected
-    cause: already-right
-    note: "The page sets (17) upright in the run of the prose, exactly like (3) and (4), not in italics like the Sätze (1), (2) and the closing Satz. Theorem markup would make PreTeXt set it in italics, which goes against the page. The paragraph with its xml:id (the target of the two xrefs to (17)) is right."
-summary: "Both findings were structural. The printed labels (1) and (2), which their theorem blocks had lost, are restored. Statement (17) stays a paragraph because the page sets it upright, like (3) and (4). I also checked the footnote on PDF 137 against the scan and it matches."
+    cause: misread
+    note: "At 300 dpi the second subscript has the same heavy crossed shape as the x in 'Σ_x m' earlier on that line and in 'durch Σ_x m²' two lines up. The tailed z subscripts in this font print thin and small, like the first Σ_z on the line. The page prints Σ_x, as transcribed, and the display that follows agrees."
+summary: "There was one finding, a doubtful Σ subscript on PDF 143. On the scan it reads x, as transcribed, so it is rejected and the file is unchanged. The second reviewer reported nothing."
