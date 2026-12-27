@@ -1,0 +1,45 @@
+entry: reye-1897
+decisions:
+  - pdf_page: 590
+    where: "p. 586, 'Statt ihrer wollen wir aber lieber die folgenden ...'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page plainly prints 'lieber' (adverb, 'rather'), which fits the sentence; not OCR damage."
+  - pdf_page: 591
+    where: "p. 587, 'Das quadratische Φ²-Gewebe enthält die ∞… zweifachen Punkte des Raumes'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the exponent has two closed loops, like the 8 of 'ihre ∞⁸ Flächen' and unlike the open-left 3 of '∞³ zweifache Punkte' on the same page. The printed ∞⁸ is a misprint (the sense needs ∞³) that had been silently corrected; now kept as printed with an XML comment."
+  - pdf_page: 592
+    where: "p. 588, footnote *), 'Die Fläche Φ² zerfällt in zwei Punkte x, y, wenn:'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "After 'Constante.' the line ends and 'Die Fläche Φ² zerfällt' begins a new indented line; the footnote's text is now split into two p elements there."
+  - pdf_page: 592
+    where: "p. 588, footnote *) set as an aside"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The footnote holds five numbered displays, which a PreTeXt fn cannot contain; the aside with a linked *) mark, explained in a comment, is the closest faithful form."
+  - pdf_page: 597
+    where: "p. 593, 'von denen die eine ϰ durch k'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed, the glyph is the Greek ϰ with curled ends, distinct from italic x, and it names a plane beside β (the article names planes with Greek letters α, β, η); \\varkappa is right."
+  - pdf_page: 597
+    where: "p. 593, last line, 'eine durch k gehende Ebene ϰ zerfällt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Same ϰ glyph as above, and again a plane; \\varkappa is right."
+summary: "Two real errors fixed: the printed misprint ∞⁸ on PDF 591 (silently corrected to ∞³) is now kept as printed with a comment, and the footnote on PDF 592 is split into its two printed paragraphs. The others were rejected: 'lieber' is right, a fn cannot hold the footnote's displays, and both ϰ readings match the page."
