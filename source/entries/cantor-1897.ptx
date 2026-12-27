@@ -1,8 +1,3008 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="cantor-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- The article is in German: xml:lang sets PreTeXt's own words (Satz, Beweis) in German. -->
+<!-- The running head of the odd pages is "Zur Begründung der transfiniten Mengenlehre II."; of the even pages "G. Cantor." -->
+<chapter xml:id="cantor-1897" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 207 (PDF 211) -->
+    <!-- The page prints the title "Beiträge zur Begründung der transfiniten Mengenlehre." and, below the byline, "(Zweiter Artikel.)". A chapter has no subtitle, so the second line joins the title. -->
     <title>Beiträge zur Begründung der transfiniten Mengenlehre (Zweiter Artikel)</title>
+    <!-- Byline as printed: "Von Georg Cantor in Halle a/S." -->
     <author>Georg Cantor</author>
-    <p>
-        Not yet transcribed (printed pages 207-246).
-    </p>
+
+    <!-- Original: § 12. -->
+    <!-- The sections continue the numbering of the first article (§§ 1-11, Math. Ann. Bd. 46, not in this book); PreTeXt numbers them from 1. -->
+    <section xml:id="cantor-1897-art-12">
+        <title>Die wohlgeordneten Mengen</title>
+
+        <p>
+            Unter den einfach geordneten Mengen gebührt den <em>wohlgeordneten Mengen</em> eine ausgezeichnete Stelle; ihre Ordnungstypen, die wir <sq><em>Ordnungszahlen</em></sq> nennen, bilden das natürliche Material für eine genaue Definition der höheren transfiniten Cardinalzahlen oder Mächtigkeiten, einer Definition, die durchaus conform ist derjenigen, welche uns für die kleinste transfinite Cardinalzahl <em>Alef-null</em> durch das System aller endlichen Zahlen <m>\nu</m> geliefert worden ist (§ 6<!-- XREF: Cantor, Beiträge zur Begründung der transfiniten Mengenlehre (Erster Artikel), Math. Ann. Bd. 46, § 6, not in this book -->).
+        </p>
+
+        <p>
+            <sq><em>Wohlgeordnet</em></sq> nennen wir eine einfach geordnete Menge <m>F</m> (§ 7<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 7, not in this book -->), wenn ihre Elemente <m>f</m> von einem niedersten <m>f_1</m> an <em>in bestimmter Succession aufsteigen</em>, so dass folgende zwei Bedingungen erfüllt sind:
+            <dl width="narrow">
+                <li xml:id="cantor-1897-condition-I">
+                    <title>I</title>
+                    <p>
+                        <q><em>Es giebt in <m>F</m> ein dem Range nach niederstes Element <m>f_1</m></em></q>.
+                    </p>
+                </li>
+                <li xml:id="cantor-1897-condition-II">
+                    <title>II</title>
+                    <p>
+                        <q><em>Ist <m>F'</m> irgend eine Theilmenge von <m>F</m> und besitzt <m>F</m> ein oder mehrere Elemente höheren Ranges als alle Elemente von <m>F'</m>, so existirt ein Element <m>f'</m> von <m>F</m>, welches auf die Gesammtheit <m>F'</m> zunächst folgt, so dass keine Elemente in <m>F</m> vorkommen, die ihrem Range nach zwischen <m>F'</m> und <m>f'</m> fallen.</em></q><!-- Original: footnote *) on page 207 --><fn xml:id="cantor-1897-fn-wohlgeordnet">Es stimmt diese Definition der <sq>wohlgeordneten Menge</sq>, abgesehen vom Wortlaut, durchaus mit derjenigen überein, welche in Bd. XXI der <pubtitle>Math. Ann.</pubtitle> pag. 548 (<pubtitle>Grundlagen e. allg. Mannigfaltigkeitslehre</pubtitle> pag. 4) eingeführt wurde.</fn>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Im Besondern folgt auf jedes einzelne Element <m>f</m> von <m>F</m>, <em>falls es nicht das höchste ist</em>, ein bestimmtes anderes Element <m>f'</m> dem Range nach als <em>nächsthöheres;</em> dies ergiebt sich aus der Bedingung <xref ref="cantor-1897-condition-II" text="title"/>, wenn man für <m>F'</m> das einzelne Element <m>f</m> setzt. Ist ferner beispielsweise in <m>F</m> eine unendliche Reihe auf einander folgender Elemente
+            <md>
+                e' \prec e'' \prec e''' \cdots e^{(\nu)} \prec e^{(\nu+1)} \cdots
+            </md>
+            enthalten, doch so, dass es in <m>F</m> auch solche Elemente giebt, die
+            <!-- page 208 (PDF 212) -->
+            höheren Rang haben <em>als alle <m>e^{(\nu)}</m></em>, so muss nach der Bedingung <xref ref="cantor-1897-condition-II" text="title"/>, wenn man darin für <m>F'</m> die Gesammtheit <m>\{e^{(\nu)}\}</m> setzt, ein Element <m>f'</m> existiren, so dass nicht nur
+            <md>
+                f' \succ e^{(\nu)}
+            </md>
+            für alle Werthe von <m>\nu</m>, sondern dass es auch <em>kein Element <m>g</m> in <m>F</m></em> giebt, welches den beiden Bedingungen genügt
+            <md>
+                <mrow>g \prec f',</mrow>
+                <mrow>g \succ e^{(\nu)}</mrow>
+            </md>
+            für alle Werthe von <m>\nu</m>.
+        </p>
+
+        <p>
+            So sind z. B. die drei Mengen
+            <md>
+                <mrow>(a_1, a_2, \ldots a_\nu, \ldots),</mrow>
+                <mrow>(a_1, a_2, \ldots a_\nu, \ldots b_1, b_2, \ldots b_\mu, \ldots),</mrow>
+                <mrow>(a_1, a_2, \ldots a_\nu, \ldots b_1, b_2, \ldots b_\mu, \ldots c_1, c_2, c_3)</mrow>
+            </md>
+            wo
+            <md>
+                a_\nu \prec a_{\nu+1} \prec b_\mu \prec b_{\mu+1} \prec c_1 \prec c_2 \prec c_3
+            </md>
+            <em>wohlgeordnet</em>. Die beiden ersten haben kein höchstes Element, die dritte hat das höchste Element <m>c_3</m>; in der zweiten und dritten folgt auf sämmtliche Elemente <m>a_\nu</m> zunächst <m>b_1</m>, in der dritten auf sämmtliche Elemente <m>a_\nu</m> und <m>b_\mu</m> zunächst <m>c_1</m>.
+        </p>
+
+        <p>
+            Im Folgenden wollen wir die in § 7<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 7, not in this book --> erklärten Zeichen <m>\prec</m> und <m>\succ</m>, welche dort zum Ausdruck der Rangbeziehung je zweier Elemente gebraucht wurden, auf Gruppen von Elementen ausdehnen, so dass die Formeln
+            <md>
+                <mrow>M \prec N,</mrow>
+                <mrow>M \succ N</mrow>
+            </md>
+            der Ausdruck dafür seien, dass in einer vorliegenden Rangordnung alle Elemente der Menge <m>M</m> niederen resp. höheren Rang haben, als alle Elemente der Menge <m>N</m>.
+        </p>
+
+        <!-- A short rule is printed here, before Satz A. -->
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1897-s12-A">
+            <title>A</title>
+            <statement>
+                <p>
+                    <q>Jede Theilmenge <m>F_1</m> einer wohlgeordneten Menge <m>F</m> hat ein niederstes Element.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Gehört das niederste Element <m>f_1</m> von <m>F</m> zu <m>F_1</m>, so ist es zugleich das niederste Element von <m>F_1</m>.
+            </p>
+            <p>
+                Andernfalls sei <m>F'</m> die Gesammtheit aller Elemente von <m>F</m>, welche niederen Rang haben als alle Elemente von <m>F_1</m>, so ist eben deshalb kein Element von <m>F</m> zwischen <m>F'</m> und <m>F_1</m> gelegen.
+            </p>
+            <p>
+                Folgt also <m>f'</m> (nach <xref ref="cantor-1897-condition-II" text="title"/>) zunächst auf <m>F'</m> so gehört es nothwendig zu <m>F_1</m> und nimmt hier den niedersten Rang ein.
+            </p>
+        </proof>
+
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1897-s12-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    <q>Ist eine einfach geordnete Menge <m>F</m> so beschaffen, dass sowohl <m>F</m>, wie auch jede ihrer Theilmengen ein niederstes Element haben, so ist <m>F</m> eine wohlgeordnete Menge.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 209 (PDF 213) -->
+        <proof>
+            <p>
+                Da <m>F</m> ein niederstes Element hat, so ist die Bedingung <xref ref="cantor-1897-condition-I" text="title"/> erfüllt.
+            </p>
+            <p>
+                Sei <m>F'</m> eine Theilmenge von <m>F</m> derart, dass es in <m>F</m> ein oder mehrere Elemente <m>\succ F'</m> giebt; <m>F_1</m> sei die Gesammtheit aller dieser Elemente und <m>f'</m> das niederste Element von <m>F_1</m>, so ist offenbar <m>f'</m> das auf <m>F'</m> zunächst folgende Element von <m>F</m>. Somit ist auch die Bedingung <xref ref="cantor-1897-condition-II" text="title"/> erfüllt und es ist daher <m>F</m> eine wohlgeordnete Menge.
+            </p>
+        </proof>
+
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1897-s12-C">
+            <title>C</title>
+            <statement>
+                <p>
+                    <q>Jede Theilmenge <m>F'</m> einer wohlgeordneten Menge <m>F</m> ist gleichfalls eine wohlgeordnete Menge.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Nach Satz <xref ref="cantor-1897-s12-A" text="title"/> hat <m>F'</m> sowohl, wie jede Theilmenge <m>F''</m> von <m>F'</m> (da sie zugleich Theilmenge von <m>F</m> ist) ein niederstes Element; daher ist nach Satz <xref ref="cantor-1897-s12-B" text="title"/> <m>F'</m> eine wohlgeordnete Menge.
+            </p>
+        </proof>
+
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1897-s12-D">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Jede einer wohlgeordneten Menge <m>F</m> ähnliche Menge <m>G</m> ist gleichfalls eine wohlgeordnete Menge.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Ist <m>M</m> eine Menge, welche ein niederstes Element besitzt, so hat, wie aus dem Begriffe der Aehnlichkeit (§ 7<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 7, not in this book -->) unmittelbar folgt, auch jede ihr ähnliche Menge <m>N</m> ein niederstes Element.
+            </p>
+            <p>
+                Da nun <m>G \simeq F</m> sein soll und <m>F</m> als wohlgeordnete Menge ein niederstes Element hat, so gilt dasselbe von <m>G</m>.
+            </p>
+            <p>
+                Ebenso hat jede Theilmenge <m>G'</m> von <m>G</m> ein niederstes Element; denn bei einer Abbildung von <m>G</m> auf <m>F</m> entspricht der Menge <m>G'</m> als Bild eine Theilmenge <m>F'</m> von <m>F</m>, so dass
+                <md>
+                    G' \simeq F'.
+                </md>
+                <m>F'</m> hat aber nach Satz <xref ref="cantor-1897-s12-A" text="title"/> ein niederstes Element, daher auch <m>G'</m>. Es haben also sowohl <m>G</m>, wie auch jede Theilmenge <m>G'</m> von <m>G</m> ein niederstes Element; nach Satz <xref ref="cantor-1897-s12-B" text="title"/> ist daher <m>G</m> eine wohlgeordnete Menge.
+            </p>
+        </proof>
+
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1897-s12-E">
+            <title>E</title>
+            <statement>
+                <!-- "einer wohlgeordnete Menge": printed so. -->
+                <p>
+                    <q>Werden in einer wohlgeordnete Menge <m>G</m> an Stelle ihrer Elemente <m>g</m> wohlgeordnete Mengen substituirt in dem Sinne, dass wenn <m>F_g</m> und <m>F_{g'}</m> die an Stelle der beiden Elemente <m>g</m> und <m>g'</m> tretenden wohlgeordneten Mengen sind und <m>g \prec g'</m>, alsdann auch <m>F_g \prec F_{g'}</m>, so ist die auf diese Weise durch Zusammensetzung aus den Elementen sämmtlicher Mengen <m>F_g</m> hervorgehende Menge <m>H</m> eine wohlgeordnete.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <!-- "znsammengenommen": printed so. -->
+            <p>
+                Sowohl <m>H</m>, wie auch jede Theilmenge <m>H_1</m> von <m>H</m> haben ein niederstes Element, was nach Satz <xref ref="cantor-1897-s12-B" text="title"/> <m>H</m> als wohlgeordnete Menge kennzeichnet. Ist nämlich <m>g_1</m> das niederste Element von <m>G</m>, so ist das niederste Element von <m>F_{g_1}</m> zugleich niederstes Element von <m>H</m>. Hat man ferner eine Theilmenge <m>H_1</m> von <m>H</m>, so gehören ihre Elemente zu bestimmten Mengen <m>F_g</m>, die znsammengenommen eine Theilmenge der aus den Elementen <m>F_g</m> bestehenden, der Menge <m>G</m> ähnlichen wohlgeordneten Menge <m>\{F_g\}</m> bilden; ist etwa <m>F_{g_0}</m> das niederste Element dieser Theilmenge, so ist das niederste Element der in <m>F_{g_0}</m> enthaltenen Theilmenge von <m>H_1</m> zugleich niederstes Element von <m>H_1</m>.
+            </p>
+        </proof>
+    </section>
+
+    <!-- page 210 (PDF 214) -->
+    <!-- Original: § 13. -->
+    <!-- The equations are numbered (1), (2), ... afresh in each section, so every label is written by hand. -->
+    <section xml:id="cantor-1897-art-13">
+        <title>Die Abschnitte wohlgeordneter Mengen</title>
+
+        <p>
+            Ist <m>f</m> irgend ein <em>vom Anfangselement <m>f_1</m> verschiedenes</em> Element der wohlgeordneten Menge <m>F</m>, so wollen wir die Menge <m>A</m> aller Elemente von <m>F</m>, welche <m>\prec f</m>, einen <sq><em>Abschnitt von <m>F</m></em></sq> und zwar den <em>durch das Element <m>f</m> bestimmten</em> Abschnitt von <m>F</m> nennen. Dagegen heisse die Menge <m>R</m> aller übrigen Elemente von <m>F</m> <em>mit Einschluss von <m>f</m></em> ein <sq><em>Rest von <m>F</m></em></sq> und zwar der <em>durch das Element <m>f</m> bestimmte</em> Rest von <m>F</m>. Die Mengen <m>A</m> und <m>R</m> sind nach Satz <xref ref="cantor-1897-s12-C" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> <em>wohlgeordnet</em>, und wir können nach § 8<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 8, not in this book --> und <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> schreiben:
+            <!-- Original: (1) -->
+            <md xml:id="cantor-1897-s13-eq-1">
+                F = (A, R), \tag{1}
+            </md>
+            <!-- Original: (2) -->
+            <md xml:id="cantor-1897-s13-eq-2">
+                R = (f, R'), \tag{2}
+            </md>
+            <!-- Original: (3) -->
+            <md xml:id="cantor-1897-s13-eq-3">
+                A \prec R. \tag{3}
+            </md>
+            <m>R'</m> ist der auf das Anfangselement <m>f</m> folgende Theil von <m>R</m> und reducirt sich auf 0, falls <m>R</m> ausser <m>f</m> kein anderes Element hat.
+        </p>
+
+        <p>
+            Nehmen wir als Beispiel die wohlgeordnete Menge
+            <md>
+                F = (a_1, a_2, \ldots a_\nu, \ldots b_1, b_2, \ldots b_\mu, \ldots c_1, c_2, c_3),
+            </md>
+            so sind hier durch das Element <m>a_3</m> der Abschnitt
+            <md>
+                (a_1, a_2)
+            </md>
+            und der zugehörige Rest
+            <md>
+                (a_3, a_4, \ldots a_{\nu+2}, \ldots b_1, b_2, \ldots b_\mu, \ldots c_1, c_2, c_3),
+            </md>
+            durch das Element <m>b_1</m> der Abschnitt
+            <md>
+                (a_1, a_2, \ldots a_\nu, \ldots)
+            </md>
+            und der zugehörige Rest
+            <md>
+                (b_1, b_2, \ldots b_\mu, \ldots c_1, c_2, c_3),
+            </md>
+            durch das Element <m>c_2</m> der Abschnitt
+            <md>
+                (a_1, a_2, \ldots a_\nu, \ldots b_1, b_2, \ldots b_\mu, \ldots c_1)
+            </md>
+            und der zugehörige Rest
+            <md>
+                (c_2, c_3)
+            </md>
+            bestimmt.
+        </p>
+
+        <p>
+            Sind <m>A</m> und <m>A'</m> zwei Abschnitte von <m>F</m>, <m>f</m> und <m>f'</m> die sie bestimmenden Elemente und ist
+            <!-- Original: (4) -->
+            <md xml:id="cantor-1897-s13-eq-4">
+                f' \prec f \tag{4}
+            </md>
+            so ist <m>A'</m> auch Abschnitt von <m>A</m>.
+        </p>
+
+        <p>
+            Wir nennen <m>A'</m> den <em>kleineren</em>, <m>A</m> den <em>grösseren</em> Abschnitt von <m>F</m>:
+            <!-- Original: (5) -->
+            <md xml:id="cantor-1897-s13-eq-5">
+                A' \lt A. \tag{5}
+            </md>
+            Dementsprechend können wir auch von jedem <m>A</m> von <m>F</m> sagen, dass er kleiner ist als <m>F</m> selbst:
+            <!-- Original: (6) -->
+            <md xml:id="cantor-1897-s13-eq-6">
+                A \lt F. \tag{6}
+            </md>
+        </p>
+
+        <!-- A short rule is printed here, before Satz A. -->
+        <!-- page 211 (PDF 215) -->
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1897-s13-A">
+            <title>A</title>
+            <statement>
+                <p>
+                    <q>Sind zwei ähnliche wohlgeordnete Mengen <m>F</m> und <m>G</m> auf einander abgebildet, so entspricht jedem Abschnitt <m>A</m> von <m>F</m> ein ähnlicher Abschnitt <m>B</m> von <m>G</m>, und jedem Abschnitt <m>B</m> von <m>G</m> ein ähnlicher Abschnitt <m>A</m> von <m>F</m>, und die Elemente <m>f</m> und <m>g</m> von <m>F</m> und <m>G</m>, durch welche die einander zugeordneten Abschnitte <m>A</m> und <m>B</m> bestimmt sind, entsprechen einander ebenfalls bei der Abbildung.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Hat man zwei ähnliche einfach geordnete Mengen <m>M</m> und <m>N</m> auf einander abgebildet, sind <m>m</m> und <m>n</m> zwei zugeordnete Elemente und ist <m>M'</m> die Menge aller Elemente von <m>M</m>, welche <m>\prec m</m>, <m>N'</m> die Menge aller Elemente von <m>N</m>, welche <m>\prec n</m>, so entsprechen bei der Abbildung <m>M'</m> und <m>N'</m> einander. Denn jedem Element <m>m'</m> von <m>M</m>, das <m>\prec m</m>, muss (§ 7<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 7, not in this book -->) ein Element <m>n'</m> von <m>N</m> entsprechen, das <m>\prec n</m> und umgekehrt.
+            </p>
+            <p>
+                Wendet man diesen allgemeinen Satz auf die wohlgeordneten Mengen <m>F</m> und <m>G</m> an, so erhält man das zu Beweisende.
+            </p>
+        </proof>
+
+        <!-- Original: B. (a speck beside the full stop) -->
+        <theorem xml:id="cantor-1897-s13-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    <q>Eine wohlgeordnete Menge <m>F</m> ist keinem ihrer Abschnitte <m>A</m> ähnlich.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Nehmen wir an, es sei <m>F \simeq A</m>, so denken wir uns eine Abbildung von <m>F</m> auf <m>A</m> hergestellt. Nach Satz <xref ref="cantor-1897-s13-A" text="title"/> entspricht alsdann dem Abschnitt <m>A</m> von <m>F</m> als Bild ein Abschnitt <m>A'</m> von <m>A</m>, so dass <m>A' \simeq A</m>. Es wäre also auch <m>A' \simeq F</m> und es ist <m>A' \lt A</m>. Aus <m>A'</m> würde sich in derselben Weise ein kleinerer Abschnitt <m>A''</m> von <m>F</m> ergeben, so dass <m>A'' \simeq F</m> und <m>A'' \lt A'</m> u. s. w.
+            </p>
+            <p>
+                Wir erhielten so eine <em>nothwendig unendliche</em> Reihe
+                <md>
+                    A \gt A' \gt A'' \ldots A^{(\nu)} \gt A^{(\nu+1)}, \ldots
+                </md>
+                von stets kleiner werdenden Abschnitten von <m>F</m>, die alle der Menge <m>F</m> ähnlich wären.
+            </p>
+            <p>
+                Bezeichnen wir mit <m>f, f', f'', \ldots f^{(\nu)}, \ldots</m> die diese Abschnitte bestimmenden Elemente von <m>F</m>, so wäre
+                <!-- The third term: the primes are blurred; read as f'', as in the list just before. -->
+                <md>
+                    f \succ f' \succ f'' \ldots f^{(\nu)} \succ f^{(\nu+1)}, \ldots.
+                </md>
+                Wir würden also eine <em>unendliche</em> Theilmenge
+                <md>
+                    (f, f', f'', \ldots f^{(\nu)}, \ldots)
+                </md>
+                von <m>F</m> haben, in welcher <em>kein Element den niedersten Rang</em> einnimmt.
+            </p>
+            <p>
+                Solche Theilmengen von <m>F</m> sind aber nach Satz <xref ref="cantor-1897-s12-A" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> <em>nicht möglich</em>. Die Annahme einer Abbildung von <m>F</m> auf einen ihrer Abschnitte führt also zu einem Widerspruch, und es ist daher die Menge <m>F</m> keinem ihrer Abschnitte ähnlich.
+            </p>
+        </proof>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            Ist auch nach Satz <xref ref="cantor-1897-s13-B" text="title"/> eine wohlgeordnete Menge <m>F</m> keinem ihrer <em>Abschnitte</em> ähnlich, so giebt es doch immer, wenn <m>F</m> <em>unendlich</em> ist,
+            <!-- page 212 (PDF 216) -->
+            <em>andere Theilmengen</em> von <m>F</m>, welchen <m>F</m> ähnlich ist. So ist z. B. die Menge
+            <md>
+                F = (a_1, a_2, \ldots a_\nu, \ldots)
+            </md>
+            jedem ihrer Reste
+            <!-- The subscript letter could be x or ϰ; the scan does not separate them (conventions.md): read as ϰ. -->
+            <md>
+                (a_{\varkappa+1}, a_{\varkappa+2}, \ldots a_{\varkappa+\nu}, \ldots)
+            </md>
+            ähnlich. Es ist daher von Bedeutung, dass wir dem Satz <xref ref="cantor-1897-s13-B" text="title"/> auch noch folgenden an die Seite stellen können:
+        </p>
+
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1897-s13-C">
+            <title>C</title>
+            <statement>
+                <p>
+                    <q>Eine wohlgeordnete Menge <m>F</m> ist keiner Theilmenge irgend eines ihrer Abschnitte <m>A</m> ähnlich.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Nehmen wir an, es sei <m>F'</m> Theilmenge eines Abschnittes <m>A</m> von <m>F</m> und <m>F' \simeq F</m>. Wir denken uns eine Abbildung von <m>F</m> auf <m>F'</m> zu Grunde gelegt; dabei wird nach Satz <xref ref="cantor-1897-s13-A" text="title"/> dem Abschnitte <m>A</m> von <m>F</m> ein Abschnitt <m>F''</m> der wohlgeordneten Menge <m>F'</m> als Bild entsprechen; dieser Abschnitt werde durch das Element <m>f'</m> von <m>F'</m> bestimmt. Es ist <m>f'</m> auch Element von <m>A</m> und bestimmt einen Abschnitt <m>A'</m> von <m>A</m>, von welchem <m>F''</m> eine Theilmenge ist.
+            </p>
+            <p>
+                Die Annahme einer Theilmenge <m>F'</m> eines Abschnittes <m>A</m> von <m>F</m>, so dass <m>F' \simeq F</m>, führt uns daher zu einer Theilmenge <m>F''</m> eines Abschnittes <m>A'</m> von <m>A</m>, so dass <m>F'' \simeq A</m>.
+            </p>
+            <p>
+                Dieselbe Schlussweise ergiebt eine Theilmenge <m>F'''</m> eines Abschnittes <m>A''</m> von <m>A'</m>, so dass <m>F''' \simeq A'</m>. Und wir erhalten so fortgehend, wie im Beweise des Satzes <xref ref="cantor-1897-s13-B" text="title"/>, eine <em>nothwendig unendliche</em> Reihe immer kleiner werdender Abschnitte von <m>F</m>
+                <md>
+                    A \gt A' \gt A'' \ldots A^{(\nu)} \gt A^{(\nu+1)} \ldots
+                </md>
+                und damit die <em>unendliche</em> Reihe der diese Abschnitte bestimmenden Elemente
+                <md>
+                    f \succ f' \succ f'' \ldots f^{(\nu)} \succ f^{(\nu+1)} \ldots
+                </md>
+                in welcher kein niederstes Element vorhanden wäre, was nach dem Satze <xref ref="cantor-1897-s12-A" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> unmöglich ist. Es giebt daher keine Theilmenge <m>F'</m> eines Abschnittes <m>A</m> von <m>F</m>, so dass <m>F' \simeq F</m>. <mdash/>
+            </p>
+        </proof>
+
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1897-s13-D">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Zwei verschiedene Abschnitte <m>A</m> und <m>A'</m> einer wohlgeordneten Menge <m>F</m> sind nicht einander ähnlich.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Ist <m>A' \lt A</m>, so ist <m>A'</m> auch Abschnitt der wohlgeordneten Menge <m>A</m>, kann daher nach Satz <xref ref="cantor-1897-s13-B" text="title"/> nicht <m>A</m> ähnlich sein.
+            </p>
+        </proof>
+
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1897-s13-E">
+            <title>E</title>
+            <statement>
+                <!-- "uud": printed so. "einzige" is spaced (Sperrsatz) for emphasis. -->
+                <p>
+                    <q>Zwei ähnliche wohlgeordnete Mengen <m>F</m> uud <m>G</m> lassen sich nur auf eine <em>einzige</em> Weise auf einander abbilden.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Setzen wir zwei verschiedene Abbildungen von <m>F</m> auf <m>G</m> voraus und sei <m>f</m> ein Element von <m>F</m>, dem bei den beiden Abbildungen verschiedene Bilder <m>g</m> und <m>g'</m> in <m>G</m> entsprächen. <m>A</m> sei der Abschnitt von <m>F</m>, der durch <m>f</m> bestimmt ist, <m>B</m> und <m>B'</m> seien die Abschnitte von <m>G</m>, die durch <m>g</m> und <m>g'</m> bestimmt sind. Nach Satz <xref ref="cantor-1897-s13-A" text="title"/> ist sowohl <m>A \simeq B</m>,
+                <!-- page 213 (PDF 217) -->
+                wie auch <m>A \simeq B'</m>, und es wäre daher auch <m>B \simeq B'</m>, was gegen den Satz <xref ref="cantor-1897-s13-D" text="title"/> streitet. <mdash/>
+            </p>
+        </proof>
+
+        <!-- Original: F. -->
+        <theorem xml:id="cantor-1897-s13-F">
+            <title>F</title>
+            <statement>
+                <!-- "höchstens" is spaced (Sperrsatz) for emphasis. -->
+                <p>
+                    <q>Sind <m>F</m> und <m>G</m> zwei wohlgeordnete Mengen, so kann ein Abschnitt <m>A</m> von <m>F</m> <em>höchstens</em> einen ihm ähnlichen Abschnitt <m>B</m> in <m>G</m> haben.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Würde der Abschnitt <m>A</m> von <m>F</m> zwei ihm ähnliche Abschnitte <m>B</m> und <m>B'</m> in <m>G</m> haben, so wären auch <m>B</m> und <m>B'</m> ähnlich, was nach Satz <xref ref="cantor-1897-s13-D" text="title"/> unmöglich ist. <mdash/>
+            </p>
+        </proof>
+
+        <!-- Original: G. -->
+        <theorem xml:id="cantor-1897-s13-G">
+            <title>G</title>
+            <statement>
+                <p>
+                    <q>Sind <m>A</m> und <m>B</m> ähnliche Abschnitte zweier wohlgeordneter Mengen <m>F</m> und <m>G</m>, so giebt es auch zu jedem kleineren Abschnitt <m>A' \lt A</m> von <m>F</m> einen ähnlichen Abschnitt <m>B' \lt B</m> von <m>G</m> und zu jedem kleineren Abschnitt <m>B' \lt B</m> von <m>G</m> einen ähnlichen Abschnitt <m>A' \lt A</m> von <m>F</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- "Beweis folgt aus ...": the spaced word "Beweis" begins a sentence, so these short proofs are plain paragraphs (a proof element would print "Beweis." before "folgt"). -->
+        <p>
+            <em>Beweis</em> folgt aus Satz <xref ref="cantor-1897-s13-A" text="title"/>, wenn derselbe auf die ähnlichen Mengen <m>A</m> und <m>B</m> angewandt wird.
+        </p>
+
+        <!-- Original: H. -->
+        <theorem xml:id="cantor-1897-s13-H">
+            <title>H</title>
+            <statement>
+                <!-- The page prints the opening quotation mark but no closing one, so only an lq is written. -->
+                <p>
+                    <lq/>Sind <m>A</m> und <m>A'</m> zwei Abschnitte einer wohlgeordneten Menge <m>F</m>, <m>B</m> und <m>B'</m> ihnen ähnliche Abschnitte einer wohlgeordneten Menge <m>G</m>, und ist <m>A' \lt A</m>, so ist <m>B' \lt B</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <em>Beweis</em> folgt aus den Sätzen <xref ref="cantor-1897-s13-F" text="title"/> und <xref ref="cantor-1897-s13-G" text="title"/>.
+        </p>
+
+        <!-- Original: I. -->
+        <theorem xml:id="cantor-1897-s13-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    <q>Ist ein Abschnitt <m>B</m> einer wohlgeordneten Menge <m>G</m> keinem Abschnitt einer wohlgeordneten Menge <m>F</m> ähnlich, so ist sowohl jeder Abschnitt <m>B' \gt B</m> von <m>G</m> als auch <m>G</m> selbst weder einem Abschnitt von <m>F</m> noch <m>F</m> selbst ähnlich.</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <em>Beweis</em> folgt aus Satz <xref ref="cantor-1897-s13-G" text="title"/>.
+        </p>
+
+        <!-- Original: K. -->
+        <theorem xml:id="cantor-1897-s13-K">
+            <title>K</title>
+            <statement>
+                <p>
+                    <q>Giebt es zu jedem Abschnitt <m>A</m> einer wohlgeordneten Menge <m>F</m> einen ihm ähnlichen Abschnitt <m>B</m> einer andern wohlgeordneten Menge <m>G</m>, aber auch umgekehrt zu jedem Abschnitt <m>B</m> von <m>G</m> einen ihm ähnlichen Abschnitt <m>A</m> von <m>F</m>, so ist <m>F \simeq G</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Wir können <m>F</m> und <m>G</m> nach folgendem Gesetz auf einander abbilden:
+            </p>
+            <!-- The next paragraph begins at the left margin, without indent. -->
+            <p>
+                das niederste Element <m>f_1</m> von <m>F</m> entspreche dem niedersten Element <m>g_1</m> von <m>G</m>. Ist <m>f \succ f_1</m> irgend ein anderes Element von <m>F</m>, so bestimmt es einen Abschnitt <m>A</m> von <m>F</m>; zu diesem gehört der Voraussetzung nach ein bestimmter ähnlicher Abschnitt <m>B</m> von <m>G</m>; das den Abschnitt <m>B</m> bestimmende Element <m>g</m> von <m>G</m> sei das Bild von <m>f</m>. Und ist <m>g</m> irgend ein Element von <m>G</m>, das <m>\succ g_1</m>, so bestimmt es einen Abschnitt <m>B</m> von <m>G</m>, zu dem voraussetzungsgemäss ein ähnlicher Abschnitt <m>A</m> von <m>F</m> gehört; das Element <m>f</m>, welches diesen Abschnitt <m>A</m> bestimmt, sei das Bild von <m>g</m>.
+            </p>
+            <p>
+                Dass die auf diese Weise definirte gegenseitig eindeutige Zuordnung von <m>F</m> und <m>G</m> eine <em>Abbildung</em> im Sinne von § 7<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 7, not in this book --> ist, folgt leicht.
+            </p>
+            <p>
+                Sind nämlich <m>f</m> und <m>f'</m> zwei beliebige Elemente von <m>F</m>, <m>g</m> und <m>g'</m>
+                <!-- page 214 (PDF 218) -->
+                die ihnen entsprechenden Elemente von <m>G</m>, <m>A</m> und <m>A'</m> die durch <m>f</m> und <m>f'</m>, <m>B</m> und <m>B'</m> die durch <m>g</m> und <m>g'</m> bestimmten Abschnitte, und ist etwa
+                <md>
+                    f' \prec f,
+                </md>
+                so ist
+                <md>
+                    A' \lt A;
+                </md>
+                nach Satz <xref ref="cantor-1897-s13-H" text="title"/> ist daher auch
+                <md>
+                    B' \lt B
+                </md>
+                und folglich
+                <md>
+                    g' \prec g.
+                </md>
+            </p>
+        </proof>
+
+        <!-- Original: L. -->
+        <theorem xml:id="cantor-1897-s13-L">
+            <title>L</title>
+            <statement>
+                <p>
+                    <q>Giebt es zu jedem Abschnitt <m>A</m> einer wohlgeordneten Menge <m>F</m> einen ihm ähnlichen Abschnitt <m>B</m> einer andern wohlgeordneten Menge <m>G</m>, ist hingegen mindestens ein Abschnitt von <m>G</m> vorhanden, zu dem es keinen ähnlichen Abschnitt von <m>F</m> giebt, so existirt ein bestimmter Abschnitt <m>B_1</m> von <m>G</m>, so dass <m>B_1 \simeq F</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Wir fassen die Gesammtheit aller Abschnitte von <m>G</m> ins Auge, zu denen es keine ähnlichen Abschnitte in <m>F</m> giebt; unter ihnen muss es einen <em>kleinsten</em> Abschnitt geben, den wir <m>B_1</m> nennen. Dies folgt daraus, dass nach Satz <xref ref="cantor-1897-s12-A" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> die Menge der alle diese Abschnitte bestimmenden Elemente ein niederstes Element besitzt; der durch letzteres bestimmte Abschnitt <m>B_1</m> von <m>G</m> ist der kleinste aus jener Gesammtheit. Nach Satz <xref ref="cantor-1897-s13-I" text="title"/> ist <em>jeder</em> Abschnitt von <m>G</m>, der <m>\gt B_1</m> ist, derartig, dass zu ihm kein ähnlicher Abschnitt in <m>F</m> vorhanden ist, es müssen daher die Abschnitte <m>B</m> von <m>G</m>, welchen ähnliche Abschnitte von <m>F</m> gegenüberstehen, alle <m>\lt B_1</m> sein, und zwar gehört zu jedem Abschnitt <m>B \lt B_1</m> ein ähnlicher Abschnitt <m>A</m> von <m>F</m>, weil eben <m>B_1</m> der kleinste Abschnitt von <m>G</m> ist unter denen, welchen keine ähnlichen Abschnitte in <m>F</m> entsprechen.
+            </p>
+            <p>
+                Somit giebt es zu jedem Abschnitt <m>A</m> von <m>F</m> einen ähnlichen Abschnitt <m>B</m> von <m>B_1</m> und zu jedem Abschnitt <m>B</m> von <m>B_1</m> einen ähnlichen Abschnitt <m>A</m> von <m>F</m>; nach Satz <xref ref="cantor-1897-s13-K" text="title"/> ist daher
+                <md>
+                    F \simeq B_1. \text{ —}
+                </md>
+            </p>
+        </proof>
+
+        <!-- Original: M. -->
+        <theorem xml:id="cantor-1897-s13-M">
+            <title>M</title>
+            <statement>
+                <p>
+                    <q>Hat die wohlgeordnete Menge <m>G</m> mindestens einen Abschnitt, zu dem kein ähnlicher Abschnitt in der wohlgeordneten Menge <m>F</m> vorhanden ist, so muss jeder Abschnitt <m>A</m> von <m>F</m> einen ihm ähnlichen Abschnitt <m>B</m> in <m>G</m> haben.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Sei <m>B_1</m> der kleinste Abschnitt in <m>G</m> von allen, zu denen keine ähnlichen in <m>F</m> vorhanden sind. (M. s. den Beweis von <xref ref="cantor-1897-s13-L" text="title"/>). Würde es Abschnitte in <m>F</m> geben, denen keine ähnlichen Abschnitte in <m>G</m> gegenüberstehen, so würde auch unter diesen einer der kleinste sein, wir nennen ihn <m>A_1</m>. Zu jedem Abschnitt von <m>A_1</m> würde alsdann ein ähnlicher Abschnitt von <m>B_1</m> und zu jedem Abschnitt von <m>B_1</m> ein ähnlicher Abschnitt von <m>A_1</m> existiren. Nach Satz <xref ref="cantor-1897-s13-K" text="title"/> wäre daher
+                <md>
+                    B_1 \simeq A_1.
+                </md>
+                <!-- page 215 (PDF 219) -->
+                Dies widerspricht aber dem, dass zu <m>B_1</m> kein ähnlicher Abschnitt in <m>F</m> vorhanden ist. Es kann daher in <m>F</m> keinen Abschnitt geben, dem nicht ein ähnlicher in <m>G</m> gegenübersteht. <mdash/>
+            </p>
+        </proof>
+
+        <!-- Original: N. -->
+        <theorem xml:id="cantor-1897-s13-N">
+            <title>N</title>
+            <statement>
+                <!-- The case numbers 1), 2), 3) are upright in the italic statement. -->
+                <p>
+                    <q>Sind <m>F</m> und <m>G</m> zwei beliebige wohlgeordnete Mengen, so sind entweder 1) <m>F</m> und <m>G</m> einander ähnlich, oder es giebt 2) einen bestimmten Abschnitt <m>B_1</m> von <m>G</m>, welcher <m>F</m> ähnlich ist, oder es giebt 3) einen bestimmten Abschnitt <m>A_1</m> von <m>F</m>, welcher <m>G</m> ähnlich ist; und jeder dieser drei Fälle schliesst die Möglichkeit der beiden anderen aus.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Das Verhalten von <m>F</m> zu <m>G</m> kann ein <em>dreifaches</em> sein.
+            </p>
+            <p>
+                1) Es gehört zu jedem Abschnitte <m>A</m> von <m>F</m> ein ähnlicher Abschnitt <m>B</m> von <m>G</m> und umgekehrt zu jedem Abschnitte <m>B</m> von <m>G</m> ein ähnlicher Abschnitt <m>A</m> von <m>F</m>.
+            </p>
+            <p>
+                2) es gehört zu jedem Abschnitt <m>A</m> von <m>F</m> ein ähnlicher Abschnitt <m>B</m> von <m>G</m>, dagegen giebt es mindestens einen Abschnitt von <m>G</m>, dem kein ähnlicher Abschnitt in <m>F</m> entspricht.
+            </p>
+            <p>
+                3) Es gehört zu jedem Abschnitt <m>B</m> von <m>G</m> ein ähnlicher Abschnitt <m>A</m> von <m>F</m>, dagegen giebt es mindestens einen Abschnitt von <m>F</m>, dem kein ähnlicher Abschnitt in <m>G</m> entspricht.
+            </p>
+            <p>
+                Der Fall, dass es sowohl einen Abschnitt von <m>F</m>, dem kein ähnlicher in <m>G</m> entspricht, wie auch einen Abschnitt von <m>G</m> giebt, dem kein ähnlicher in <m>F</m> entspricht, ist nicht möglich; er wird durch den Satz <xref ref="cantor-1897-s13-M" text="title"/> ausgeschlossen.
+            </p>
+            <p>
+                Nach Satz <xref ref="cantor-1897-s13-K" text="title"/> ist im <em>ersten</em> Falle
+                <md>
+                    F \simeq G.
+                </md>
+                <!-- "B_1 von B": the page prints B (one would expect G); kept as printed. -->
+                Nach Satz <xref ref="cantor-1897-s13-L" text="title"/> giebt es im <em>zweiten</em> Falle einen bestimmten Abschnitt <m>B_1</m> von <m>B</m>, so dass
+                <md>
+                    B_1 \simeq F,
+                </md>
+                und im <em>dritten</em> Falle einen bestimmten Abschnitt <m>A_1</m> von <m>F</m>, so dass
+                <md>
+                    A_1 \simeq G.
+                </md>
+            </p>
+            <p>
+                Es kann aber nicht gleichzeitig <m>F \simeq G</m> und <m>F \simeq B_1</m> sein, da alsdann auch <m>G \simeq B_1</m> wäre, gegen den Satz <xref ref="cantor-1897-s13-B" text="title"/>, und aus demselben Grunde kann nicht gleichzeitig <m>F \simeq G</m> und <m>G \simeq A_1</m> sein.
+            </p>
+            <p>
+                Aber auch das Zusammenbestehen von <m>F \simeq B_1</m> und <m>G \simeq A_1</m> ist unmöglich; denn nach Satz <xref ref="cantor-1897-s13-A" text="title"/> würde aus <m>F \simeq B_1</m> die Existenz eines Abschnitts <m>B_1'</m> von <m>B_1</m> folgen, so dass <m>A_1 \simeq B_1'</m>. Es wäre daher auch <m>G \simeq B_1'</m> gegen den Satz <xref ref="cantor-1897-s13-B" text="title"/>. <mdash/>
+            </p>
+        </proof>
+
+        <!-- Original: O. -->
+        <theorem xml:id="cantor-1897-s13-O">
+            <title>O</title>
+            <statement>
+                <p>
+                    <q>Ist eine Theilmenge <m>F'</m> einer wohlgeordneten Menge <m>F</m> keinem Abschnitt von <m>F</m> ähnlich, so ist sie <m>F</m> selbst ähnlich.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                <m>F'</m> ist eine wohlgeordnete Menge nach Satz <xref ref="cantor-1897-s12-C" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref>. Wäre <m>F'</m> weder einem Abschnitt von <m>F</m> noch <m>F</m> selbst ähnlich, so gäbe es nach Satz <xref ref="cantor-1897-s13-N" text="title"/> einen Abschnitt <m>F_1'</m> von <m>F'</m>, der <m>F</m> ähnlich wäre. <m>F_1'</m> ist aber eine Theilmenge desjenigen Abschnitts <m>A</m> von <m>F</m>, der
+                <!-- page 216 (PDF 220) -->
+                durch dasselbe Element bestimmt ist, wie der Abschnitt <m>F_1'</m> von <m>F'</m>. Es müsste also die Menge <m>F</m> einer Theilmenge eines ihrer Abschnitte ähnlich sein, was dem Satz <xref ref="cantor-1897-s13-C" text="title"/> widerspricht.
+            </p>
+        </proof>
+    </section>
+
+    <!-- Original: § 14. -->
+    <section xml:id="cantor-1897-art-14">
+        <title>Die Ordnungszahlen wohlgeordneter Mengen</title>
+
+        <p>
+            Nach § 7<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 7, not in this book --> hat jede einfach geordnete Menge <m>M</m> einen bestimmten <em>Ordnungstypus <m>\overline{M}</m></em>; es ist dies der Allgemeinbegriff, welcher sich aus <m>M</m> ergiebt, wenn unter Festhaltung der Rangordnung ihrer Elemente von der Beschaffenheit der letzteren abstrahirt wird, so dass aus ihnen lauter Einsen werden, die in einem bestimmten Rangverhältniss zu einander stehen. <em>Allen einander ähnlichen Mengen, und nur solchen, kommt ein und derselbe Ordnungstypus zu.</em>
+        </p>
+
+        <p>
+            Den Ordnungstypus einer wohlgeordneten Menge <m>F</m> nennen wir die ihr zukommende <sq><em>Ordnungszahl</em></sq>.
+        </p>
+
+        <p>
+            Sind <m>\alpha</m> und <m>\beta</m> zwei beliebige <em>Ordnungszahlen</em>, so können sie ein <em>dreifaches</em> Verhalten zu einander haben. Sind nämlich <m>F</m> und <m>G</m> zwei wohlgeordnete Mengen derart, dass
+            <md>
+                \overline{F} = \alpha, \quad \overline{G} = \beta,
+            </md>
+            so sind nach dem Satze <xref ref="cantor-1897-s13-N" text="title"/>, <xref ref="cantor-1897-art-13" text="custom">§ 13</xref> <em>drei</em> sich gegenseitig ausschliessende Fälle möglich:
+        </p>
+        <p>
+            1)
+            <md>
+                F \simeq G.
+            </md>
+        </p>
+        <p>
+            2) Es giebt einen bestimmten Abschnitt <m>B_1</m> von <m>G</m>, so dass
+            <md>
+                F \simeq B_1.
+            </md>
+        </p>
+        <p>
+            3) Es giebt einen bestimmten Abschnitt <m>A_1</m> von <m>F</m>, so dass
+            <md>
+                G \simeq A_1.
+            </md>
+        </p>
+
+        <p>
+            Wie man leicht sieht, bleibt jeder dieser drei Fälle bestehen, wenn <m>F</m> und <m>G</m> durch ihnen ähnliche Mengen <m>F'</m> und <m>G'</m> ersetzt werden; demnach haben wir es auch mit drei sich gegenseitig ausschliessenden Beziehungen der Typen <m>\alpha</m> und <m>\beta</m> zu einander zu thun.
+        </p>
+
+        <!-- The paragraph is italic, with "ersten" and "dritten" also spaced. -->
+        <p>
+            <em>Im ersten Falle ist <m>\alpha = \beta</m>; im zweiten sagen wir, dass <m>\alpha \lt \beta</m>, im dritten, dass <m>\alpha \gt \beta</m>.</em>
+        </p>
+
+        <p>
+            Wir haben also den Satz:
+        </p>
+
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1897-s14-A">
+            <title>A</title>
+            <statement>
+                <p>
+                    <q>Sind <m>\alpha</m> und <m>\beta</m> zwei beliebige Ordnungszahlen, so ist entweder <m>\alpha = \beta</m>, oder <m>\alpha \lt \beta</m>, oder <m>\alpha \gt \beta</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Aus der Erklärung des Kleiner- und Grösserseins folgt leicht:
+        </p>
+
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1897-s14-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    <q>Hat man drei Ordnungszahlen <m>\alpha, \beta, \gamma</m> und ist <m>\alpha \lt \beta</m>, <m>\beta \lt \gamma</m>, so ist auch <m>\alpha \lt \gamma</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die Ordnungszahlen bilden also in ihrer <em>Grössenordnung</em> eine einfach geordnete Menge; später wird sich zeigen, dass es eine <em>wohlgeordnete</em> Menge ist. <mdash/>
+        </p>
+
+        <!-- page 217 (PDF 221) -->
+        <p>
+            Die in § 8<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 8, not in this book --> definirten Operationen der <em>Addition</em> und <em>Multiplication</em> von Ordnungstypen beliebiger einfach geordneter Mengen sind natürlich auch auf die Ordnungszahlen anwendbar.
+        </p>
+
+        <p>
+            Ist <m>\alpha = \overline{F}</m>, <m>\beta = \overline{G}</m>, wo <m>F</m> und <m>G</m> zwei wohlgeordnete Mengen sind, so ist
+            <!-- Original: (1) -->
+            <md xml:id="cantor-1897-s14-eq-1">
+                \alpha + \beta = \overline{(F, G)}. \tag{1}
+            </md>
+            Die <em>Vereinigungsmenge</em> <m>(F, G)</m> ist offenbar auch eine wohlgeordnete Menge; wir haben also den Satz:
+        </p>
+        <!-- "Vereinigungsmenge" is spaced (Sperrsatz) for emphasis. -->
+
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1897-s14-C">
+            <title>C</title>
+            <statement>
+                <p>
+                    <q>Die Summe zweier Ordnungszahlen ist ebenfalls eine Ordnungszahl.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In der Summe <m>\alpha + \beta</m> heisst <m>\alpha</m> der <sq><em>Augendus</em></sq>, <m>\beta</m> der <sq><em>Addendus</em></sq>.
+        </p>
+
+        <p>
+            Da <m>F</m> ein <em>Abschnitt</em> von <m>(F, G)</m>, so hat man stets:
+            <!-- Original: (2) -->
+            <md xml:id="cantor-1897-s14-eq-2">
+                \alpha \lt \alpha + \beta. \tag{2}
+            </md>
+            Hingegen ist <m>G</m> nicht ein <em>Abschnitt</em>, sondern ein <em>Rest</em> von <m>(F, G)</m>, kann daher, wie wir in <xref ref="cantor-1897-art-13" text="custom">§ 13</xref> sahen, der Menge <m>(F, G)</m> ähnlich sein; trifft dies nicht ein, so ist <m>G</m> nach Satz <xref ref="cantor-1897-s13-O" text="title"/>, <xref ref="cantor-1897-art-13" text="custom">§ 13</xref> einem Abschnitt von <m>(F, G)</m> ähnlich. Es ist also
+            <!-- Original: (3) -->
+            <!-- The page prints the sign with two bars under it (≦); written \leq, the plain form of the same relation. -->
+            <md xml:id="cantor-1897-s14-eq-3">
+                \beta \leq \alpha + \beta. \tag{3}
+            </md>
+            Sonach haben wir:
+        </p>
+
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1897-s14-D">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Die Summe zweier Ordnungszahlen ist stets grösser als der Augendus, dagegen grösser oder gleich dem Addendus. Hat man <m>\alpha + \beta = \alpha + \gamma</m>, so folgt hieraus immer, dass <m>\beta = \gamma</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <em>Im Allgemeinen sind <m>\alpha + \beta</m> und <m>\beta + \alpha</m> nicht gleich.</em> Dagegen hat man, wenn <m>\gamma</m> eine dritte Ordnungszahl ist
+            <!-- Original: (4) -->
+            <md xml:id="cantor-1897-s14-eq-4">
+                (\alpha + \beta) + \gamma = \alpha + (\beta + \gamma). \tag{4}
+            </md>
+            D. h.
+        </p>
+
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1897-s14-E">
+            <title>E</title>
+            <statement>
+                <p>
+                    <q>Bei der Addition von Ordnungszahlen ist das associative Gesetz gültig.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- The product is printed with a low dot, "α . β"; written \cdot throughout. -->
+        <p>
+            Substituirt man in der Menge <m>G</m> vom Typus <m>\beta</m> für <em>jedes</em> Element <m>g</m> je eine Menge <m>F_g</m> vom Typus <m>\alpha</m>, so erhält man nach Satz <xref ref="cantor-1897-s12-E" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> eine <em>wohlgeordnete</em> Menge <m>H</m>, deren Typus durch die Typen <m>\alpha</m> und <m>\beta</m> völlig bestimmt und das <em>Product <m>\alpha \cdot \beta</m></em> genannt wird:
+            <!-- Original: (5) -->
+            <md xml:id="cantor-1897-s14-eq-5">
+                \overline{F}_g = \alpha, \tag{5}
+            </md>
+            <!-- Original: (6) -->
+            <md xml:id="cantor-1897-s14-eq-6">
+                \alpha \cdot \beta = \overline{H}. \tag{6}
+            </md>
+        </p>
+
+        <!-- Original: F. -->
+        <theorem xml:id="cantor-1897-s14-F">
+            <title>F</title>
+            <statement>
+                <p>
+                    <q>Das Product zweier Ordnungszahlen ist ebenfalls eine Ordnungszahl.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In dem Product <m>\alpha \cdot \beta</m> heisst <m>\alpha</m> der <sq><em>Multiplicandus</em></sq>, <m>\beta</m> der <sq><em>Multiplicator</em></sq>.
+        </p>
+
+        <p>
+            <em>Im Allgemeinen sind <m>\alpha \cdot \beta</m> und <m>\beta \cdot \alpha</m> nicht gleich.</em> Man hat aber (§ 8<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 8, not in this book -->)
+            <!-- Original: (7) -->
+            <md xml:id="cantor-1897-s14-eq-7">
+                (\alpha \cdot \beta) \cdot \gamma = \alpha \cdot (\beta \cdot \gamma). \tag{7}
+            </md>
+            D. h.
+        </p>
+
+        <!-- page 218 (PDF 222) -->
+        <!-- Original: G. -->
+        <theorem xml:id="cantor-1897-s14-G">
+            <title>G</title>
+            <statement>
+                <p>
+                    <q>Bei der Multiplication von Ordnungszahlen gilt das associative Gesetz.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Das <em>distributive</em> Gesetz hat im Allgemeinen (§ 8<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 8, not in this book -->) nur in folgender Form hier Gültigkeit
+            <!-- Original: (8) -->
+            <md xml:id="cantor-1897-s14-eq-8">
+                \alpha \cdot (\beta + \gamma) = \alpha \cdot \beta + \alpha \cdot \gamma. \tag{8}
+            </md>
+        </p>
+
+        <p>
+            In Bezug auf die Grösse des Products gilt, wie man leicht sieht, der Satz:
+        </p>
+
+        <!-- Original: H. -->
+        <theorem xml:id="cantor-1897-s14-H">
+            <title>H</title>
+            <statement>
+                <p>
+                    <q>Ist der Multiplicator grösser als 1, so ist das Product zweier Ordnungszahlen stets grösser als der Multiplicandus, dagegen grösser oder gleich dem Multiplicator. Hat man <m>\alpha\beta = \alpha\gamma</m>, so folgt hieraus immer, dass <m>\beta = \gamma</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Andrerseits ist offenbar:
+            <!-- Original: (9) -->
+            <md xml:id="cantor-1897-s14-eq-9">
+                \alpha \cdot 1 = 1 \cdot \alpha = \alpha. \tag{9}
+            </md>
+            Es kommt hier noch die Operation der <em>Subtraction</em> hinzu. Sind <m>\alpha</m> und <m>\beta</m> zwei Ordnungszahlen und <m>\alpha \lt \beta</m>, so existirt immer eine bestimmte Ordnungszahl, die wir <m>\beta - \alpha</m> nennen, welche der Gleichung genügt
+            <!-- Original: (10) -->
+            <md xml:id="cantor-1897-s14-eq-10">
+                \alpha + (\beta - \alpha) = \beta. \tag{10}
+            </md>
+            Denn ist <m>\overline{G} = \beta</m>, so hat <m>G</m> einen Abschnitt <m>B</m>, so dass <m>\overline{B} = \alpha</m>; den zugehörigen Rest nennen wir <m>S</m> und haben
+            <md>
+                <mrow>G = (B, S),</mrow>
+                <mrow>\beta = \alpha + \overline{S},</mrow>
+            </md>
+            also
+            <!-- Original: (11) -->
+            <md xml:id="cantor-1897-s14-eq-11">
+                \beta - \alpha = \overline{S}. \tag{11}
+            </md>
+        </p>
+
+        <p>
+            Die Bestimmtheit von <m>\beta - \alpha</m> erhellt daraus, dass der Abschnitt <m>B</m> von <m>G</m> ein völlig bestimmter (Satz <xref ref="cantor-1897-s13-D" text="title"/>, <xref ref="cantor-1897-art-13" text="custom">§ 13</xref>), daher auch <m>S</m> eindeutig gegeben ist. <mdash/> Wir heben folgende, aus <xref ref="cantor-1897-s14-eq-4" text="custom">(4)</xref>, <xref ref="cantor-1897-s14-eq-8" text="custom">(8)</xref> und <xref ref="cantor-1897-s14-eq-10" text="custom">(10)</xref> fliessende Formeln hervor:
+            <!-- Original: (12) -->
+            <md xml:id="cantor-1897-s14-eq-12">
+                (\gamma + \beta) - (\gamma + \alpha) = \beta - \alpha, \tag{12}
+            </md>
+            <!-- Original: (13) -->
+            <md xml:id="cantor-1897-s14-eq-13">
+                \gamma(\beta - \alpha) = \gamma\beta - \gamma\alpha. \tag{13}
+            </md>
+        </p>
+
+        <p>
+            Von Bedeutung ist es, dass die Ordnungszahlen stets auch in unendlicher Anzahl sich summiren lassen, so dass ihre Summe eine bestimmte, von der Reihenfolge ihrer Summanden abhängige Ordnungszahl ist.
+        </p>
+
+        <p>
+            Ist etwa
+            <md>
+                \beta_1, \beta_2, \ldots \beta_\nu, \ldots
+            </md>
+            eine beliebige einfach unendliche Reihe von Ordnungszahlen und hat man
+            <!-- Original: (14) -->
+            <md xml:id="cantor-1897-s14-eq-14">
+                \beta_\nu = \overline{G}_\nu, \tag{14}
+            </md>
+            <!-- page 219 (PDF 223) -->
+            so ist (Satz <xref ref="cantor-1897-s12-E" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref>) auch
+            <!-- Original: (15) -->
+            <md xml:id="cantor-1897-s14-eq-15">
+                G = (G_1, G_2, \ldots G_\nu, \ldots) \tag{15}
+            </md>
+            eine wohlgeordnete Menge, deren Ordnungszahl <m>\beta</m> die Summe der <m>\beta_\nu</m> darstellt. Wir haben also
+            <!-- Original: (16) -->
+            <md xml:id="cantor-1897-s14-eq-16">
+                \beta_1 + \beta_2 + \cdots + \beta_\nu + \cdots = \overline{G} = \beta \tag{16}
+            </md>
+            und man hat, wie aus der Definition des Productes leicht hervorgeht, stets
+            <!-- Original: (17) -->
+            <md xml:id="cantor-1897-s14-eq-17">
+                \gamma \cdot (\beta_1 + \beta_2 + \cdots + \beta_\nu + \cdots) = \gamma \cdot \beta_1 + \gamma \cdot \beta_2 + \cdots + \gamma \cdot \beta_\nu + \cdots. \tag{17}
+            </md>
+            Setzen wir
+            <!-- Original: (18) -->
+            <md xml:id="cantor-1897-s14-eq-18">
+                \alpha_\nu = \beta_1 + \beta_2 + \cdots + \beta_\nu, \tag{18}
+            </md>
+            so ist
+            <!-- Original: (19) -->
+            <md xml:id="cantor-1897-s14-eq-19">
+                \alpha_\nu = \overline{(G_1, G_2, \ldots G_\nu)}. \tag{19}
+            </md>
+            Es ist
+            <!-- Original: (20) -->
+            <md xml:id="cantor-1897-s14-eq-20">
+                \alpha_{\nu+1} \gt \alpha_\nu, \tag{20}
+            </md>
+            und wir können nach <xref ref="cantor-1897-s14-eq-10" text="custom">(10)</xref> die Zahlen <m>\beta_\nu</m> durch die Zahlen <m>\alpha_\nu</m> wie folgt ausdrücken:
+            <!-- Original: (21) -->
+            <md xml:id="cantor-1897-s14-eq-21">
+                \beta_1 = \alpha_1; \quad \beta_{\nu+1} = \alpha_{\nu+1} - \alpha_\nu. \tag{21}
+            </md>
+            Die Reihe
+            <md>
+                \alpha_1, \alpha_2, \ldots \alpha_\nu, \ldots
+            </md>
+            stellt daher eine <em>beliebige</em> unendliche Reihe von Ordnungszahlen dar, welche <em>die Bedingung</em> <xref ref="cantor-1897-s14-eq-20" text="custom">(20)</xref> erfüllen; wir nennen sie eine <sq><em>Fundamentalreihe</em></sq> von Ordnungszahlen (§ 10<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 10, not in this book -->); zwischen ihr und <m>\beta</m> besteht eine Beziehung, die sich folgendermassen aussprechen lässt:
+        </p>
+
+        <p>
+            1) <m>\beta</m> ist <m>\gt \alpha_\nu</m> für jedes <m>\nu</m>, weil die Menge <m>(G_1, G_2, \ldots G_\nu)</m>, deren Ordnungszahl <m>\alpha_\nu</m> ist, ein <em>Abschnitt</em> der Menge <m>G</m> ist, welche die Ordnungszahl <m>\beta</m> hat.
+        </p>
+
+        <p>
+            2) Ist <m>\beta'</m> <em>irgend eine</em> Ordnungszahl <m>\lt \beta</m>, so ist von einem gewissen <m>\nu</m> an stets
+            <md>
+                \alpha_\nu \gt \beta'.
+            </md>
+            Denn da <m>\beta' \lt \beta</m>, so giebt es einen Abschnitt <m>B'</m> der Menge <m>G</m> vom Typus <m>\beta'</m>. Das diesen Abschnitt bestimmende Element von <m>G</m> muss einer von den Theilmengen <m>G_\nu</m>, wir wollen sie <m>G_{\nu_0}</m> nennen, angehören. Dann ist aber <m>B'</m> auch Abschnitt von <m>(G_1, G_2, \ldots G_{\nu_0})</m> und folglich <m>\beta' \lt \alpha_{\nu_0}</m>, daher
+            <md>
+                \alpha_\nu \gt \beta'
+            </md>
+            <!-- The page prints the sign with two bars (≧); written \geq. -->
+            für <m>\nu \geq \nu_0</m>.
+        </p>
+
+        <!-- "Grenze" is spaced (Sperrsatz). -->
+        <p>
+            <em>Somit ist <m>\beta</m> die auf alle <m>\alpha_\nu</m> der Grösse nach nächstfolgende Ordnungszahl</em>; wir wollen sie daher die <sq><em>Grenze</em></sq> der <m>\alpha_\nu</m> für wachsende <m>\nu</m> nennen und mit <m>\Lim_\nu \alpha_\nu</m> bezeichnen, so dass nach <xref ref="cantor-1897-s14-eq-16" text="custom">(16)</xref> und <xref ref="cantor-1897-s14-eq-21" text="custom">(21)</xref>:
+            <!-- Original: (22) -->
+            <md xml:id="cantor-1897-s14-eq-22">
+                \Lim_\nu \alpha_\nu = \alpha_1 + (\alpha_2 - \alpha_1) + \cdots + (\alpha_{\nu+1} - \alpha_\nu) + \cdots. \tag{22}
+            </md>
+        </p>
+
+        <!-- page 220 (PDF 224) -->
+        <p>
+            Wir können das Vorangehende in folgendem Satze aussprechen:
+        </p>
+
+        <!-- Original: I. -->
+        <theorem xml:id="cantor-1897-s14-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    <q>Zu jeder Fundamentalreihe <m>\{\alpha_\nu\}</m> von Ordnungszahlen gehört eine Ordnungszahl <m>\Lim_\nu \alpha_\nu</m>, welche auf alle <m>\alpha_\nu</m> der Grösse nach zunächst folgt; sie wird dargestellt in der Formel <xref ref="cantor-1897-s14-eq-22" text="custom">(22)</xref>.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Wird unter <m>\gamma</m> irgend eine constante Ordnungszahl verstanden, so beweist man leicht mit Hülfe der Formeln <xref ref="cantor-1897-s14-eq-12" text="custom">(12)</xref>, <xref ref="cantor-1897-s14-eq-13" text="custom">(13)</xref>, <xref ref="cantor-1897-s14-eq-17" text="custom">(17)</xref> die in folgenden Formeln enthaltenen Sätze:
+            <!-- Original: (23) -->
+            <md xml:id="cantor-1897-s14-eq-23">
+                \Lim_\nu (\gamma + \alpha_\nu) = \gamma + \Lim_\nu \alpha_\nu, \tag{23}
+            </md>
+            <!-- Original: (24) -->
+            <md xml:id="cantor-1897-s14-eq-24">
+                \Lim_\nu \gamma \cdot \alpha_\nu = \gamma \cdot \Lim_\nu \alpha_\nu. \tag{24}
+            </md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            Wir haben in § 7<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 7, not in this book --> bereits erwähnt, dass alle einfach geordneten Mengen von gegebener <em>endlicher</em> Cardinalzahl <m>\nu</m> einen und denselben Ordnungstypus haben. Dies lässt sich hier wie folgt beweisen. Jede einfach geordnete Menge von <em>endlicher</em> Cardinalzahl ist eine <em>wohlgeordnete</em> Menge; denn sie muss, ebenso wie jede ihrer Theilmengen ein niederstes Element haben, was sie nach Satz <xref ref="cantor-1897-s12-B" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> als eine wohlgeordnete Menge kennzeichnet.
+        </p>
+
+        <p>
+            Die Typen endlicher einfach geordneter Mengen sind daher nichts Anderes als <em>endliche Ordnungszahlen</em>. Zwei verschiedenen Ordnungszahlen <m>\alpha</m> und <m>\beta</m> kann aber nicht eine und dieselbe <em>endliche</em> Cardinalzahl <m>\nu</m> zukommen. Ist nämlich etwa <m>\alpha \lt \beta</m> und <m>\overline{G} = \beta</m>, so existirt, wie wir wissen, ein Abschnitt <m>B</m> von <m>G</m>, so dass <m>\overline{B} = \alpha</m>.
+        </p>
+
+        <p>
+            Es würde also der Menge <m>G</m> und ihrer Theilmenge <m>B</m> dieselbe endliche Cardinalzahl <m>\nu</m> eignen. Dies ist nach Satz C, § 6<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 6, Satz C, not in this book --> unmöglich.
+        </p>
+
+        <p>
+            Die <em>endlichen Ordnungszahlen</em> stimmen daher in ihren Eigenschaften mit den <em>endlichen Cardinalzahlen</em> überein.
+        </p>
+
+        <p>
+            Ganz anders verhält es sich mit den <em>transfiniten Ordnungszahlen;</em> zu einer und derselben transfiniten Cardinalzahl <m>\mathfrak{a}</m> giebt es eine <em>unendliche</em> Anzahl von Ordnungszahlen, die ein einheitliches zusammenhängendes System bilden, welches wir die <sq>Zahlenclasse <m>Z(\mathfrak{a})</m></sq> nennen. Sie ist ein Theil der <em>Typenclasse</em> <m>[\mathfrak{a}]</m> (§ 7<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 7, not in this book -->).
+        </p>
+
+        <p>
+            Den nächsten Gegenstand unserer Betrachtung bildet die Zahlenclasse <m>Z(\aleph_0)</m>, welche wir die <em>zweite Zahlenclasse</em> nennen wollen.
+        </p>
+
+        <p>
+            In diesem Zusammenhange verstehen wir nämlich unter der <em>ersten Zahlenclasse</em> die Gesammtheit <m>\{\nu\}</m> aller <em>endlichen</em> Ordnungszahlen. <mdash/>
+        </p>
+    </section>
+
+    <!-- page 221 (PDF 225) -->
+    <!-- A reader's pencil marks ("1, 2, 3, 4 ...") in the margin of this page are not transcribed. -->
+    <!-- Original: § 15. -->
+    <section xml:id="cantor-1897-art-15">
+        <title>Die Zahlen der zweiten Zahlenclasse <m>Z(\aleph_0)</m></title>
+
+        <p>
+            <em>Die zweite Zahlenclasse <m>Z(\aleph_0)</m> ist die Gesammtheit <m>\{\alpha\}</m> aller Ordnungstypen <m>\alpha</m> wohlgeordneter Mengen von der Cardinalzahl <m>\aleph_0</m></em> (§ 6<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 6, not in this book -->).
+        </p>
+
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1897-s15-A">
+            <title>A</title>
+            <statement>
+                <p>
+                    <q>Die zweite Zahlenclasse hat eine kleinste Zahl <m>\omega = \Lim_\nu \nu</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Unter <m>\omega</m> verstehen wir den Typus der wohlgeordneten Menge
+                <!-- Original: (1) -->
+                <md xml:id="cantor-1897-s15-eq-1">
+                    F_0 = (f_1, f_2, \ldots f_\nu, \ldots) \tag{1}
+                </md>
+                wo <m>\nu</m> alle endlichen Ordnungszahlen durchläuft und
+                <!-- Original: (2) -->
+                <md xml:id="cantor-1897-s15-eq-2">
+                    f_\nu \prec f_{\nu+1}. \tag{2}
+                </md>
+            </p>
+            <p>
+                Es ist also (§ 7<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 7, not in this book -->)
+                <!-- Original: (3) -->
+                <md xml:id="cantor-1897-s15-eq-3">
+                    \omega = \overline{F}_0 \tag{3}
+                </md>
+                und (§ 6<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 6, not in this book -->)
+                <!-- Original: (4) -->
+                <md xml:id="cantor-1897-s15-eq-4">
+                    \overline{\omega} = \aleph_0. \tag{4}
+                </md>
+                <m>\omega</m> ist daher eine Zahl der zweiten Zahlenclasse und zwar die <em>kleinste</em>. Denn ist <m>\gamma</m> irgend eine Ordnungszahl <m>\lt \omega</m>, so muss sie (<xref ref="cantor-1897-art-14" text="custom">§ 14</xref>) Typus eines <em>Abschnitts</em> von <m>F_0</m> sein. <m>F_0</m> hat aber nur Abschnitte
+                <md>
+                    A = (f_1, f_2, \ldots f_\nu)
+                </md>
+                mit <em>endlicher</em> Ordnungszahl <m>\nu</m>. Es ist daher <m>\gamma = \nu</m>.
+            </p>
+            <p>
+                Es giebt also keine <em>transfiniten</em> Ordnungszahlen, welche kleiner wären als <m>\omega</m>, die daher die kleinste von ihnen ist. Nach der in <xref ref="cantor-1897-art-14" text="custom">§ 14</xref> gegebenen Erklärung von <m>\Lim_\nu \alpha_\nu</m> ist offenbar <m>\omega = \Lim_\nu \nu</m>.
+            </p>
+        </proof>
+
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1897-s15-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    <q>Ist <m>\alpha</m> irgend eine Zahl der zweiten Zahlenclasse, so folgt auf sie als nächstgrössere Zahl derselben Zahlenclasse die Zahl <m>\alpha + 1</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Sei <m>F</m> eine wohlgeordnete Menge vom Typus <m>\alpha</m> und von der Cardinalzahl <m>\aleph_0</m>:
+                <!-- Original: (5) -->
+                <md xml:id="cantor-1897-s15-eq-5">
+                    \overline{F} = \alpha, \tag{5}
+                </md>
+                <!-- Original: (6) -->
+                <md xml:id="cantor-1897-s15-eq-6">
+                    \overline{\alpha} = \aleph_0. \tag{6}
+                </md>
+                Wir haben, wenn unter <m>g</m> ein neu hinzutretendes Element verstanden wird,
+                <!-- Original: (7) -->
+                <md xml:id="cantor-1897-s15-eq-7">
+                    \alpha + 1 = \overline{(F, g)}. \tag{7}
+                </md>
+                Da <m>F</m> ein Abschnitt von <m>(F, g)</m> ist, so haben wir
+                <!-- Original: (8) -->
+                <md xml:id="cantor-1897-s15-eq-8">
+                    \alpha + 1 \gt \alpha. \tag{8}
+                </md>
+                Es ist
+                <md>
+                    \overline{\alpha + 1} = \overline{\alpha} + 1 = \aleph_0 + 1 = \aleph_0 \quad (\text{§ 6})<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 6, not in this book -->.
+                </md>
+            </p>
+            <p>
+                Die Zahl <m>\alpha + 1</m> gehört also zur zweiten Zahlenclasse. Zwischen <m>\alpha</m> und <m>\alpha + 1</m> giebt es aber keine Ordnungszahlen; denn jede Zahl <m>\gamma</m>,
+                <!-- page 222 (PDF 226) -->
+                die <m>\lt \alpha + 1</m>, entspricht als Typus einem Abschnitte von <m>(F, g)</m>; ein solcher kann nur entweder <m>F</m> oder ein Abschnitt von <m>F</m> sein. <m>\gamma</m> ist also entweder <m>=</m> oder <m>\lt \alpha</m>. <mdash/>
+            </p>
+        </proof>
+
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1897-s15-C">
+            <title>C</title>
+            <statement>
+                <p>
+                    <q>Ist <m>\alpha_1, \alpha_2, \ldots \alpha_\nu, \ldots</m> irgend eine Fundamentalreihe von Zahlen der ersten oder zweiten Zahlenclasse, so gehört auch die auf sie der Grösse nach zunächst folgende Zahl <m>\Lim_\nu \alpha_\nu</m> (<xref ref="cantor-1897-art-14" text="custom">§ 14</xref>) der zweiten Zahlenclasse an.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Nach <xref ref="cantor-1897-art-14" text="custom">§ 14</xref> ergiebt sich aus der Fundamentalreihe <m>\{\alpha_\nu\}</m> die Zahl <m>\Lim_\nu \alpha_\nu</m>, indem man eine andere Reihe <m>\beta_1, \beta_2, \ldots \beta_\nu, \ldots</m> herstellt, so dass
+                <md>
+                    \beta_1 = \alpha_1, \beta_2 = \alpha_2 - \alpha_1, \ldots \beta_{\nu+1} = \alpha_{\nu+1} - \alpha_\nu, \ldots
+                </md>
+                Sind dann <m>G_1, G_2, \ldots G_\nu, \ldots</m> wohlgeordnete Mengen derart, dass
+                <md>
+                    \overline{G}_\nu = \beta_\nu,
+                </md>
+                so ist auch
+                <md>
+                    G = (G_1, G_2, \ldots G_\nu, \ldots)
+                </md>
+                eine wohlgeordnete Menge und
+                <md>
+                    \Lim_\nu \alpha_\nu = \overline{G}.
+                </md>
+                Es handelt sich daher nur um den Nachweis, dass
+                <md>
+                    \overline{\overline{G}} = \aleph_0.
+                </md>
+            </p>
+            <p>
+                Da aber die Zahlen <m>\beta_1, \beta_2, \ldots \beta_\nu, \ldots</m> der ersten oder zweiten Zahlenclasse angehören, so ist
+                <!-- The signs ≦ in this proof are printed with two bars; written \leq. -->
+                <md>
+                    \overline{\overline{G}}_\nu \leq \aleph_0,
+                </md>
+                daher
+                <md>
+                    \overline{\overline{G}} \leq \aleph_0 \cdot \aleph_0 = \aleph_0
+                </md>
+                <m>G</m> ist aber jedenfalls eine transfinite Menge, also ist der Fall <m>\overline{\overline{G}} \lt \aleph_0</m> ausgeschlossen. <mdash/>
+            </p>
+        </proof>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            Zwei <em>Fundamentalreihen</em> <m>\{\alpha_\nu\}</m> und <m>\{\alpha_\nu'\}</m> von Zahlen der ersten oder zweiten Zahlenclasse nennen wir (§ 10<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 10, not in this book -->) <sq><em>zusammengehörig</em></sq>, in Zeichen
+            <!-- Original: (9) -->
+            <md xml:id="cantor-1897-s15-eq-9">
+                \{\alpha_\nu\} \parallel \{\alpha_\nu'\}, \tag{9}
+            </md>
+            wenn zu <em>jedem</em> <m>\nu</m> endliche Zahlen <m>\lambda_0</m>, <m>\mu_0</m> vorhanden sind, so dass
+            <!-- Original: (10) -->
+            <!-- The signs ≧ in (10) and (11) are printed with two bars; written \geq. -->
+            <md xml:id="cantor-1897-s15-eq-10">
+                \alpha_\lambda' \gt \alpha_\nu, \quad \lambda \geq \lambda_0, \tag{10}
+            </md>
+            und
+            <!-- Original: (11) -->
+            <md xml:id="cantor-1897-s15-eq-11">
+                \alpha_\mu \gt \alpha_\nu', \quad \mu \geq \mu_0. \tag{11}
+            </md>
+        </p>
+        <!-- A short rule is printed here. -->
+
+        <!-- page 223 (PDF 227) -->
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1897-s15-D">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Die zu zwei Fundamentalreihen <m>\{\alpha_\nu\}</m>, <m>\{\alpha_\nu'\}</m> gehörigen Grenzzahlen <m>\Lim_\nu \alpha_\nu</m> und <m>\Lim_\nu \alpha_\nu'</m> sind dann und nur dann gleich, wenn <m>\{\alpha_\nu\} \parallel \{\alpha_\nu'\}</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Der Kürze halber setzen wir <m>\Lim_\nu \alpha_\nu = \beta</m>, <m>\Lim_\nu \alpha_\nu' = \gamma</m>.
+            </p>
+            <p>
+                Nehmen wir zuerst an, es sei <m>\{\alpha_\nu\} \parallel \{\alpha_\nu'\}</m> so behaupten wir, dass <m>\beta = \gamma</m>. Wäre nämlich <m>\beta</m> nicht gleich <m>\gamma</m>, so müsste eine von diesen beiden Zahlen die kleinere sein, etwa <m>\beta \lt \gamma</m>. Von einem gewissen <m>\nu</m> an wäre <m>\alpha_\nu' \gt \beta</m> (<xref ref="cantor-1897-art-14" text="custom">§ 14</xref>), daher auch wegen <xref ref="cantor-1897-s15-eq-11" text="custom">(11)</xref> von einem gewissen <m>\mu</m> an <m>\alpha_\mu \gt \beta</m>. Dies ist aber unmöglich, weil <m>\beta = \Lim_\nu \alpha_\nu</m>, also für alle <m>\mu</m> <m>\alpha_\mu \lt \beta</m>.
+            </p>
+            <p>
+                Wird umgekehrt vorausgesetzt, dass <m>\beta = \gamma</m>, so muss, weil <m>\alpha_\nu \lt \gamma</m>, von einem gewissen <m>\lambda</m> an <m>\alpha_\lambda' \gt \alpha_\nu</m>, und weil <m>\alpha_\nu' \lt \beta</m>, von einem gewissen <m>\mu</m> an <m>\alpha_\mu \gt \alpha_\nu'</m> sein; d. h. es ist <m>\{\alpha_\nu\} \parallel \{\alpha_\nu'\}</m>.
+            </p>
+        </proof>
+
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1897-s15-E">
+            <title>E</title>
+            <statement>
+                <p>
+                    <q>Ist <m>\alpha</m> irgend eine Zahl der zweiten Zahlenclasse, <m>\nu_0</m> eine beliebige endliche Ordnungszahl, so ist <m>\nu_0 + \alpha = \alpha</m> und daher auch <m>\alpha - \nu_0 = \alpha</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Wir überzeugen uns zuerst von der Richtigkeit des Satzes wenn <m>\alpha = \omega</m>. Es ist
+                <md>
+                    <mrow>\omega = \overline{(f_1, f_2 \ldots f_\nu, \ldots)},</mrow>
+                    <mrow>\nu_0 = \overline{(g_1, g_2, \ldots g_{\nu_0})},</mrow>
+                </md>
+                daher
+                <md>
+                    \nu_0 + \omega = \overline{(g_1, g_2, \ldots g_{\nu_0}, f_1, f_2, \ldots f_\nu \ldots)} = \omega.
+                </md>
+                Ist aber <m>\alpha \gt \omega</m>, so haben wir
+                <md>
+                    <mrow>\alpha = \omega + (\alpha - \omega),</mrow>
+                    <mrow>\nu_0 + \alpha = (\nu_0 + \omega) + (\alpha - \omega) = \omega + (\alpha - \omega) = \alpha.</mrow>
+                </md>
+            </p>
+        </proof>
+
+        <!-- Original: F. -->
+        <theorem xml:id="cantor-1897-s15-F">
+            <title>F</title>
+            <statement>
+                <p>
+                    <q>Ist <m>\nu_0</m> irgend eine endliche Ordnungszahl, so ist <m>\nu_0 \cdot \omega = \omega</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                <!-- "(f_1, f_2, ... f_ν. ...)": after f_ν the page shows a dot and then the three dots, no comma. -->
+                Um eine Menge vom Typus <m>\nu_0 \cdot \omega</m> zu erhalten, hat man für die einzelnen Elemente <m>f_\nu</m> der Menge <m>(f_1, f_2, \ldots f_\nu \ldots)</m> Mengen <m>(g_{\nu,1}, g_{\nu,2}, \ldots g_{\nu,\nu_0})</m> vom Typus <m>\nu_0</m> zu substituiren. Man erhält die Menge
+                <md>
+                    (g_{1,1}, g_{1,2}, \ldots g_{1,\nu_0}, g_{2,1}, \ldots g_{2,\nu_0}, \ldots g_{\nu,1}, g_{\nu,2}, \ldots g_{\nu,\nu_0}, \ldots),
+                </md>
+                welche der Menge <m>\{f_\nu\}</m> offenbar ähnlich ist; daher ist
+                <md>
+                    \nu_0 \omega = \omega.
+                </md>
+                Kürzer ergiebt sich dasselbe wie folgt: nach <xref ref="cantor-1897-s14-eq-24" text="custom">(24)</xref> <xref ref="cantor-1897-art-14" text="custom">§ 14</xref> ist, da <m>\omega = \Lim_\nu \nu</m>,
+                <md>
+                    \nu_0 \omega = \Lim_\nu \nu_0 \nu.
+                </md>
+                Andrerseits ist
+                <md>
+                    \{\nu_0 \nu\} \parallel \{\nu\},
+                </md>
+                mithin
+                <md>
+                    \Lim_\nu \nu_0 \nu = \Lim_\nu \nu = \omega,
+                </md>
+                also
+                <md>
+                    \nu_0 \omega = \omega.
+                </md>
+            </p>
+        </proof>
+
+        <!-- page 224 (PDF 228) -->
+        <!-- Original: G. -->
+        <theorem xml:id="cantor-1897-s15-G">
+            <title>G</title>
+            <statement>
+                <p>
+                    <!-- The quotation encloses a display, so its marks are lq and rq. -->
+                    <lq/>Man hat immer
+                    <md>
+                        (\alpha + \nu_0)\omega = \alpha\omega,
+                    </md>
+                    unter <m>\alpha</m> eine Zahl der zweiten, unter <m>\nu_0</m> eine solche der ersten Zahlenclasse verstanden.<rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Wir haben
+                <md>
+                    \Lim_\nu \nu = \omega.
+                </md>
+            </p>
+            <p>
+                Nach <xref ref="cantor-1897-s14-eq-24" text="custom">(24)</xref> <xref ref="cantor-1897-art-14" text="custom">§ 14</xref> ist daher
+                <md>
+                    (\alpha + \nu_0)\omega = \Lim_\nu (\alpha + \nu_0)\nu.
+                </md>
+                Es ist aber
+                <!-- Second line: a stray vertical mark is printed between "+" and "α" in the first bracket, "(ν_0 +|α)"; not transcribed. The second and third brackets are joined by dots without "+", as printed. -->
+                <md>
+                    <mrow>(\alpha + \nu_0)\nu \amp = \overbrace{(\alpha + \nu_0)}^{1} + \overbrace{(\alpha + \nu_0)}^{2} + \cdots + \overbrace{(\alpha + \nu_0)}^{\nu}</mrow>
+                    <mrow>\amp = \alpha + \overbrace{(\nu_0 + \alpha)}^{1} + \overbrace{(\nu_0 + \alpha)}^{2} \cdots \overbrace{(\nu_0 + \alpha)}^{\nu - 1} + \nu_0</mrow>
+                    <mrow>\amp = \overbrace{\alpha}^{1} + \overbrace{\alpha}^{2} + \cdots + \overbrace{\alpha}^{\nu} + \nu_0</mrow>
+                    <mrow>\amp = \alpha\nu + \nu_0.</mrow>
+                </md>
+                Man hat nun, wie leicht zu sehen,
+                <md>
+                    \{\alpha\nu + \nu_0\} \parallel \{\alpha\nu\},
+                </md>
+                und folglich
+                <md>
+                    \Lim_\nu (\alpha + \nu_0)\nu = \Lim_\nu (\alpha\nu + \nu_0) = \Lim_\nu \alpha\nu = \alpha\omega.
+                </md>
+            </p>
+        </proof>
+
+        <!-- Original: H. -->
+        <theorem xml:id="cantor-1897-s15-H">
+            <title>H</title>
+            <statement>
+                <p>
+                    <q>Ist <m>\alpha</m> irgend eine Zahl der zweiten Zahlenclasse, so bildet die Gesammtheit <m>\{\alpha'\}</m> aller Zahlen <m>\alpha'</m> der ersten und zweiten Zahlenclasse, welche kleiner sind als <m>\alpha</m>, in ihrer Grössenordnung eine wohlgeordnete Menge vom Typus <m>\alpha</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Sei <m>F</m> eine wohlgeordnete Menge derart, dass <m>\overline{F} = \alpha</m>; <m>f_1</m> sei das niederste Element von <m>F</m>. Ist <m>\alpha'</m> eine beliebige Ordnungszahl <m>\lt \alpha</m>, so giebt es (<xref ref="cantor-1897-art-14" text="custom">§ 14</xref>) einen bestimmten Abschnitt <m>A'</m> von <m>F</m>, so dass
+                <md>
+                    \overline{A'} = \alpha',
+                </md>
+                und umgekehrt bestimmt jeder Abschnitt <m>A'</m> durch seinen Typus <m>\overline{A'} = \alpha'</m> eine Zahl <m>\alpha' \lt \alpha</m> der ersten oder zweiten Zahlenclasse; denn, da <m>\overline{\overline{F}} = \aleph_0</m>, so kann <m>\overline{\overline{A'}}</m> nur eine endliche Cardinalzahl oder <m>\aleph_0</m> sein.
+            </p>
+            <p>
+                Der Abschnitt <m>A'</m> wird durch ein Element <m>f' \succ f_1</m> von <m>F</m> bestimmt und umgekehrt bestimmt jedes Element <m>f' \succ f_1</m> von <m>F</m> einen Abschnitt <m>A'</m> von <m>F</m>. Sind <m>f'</m> und <m>f''</m> zwei Elemente <m>\succ f_1</m> von <m>F</m>, <m>A'</m> und <m>A''</m> die durch sie bestimmten Abschnitte von <m>F</m>, <m>\alpha'</m> und <m>\alpha''</m> deren Ordnungstypen, und ist etwa <m>f' \prec f''</m>, so ist (<xref ref="cantor-1897-art-13" text="custom">§ 13</xref>) <m>A' \lt A''</m> und daher <m>\alpha' \lt \alpha''</m>.
+            </p>
+            <!-- page 225 (PDF 229) -->
+            <p>
+                Setzen wir daher <m>F = (f_1, F')</m>, so wird, wenn man dem Element <m>f'</m> von <m>F'</m> das Element <m>\alpha'</m> von <m>\{\alpha'\}</m> zuordnet, eine Abbildung dieser beiden Mengen gewonnen. Es ist somit
+                <md>
+                    \overline{\{\alpha'\}} = \overline{F'}.
+                </md>
+                Nun ist aber <m>\overline{F'} = \alpha - 1</m> und nach Satz <xref ref="cantor-1897-s15-E" text="title"/> <m>\alpha - 1 = \alpha</m>, daher
+                <md>
+                    \overline{\{\alpha'\}} = \alpha.
+                </md>
+                Da <m>\overline{\alpha} = \aleph_0</m>, so ist auch <m>\overline{\overline{\{\alpha'\}}} = \aleph_0</m>; es gilt daher:
+            </p>
+        </proof>
+
+        <!-- Original: I. -->
+        <theorem xml:id="cantor-1897-s15-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    <q>Die Menge <m>\{\alpha'\}</m> aller Zahlen <m>\alpha'</m> der ersten und zweiten Zahlenclasse, welche kleiner sind als eine Zahl <m>\alpha</m> der zweiten Zahlenclasse, hat die Cardinalzahl <m>\aleph_0</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: K. -->
+        <theorem xml:id="cantor-1897-s15-K">
+            <title>K</title>
+            <statement>
+                <p>
+                    <!-- The quotation encloses displays, so its marks are lq and rq; the closing mark is printed after the last display. -->
+                    <lq/>Jede Zahl <m>\alpha</m> der zweiten Zahlenclasse ist entweder derart, dass sie aus einer nächst kleineren <m>\underline{\alpha}_1</m> durch Hinzufügung der 1 hervorgeht:
+                    <md>
+                        \alpha = \underline{\alpha}_1 + 1,
+                    </md>
+                    oder es lässt sich eine Fundamentalreihe <m>\{\alpha_\nu\}</m> von Zahlen der ersten oder zweiten Zahlenclasse angeben, so dass
+                    <md>
+                        \alpha = \Lim_\nu \alpha_\nu.
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Sei <m>\alpha = \overline{F}</m>. Hat <m>F</m> ein dem Range nach höchstes Element <m>g</m>, so ist <m>F = (A, g)</m>, wo <m>A</m> der durch <m>g</m> bestimmte Abschnitt von <m>F</m> ist. Wir haben dann den ersten Fall, nämlich
+                <md>
+                    \alpha = \overline{A} + 1 = \underline{\alpha}_1 + 1.
+                </md>
+                Es existirt also eine <em>nächst kleinere</em> Zahl, die eben <m>\underline{\alpha}_1</m> genannt wird.
+            </p>
+            <p>
+                Besitzt aber <m>F</m> kein höchstes Element, so fassen wir den Inbegriff <m>\{\alpha'\}</m> aller Zahlen der ersten und zweiten Zahlenclasse ins Auge, welche kleiner als <m>\alpha</m> sind. Nach Satz <xref ref="cantor-1897-s15-H" text="title"/> ist die Menge <m>\{\alpha'\}</m> in ihrer Grössenordnung ähnlich der Menge <m>F</m>; unter den <em>Zahlen</em> <m>\alpha'</m> ist daher keine die grösste. Nach Satz <xref ref="cantor-1897-s15-I" text="title"/> lässt sich die Menge <m>\{\alpha'\}</m> in die Form <m>\{\alpha_\nu'\}</m> einer einfach unendlichen Reihe bringen. Gehen wir von <m>\alpha_1'</m> aus, so werden im Allgemeinen in dieser von der Grössenordnung abweichenden Rangordnung die nächstfolgenden <m>\alpha_2', \alpha_3' \ldots</m> kleiner sein als <m>\alpha_1'</m>; jedenfalls aber kommen im weiteren Verlaufe Glieder vor, die <m>\gt \alpha_1'</m>; denn <m>\alpha_1'</m> kann nicht grösser sein als alle anderen Glieder, weil unter den Zahlen <m>\{\alpha_\nu'\}</m> keine grösste vorhanden ist. Die mit dem kleinsten Index versehene Zahl <m>\alpha_\nu'</m>, welche grösser ist als <m>\alpha_1'</m>, sei <m>\alpha_{\varrho_2}'</m>. Ebenso sei <m>\alpha_{\varrho_3}'</m> die mit dem kleinsten Index versehene Zahl der Reihe <m>\{\alpha_\nu'\}</m>, welche grösser ist als <m>\alpha_{\varrho_2}'</m>. Indem wir so fortfahren, erhalten wir eine unendliche Reihe wachsender Zahlen, eine Fundamentalreihe:
+                <md>
+                    \alpha_1', \alpha_{\varrho_2}', \alpha_{\varrho_3}', \ldots \alpha_{\varrho_\nu}', \ldots.
+                </md>
+                <!-- page 226 (PDF 230) -->
+                Es ist
+                <md>
+                    <mrow>1 \lt \varrho_2 \lt \varrho_3 \lt \cdots \lt \varrho_\nu \lt \varrho_{\nu+1}, \cdots,</mrow>
+                    <mrow>\alpha_1' \lt \alpha_{\varrho_2}' \lt \alpha_{\varrho_3}' \lt \cdots \lt \alpha_{\varrho_\nu}' \lt \alpha_{\varrho_{\nu+1}}', \cdots,</mrow>
+                    <mrow>\alpha_\mu' \lt \alpha_{\varrho_\nu}' \quad \text{stets wenn} \quad \mu \lt \varrho_\nu,</mrow>
+                </md>
+                <!-- "ν ≦ ϱ_ν": the page prints < with two bars above it; written \leq, the plain form. The ≦ of the next display has two bars below; also \leq. -->
+                und da offenbar <m>\nu \leq \varrho_\nu</m>, so haben wir immer
+                <md>
+                    \alpha_\nu' \leq \alpha_{\varrho_\nu}'.
+                </md>
+                Man sieht hieraus, dass jede Zahl <m>\alpha_\nu'</m>, daher auch jede Zahl <m>\alpha' \lt \alpha</m> von Zahlen <m>\alpha_{\varrho_\nu}'</m> für hinreichend grosse Werthe von <m>\nu</m> übertroffen wird.
+            </p>
+            <p>
+                <!-- "α_{ϱ_{ν+1}} = α_{ν+1}": the page prints no prime on the left-hand α (zoomed); kept as printed. -->
+                <m>\alpha</m> ist aber die auf alle Zahlen <m>\alpha'</m> der Grösse nach zunächst folgende Zahl, mithin auch die nächst grössere Zahl in Bezug auf alle <m>\alpha_{\varrho_\nu}'</m>. Setzen wir daher <m>\alpha_1' = \alpha_1</m>, <m>\alpha_{\varrho_{\nu+1}} = \alpha_{\nu+1}</m>, so ist
+                <md>
+                    \alpha = \Lim_\nu \alpha_\nu.
+                </md>
+            </p>
+        </proof>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            Aus den Sätzen <xref ref="cantor-1897-s15-B" text="title"/>, <xref ref="cantor-1897-s15-C" text="title"/>, <m>\ldots</m> <xref ref="cantor-1897-s15-K" text="title"/> erhellt, dass die Zahlen der zweiten Zahlenclasse sich auf zwei Weisen aus kleineren Zahlen ergeben. Die einen, wir nennen sie <em>Zahlen erster Art</em>, erhält man aus einer nächstkleineren <m>\underline{\alpha}_1</m> durch Hinzufügung der 1, nach der Formel
+            <md>
+                \alpha = \underline{\alpha}_1 + 1;
+            </md>
+            die anderen, wir nennen sie <em>Zahlen zweiter Art</em>, sind so beschaffen, dass es für sie <em>eine nächstkleinere <m>\underline{\alpha}_1</m> gar nicht giebt;</em> diese gehen aber aus <em>Fundamentalreihen</em> <m>\{\alpha_\nu\}</m> als deren <em>Grenzzahlen</em> hervor, nach der Formel
+            <md>
+                \alpha = \Lim_\nu \alpha_\nu.
+            </md>
+            <m>\alpha</m> ist hier die auf sämmtliche Zahlen <m>\alpha_\nu</m> der Grösse nach <em>nächstfolgende</em> Zahl.
+        </p>
+
+        <p>
+            Diese beiden Weisen des Hervorgehens grösserer Zahlen aus kleineren nennen wir das <em>erste und das zweite Erzeugungsprincip</em> der Zahlen der zweiten Zahlenclasse.
+        </p>
+    </section>
+
+    <!-- Original: § 16. -->
+    <section xml:id="cantor-1897-art-16">
+        <title>Die Mächtigkeit der zweiten Zahlenclasse ist gleich der zweitgrössten transfiniten Cardinalzahl Alef-eins</title>
+
+        <p>
+            Bevor wir uns in den folgenden Paragraphen einer eingehenderen Betrachtung der Zahlen der zweiten Zahlenclasse und der sie beherrschenden Gesetzmässigkeit zuwenden, wollen wir die Frage nach der Cardinalzahl beantworten, welche der Menge <m>Z(\aleph_0) = \{\alpha\}</m> aller dieser Zahlen zukommt.
+        </p>
+
+        <!-- page 227 (PDF 231) -->
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1897-s16-A">
+            <title>A</title>
+            <statement>
+                <p>
+                    <q>Die Gesammtheit <m>\{\alpha\}</m> aller Zahlen <m>\alpha</m> der zweiten Zahlenclasse bildet in ihrer Grössenordnung eine wohlgeordnete Menge.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                <!-- "Satz H, § 14": the theorem meant is Satz H of § 15 (the set {α'} of the numbers less than α); kept as printed, without a link. -->
+                Verstehen wir unter <m>A_\alpha</m> die Gesammtheit aller Zahlen der <em>zweiten</em> Zahlenclasse, die kleiner sind als eine gegebene Zahl <m>\alpha</m>, in ihrer Grössenordnung, so ist <m>A_\alpha</m> eine wohlgeordnete Menge vom Typus <m>\alpha - \omega</m>. Dies geht aus Satz H, § 14 hervor. Die dort mit <m>\{\alpha'\}</m> bezeichnete Menge aller Zahlen <m>\alpha'</m> der <em>ersten</em> und <em>zweiten</em> Zahlenclasse ist aus <m>\{\nu\}</m> und <m>A_\alpha</m> zusammengesetzt, so dass
+                <md>
+                    \{\alpha'\} = (\{\nu\}, A_\alpha).
+                </md>
+                Daher ist
+                <md>
+                    \overline{\{\alpha'\}} = \overline{\{\nu\}} + \overline{A_\alpha}
+                </md>
+                und da
+                <md>
+                    \overline{\{\alpha'\}} = \alpha, \quad \overline{\{\nu\}} = \omega,
+                </md>
+                so ist
+                <md>
+                    \overline{A_\alpha} = \alpha - \omega.
+                </md>
+            </p>
+            <p>
+                Sei <m>J</m> irgend eine Theilmenge von <m>\{\alpha\}</m> derart, dass es Zahlen in <m>\{\alpha\}</m> giebt, die grösser sind als alle Zahlen von <m>J</m>. Sei etwa <m>\alpha_0</m> eine dieser Zahlen. Dann ist auch <m>J</m> eine Theilmenge von <m>A_{\alpha_0+1}</m> und zwar eine solche, dass mindestens die Zahl <m>\alpha_0</m> von <m>A_{\alpha_0+1}</m> grösser ist, als alle Zahlen von <m>J</m>. Da <m>A_{\alpha_0+1}</m> eine wohlgeordnete Menge ist, so muss (<xref ref="cantor-1897-art-12" text="custom">§ 12</xref>) eine Zahl <m>\alpha'</m> von <m>A_{\alpha_0+1}</m>, die daher auch eine Zahl von <m>\{\alpha\}</m> ist, auf alle Zahlen von <m>J</m> zunächst folgen. Es ist somit die Bedingung <xref ref="cantor-1897-condition-II" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> an <m>\{\alpha\}</m> erfüllt; die Bedingung <xref ref="cantor-1897-condition-I" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> ist auch erfüllt, weil <m>\{\alpha\}</m> die kleinste Zahl <m>\omega</m> hat. <mdash/>
+            </p>
+        </proof>
+
+        <p>
+            Wendet man nun auf die wohlgeordnete Menge <m>\{\alpha\}</m> die Sätze <xref ref="cantor-1897-s12-A" text="title"/> und <xref ref="cantor-1897-s12-C" text="title"/>, <xref ref="cantor-1897-art-12" text="custom">§ 12</xref> an, so erhält man die folgenden Sätze:
+        </p>
+
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1897-s16-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    <q>Jeder Inbegriff von verschiedenen Zahlen der ersten und zweiten Zahlenclasse hat eine kleinste Zahl, ein Minimum.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1897-s16-C">
+            <title>C</title>
+            <statement>
+                <p>
+                    <q>Jeder Inbegriff von verschiedenen, in ihrer Grössenordnung aufgefassten Zahlen der ersten und zweiten Zahlenclasse bildet eine wohlgeordnete Menge.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            Es soll nun zunächst gezeigt werden, dass die Mächtigkeit der zweiten Zahlenclasse von derjenigen der ersten, welche <m>\aleph_0</m> ist, verschieden ist.
+        </p>
+
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1897-s16-D">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Die Mächtigkeit der Gesammtheit <m>\{\alpha\}</m> aller Zahlen <m>\alpha</m> der zweiten Zahlenclasse ist nicht gleich <m>\aleph_0</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Wäre <m>\overline{\overline{\{\alpha\}}} = \aleph_0</m>, so könnte man die Gesammtheit <m>\{\alpha\}</m> in die Form einer einfach unendlichen Reihe
+                <md>
+                    \gamma_1, \gamma_2, \ldots, \gamma_\nu, \ldots
+                </md>
+                bringen, so dass <m>\{\gamma_\nu\}</m> die Gesammtheit <em>aller</em> Zahlen der zweiten
+                <!-- page 228 (PDF 232) -->
+                Zahlenclasse in einer von der Grössenordnung abweichenden Rangordnung darstellen würde, und es enthielte <m>\{\gamma_\nu\}</m> ebensowenig wie <m>\{\alpha\}</m> eine grösste Zahl.
+            </p>
+            <p>
+                Von <m>\gamma_1</m> ausgehend sei <m>\gamma_{\varrho_2}</m> das mit dem kleinsten Index versehene Glied jener Reihe <m>\gt \gamma_1</m>, <m>\gamma_{\varrho_3}</m> das mit dem kleinsten Index versehene Glied <m>\gt \gamma_{\varrho_2}</m> u. s. w. Wir erhalten eine unendliche Reihe wachsender Zahlen
+                <md>
+                    \gamma_1, \gamma_{\varrho_2}, \ldots \gamma_{\varrho_\nu}, \ldots,
+                </md>
+                so dass
+                <md>
+                    <mrow>1 \lt \varrho_2 \lt \varrho_3 \cdots \varrho_\nu \lt \varrho_{\nu+1}, \cdots,</mrow>
+                    <mrow>\gamma_1 \lt \gamma_{\varrho_2} \lt \gamma_{\varrho_3} \cdots \gamma_{\varrho_\nu} \lt \gamma_{\varrho_{\nu+1}},</mrow>
+                    <mrow>\gamma_\nu \leq \gamma_{\varrho_\nu}.</mrow>
+                </md>
+                <!-- "Satz C, § 14": the theorem meant is Satz C of § 15 (the limit of a fundamental series belongs to the second number class); kept as printed, without a link. -->
+                Nach Satz C, § 14 würde es eine bestimmte Zahl <m>\delta</m> der zweiten Zahlenclasse geben, nämlich
+                <md>
+                    \delta = \Lim_\nu \gamma_{\varrho_\nu},
+                </md>
+                welche grösser wäre, als alle <m>\gamma_{\varrho_\nu}</m>; folglich wäre auch
+                <md>
+                    \delta \gt \gamma_\nu
+                </md>
+                für jedes <m>\nu</m>.
+            </p>
+            <p>
+                Nun enthält aber <m>\{\gamma_\nu\}</m> <em>alle</em> Zahlen der zweiten Zahlenclasse, folglich auch die Zahl <m>\delta</m>; es wäre also für ein bestimmtes <m>\nu_0</m>
+                <md>
+                    \delta = \gamma_{\nu_0},
+                </md>
+                welche Gleichung mit der Relation <m>\delta \gt \gamma_{\nu_0}</m> unverträglich ist. Die Annahme <m>\overline{\overline{\{\alpha\}}} = \aleph_0</m> führt also zu einem Widerspruch.
+            </p>
+        </proof>
+
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1897-s16-E">
+            <title>E</title>
+            <statement>
+                <!-- The page prints the opening quotation mark but no closing one, so only an lq is written. -->
+                <p>
+                    <lq/>Ein beliebiger Inbegriff <m>\{\beta\}</m> von verschiedenen Zahlen <m>\beta</m> der zweiten Zahlenclasse hat, wenn er unendlich ist, entweder die Cardinalzahl <m>\aleph_0</m> oder die Cardinalzahl <m>\overline{\overline{\{\alpha\}}}</m> der zweiten Zahlenclasse.
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Die Menge <m>\{\beta\}</m> in ihrer Grössenordnung ist als Theilmenge der wohlgeordneten Menge <m>\{\alpha\}</m> nach Satz <xref ref="cantor-1897-s13-O" text="title"/>, <xref ref="cantor-1897-art-13" text="custom">§ 13</xref> entweder einem Abschnitte <m>A_{\alpha_0}</m> der letzteren (d. h. dem Inbegriffe aller Zahlen der zweiten Zahlenclasse, welche <m>\lt \alpha_0</m>, in ihrer Grössenordnung) oder der Gesammtheit <m>\{\alpha\}</m> selbst ähnlich. Wie im Beweise von Satz <xref ref="cantor-1897-s16-A" text="title"/> gezeigt wurde, ist <m>\overline{A_{\alpha_0}} = \alpha_0 - \omega</m>.
+            </p>
+            <p>
+                Wir haben also entweder <m>\overline{\{\beta\}} = \alpha_0 - \omega</m> oder <m>\overline{\{\beta\}} = \overline{\{\alpha\}}</m>, daher auch <m>\overline{\overline{\{\beta\}}}</m> entweder <m>= \overline{\overline{\alpha_0 - \omega}}</m> oder <m>= \overline{\overline{\{\alpha\}}}</m>. Es ist aber <m>\overline{\overline{\alpha_0 - \omega}}</m> entweder eine endliche Cardinalzahl oder <m>= \aleph_0</m> (Satz <xref ref="cantor-1897-s15-I" text="title"/>, <xref ref="cantor-1897-art-15" text="custom">§ 15</xref>). Der erste Fall ist hier ausgeschlossen, weil <m>\{\beta\}</m> als unendliche Menge vorausgesetzt ist. Somit ist die Cardinalzahl <m>\overline{\overline{\{\beta\}}}</m> entweder <m>= \aleph_0</m> oder <m>= \overline{\overline{\{\alpha\}}}</m>.
+            </p>
+        </proof>
+
+        <!-- Original: F. -->
+        <theorem xml:id="cantor-1897-s16-F">
+            <title>F</title>
+            <statement>
+                <p>
+                    <q>Die Mächtigkeit der zweiten Zahlenclasse <m>\{\alpha\}</m> ist die zweitgrösste transfinite Cardinalzahl <em>Alef-eins</em>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 229 (PDF 233) -->
+        <proof>
+            <p>
+                Es giebt keine Cardinalzahl <m>\mathfrak{a}</m>, welche <m>\gt \aleph_0</m> und <m>\lt \overline{\overline{\{\alpha\}}}</m> wäre. Denn sonst müsste nach § 2<!-- XREF: Cantor, Erster Artikel, Math. Ann. Bd. 46, § 2, not in this book --> eine unendliche Theilmenge <m>\{\beta\}</m> von <m>\{\alpha\}</m> existiren, so dass <m>\overline{\overline{\{\beta\}}} = \mathfrak{a}</m>.
+            </p>
+            <p>
+                Dem soeben bewiesenen Satze <xref ref="cantor-1897-s16-E" text="title"/> zufolge hat aber die Theilmenge <m>\{\beta\}</m> entweder die Cardinalzahl <m>\aleph_0</m> oder die Cardinalzahl <m>\overline{\overline{\{\alpha\}}}</m>. Es ist daher die Cardinalzahl <m>\overline{\overline{\{\alpha\}}}</m> nothwendig die auf <m>\aleph_0</m> der Grösse nach nächstfolgende Cardinalzahl, welche wir <m>\aleph_1</m> nennen.
+            </p>
+        </proof>
+
+        <p>
+            In der zweiten Zahlenclasse <m>Z(\aleph_0)</m> besitzen wir daher den natürlichen <em>Repräsentanten</em> für die zweitgrösste transfinite Cardinalzahl <em>Alef-eins</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 17. -->
+    <section xml:id="cantor-1897-art-17">
+        <title>Die Zahlen von der Form <m>\omega^\mu \nu_0 + \omega^{\mu-1} \nu_1 + \cdots + \nu_\mu</m></title>
+
+        <p>
+            Es ist zweckmässig, sich zunächst mit denjenigen Zahlen von <m>Z(\aleph_0)</m> vertraut zu machen, welche ganze algebraische Functionen endlichen Grades von <m>\omega</m> sind. Jede derartige Zahl lässt sich, und dies nur auf eine Weise, in die Form bringen
+            <!-- Original: (1) -->
+            <md xml:id="cantor-1897-s17-eq-1">
+                \varphi = \omega^\mu \nu_0 + \omega^{\mu-1} \nu_1 + \cdots + \nu_\mu, \tag{1}
+            </md>
+            wo <m>\mu</m>, <m>\nu_0</m> endlich und von Null verschieden sind, <m>\nu_1, \nu_2, \ldots \nu_\mu</m> aber auch Null sein können. Dies beruht darauf, dass
+            <!-- Original: (2) -->
+            <md xml:id="cantor-1897-s17-eq-2">
+                \omega^{\mu'} \nu' + \omega^\mu \nu = \omega^\mu \nu, \tag{2}
+            </md>
+            falls <m>\mu' \lt \mu</m> und <m>\nu \gt 0</m>, <m>\nu' \gt 0</m>.
+        </p>
+
+        <p>
+            Denn nach <xref ref="cantor-1897-s14-eq-8" text="custom">(8)</xref>, <xref ref="cantor-1897-art-14" text="custom">§ 14</xref> ist
+            <md>
+                \omega^{\mu'} \nu' + \omega^\mu \nu = \omega^{\mu'} (\nu' + \omega^{\mu-\mu'} \nu),
+            </md>
+            und nach Satz <xref ref="cantor-1897-s15-E" text="title"/>, <xref ref="cantor-1897-art-15" text="custom">§ 15</xref>
+            <md>
+                \nu' + \omega^{\mu-\mu'} \nu = \omega^{\mu-\mu'} \nu.
+            </md>
+            Es können daher in einem Aggregate von der Form
+            <md>
+                \cdots + \omega^{\mu'} \nu' + \omega^\mu \nu + \cdots
+            </md>
+            alle Glieder fortgelassen werden, denen nach rechts hin Glieder höheren Grades in <m>\omega</m> folgen. Dies Verfahren kann so lange fortgesetzt werden, bis die in <xref ref="cantor-1897-s17-eq-1" text="custom">(1)</xref> gegebene Form erreicht ist. Wir heben noch hervor, dass
+            <!-- Original: (3) -->
+            <md xml:id="cantor-1897-s17-eq-3">
+                \omega^\mu \nu + \omega^\mu \nu' = \omega^\mu (\nu + \nu'). \tag{3}
+            </md>
+            Vergleichen wir nun die Zahl <m>\varphi</m> mit einer Zahl <m>\psi</m> derselben Art
+            <!-- Original: (4) -->
+            <md xml:id="cantor-1897-s17-eq-4">
+                \psi = \omega^\lambda \varrho_0 + \omega^{\lambda-1} \varrho_1 + \cdots + \varrho_\lambda. \tag{4}
+            </md>
+            Sind <m>\mu</m> und <m>\lambda</m> verschieden und etwa <m>\mu \lt \lambda</m>, so haben wir nach <xref ref="cantor-1897-s17-eq-2" text="custom">(2)</xref>
+            <md>
+                \varphi + \psi = \psi,
+            </md>
+            daher
+            <md>
+                \varphi \lt \psi.
+            </md>
+        </p>
+        <!-- page 230 (PDF 234) -->
+        <p>
+            Sind <m>\mu = \lambda</m>, <m>\nu_0</m> und <m>\varrho_0</m> verschieden, und etwa <m>\nu_0 \lt \varrho_0</m>, so ist nach <xref ref="cantor-1897-s17-eq-2" text="custom">(2)</xref>
+            <md>
+                \varphi + \bigl(\omega^\lambda (\varrho_0 - \nu_0) + \omega^{\lambda-1} \varrho_1 + \cdots + \varrho_\mu\bigr) = \psi,
+            </md>
+            daher auch
+            <md>
+                \varphi \lt \psi.
+            </md>
+            Ist endlich
+            <!-- "σ ≦ μ": the page prints < with two bars above it; written \leq. -->
+            <md>
+                \mu = \lambda, \quad \nu_0 = \varrho_0, \nu_1 = \varrho_1, \ldots \nu_{\sigma-1} = \varrho_{\sigma-1}, \quad \sigma \leq \mu,
+            </md>
+            dagegen <m>\nu_\sigma</m> von <m>\varrho_\sigma</m> verschieden und etwa <m>\nu_\sigma \lt \varrho_\sigma</m>, so ist nach <xref ref="cantor-1897-s17-eq-2" text="custom">(2)</xref>
+            <md>
+                \varphi + \bigl(\omega^{\lambda-\sigma} (\varrho_\sigma - \nu_\sigma) + \omega^{\lambda-\sigma-1} \varrho_{\sigma+1} + \cdots + \varrho_\mu\bigr) = \psi,
+            </md>
+            daher wieder
+            <md>
+                \varphi \lt \psi.
+            </md>
+        </p>
+
+        <p>
+            Wir sehen also, dass nur bei völliger Identität der Ausdrücke <m>\varphi</m> und <m>\psi</m> die durch sie dargestellten Zahlen gleich sein können.
+        </p>
+
+        <p>
+            Die <em>Addition</em> von <m>\varphi</m> und <m>\psi</m> führt zu folgendem Resultat:
+        </p>
+        <p>
+            1) ist <m>\mu \lt \lambda</m>, so ist, wie schon oben bemerkt wurde,
+            <md>
+                \varphi + \psi = \psi.
+            </md>
+        </p>
+        <p>
+            2) Ist <m>\mu = \lambda</m>, so hat man
+            <md>
+                \varphi + \psi = \omega^\lambda (\nu_0 + \varrho_0) + \omega^{\lambda-1} \varrho_1 + \cdots + \varrho_\lambda.
+            </md>
+        </p>
+        <p>
+            3) Ist <m>\mu \gt \lambda</m>, so hat man
+            <md>
+                <mrow>\varphi + \psi = \amp \omega^\mu \nu_0 + \omega^{\mu-1} \nu_1 + \cdots + \omega^{\lambda+1} \nu_{\mu-\lambda-1} + \omega^\lambda (\nu_{\mu-\lambda} + \varrho_0)</mrow>
+                <mrow>\amp + \omega^{\lambda-1} \varrho_1 + \cdots + \varrho_\lambda.</mrow>
+            </md>
+            Um die <em>Multiplication</em> von <m>\varphi</m> und <m>\psi</m> auszuführen, bemerken wir, dass, wenn <m>\varrho</m> eine endliche von Null verschiedene Zahl ist, die Formel besteht:
+            <!-- Original: (5) -->
+            <md xml:id="cantor-1897-s17-eq-5">
+                \varphi \varrho = \omega^\mu \nu_0 \varrho + \omega^{\mu-1} \nu_1 + \cdots + \nu_\mu. \tag{5}
+            </md>
+            Sie ergiebt sich leicht durch Ausführung der aus <m>\varrho</m> Gliedern bestehenden Summe <m>\varphi + \varphi + \cdots + \varphi</m>.
+        </p>
+
+        <p>
+            Durch wiederholte Anwendung des Satzes <xref ref="cantor-1897-s15-G" text="title"/>, <xref ref="cantor-1897-art-15" text="custom">§ 15</xref> erhält man ferner, unter Berücksichtigung von <xref ref="cantor-1897-s15-F" text="title"/>, <xref ref="cantor-1897-art-15" text="custom">§ 15</xref>
+            <!-- Original: (6) -->
+            <md xml:id="cantor-1897-s17-eq-6">
+                \varphi \omega = \omega^{\mu+1}, \tag{6}
+            </md>
+            daher auch
+            <!-- Original: (7) -->
+            <md xml:id="cantor-1897-s17-eq-7">
+                \varphi \omega^\lambda = \omega^{\mu+\lambda}. \tag{7}
+            </md>
+        </p>
+
+        <p>
+            Nach dem distributiven Gesetze [<xref ref="cantor-1897-s14-eq-8" text="custom">(8)</xref>, <xref ref="cantor-1897-art-14" text="custom">§ 14</xref>] ist
+            <md>
+                \varphi \psi = \varphi \omega^\lambda \varrho_0 + \varphi \omega^{\lambda-1} \varrho_1 + \cdots + \varphi \omega \varrho_{\lambda-1} + \varphi \varrho_\lambda.
+            </md>
+            Die Formeln <xref ref="cantor-1897-s17-eq-4" text="custom">(4)</xref>, <xref ref="cantor-1897-s17-eq-5" text="custom">(5)</xref> und <xref ref="cantor-1897-s17-eq-7" text="custom">(7)</xref> liefern daher folgendes Resultat:
+        </p>
+        <p>
+            1) Ist <m>\varrho_\lambda = 0</m>, so hat man
+            <md>
+                \varphi \psi = \omega^{\mu+\lambda} \varrho_0 + \omega^{\mu+\lambda-1} \varrho_1 + \cdots + \omega^{\mu+1} \varrho_{\lambda-1} = \omega^\mu \psi.
+            </md>
+        </p>
+        <p>
+            2) Ist <m>\varrho_\lambda</m> nicht <m>= 0</m>, so ist
+            <md>
+                <mrow>\varphi \psi = \amp \omega^{\mu+\lambda} \varrho_0 + \omega^{\mu+\lambda-1} \varrho_1 + \cdots + \omega^{\mu+1} \varrho_{\lambda-1} + \omega^\mu \nu_0 \varrho_\lambda</mrow>
+                <mrow>\amp + \omega^{\mu-1} \nu_1 + \cdots + \nu_\mu.</mrow>
+            </md>
+        </p>
+        <!-- page 231 (PDF 235) -->
+        <!-- The letter written ϰ in this section (κ_0, κ_1, ..., κ_τ, and "falls κ eine ... endliche Zahl") could be x or ϰ; the scan does not separate them (conventions.md): read as ϰ. -->
+        <p>
+            Zu einer bemerkenswerthen Zerlegung der Zahlen <m>\varphi</m> kommen wir auf folgende Weise: Es sei
+            <!-- Original: (8) -->
+            <md xml:id="cantor-1897-s17-eq-8">
+                \varphi = \omega^\mu \varkappa_0 + \omega^{\mu_1} \varkappa_1 + \cdots + \omega^{\mu_\tau} \varkappa_\tau, \tag{8}
+            </md>
+            wo
+            <!-- The ≧ is printed with two bars; written \geq. -->
+            <md>
+                \mu \gt \mu_1 \gt \mu_2 \gt \cdots \gt \mu_\tau \geq 0
+            </md>
+            und <m>\varkappa_0, \varkappa_1, \ldots \varkappa_\tau</m> von Null verschiedene endliche Zahlen sind. Wir haben dann
+            <md>
+                \varphi = (\omega^{\mu_1} \varkappa_1 + \omega^{\mu_2} \varkappa_2 + \cdots + \omega^{\mu_\tau} \varkappa_\tau)(\omega^{\mu-\mu_1} \varkappa_0 + 1).
+            </md>
+            Durch wiederholte Anwendung dieser Formel erhalten wir
+            <md>
+                \varphi = \omega^{\mu_\tau} \varkappa_\tau (\omega^{\mu_{\tau-1}-\mu_\tau} \varkappa_{\tau-1} + 1)(\omega^{\mu_{\tau-2}-\mu_{\tau-1}} \varkappa_{\tau-2} + 1) \cdots (\omega^{\mu-\mu_1} \varkappa_0 + 1).
+            </md>
+            Nun ist aber
+            <md>
+                \omega^\lambda \varkappa + 1 = (\omega^\lambda + 1)\varkappa,
+            </md>
+            falls <m>\varkappa</m> eine von Null verschiedene endliche Zahl ist, daher:
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="cantor-1897-s17-eq-9">\varphi = \omega^{\mu_\tau} \varkappa_\tau (\omega^{\mu_{\tau-1}-\mu_\tau} + 1) \varkappa_{\tau-1} (\omega^{\mu_{\tau-2}-\mu_{\tau-1}} + 1) \varkappa_{\tau-2} \ldots \tag{9}</mrow>
+                <mrow>\ldots (\omega^{\mu-\mu_1} + 1) \varkappa_0.</mrow>
+            </md>
+            Die hier vorkommenden Factoren <m>\omega^\lambda + 1</m> sind sämmtlich <em>unzerlegbar</em>, und es lässt sich eine Zahl <m>\varphi</m> in dieser Productform nur <em>auf eine einzige Weise</em> darstellen. Ist <m>\mu_\tau = 0</m>, so ist <m>\varphi</m> von der <em>ersten</em> Art, in allen anderen Fällen von der <em>zweiten</em> Art.
+        </p>
+
+        <p>
+            <!-- "denjenigen": the second e is damaged in the print. -->
+            Die scheinbare Abweichung der Formeln dieses Paragraphen von denjenigen, welche bereits in Bd. XXI, pag. 585 (<pubtitle>Grundl.</pubtitle> pag. 41)<!-- XREF: Cantor, Grundlagen einer allgemeinen Mannigfaltigkeitslehre, Math. Ann. Bd. XXI, not in this book --> gegeben wurden, hängt nur mit der veränderten Schreibweise des Productes zweier Zahlen zusammen, da wir nun den Multiplicandus links, den Multiplicator rechts setzen, damals jedoch die entgegengesetzte Regel befolgten.
+        </p>
+    </section>
+
+    <!-- Original: § 18. -->
+    <section xml:id="cantor-1897-art-18">
+        <title>Die Potenz <m>\gamma^\alpha</m> im Gebiete der zweiten Zahlenclasse</title>
+
+        <p>
+            Es sei <m>\xi</m> eine <em>Veränderliche</em>, deren Gebiet aus den Zahlen der ersten und zweiten Zahlenclasse mit Einschluss der 0 besteht. <m>\gamma</m> und <m>\delta</m> seien zwei demselben Gebiete angehörige <em>Constanten</em> und zwar
+            <md>
+                \delta \gt 0, \quad \gamma \gt 1.
+            </md>
+            Wir können dann folgenden Satz begründen:
+        </p>
+
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1897-s18-A">
+            <title>A</title>
+            <statement>
+                <!-- The quotation runs over several paragraphs and displays, so its marks are lq and rq. The condition numbers 1) to 4) are upright. -->
+                <p>
+                    <lq/>Es giebt eine einzige, völlig bestimmte eindeutige Function <m>f(\xi)</m> der Veränderlichen <m>\xi</m>, welche folgende Bedingungen erfüllt:
+                </p>
+                <p>
+                    1) <m>f(0) = \delta</m>.
+                </p>
+                <p>
+                    2) Sind <m>\xi'</m> und <m>\xi''</m> zwei beliebige Werthe von <m>\xi</m>, und ist
+                    <md>
+                        \xi' \lt \xi'',
+                    </md>
+                    so ist
+                    <md>
+                        f(\xi') \lt f(\xi'').
+                    </md>
+                </p>
+                <!-- page 232 (PDF 236) -->
+                <p>
+                    3) Für jeden Werth von <m>\xi</m> ist
+                    <md>
+                        f(\xi + 1) = f(\xi)\gamma.
+                    </md>
+                </p>
+                <p>
+                    4) Ist <m>\{\xi_\nu\}</m> eine beliebige Fundamentalreihe, so ist auch <m>\{f(\xi_\nu)\}</m> eine solche und hat man
+                    <md>
+                        \xi = \Lim_\nu \xi_\nu,
+                    </md>
+                    so ist
+                    <md>
+                        f(\xi) = \Lim_\nu f(\xi_\nu).
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Nach 1) und 3) haben wir
+                <md>
+                    f(1) = \delta\gamma, f(2) = \delta\gamma\gamma, f(3) = \delta\gamma\gamma\gamma, \ldots
+                </md>
+                und man hat, wegen <m>\delta \gt 0</m>, <m>\gamma \gt 1</m>
+                <md>
+                    f(1) \lt f(2) \lt f(3) \lt \cdots \lt f(\nu) \lt f(\nu + 1), \ldots.
+                </md>
+                Somit ist die Function <m>f(\xi)</m> für das Gebiet <m>\xi \lt \omega</m> völlig bestimmt.
+            </p>
+            <!-- The ≦ signs in this proof are printed with two bars, below or (in "ξ ≦ α" on the second half of the page) above the <; all written \leq. -->
+            <p>
+                Nehmen wir nun an, es stehe der Satz fest für alle Werthe von <m>\xi</m>, die <m>\lt \alpha</m> sind, wo <m>\alpha</m> irgend eine Zahl der zweiten Zahlenclasse ist, so ist er auch gültig für <m>\xi \leq \alpha</m>. Denn ist <m>\alpha</m> von der <em>ersten</em> Art, so folgt aus 3):
+                <md>
+                    f(\alpha) = f(\underline{\alpha}_1)\gamma \gt f(\underline{\alpha}_1);
+                </md>
+                es sind also auch die Bedingungen 2), 3), 4) für <m>\xi \leq \alpha</m> erfüllt. Ist aber <m>\alpha</m> von der <em>zweiten</em> Art und <m>\{\alpha_\nu\}</m> eine Fundamentalreihe derart, dass <m>\Lim_\nu \alpha_\nu = \alpha</m>, so folgt aus 2), dass auch <m>\{f(\alpha_\nu)\}</m> eine Fundamentalreihe ist, und aus 4), dass <m>f(\alpha) = \Lim_\nu f(\alpha_\nu)</m>. Nimmt man eine andere Fundamentalreihe <m>\{\alpha_\nu'\}</m> derart, dass <m>\Lim_\nu \alpha_\nu' = \alpha</m>, so sind wegen 2) die beiden Fundamentalreihen <m>\{f(\alpha_\nu)\}</m> und <m>\{f(\alpha_\nu')\}</m> zusammengehörig; es ist daher auch <m>f(\alpha) = \Lim_\nu f(\alpha_\nu')</m>. Der Werth <m>f(\alpha)</m> ist also auch in diesem Falle <em>eindeutig</em> bestimmt.
+            </p>
+            <p>
+                Ist <m>\alpha'</m> irgend eine Zahl <m>\lt \alpha</m>, so überzeugt man sich leicht, dass <m>f(\alpha') \lt f(\alpha)</m>. Es sind also die Bedingungen 2), 3), 4) auch für <m>\xi \leq \alpha</m> erfüllt. Daraus folgt die Gültigkeit des Satzes <em>für alle Werthe</em> von <m>\xi</m>.
+            </p>
+            <p>
+                Denn gäbe es Ausnahmewerthe von <m>\xi</m>, für welche er nicht bestände, so müsste nach Satz <xref ref="cantor-1897-s16-B" text="title"/>, <xref ref="cantor-1897-art-16" text="custom">§ 16</xref> einer derselben, wir nennen ihn <m>\alpha</m>, der <em>kleinste</em> sein. Es wäre dann der Satz gültig für <m>\xi \lt \alpha</m>, nicht aber für <m>\xi \leq \alpha</m>, was mit dem soeben Bewiesenen in Widerspruch stehen würde.
+            </p>
+            <p>
+                Es giebt daher für das ganze Gebiet von <m>\xi</m> <em>eine</em> und nur eine Function <m>f(\xi)</m>, welche die Bedingungen 1) bis 4) erfüllt.
+            </p>
+        </proof>
+        <!-- A short rule is printed here. -->
+        <!-- page 233 (PDF 237) -->
+        <p>
+            Legt man der Constanten <m>\delta</m> den Werth 1 bei, und wird alsdann die Function <m>f(\xi)</m> mit
+            <md>
+                \gamma^\xi
+            </md>
+            bezeichnet, so können wir folgenden Satz formuliren:
+        </p>
+
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1897-s18-B">
+            <title>B</title>
+            <statement>
+                <!-- The quotation runs over several paragraphs and displays, so its marks are lq and rq. -->
+                <p>
+                    <lq/>Ist <m>\gamma</m> eine beliebige der ersten oder zweiten Zahlenclasse angehörige Constante <m>\gt 1</m>, so giebt es eine ganz bestimmte Function <m>\gamma^\xi</m> von <m>\xi</m>, so dass
+                </p>
+                <p>
+                    1) <m>\gamma^0 = 1</m>.
+                </p>
+                <p>
+                    2) Wenn <m>\xi' \lt \xi''</m>, so ist <m>\gamma^{\xi'} \lt \gamma^{\xi''}</m>.
+                </p>
+                <p>
+                    3) Für jeden Werth von <m>\xi</m> ist <m>\gamma^{\xi+1} = \gamma^\xi \gamma</m>.
+                </p>
+                <p>
+                    4) Ist <m>\{\xi_\nu\}</m> eine Fundamentalreihe, so ist auch <m>\{\gamma^{\xi_\nu}\}</m> eine solche, und man hat, falls <m>\xi = \Lim_\nu \xi_\nu</m>, auch
+                    <md>
+                        \gamma^\xi = \Lim_\nu \gamma^{\xi_\nu}.
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Wir können aber auch den Satz aussprechen:
+        </p>
+
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1897-s18-C">
+            <title>C</title>
+            <statement>
+                <p>
+                    <lq/>Ist <m>f(\xi)</m> die in Satz <xref ref="cantor-1897-s18-A" text="title"/> charakterisirte Function von <m>\xi</m>, so ist
+                    <md>
+                        f(\xi) = \delta \gamma^\xi.
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Im Hinblick auf <xref ref="cantor-1897-s14-eq-24" text="custom">(24)</xref>, <xref ref="cantor-1897-art-14" text="custom">§ 14</xref> überzeugt man sich leicht, dass die Function <m>\delta \gamma^\xi</m> nicht nur den Bedingungen 1), 2), 3) des Satzes <xref ref="cantor-1897-s18-A" text="title"/>, sondern auch der Bedingung 4) desselben genügt. Wegen der Einzigkeit der Function <m>f(\xi)</m> muss sie daher mit <m>\delta \gamma^\xi</m> identisch sein.
+            </p>
+        </proof>
+
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1897-s18-D">
+            <title>D</title>
+            <statement>
+                <p>
+                    <lq/>Sind <m>\alpha</m> und <m>\beta</m> zwei beliebige Zahlen der ersten oder zweiten Zahlenclasse mit Einschluss der 0, so ist
+                    <md>
+                        \gamma^{\alpha+\beta} = \gamma^\alpha \gamma^\beta.
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Wir betrachten die Function <m>\varphi(\xi) = \gamma^{\alpha+\xi}</m>.
+            </p>
+            <p>
+                Im Hinblick darauf, dass nach Formel <xref ref="cantor-1897-s14-eq-23" text="custom">(23)</xref>, <xref ref="cantor-1897-art-14" text="custom">§ 14</xref>
+                <md>
+                    \Lim_\nu (\alpha + \xi_\nu) = \alpha + \Lim_\nu \xi_\nu,
+                </md>
+                erkennen wir, dass <m>\varphi(\xi)</m> folgende vier Bedingungen erfüllt:
+            </p>
+            <p>
+                1) <m>\varphi(0) = \gamma^\alpha</m>.
+            </p>
+            <p>
+                2) Wenn <m>\xi' \lt \xi''</m>, so ist <m>\varphi(\xi') \lt \varphi(\xi'')</m>.
+            </p>
+            <p>
+                3) Für jeden Werth von <m>\xi</m> ist <m>\varphi(\xi + 1) = \varphi(\xi)\gamma</m>.
+            </p>
+            <p>
+                4) Ist <m>\{\xi_\nu\}</m> eine Fundamentalreihe derart, dass <m>\Lim_\nu \xi_\nu = \xi</m>, so ist
+                <md>
+                    \varphi(\xi) = \Lim_\nu \varphi(\xi_\nu).
+                </md>
+            </p>
+            <p>
+                Nach Satz <xref ref="cantor-1897-s18-C" text="title"/> ist daher, <m>\delta = \gamma^\alpha</m> gesetzt,
+                <md>
+                    \varphi(\xi) = \gamma^\alpha \gamma^\xi.
+                </md>
+                Setzen wir hierin <m>\xi = \beta</m>, so folgt
+                <md>
+                    \gamma^{\alpha+\beta} = \gamma^\alpha \gamma^\beta.
+                </md>
+            </p>
+        </proof>
+
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1897-s18-E">
+            <title>E</title>
+            <statement>
+                <p>
+                    <lq/>Sind <m>\alpha</m> und <m>\beta</m> zwei beliebige Zahlen der ersten oder zweiten Zahlenclasse mit Einschluss der 0, so ist
+                    <md>
+                        \gamma^{\alpha\beta} = (\gamma^\alpha)^\beta.
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 234 (PDF 238) -->
+        <proof>
+            <p>
+                Betrachten wir die Function <m>\psi(\xi) = \gamma^{\alpha\xi}</m> und bemerken, dass nach <xref ref="cantor-1897-s14-eq-24" text="custom">(24)</xref>, <xref ref="cantor-1897-art-14" text="custom">§ 14</xref> stets <m>\Lim_\nu \alpha\xi_\nu = \alpha \Lim_\nu \xi_\nu</m>, so können wir auf Grund des Satzes <xref ref="cantor-1897-s18-D" text="title"/> Folgendes behaupten:
+            </p>
+            <p>
+                1) <m>\psi(0) = 1</m>.
+            </p>
+            <p>
+                2) Wenn <m>\xi' \lt \xi''</m>, so ist <m>\psi(\xi') \lt \psi(\xi'')</m>.
+            </p>
+            <p>
+                3) Für jeden Werth von <m>\xi</m> ist <m>\psi(\xi + 1) = \psi(\xi)\gamma^\alpha</m>.
+            </p>
+            <p>
+                4) Ist <m>\{\xi_\nu\}</m> eine Fundamentalreihe, so ist auch <m>\{\psi(\xi_\nu)\}</m> eine solche und man hat, falls <m>\xi = \Lim_\nu \xi_\nu</m>, auch <m>\psi(\xi) = \Lim_\nu \psi(\xi_\nu)</m>.
+            </p>
+            <p>
+                Man hat daher nach Satz <xref ref="cantor-1897-s18-C" text="title"/>, wenn darin <m>\delta = 1</m> und <m>\gamma^\alpha</m> für <m>\gamma</m> gesetzt wird:
+                <md>
+                    \psi(\xi) = (\gamma^\alpha)^\xi. \text{ —}
+                </md>
+            </p>
+        </proof>
+
+        <p>
+            Ueber die <em>Grösse</em> von <m>\gamma^\xi</m> im Vergleich mit <m>\xi</m> lässt sich der folgende Satz aussprechen:
+        </p>
+
+        <!-- Original: F. -->
+        <theorem xml:id="cantor-1897-s18-F">
+            <title>F</title>
+            <statement>
+                <!-- The ≧ signs from here to the end of the proof are printed with two bars below (and once, "α_1 γ ≦ ...", two bars above <); written \geq and \leq. -->
+                <p>
+                    <lq/>Ist <m>\gamma \gt 1</m>, so hat man für jeden Werth von <m>\xi</m>
+                    <md>
+                        \gamma^\xi \geq \xi.
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                <!-- "α > 1": the sign has a speck at its vertex; read as >. -->
+                In den Fällen <m>\xi = 0</m> und <m>\xi = 1</m> leuchtet der Satz unmittelbar ein. Wir zeigen nun, dass, wenn er für alle Werthe von <m>\xi</m> gilt, die kleiner sind als eine gegebene Zahl <m>\alpha \gt 1</m>, er auch für <m>\xi = \alpha</m> richtig ist.
+            </p>
+            <p>
+                Ist <m>\alpha</m> von der <em>ersten</em> Art, so ist vorausgesetztermassen
+                <md>
+                    \underline{\alpha}_1 \leq \gamma^{\underline{\alpha}_1},
+                </md>
+                daher auch
+                <md>
+                    \underline{\alpha}_1 \gamma \leq \gamma^{\underline{\alpha}_1} \gamma = \gamma^\alpha,
+                </md>
+                mithin
+                <md>
+                    \gamma^\alpha \geq \underline{\alpha}_1 + \underline{\alpha}_1 (\gamma - 1).
+                </md>
+                Da sowohl <m>\underline{\alpha}_1</m> wie <m>\gamma - 1</m> mindestens <m>= 1</m> sind und <m>\underline{\alpha}_1 + 1 = \alpha</m> ist, so folgt
+                <md>
+                    \gamma^\alpha \geq \alpha.
+                </md>
+            </p>
+            <p>
+                Ist dagegen <m>\alpha</m> von der <em>zweiten</em> Art und zwar
+                <md>
+                    \alpha = \Lim_\nu \alpha_\nu,
+                </md>
+                so ist, wegen <m>\alpha_\nu \lt \alpha</m>, der Voraussetzung gemäss
+                <md>
+                    \alpha_\nu \leq \gamma^{\alpha_\nu},
+                </md>
+                daher auch
+                <md>
+                    \Lim_\nu \alpha_\nu \leq \Lim_\nu \gamma^{\alpha_\nu},
+                </md>
+                d. h.
+                <md>
+                    \alpha \leq \gamma^\alpha.
+                </md>
+            </p>
+            <p>
+                Würde es nun Werthe von <m>\xi</m> geben, für welche
+                <md>
+                    \xi \gt \gamma^\xi,
+                </md>
+                so müsste unter ihnen nach Satz <xref ref="cantor-1897-s16-B" text="title"/>, <xref ref="cantor-1897-art-16" text="custom">§ 16</xref> einer der <em>kleinste</em> sein; wird dieser mit <m>\alpha</m> bezeichnet, so hätte man für <m>\xi \lt \alpha</m>
+                <!-- page 235 (PDF 239) -->
+                <md>
+                    \xi \leq \gamma^\xi,
+                </md>
+                dagegen
+                <md>
+                    \alpha \gt \gamma^\alpha,
+                </md>
+                <!-- "Bewiesenen": the last e is damaged in the print. -->
+                was dem vorhin Bewiesenen widerspricht. Somit haben wir für alle Werthe von <m>\xi</m>
+                <md>
+                    \gamma^\xi \geq \xi.
+                </md>
+            </p>
+        </proof>
+    </section>
+
+    <!-- Original: § 19. -->
+    <section xml:id="cantor-1897-art-19">
+        <title>Die Normalform der Zahlen der zweiten Zahlenclasse</title>
+
+        <p>
+            Es sei <m>\alpha</m> irgend eine Zahl der zweiten Zahlenclasse. Die Potenz <m>\omega^\xi</m> wird für hinreichend grosse Werthe von <m>\xi</m> grösser als <m>\alpha</m>. Dies ist nach Satz <xref ref="cantor-1897-s18-F" text="title"/>, <xref ref="cantor-1897-art-18" text="custom">§ 18</xref> stets der Fall für <m>\xi \gt \alpha</m>, im Allgemeinen wird es aber auch schon für kleinere Werthe von <m>\xi</m> eintreten.
+        </p>
+
+        <p>
+            Nach Satz <xref ref="cantor-1897-s16-B" text="title"/>, <xref ref="cantor-1897-art-16" text="custom">§ 16</xref> muss unter den Werthen von <m>\xi</m>, für welche
+            <md>
+                \omega^\xi \gt \alpha
+            </md>
+            einer <em>der kleinste</em> sein; wir nennen ihn <m>\beta</m> und überzeugen uns leicht, dass er <em>nicht</em> eine Zahl der <em>zweiten</em> Art sein kann. Wäre nämlich
+            <md>
+                \beta = \Lim_\nu \beta_\nu
+            </md>
+            so hätte man, da <m>\beta_\nu \lt \beta</m>,
+            <!-- The three signs "≦" below are printed as < with two bars above it; written \leq. -->
+            <md>
+                \omega^{\beta_\nu} \leq \alpha,
+            </md>
+            daher auch
+            <md>
+                \Lim_\nu \omega^{\beta_\nu} \leq \alpha.
+            </md>
+            Es wäre also
+            <md>
+                \omega^\beta \leq \alpha,
+            </md>
+            während doch
+            <md>
+                \omega^\beta \gt \alpha.
+            </md>
+        </p>
+
+        <!-- From here on the ≦ signs are printed with two bars below; written \leq. -->
+        <p>
+            Also ist <m>\beta</m> von der <em>ersten</em> Art. Wir bezeichnen <m>\underline{\beta}_1</m> mit <m>\alpha_0</m>, so dass <m>\beta = \alpha_0 + 1</m>, und können daher behaupten, <em>dass es eine völlig bestimmte Zahl <m>\alpha_0</m> der ersten oder zweiten Zahlenclasse giebt, welche die beiden Bedingungen erfüllt:</em>
+            <!-- Original: (1) -->
+            <md xml:id="cantor-1897-s19-eq-1">
+                \omega^{\alpha_0} \leq \alpha, \qquad \omega^{\alpha_0} \omega \gt \alpha. \tag{1}
+            </md>
+        </p>
+
+        <p>
+            Aus der zweiten Bedingung schliessen wir, dass <em>nicht für alle endlichen Zahlwerthe von <m>\nu</m></em>
+            <md>
+                \omega^{\alpha_0} \nu \leq \alpha,
+            </md>
+            da sonst auch <m>\Lim_\nu \omega^{\alpha_0} \nu = \omega^{\alpha_0} \omega \leq \alpha</m> wäre.
+        </p>
+
+        <p>
+            Die <em>kleinste endliche Zahl <m>\nu</m></em> für welche
+            <md>
+                \omega^{\alpha_0} \nu \gt \alpha,
+            </md>
+            <!-- κ_0, κ_1, ... in this section: the letter could be x or ϰ (conventions.md); read as ϰ. -->
+            bezeichnen wir mit <m>\varkappa_0 + 1</m>. Wegen <xref ref="cantor-1897-s19-eq-1" text="custom">(1)</xref> ist <m>\varkappa_0 \gt 0</m>.
+        </p>
+        <!-- page 236 (PDF 240) -->
+        <p>
+            <em>Es giebt also auch eine völlig bestimmte Zahl <m>\varkappa_0</m> der ersten Zahlenclasse</em>, so dass
+            <!-- Original: (2) -->
+            <md xml:id="cantor-1897-s19-eq-2">
+                \omega^{\alpha_0} \varkappa_0 \leq \alpha, \qquad \omega^{\alpha_0} (\varkappa_0 + 1) \gt \alpha \tag{2}
+            </md>
+            ist. Setzen wir <m>\alpha - \omega^{\alpha_0} \varkappa_0 = \alpha'</m>, so haben wir
+            <!-- Original: (3) -->
+            <md xml:id="cantor-1897-s19-eq-3">
+                \alpha = \omega^{\alpha_0} \varkappa_0 + \alpha' \tag{3}
+            </md>
+            und
+            <!-- Original: (4) -->
+            <md xml:id="cantor-1897-s19-eq-4">
+                0 \leq \alpha' \lt \omega^{\alpha_0}, \qquad 0 \lt \varkappa_0 \lt \omega. \tag{4}
+            </md>
+            Es lässt sich aber <m>\alpha</m> nur auf <em>eine einzige</em> Weise unter den Bedingungen <xref ref="cantor-1897-s19-eq-4" text="custom">(4)</xref> in der Form <xref ref="cantor-1897-s19-eq-3" text="custom">(3)</xref> darstellen. Denn aus <xref ref="cantor-1897-s19-eq-3" text="custom">(3)</xref> und <xref ref="cantor-1897-s19-eq-4" text="custom">(4)</xref> folgen rückwärts zunächst die Bedingungen <xref ref="cantor-1897-s19-eq-2" text="custom">(2)</xref> und daraus die Bedingungen <xref ref="cantor-1897-s19-eq-1" text="custom">(1)</xref>.
+        </p>
+
+        <p>
+            <!-- "α_0 = β_{-1}": printed so (the predecessor of β, written \underline{β}_1 a page earlier). -->
+            Den Bedingungen <xref ref="cantor-1897-s19-eq-1" text="custom">(1)</xref> genügt aber nur die Zahl <m>\alpha_0 = \beta_{-1}</m>, und durch die Bedingungen <xref ref="cantor-1897-s19-eq-2" text="custom">(2)</xref> ist die endliche Zahl <m>\varkappa_0</m> eindeutig bestimmt. Aus <xref ref="cantor-1897-s19-eq-1" text="custom">(1)</xref> und <xref ref="cantor-1897-s19-eq-4" text="custom">(4)</xref> folgt noch mit Rücksicht auf Satz <xref ref="cantor-1897-s18-F" text="title"/>, <xref ref="cantor-1897-art-18" text="custom">§ 18</xref>, dass
+            <!-- Original: (5), the first of two displays labelled (5) on this page -->
+            <md xml:id="cantor-1897-s19-eq-5">
+                \alpha' \lt \alpha, \qquad \alpha_0 \leq \alpha. \tag{5}
+            </md>
+            Wir können daher die Richtigkeit des folgenden Satzes behaupten:
+        </p>
+
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1897-s19-A">
+            <title>A</title>
+            <statement>
+                <p>
+                    <lq/>Jede Zahl <m>\alpha</m> der zweiten Zahlenclasse lässt sich, und zwar nur auf eine einzige Weise auf die Form bringen:
+                    <md>
+                        \alpha = \omega^{\alpha_0} \varkappa_0 + \alpha',
+                    </md>
+                    so dass
+                    <md>
+                        0 \leq \alpha' \lt \omega^{\alpha_0}, \qquad 0 \lt \varkappa_0 \lt \omega;
+                    </md>
+                    <m>\alpha'</m> ist immer kleiner als <m>\alpha</m>, dagegen <m>\alpha_0</m> kleiner oder gleich <m>\alpha</m>.<rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Ist <m>\alpha'</m> eine Zahl der <em>zweiten</em> Zahlenclasse, so lässt sich auch auf sie der Satz <xref ref="cantor-1897-s19-A" text="title"/> anwenden und wir haben
+            <!-- Original: (5), printed a second time with the same label -->
+            <md>
+                <mrow xml:id="cantor-1897-s19-eq-5-repeat">\alpha' = \omega^{\alpha_1} \varkappa_1 + \alpha'', \tag{5}</mrow>
+                <mrow>0 \leq \alpha'' \lt \omega^{\alpha_1}, \qquad 0 \lt \varkappa_1 \lt \omega,</mrow>
+            </md>
+            und es ist
+            <md>
+                \alpha_1 \lt \alpha_0, \qquad \alpha'' \lt \alpha'.
+            </md>
+        </p>
+
+        <p>
+            Im Allgemeinen erhalten wir eine weitere Folge analoger Gleichungen:
+            <md>
+                <mrow xml:id="cantor-1897-s19-eq-6">\alpha'' \amp = \omega^{\alpha_2} \varkappa_2 + \alpha''', \tag{6}</mrow>
+                <mrow xml:id="cantor-1897-s19-eq-7">\alpha''' \amp = \omega^{\alpha_3} \varkappa_3 + \alpha^{\mathrm{IV}}. \tag{7}</mrow>
+                <!-- A row of spaced dots is printed under the two lines. -->
+                <mrow>\amp \ldots \ldots \ldots \ldots</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Diese Folge kann aber nicht unendlich sein, sie muss nothwendig abbrechen.</em>
+        </p>
+
+        <p>
+            Denn die Zahlen <m>\alpha, \alpha', \alpha'', \ldots</m> nehmen ihrer Grösse nach ab, es ist
+            <md>
+                \alpha \gt \alpha' \gt \alpha'' \gt \alpha''' \ldots.
+            </md>
+        </p>
+
+        <p>
+            Wäre eine Reihe von abnehmenden transfiniten Zahlen unendlich, so würde kein Glied derselben das kleinste sein; dies ist nach Satz <xref ref="cantor-1897-s16-B" text="title"/>, <xref ref="cantor-1897-art-16" text="custom">§ 16</xref> unmöglich. Es muss daher für einen gewissen <em>endlichen</em> Zahlwert <m>\tau</m>
+            <md>
+                \alpha^{(\tau+1)} = 0
+            </md>
+            <!-- page 237 (PDF 241) -->
+            sein. Verbinden wir nun die Gleichungen <xref ref="cantor-1897-s19-eq-3" text="custom">(3)</xref>, <xref ref="cantor-1897-s19-eq-5-repeat" text="custom">(5)</xref>, <xref ref="cantor-1897-s19-eq-6" text="custom">(6)</xref>, <xref ref="cantor-1897-s19-eq-7" text="custom">(7)</xref> mit einander, so erhalten wir den Satz:
+        </p>
+        <!-- "(5)" above is linked to the second display labelled (5), α' = ω^{α_1} ϰ_1 + α'', which is the one combined here. -->
+
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1897-s19-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    <lq/>Jede Zahl <m>\alpha</m> der zweiten Zahlenclasse lässt sich, und zwar nur auf eine einzige Weise in der Form darstellen
+                    <md>
+                        \alpha = \omega^{\alpha_0} \varkappa_0 + \omega^{\alpha_1} \varkappa_1 + \cdots + \omega^{\alpha_\tau} \varkappa_\tau,
+                    </md>
+                    wo <m>\alpha_0, \alpha_1, \ldots \alpha_\tau</m> Zahlen der ersten oder zweiten Zahlenclasse sind, welche den Bedingungen genügen:
+                    <md>
+                        \alpha_0 \gt \alpha_1 \gt \alpha_2 \gt \cdots \gt \alpha_\tau \geq 0
+                    </md>
+                    während <m>\varkappa_0, \varkappa_1, \ldots \varkappa_\tau</m>, <m>\tau + 1</m> von Null verschiedene Zahlen der ersten Zahlenclasse sind.<rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die hier nachgewiesene Form der Zahlen der zweiten Zahlenclasse wollen wir ihre <em>Normalform</em> nennen; <m>\alpha_0</m> heisse der <sq><em>Grad</em></sq>, <m>\alpha_\tau</m> der <sq><em>Exponent</em></sq> von <m>\alpha</m>; für <m>\tau = 0</m> sind Grad und Exponent einander gleich.
+        </p>
+
+        <p>
+            <em>Je nachdem der Exponent <m>\alpha_\tau</m> gleich oder grösser als 0, ist <m>\alpha</m> eine Zahl der ersten oder der zweiten Art.</em>
+        </p>
+
+        <p>
+            Nehmen wir eine andere Zahl <m>\beta</m> in der Normalform:
+            <!-- Original: (8) -->
+            <md xml:id="cantor-1897-s19-eq-8">
+                \beta = \omega^{\beta_0} \lambda_0 + \omega^{\beta_1} \lambda_1 + \cdots + \omega^{\beta_\sigma} \lambda_\sigma. \tag{8}
+            </md>
+            Sowohl zum Vergleich von <m>\alpha</m> mit <m>\beta</m>, wie auch zur Ausführung ihrer Summe und Differenz, dienen die Formeln:
+            <md>
+                <mrow xml:id="cantor-1897-s19-eq-9">\omega^{\alpha'} \varkappa' + \omega^{\alpha'} \varkappa \amp = \omega^{\alpha'} (\varkappa' + \varkappa), \tag{9}</mrow>
+                <mrow xml:id="cantor-1897-s19-eq-10">\omega^{\alpha'} \varkappa' + \omega^{\alpha''} \varkappa'' \amp = \omega^{\alpha''} \varkappa'', \quad \alpha' \lt \alpha'' \tag{10}</mrow>
+            </md>
+            <m>\varkappa, \varkappa', \varkappa''</m> haben hier die Bedeutung endlicher Zahlen.
+        </p>
+
+        <p>
+            Es sind dies Verallgemeinerungen der Formeln <xref ref="cantor-1897-s17-eq-2" text="custom">(2)</xref> und <xref ref="cantor-1897-s17-eq-3" text="custom">(3)</xref>, <xref ref="cantor-1897-art-17" text="custom">§ 17</xref>.
+        </p>
+
+        <p>
+            Für die Bildung des Products <m>\alpha\beta</m> kommen die folgenden Formeln in Betracht:
+            <md>
+                <mrow xml:id="cantor-1897-s19-eq-11">\alpha \lambda \amp = \omega^{\alpha_0} \varkappa_0 \lambda + \omega^{\alpha_1} \varkappa_1 + \cdots + \omega^{\alpha_\tau} \varkappa_\tau, \quad 0 \lt \lambda \lt \omega, \tag{11}</mrow>
+                <mrow xml:id="cantor-1897-s19-eq-12">\alpha \omega \amp = \omega^{\alpha_0 + 1}, \tag{12}</mrow>
+                <mrow xml:id="cantor-1897-s19-eq-13">\alpha \omega^{\beta'} \amp = \omega^{\alpha_0 + \beta'}, \qquad \beta' \gt 0. \tag{13}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Die Potenzirung <m>\alpha^\beta</m> ist leicht ausführbar auf Grund der folgenden Formeln:
+            <!-- Original: (14) -->
+            <md xml:id="cantor-1897-s19-eq-14">
+                \alpha^\lambda = \omega^{\alpha_0 \lambda} \varkappa_0 + \cdots, \qquad 0 \lt \lambda \lt \omega. \tag{14}
+            </md>
+            Die auf der Rechten hinzukommenden Glieder haben niederen Grad als das erste. Hieraus folgt leicht, dass die Fundamentalreihen <m>\{\alpha^\lambda\}</m> und <m>\{\omega^{\alpha_0 \lambda}\}</m> zusammengehörig sind, so dass
+            <!-- Original: (15) -->
+            <md xml:id="cantor-1897-s19-eq-15">
+                \alpha^\omega = \omega^{\alpha_0 \omega}, \qquad \alpha_0 \gt 0. \tag{15}
+            </md>
+            Daher ist auch in Folge des Satzes <xref ref="cantor-1897-s18-E" text="title"/>, <xref ref="cantor-1897-art-18" text="custom">§ 18</xref>:
+            <!-- Original: (16) -->
+            <md xml:id="cantor-1897-s19-eq-16">
+                \alpha^{\omega^{\beta'}} = \omega^{\alpha_0 \omega^{\beta'}}, \quad \alpha_0 \gt 0, \ \beta' \gt 0. \tag{16}
+            </md>
+        </p>
+
+        <p>
+            Mit Hülfe dieser Formeln lassen sich folgende Sätze beweisen:
+        </p>
+        <!-- page 238 (PDF 242) -->
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1897-s19-C">
+            <title>C</title>
+            <statement>
+                <p>
+                    <lq/>Sind die ersten Glieder <m>\omega^{\alpha_0} \varkappa_0</m>, <m>\omega^{\beta_0} \lambda_0</m> der Normalformen der beiden Zahlen <m>\alpha</m> und <m>\beta</m> nicht gleich, so ist <m>\alpha</m> kleiner oder grösser als <m>\beta</m>, je nachdem <m>\omega^{\alpha_0} \varkappa_0</m> kleiner oder grösser als <m>\omega^{\beta_0} \lambda_0</m> ist. Hat man aber
+                    <md>
+                        \omega^{\alpha_0} \varkappa_0 = \omega^{\beta_0} \lambda_0, \ \omega^{\alpha_1} \varkappa_1 = \omega^{\beta_1} \lambda_1, \ldots \omega^{\alpha_\varrho} \varkappa_\varrho = \omega^{\beta_\varrho} \lambda_\varrho,
+                    </md>
+                    und ist <m>\omega^{\alpha_{\varrho+1}} \varkappa_{\varrho+1}</m> kleiner oder grösser als <m>\omega^{\beta_{\varrho+1}} \lambda_{\varrho+1}</m>, so ist auch <m>\alpha</m> entsprechend kleiner oder grösser als <m>\beta</m>.<rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1897-s19-D">
+            <title>D</title>
+            <statement>
+                <p>
+                    <lq/>Ist der Grad <m>\alpha_0</m> von <m>\alpha</m> kleiner als der Grad <m>\beta_0</m> von <m>\beta</m>, so ist
+                    <md>
+                        \alpha + \beta = \beta.
+                    </md>
+                    Ist <m>\alpha_0 = \beta_0</m>, so ist
+                    <md>
+                        \alpha + \beta = \omega^{\beta_0} (\varkappa_0 + \lambda_0) + \omega^{\beta_1} \lambda_1 + \cdots + \omega^{\beta_\sigma} \lambda_\sigma.
+                    </md>
+                    Ist aber
+                    <!-- "α_1 > β_0": printed so. The ≧ has two bars. -->
+                    <md>
+                        \alpha_0 \gt \beta_0, \ \alpha_1 \gt \beta_0, \ldots \alpha_\varrho \geq \beta_0, \ \alpha_{\varrho+1} \lt \beta_0,
+                    </md>
+                    so ist
+                    <md>
+                        \alpha + \beta = \omega^{\alpha_0} \varkappa_0 + \cdots + \omega^{\alpha_\varrho} \varkappa_\varrho + \omega^{\beta_0} \lambda_0 + \omega^{\beta_1} \lambda_1 + \cdots + \omega^{\beta_\sigma} \lambda_\sigma.
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1897-s19-E">
+            <title>E</title>
+            <statement>
+                <p>
+                    <lq/>Ist <m>\beta</m> von der zweiten Art (<m>\beta_\sigma \gt 0</m>), so ist
+                    <md>
+                        \alpha\beta = \omega^{\alpha_0 + \beta_0} \lambda_0 + \omega^{\alpha_0 + \beta_1} \lambda_1 + \cdots + \omega^{\alpha_0 + \beta_\sigma} \lambda_\sigma = \omega^{\alpha_0} \beta;
+                    </md>
+                    ist aber <m>\beta</m> von der ersten Art (<m>\beta_\sigma = 0</m>), so ist
+                    <md>
+                        <mrow>\alpha\beta = \amp \omega^{\alpha_0 + \beta_0} \lambda_0 + \omega^{\alpha_0 + \beta_1} \lambda_1 + \cdots + \omega^{\alpha_0 + \beta_{\sigma-1}} \lambda_{\sigma-1} + \omega^{\alpha_0} \varkappa_0 \lambda_\sigma</mrow>
+                        <mrow>\amp + \omega^{\alpha_1} \varkappa_1 + \cdots + \omega^{\alpha_\tau} \varkappa_\tau.</mrow>
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: F. -->
+        <theorem xml:id="cantor-1897-s19-F">
+            <title>F</title>
+            <statement>
+                <p>
+                    <lq/>Ist <m>\beta</m> von der zweiten Art (<m>\beta_\sigma \gt 0</m>), so ist
+                    <md>
+                        \alpha^\beta = \omega^{\alpha_0 \beta};
+                    </md>
+                    ist aber <m>\beta</m> von der ersten Art (<m>\beta_\sigma = 0</m>) und zwar <m>\beta = \beta' + \lambda_\sigma</m>, wo <m>\beta'</m> von der zweiten Art ist, so hat man:
+                    <md>
+                        \alpha^\beta = \omega^{\alpha_0 \beta'} \alpha^{\lambda_\sigma}.
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: G. -->
+        <theorem xml:id="cantor-1897-s19-G">
+            <title>G</title>
+            <statement>
+                <p>
+                    <lq/>Jede Zahl <m>\alpha</m> der zweiten Zahlenclasse lässt sich und zwar nur auf eine einzige Weise in der Productform darstellen:
+                    <md>
+                        \alpha = \omega^{\gamma_0} \varkappa_\tau (\omega^{\gamma_1} + 1) \varkappa_{\tau-1} (\omega^{\gamma_2} + 1) \varkappa_{\tau-2} \cdots (\omega^{\gamma_\tau} + 1) \varkappa_0,
+                    </md>
+                    und es ist
+                    <md>
+                        \gamma_0 = \alpha_\tau, \ \gamma_1 = \alpha_{\tau-1} - \alpha_\tau, \ \gamma_2 = \alpha_{\tau-2} - \alpha_{\tau-1}, \ldots \gamma_\tau = \alpha_0 - \alpha_1,
+                    </md>
+                    während <m>\varkappa_0, \varkappa_1, \ldots \varkappa_\tau</m> dieselbe Bedeutung wie in der Normalform haben. Die Factoren <m>\omega^\gamma + 1</m> sind alle unzerlegbar.<rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: H. -->
+        <theorem xml:id="cantor-1897-s19-H">
+            <title>H</title>
+            <statement>
+                <p>
+                    <lq/>Jede der zweiten Zahlenclasse angehörige Zahl <m>\alpha</m> zweiter Art lässt sich und zwar nur auf eine Weise in der Form
+                    <md>
+                        \alpha = \omega^{\gamma_0} \alpha'
+                    </md>
+                    darstellen, wo <m>\gamma_0 \gt 0</m> und <m>\alpha'</m> eine der ersten oder zweiten Zahlenclasse angehörige Zahl erster Art ist.<rq/>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 239 (PDF 243) -->
+        <!-- Original: I. -->
+        <theorem xml:id="cantor-1897-s19-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    <lq/>Damit zwei Zahlen <m>\alpha</m> und <m>\beta</m> der zweiten Zahlenclasse die Relation
+                    <md>
+                        \alpha + \beta = \beta + \alpha
+                    </md>
+                    erfüllen, ist es nothwendig und hinreichend, dass sie die Form haben
+                    <md>
+                        \alpha = \gamma\mu, \quad \beta = \gamma\nu,
+                    </md>
+                    wo <m>\mu</m> und <m>\nu</m> Zahlen der ersten Zahlenclasse sind.<rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: K. -->
+        <theorem xml:id="cantor-1897-s19-K">
+            <title>K</title>
+            <statement>
+                <p>
+                    <lq/>Damit zwei Zahlen <m>\alpha</m> und <m>\beta</m> der zweiten Zahlenclasse, welche beide von der ersten Art sind, die Relation
+                    <md>
+                        \alpha\beta = \beta\alpha
+                    </md>
+                    erfüllen, ist es nothwendig und hinreichend, dass sie die Form haben
+                    <md>
+                        \alpha = \gamma^\mu, \quad \beta = \gamma^\nu,
+                    </md>
+                    wo <m>\mu</m> und <m>\nu</m> Zahlen der ersten Zahlenclasse sind.<rq/>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Um die Tragweite der nachgewiesenen <em>Normalform</em> und der mit ihr unmittelbar zusammenhängenden <em>Productform</em> der Zahlen der zweiten Zahlenclasse zu exemplificiren, mögen die sich darauf gründenden Beweise der beiden letzten Sätze <xref ref="cantor-1897-s19-I" text="title"/> und <xref ref="cantor-1897-s19-K" text="title"/> hier folgen.
+        </p>
+
+        <p>
+            Aus der Annahme
+            <md>
+                \alpha + \beta = \beta + \alpha
+            </md>
+            schliessen wir zunächst, dass der Grad <m>\alpha_0</m> von <m>\alpha</m> dem Grade <m>\beta_0</m> von <m>\beta</m> gleich sein muss. Denn wäre etwa <m>\alpha_0 \lt \beta_0</m>, so hätte man, nach Satz <xref ref="cantor-1897-s19-D" text="title"/>,
+            <md>
+                \alpha + \beta = \beta,
+            </md>
+            daher auch
+            <md>
+                \beta + \alpha = \beta,
+            </md>
+            was nicht möglich ist, da [<xref ref="cantor-1897-s14-eq-2" text="custom">(2)</xref> <xref ref="cantor-1897-art-14" text="custom">§ 14</xref>]
+            <md>
+                \beta + \alpha \gt \beta.
+            </md>
+            Wir können daher setzen
+            <md>
+                \alpha = \omega^{\alpha_0} \mu + \alpha', \qquad \beta = \omega^{\alpha_0} \nu + \beta',
+            </md>
+            wo die Grade der Zahlen <m>\alpha'</m> und <m>\beta'</m> kleiner sind als <m>\alpha_0</m>, <m>\mu</m> und <m>\nu</m> endliche von 0 verschiedene Zahlen sind.
+        </p>
+
+        <p>
+            Nach Satz <xref ref="cantor-1897-s19-D" text="title"/> ist nun
+            <md>
+                \alpha + \beta = \omega^{\alpha_0} (\mu + \nu) + \beta', \qquad \beta + \alpha = \omega^{\alpha_0} (\mu + \nu) + \alpha',
+            </md>
+            also
+            <md>
+                \omega^{\alpha_0} (\mu + \nu) + \beta' = \omega^{\alpha_0} (\mu + \nu) + \alpha'.
+            </md>
+            Wegen Satz <xref ref="cantor-1897-s14-D" text="title"/>, <xref ref="cantor-1897-art-14" text="custom">§ 14</xref> ist daher
+            <md>
+                \beta' = \alpha'.
+            </md>
+            Somit haben wir
+            <md>
+                \alpha = \omega^{\alpha_0} \mu + \alpha', \qquad \beta = \omega^{\alpha_0} \nu + \alpha'
+            </md>
+            <!-- page 240 (PDF 244) -->
+            und wenn
+            <md>
+                \omega^{\alpha_0} + \alpha' = \gamma
+            </md>
+            gesetzt wird, nach <xref ref="cantor-1897-s19-eq-11" text="custom">(11)</xref>:
+            <md>
+                \alpha = \gamma\mu, \qquad \beta = \gamma\nu.
+            </md>
+        </p>
+
+        <p>
+            Setzen wir andrerseits zwei der zweiten Zahlenclasse zugehörige Zahlen der <em>ersten Art</em> <m>\alpha</m> und <m>\beta</m> voraus, welche die Bedingung
+            <md>
+                \alpha\beta = \beta\alpha
+            </md>
+            erfüllen und nehmen an, dass
+            <md>
+                \alpha \gt \beta.
+            </md>
+        </p>
+
+        <p>
+            Wir denken uns nach Satz <xref ref="cantor-1897-s19-G" text="title"/> beide Zahlen in ihrer Productform und es sei
+            <md>
+                \alpha = \delta\alpha', \qquad \beta = \delta\beta',
+            </md>
+            wo <m>\alpha'</m> und <m>\beta'</m> ohne gemeinsamen linksseitigen Endfactor (ausser 1) seien.
+        </p>
+
+        <p>
+            Man hat alsdann
+            <md>
+                \alpha' \gt \beta'
+            </md>
+            und
+            <md>
+                \alpha' \delta \beta' = \beta' \delta \alpha'.
+            </md>
+            Alle hier und im Weiteren vorkommenden Zahlen sind von der <em>ersten Art</em>, weil dies von <m>\alpha</m> und <m>\beta</m> vorausgesetzt wurde.
+        </p>
+
+        <p>
+            Die letzte Gleichung lässt zunächst (im Hinblick auf Satz <xref ref="cantor-1897-s19-G" text="title"/>) erkennen, dass <m>\alpha'</m> und <m>\beta'</m> <em>nicht beide</em> transfinit sein können, weil ihnen in diesem Falle ein gemeinsamer linksseitiger Endfactor anhaften würde. Auch können sie <em>nicht</em> beide endlich sein; denn es wäre alsdann <m>\delta</m> transfinit und, wenn <m>\varkappa</m> der endliche linksseitige Endfactor von <m>\delta</m> ist, so müsste
+            <md>
+                \alpha' \varkappa = \beta' \varkappa,
+            </md>
+            daher auch
+            <md>
+                \alpha' = \beta'
+            </md>
+            sein. Es bleibt also nur die Möglichkeit, dass
+            <md>
+                \alpha' \gt \omega, \qquad \beta' \lt \omega.
+            </md>
+            Die endliche Zahl <m>\beta'</m> muss aber 1 sein:
+            <md>
+                \beta' = 1,
+            </md>
+            weil sie sonst in dem endlichen linksseitigen Endfactor von <m>\alpha'</m> als Theil enthalten wäre.
+        </p>
+
+        <p>
+            Wir kommen zu dem Resultat, dass <m>\beta = \delta</m>, folglich
+            <md>
+                \alpha = \beta\alpha',
+            </md>
+            wo <m>\alpha'</m> eine der zweiten Zahlenclasse angehörige Zahl der ersten Art ist, die kleiner als <m>\alpha</m> sein muss:
+            <md>
+                \alpha' \lt \alpha.
+            </md>
+            Zwischen <m>\alpha'</m> und <m>\beta</m> besteht die Relation
+            <md>
+                \alpha' \beta = \beta \alpha'.
+            </md>
+        </p>
+        <!-- page 241 (PDF 245) -->
+        <p>
+            Ist daher auch <m>\alpha' \gt \beta</m>, so schliesst man in derselben Weise auf die Existenz einer transfiniten Zahl <em>erster Art</em> <m>\alpha'' \lt \alpha'</m>, so dass
+            <md>
+                \alpha' = \beta\alpha'', \qquad \alpha''\beta = \beta\alpha''.
+            </md>
+            Falls auch <m>\alpha''</m> noch <m>\gt \beta</m>, existirt eine ebensolche Zahl <m>\alpha''' \lt \alpha''</m>, so dass
+            <md>
+                \alpha'' = \beta\alpha''', \qquad \alpha'''\beta = \beta\alpha''',
+            </md>
+            u. s. w.
+        </p>
+
+        <p>
+            Die Reihe abnehmender Zahlen <m>\alpha, \alpha', \alpha'', \alpha''', \ldots</m> muss nach Satz <xref ref="cantor-1897-s16-B" text="title"/>, <xref ref="cantor-1897-art-16" text="custom">§ 16</xref> <em>abbrechen</em>. Es wird daher für einen bestimmten endlichen Index <m>\varrho_0</m>
+            <!-- The ≦ is printed with two bars; written \leq. -->
+            <md>
+                \alpha^{(\varrho_0)} \leq \beta
+            </md>
+            sein. Ist
+            <md>
+                \alpha^{(\varrho_0)} = \beta,
+            </md>
+            so hat man
+            <md>
+                \alpha = \beta^{\varrho_0 + 1}, \qquad \beta = \beta;
+            </md>
+            der Satz <xref ref="cantor-1897-s19-K" text="title"/> wäre dann bewiesen, und man hätte
+            <md>
+                \gamma = \beta, \quad \mu = \varrho_0 + 1, \quad \nu = 1.
+            </md>
+        </p>
+
+        <p>
+            Ist aber
+            <md>
+                \alpha^{(\varrho_0)} \lt \beta,
+            </md>
+            so setzen wir
+            <md>
+                \alpha^{(\varrho_0)} = \beta_1
+            </md>
+            und haben
+            <md>
+                \alpha = \beta^{\varrho_0} \beta_1, \quad \beta\beta_1 = \beta_1\beta, \quad \beta_1 \lt \beta.
+            </md>
+            Daher giebt es auch eine endliche Zahl <m>\varrho_1</m>, so dass
+            <md>
+                \beta = \beta_1^{\varrho_1} \beta_2, \quad \beta_1\beta_2 = \beta_2\beta_1, \quad \beta_2 \lt \beta_1.
+            </md>
+            Im Allgemeinen hat man analog:
+            <md>
+                \beta_1 = \beta_2^{\varrho_2} \beta_3, \quad \beta_2\beta_3 = \beta_3\beta_2, \quad \beta_3 \lt \beta_2
+            </md>
+            u. s. w.
+        </p>
+
+        <p>
+            Auch die Reihe abnehmender Zahlen <m>\beta_1, \beta_2, \beta_3, \ldots</m> muss nach Satz <xref ref="cantor-1897-s16-B" text="title"/>, <xref ref="cantor-1897-art-16" text="custom">§ 16</xref> <em>abbrechen</em>.
+        </p>
+
+        <p>
+            <!-- κ here (and as subscripts below): the letter could be x or ϰ (conventions.md, which cites this page); read as ϰ. -->
+            Es existirt daher eine endliche Zahl <m>\varkappa</m>, so dass
+            <md>
+                \beta_{\varkappa-1} = \beta_\varkappa^{\varrho_\varkappa}.
+            </md>
+            Setzen wir
+            <md>
+                \beta_\varkappa = \gamma
+            </md>
+            so ist
+            <md>
+                \alpha = \gamma^\mu, \qquad \beta = \gamma^\nu,
+            </md>
+            wo <m>\mu</m> und <m>\nu</m> Zähler und Nenner des Kettenbruchs
+            <!-- The continued fraction is printed with diagonal dots between its second and last terms. -->
+            <md>
+                \frac{\mu}{\nu} = \varrho_0 + \frac{1}{\varrho_1 +} \, \ddots \, + \frac{1}{\varrho_\varkappa}
+            </md>
+            sind.
+        </p>
+    </section>
+
+    <!-- page 242 (PDF 246) -->
+    <!-- Original: § 20. -->
+    <section xml:id="cantor-1897-art-20">
+        <title>Die <m>\varepsilon</m>-Zahlen der zweiten Zahlenclasse</title>
+
+        <p>
+            Der Grad <m>\alpha_0</m> einer Zahl <m>\alpha</m> ist, wie aus der Normalform
+            <!-- Original: (1) -->
+            <md xml:id="cantor-1897-s20-eq-1">
+                \alpha = \omega^{\alpha_0} \varkappa_0 + \omega^{\alpha_1} \varkappa_1 + \cdots, \quad \alpha_0 \gt \alpha_1 \gt \cdots, \quad 0 \lt \varkappa_\nu \lt \omega \tag{1}
+            </md>
+            im Hinblick auf Satz <xref ref="cantor-1897-s18-F" text="title"/>, <xref ref="cantor-1897-art-18" text="custom">§ 18</xref> sofort einleuchtet, niemals grösser als <m>\alpha</m>; es fragt sich aber, ob es nicht Zahlen <m>\alpha</m> giebt, für welche <m>\alpha_0 = \alpha</m> ist.
+        </p>
+
+        <p>
+            Jedenfalls müsste sich in einem solchen Falle die Normalform von <m>\alpha</m> auf das erste Glied reduciren und dieses <m>= \omega^\alpha</m> sein, d. h. es müsste <m>\alpha</m> Wurzel der Gleichung
+            <!-- Original: (2) -->
+            <md xml:id="cantor-1897-s20-eq-2">
+                \omega^\xi = \xi \tag{2}
+            </md>
+            sein. Andrerseits würde jede Wurzel <m>\alpha</m> dieser Gleichung zur Normalform <m>\omega^\alpha</m> haben; ihr Grad wäre ihr selbst gleich.
+        </p>
+
+        <p>
+            Die Zahlen der zweiten Zahlenclasse, die ihrem Grade gleich sind, stimmen also durchaus überein mit den Wurzeln der Gleichung <xref ref="cantor-1897-s20-eq-2" text="custom">(2)</xref>. Es ist unsere Aufgabe, diese Wurzeln in ihrer Gesammtheit zu bestimmen. Um sie von allen übrigen Zahlen zu unterscheiden, nennen wir sie die <sq><em><m>\varepsilon</m>-Zahlen der zweiten Zahlenclasse</em></sq>.
+        </p>
+
+        <p>
+            Dass es aber solche <m>\varepsilon</m>-Zahlen giebt, geht aus folgendem Satze hervor:
+        </p>
+
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1897-s20-A">
+            <title>A</title>
+            <statement>
+                <!-- "{γ }": the page prints the braces with a space and no subscript after γ; kept as printed. -->
+                <p>
+                    <lq/>Ist <m>\gamma</m> irgend eine, der Gleichung <xref ref="cantor-1897-s20-eq-2" text="custom">(2)</xref> nicht genügende Zahl der ersten oder zweiten Zahlenclasse, so bestimmt sie eine Fundamentalreihe <m>\{\gamma\ \}</m> durch die Gleichungen
+                    <md>
+                        \gamma_1 = \omega^\gamma, \ \gamma_2 = \omega^{\gamma_1}, \cdots \gamma_\nu = \omega^{\gamma_{\nu-1}}, \ldots.
+                    </md>
+                    Die Grenze <m>\Lim_\nu \gamma_\nu = E(\gamma)</m> dieser Fundamentalreihe ist stets eine <m>\varepsilon</m>-Zahl.<rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Da <m>\gamma</m> keine <m>\varepsilon</m>-Zahl ist, so ist <m>\omega^\gamma \gt \gamma</m>, d. h. <m>\gamma_1 \gt \gamma</m>. Nach Satz <xref ref="cantor-1897-s18-B" text="title"/>, <xref ref="cantor-1897-art-18" text="custom">§ 18</xref> ist daher auch <m>\omega^{\gamma_1} \gt \omega^\gamma</m>, d. h. <m>\gamma_2 \gt \gamma_1</m> und in derselben Weise folgt, dass <m>\gamma_3 \gt \gamma_2</m> u. s. w. Die Reihe <m>\{\gamma_\nu\}</m> ist somit eine Fundamentalreihe. Ihre Grenze, die eine Function von <m>\gamma</m> ist, nennen wir <m>E(\gamma)</m> und haben:
+                <md>
+                    \omega^{E(\gamma)} = \Lim_\nu \omega^{\gamma_\nu} = \Lim_\nu \gamma_{\nu+1} = E(\gamma).
+                </md>
+                <m>E(\gamma)</m> ist daher eine <m>\varepsilon</m>-Zahl. <mdash/>
+            </p>
+        </proof>
+
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1897-s20-B">
+            <title>B</title>
+            <statement>
+                <p>
+                    <lq/>Die Zahl <m>\varepsilon_0 = E(1) = \Lim_\nu \omega_\nu</m>, wo
+                    <md>
+                        \omega_1 = \omega, \ \omega_2 = \omega^{\omega_1}, \ \omega_3 = \omega^{\omega_2}, \cdots \omega_\nu = \omega^{\omega_{\nu-1}}, \ldots
+                    </md>
+                    ist die kleinste von allen <m>\varepsilon</m>-Zahlen.<rq/>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 243 (PDF 247) -->
+        <proof>
+            <p>
+                Sei <m>\varepsilon'</m> irgend eine <m>\varepsilon</m>-Zahl, so dass
+                <md>
+                    \omega^{\varepsilon'} = \varepsilon'.
+                </md>
+                Da <m>\varepsilon' \gt \omega</m>, so ist <m>\omega^{\varepsilon'} \gt \omega^\omega</m>, d. h. <m>\varepsilon' \gt \omega_1</m>. Hieraus folgt ebenso <m>\omega^{\varepsilon'} \gt \omega^{\omega_1}</m>, d. h. <m>\varepsilon' \gt \omega_2</m>, u. s. w.
+            </p>
+            <!-- "ε' > ω_1": the subscript is small and blurred, read as 1 (zoomed at 600 dpi); since ω^ω = ω_2, ω_2 would be expected, and the next step also gives ω_2. Kept at the reading 1. The ≧ signs below have two bars; written \geq and \leq. -->
+            <p>
+                Wir haben allgemein
+                <md>
+                    \varepsilon' \gt \omega_\nu
+                </md>
+                daher
+                <md>
+                    \varepsilon' \geq \Lim_\nu \omega_\nu,
+                </md>
+                d. h.
+                <md>
+                    \varepsilon' \geq \varepsilon_0.
+                </md>
+                Es ist also <m>\varepsilon_0 = E(1)</m> die kleinste von allen <m>\varepsilon</m>-Zahlen.
+            </p>
+        </proof>
+
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1897-s20-C">
+            <title>C</title>
+            <statement>
+                <p>
+                    <lq/>Ist <m>\varepsilon'</m> irgend eine <m>\varepsilon</m>-Zahl, <m>\varepsilon''</m> die nächstgrössere <m>\varepsilon</m>-Zahl und <m>\gamma</m> irgend eine zwischen beiden liegende Zahl
+                    <md>
+                        \varepsilon' \lt \gamma \lt \varepsilon''
+                    </md>
+                    so ist <m>E(\gamma) = \varepsilon''</m>.<rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Aus
+                <md>
+                    \varepsilon' \lt \gamma \lt \varepsilon''
+                </md>
+                folgt
+                <md>
+                    \omega^{\varepsilon'} \lt \omega^\gamma \lt \omega^{\varepsilon''},
+                </md>
+                d. h.
+                <md>
+                    \varepsilon' \lt \gamma_1 \lt \varepsilon''.
+                </md>
+            </p>
+            <p>
+                Hieraus schliessen wir ebenso
+                <md>
+                    \varepsilon' \lt \gamma_2 \lt \varepsilon''
+                </md>
+                u. s. w. Wir haben allgemein
+                <md>
+                    \varepsilon' \lt \gamma_\nu \lt \varepsilon'',
+                </md>
+                daher
+                <md>
+                    \varepsilon' \lt E(\gamma) \leq \varepsilon''.
+                </md>
+                <m>E(\gamma)</m> ist nach Satz <xref ref="cantor-1897-s20-A" text="title"/> eine <m>\varepsilon</m>-Zahl. Da <m>\varepsilon''</m> die auf <m>\varepsilon'</m> der Grösse nach nächstfolgende <m>\varepsilon</m>-Zahl ist, so kann nicht <m>E(\gamma) \lt \varepsilon''</m> sein, und es muss daher
+                <md>
+                    E(\gamma) = \varepsilon''
+                </md>
+                sein. <mdash/>
+            </p>
+        </proof>
+
+        <p>
+            Da <m>\varepsilon' + 1</m> schon aus dem Grunde keine <m>\varepsilon</m>-Zahl ist, weil alle <m>\varepsilon</m>-Zahlen, wie aus der Definitionsgleichung <m>\xi = \omega^\xi</m> folgt, von der <em>zweiten</em> Art sind, so ist <m>\varepsilon' + 1</m> sicherlich kleiner als <m>\varepsilon''</m> und wir haben daher folgenden Satz:
+        </p>
+
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1897-s20-D">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Ist <m>\varepsilon'</m> irgend eine <m>\varepsilon</m>-Zahl, so ist <m>E(\varepsilon' + 1)</m> die nächstgrössere <m>\varepsilon</m>-Zahl.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Auf die kleinste <m>\varepsilon</m>-Zahl <m>\varepsilon_0</m> folgt also die nächstgrössere, die wir <m>\varepsilon_1</m> nennen,
+            <md>
+                \varepsilon_1 = E(\varepsilon_0 + 1)
+            </md>
+            <!-- page 244 (PDF 248) -->
+            auf diese die nächstgrössere
+            <md>
+                \varepsilon_2 = E(\varepsilon_1 + 1)
+            </md>
+            u. s. w.
+        </p>
+
+        <p>
+            Allgemein haben wir für die der Grösse nach <m>(\nu + 1)^{\text{te}}</m> <m>\varepsilon</m>-Zahl die Recursionsformel
+            <!-- Original: (3) -->
+            <md xml:id="cantor-1897-s20-eq-3">
+                \varepsilon_\nu = E(\varepsilon_{\nu-1} + 1). \tag{3}
+            </md>
+            Dass aber die unendliche Reihe
+            <md>
+                \varepsilon_0, \varepsilon_1, \ldots \varepsilon_\nu, \ldots
+            </md>
+            keineswegs die Gesammtheit aller <m>\varepsilon</m>-Zahlen umfasst, geht aus folgendem Satze hervor:
+        </p>
+
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1897-s20-E">
+            <title>E</title>
+            <statement>
+                <p>
+                    <lq/>Ist <m>\varepsilon, \varepsilon', \varepsilon'', \ldots</m> irgend eine unendliche Reihe von <m>\varepsilon</m>-Zahlen derart, dass
+                    <md>
+                        \varepsilon \lt \varepsilon' \lt \varepsilon'' \cdots \varepsilon^{(\nu)} \lt \varepsilon^{(\nu+1)}, \ldots
+                    </md>
+                    so ist auch <m>\Lim_\nu \varepsilon^{(\nu)}</m> eine <m>\varepsilon</m>-Zahl und zwar die auf alle <m>\varepsilon^{(\nu)}</m> der Grösse nach nächstfolgende <m>\varepsilon</m>-Zahl.<rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <!-- A speck is printed to the left of the ω. -->
+            <p>
+                <md>
+                    \omega^{\Lim_\nu \varepsilon^{(\nu)}} = \Lim_\nu \omega^{\varepsilon^{(\nu)}} = \Lim_\nu \varepsilon^{(\nu)}.
+                </md>
+            </p>
+            <p>
+                Dass aber <m>\Lim_\nu \varepsilon^{(\nu)}</m> die auf alle <m>\varepsilon^{(\nu)}</m> der Grösse nach <em>nächstfolgende <m>\varepsilon</m>-Zahl</em> ist, geht daraus hervor, dass <m>\Lim_\nu \varepsilon^{(\nu)}</m> die auf alle <m>\varepsilon^{(\nu)}</m> der Grösse nach <em>nächstfolgende Zahl der zweiten Zahlenclasse</em> ist.
+            </p>
+        </proof>
+
+        <!-- Original: F. -->
+        <theorem xml:id="cantor-1897-s20-F">
+            <title>F</title>
+            <statement>
+                <p>
+                    <q>Die Gesammtheit aller <m>\varepsilon</m>-Zahlen der zweiten Zahlenclasse bildet in ihrer Grössenordnung eine wohlgeordnete Menge vom Typus <m>\Omega</m> der in ihrer Grössenordnung aufgefassten zweiten Zahlenclasse und hat daher die Mächtigkeit Alef-eins.</q>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Die Gesammtheit aller <m>\varepsilon</m>-Zahlen der zweiten Zahlenclasse bildet nach Satz <xref ref="cantor-1897-s16-C" text="title"/>, <xref ref="cantor-1897-art-16" text="custom">§ 16</xref> in ihrer Grössenordnung eine wohlgeordnete Menge:
+                <!-- Original: (4) -->
+                <md xml:id="cantor-1897-s20-eq-4">
+                    \varepsilon_0, \varepsilon_1, \ldots \varepsilon_\nu, \ldots \varepsilon_\omega, \varepsilon_{\omega+1}, \ldots \varepsilon_{\alpha'}, \ldots \tag{4}
+                </md>
+                deren Bildungsgesetz in den Sätzen <xref ref="cantor-1897-s20-D" text="title"/> und <xref ref="cantor-1897-s20-E" text="title"/> ausgesprochen liegt.
+            </p>
+            <p>
+                Würde nun der Index <m>\alpha'</m> nicht alle Zahlen der zweiten Zahlenclasse durchlaufen, so müsste es eine kleinste Zahl <m>\alpha</m> geben, die er nicht erreicht. Dies widerspräche aber dem Satze <xref ref="cantor-1897-s20-D" text="title"/>, wenn <m>\alpha</m> von der ersten Art und dem Satze <xref ref="cantor-1897-s20-E" text="title"/>, wenn <m>\alpha</m> von der zweiten Art wäre. Es nimmt daher <m>\alpha'</m> alle Zahlwerthe der zweiten Zahlenclasse an.
+            </p>
+            <p>
+                Bezeichnen wir den Typus der zweiten Zahlenclasse mit <m>\Omega</m>, so ist der Typus von <xref ref="cantor-1897-s20-eq-4" text="custom">(4)</xref>
+                <md>
+                    \omega + \Omega = \omega + \omega^2 + (\Omega - \omega^2);
+                </md>
+                <!-- page 245 (PDF 249) -->
+                da aber <m>\omega + \omega^2 = \omega^2</m>, so folgt hieraus
+                <md>
+                    \omega + \Omega = \Omega.
+                </md>
+                Daher ist auch
+                <md>
+                    \overline{\omega + \Omega} = \overline{\Omega} = \aleph_1.
+                </md>
+            </p>
+        </proof>
+
+        <!-- Original: G. -->
+        <theorem xml:id="cantor-1897-s20-G">
+            <title>G</title>
+            <statement>
+                <p>
+                    <lq/>Ist <m>\varepsilon</m> irgend eine <m>\varepsilon</m>-Zahl und <m>\alpha</m> eine beliebige Zahl der ersten oder zweiten Zahlenclasse, die kleiner ist als <m>\varepsilon</m>:
+                    <md>
+                        \alpha \lt \varepsilon,
+                    </md>
+                    so genügt <m>\varepsilon</m> den drei Gleichungen:
+                    <md>
+                        \alpha + \varepsilon = \varepsilon, \quad \alpha\varepsilon = \varepsilon, \quad \alpha^\varepsilon = \varepsilon.
+                    </md>
+                    <rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                <!-- The ≦ is printed with two bars; written \leq. -->
+                Ist <m>\alpha_0</m> der Grad von <m>\alpha</m>, so ist <m>\alpha_0 \leq \alpha</m>, daher ist wegen <m>\alpha \lt \varepsilon</m> auch <m>\alpha_0 \lt \varepsilon</m>. Der Grad von <m>\varepsilon = \omega^\varepsilon</m> ist aber <m>\varepsilon</m>; es hat also <m>\alpha</m> einen kleineren Grad als <m>\varepsilon</m>, mithin ist nach Satz <xref ref="cantor-1897-s19-D" text="title"/>, <xref ref="cantor-1897-art-19" text="custom">§ 19</xref>
+                <md>
+                    \alpha + \varepsilon = \varepsilon,
+                </md>
+                daher auch
+                <md>
+                    \alpha_0 + \varepsilon = \varepsilon.
+                </md>
+                Andrerseits haben wir nach Formel <xref ref="cantor-1897-s19-eq-13" text="custom">(13)</xref>, <xref ref="cantor-1897-art-19" text="custom">§ 19</xref>
+                <md>
+                    \alpha\varepsilon = \alpha\omega^\varepsilon = \omega^{\alpha_0 + \varepsilon} = \omega^\varepsilon = \varepsilon,
+                </md>
+                und daher auch
+                <md>
+                    \alpha_0 \varepsilon = \varepsilon.
+                </md>
+                Endlich ist im Hinblick auf Formel <xref ref="cantor-1897-s19-eq-16" text="custom">(16)</xref>, <xref ref="cantor-1897-art-19" text="custom">§ 19</xref>
+                <md>
+                    \alpha^\varepsilon = \alpha^{\omega^\varepsilon} = \omega^{\alpha_0 \omega^\varepsilon} = \omega^{\alpha_0 \varepsilon} = \omega^\varepsilon = \varepsilon.
+                </md>
+            </p>
+        </proof>
+
+        <!-- Original: H. -->
+        <theorem xml:id="cantor-1897-s20-H">
+            <title>H</title>
+            <statement>
+                <p>
+                    <lq/>Ist <m>\alpha</m> irgend eine Zahl der zweiten Zahlenclasse, so hat die Gleichung
+                    <md>
+                        \alpha^\xi = \xi
+                    </md>
+                    keine anderen Wurzeln als die <m>\varepsilon</m>-Zahlen, welche grösser sind als <m>\alpha</m>.<rq/>
+                </p>
+            </statement>
+        </theorem>
+        <proof>
+            <p>
+                Sei <m>\beta</m> eine Wurzel der Gleichung
+                <md>
+                    \alpha^\xi = \xi,
+                </md>
+                also
+                <md>
+                    \alpha^\beta = \beta,
+                </md>
+                so folgt zunächst aus dieser Formel, dass
+                <md>
+                    \beta \gt \alpha.
+                </md>
+            </p>
+            <p>
+                Andrerseits muss <m>\beta</m> von der zweiten Art sein, da sonst
+                <md>
+                    \alpha^\beta \gt \beta
+                </md>
+                wäre. Wir haben daher nach Satz <xref ref="cantor-1897-s19-F" text="title"/>, <xref ref="cantor-1897-art-19" text="custom">§ 19</xref>
+                <md>
+                    \alpha^\beta = \omega^{\alpha_0 \beta},
+                </md>
+                mithin
+                <md>
+                    \omega^{\alpha_0 \beta} = \beta.
+                </md>
+            </p>
+            <!-- page 246 (PDF 250) -->
+            <p>
+                <!-- "Satz F, § 19": the theorem meant is Satz F of § 18 (γ^ξ ≧ ξ); kept as printed, without a link. The ≧ signs have two bars; written \geq. -->
+                Es ist nach Satz F, § 19
+                <md>
+                    \omega^{\alpha_0 \beta} \geq \alpha_0 \beta,
+                </md>
+                daher
+                <md>
+                    \beta \geq \alpha_0 \beta.
+                </md>
+                Es kann aber nicht <m>\beta \gt \alpha_0 \beta</m> sein; daher ist
+                <md>
+                    \alpha_0 \beta = \beta,
+                </md>
+                und mithin
+                <md>
+                    \omega^\beta = \beta.
+                </md>
+                <m>\beta</m> ist also eine <m>\varepsilon</m>-Zahl, die grösser ist als <m>\alpha</m>.
+            </p>
+        </proof>
+
+        <!-- Place and date at the end of the article; "Halle" is spaced. -->
+        <p>
+            Halle, März 1897.
+        </p>
+    </section>
+
 </chapter>
