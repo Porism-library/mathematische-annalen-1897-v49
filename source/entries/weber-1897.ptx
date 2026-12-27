@@ -812,7 +812,7 @@
             <md xml:id="weber-1897-eq-2-18">
                 V = \frac{(2\pi)^{n - \nu} L'}{N(\mathfrak{m}) \sqrt{\pm D}} \tag{18}
             </md>
-            worin <m>\pm D</m> der absolute Werth der Körperdiscriminante ist<!-- Original: footnote *) on page 93 --><fn xml:id="weber-1897-fn-7">Vgl. hierüber Dedekind <articletitle>Ueber die Anzahl der Idealclassen in den verschiedenen Ordnungen eines endlichen Körpers</articletitle>. <pubtitle>Festschrift zur Säcularfeier von Gauss Geburtstag</pubtitle>. (1877) § 12. Dirichlet-Dedekind <pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 4. Aufl. § 184. Weber, <pubtitle>Algebra</pubtitle> Bd. II, § 189f.</fn>.
+            worin <m>\pm D</m> der absolute Werth der Körperdiscriminante ist<!-- Original: footnote *) on page 93 --><fn xml:id="weber-1897-fn-7">Vgl. hierüber Dedekind <articletitle>Ueber die Anzahl der Idealclassen in den verschiedenen Ordnungen eines endlichen Körpers</articletitle>. <pubtitle>Festschrift zur Säcularfeier von Gauss Geburtstag</pubtitle>. (1877) § 12. Dirichlet-Dedekind <articletitle>Vorlesungen über Zahlentheorie</articletitle><!-- printed in quotation marks, so set as articletitle, which PreTeXt quotes -->, 4. Aufl. § 184. Weber, <pubtitle>Algebra</pubtitle> Bd. II, § 189f.</fn>.
         </p>
 
         <!-- page 94 (PDF 98) -->
@@ -1211,7 +1211,7 @@
             Da die Primzahlen, die schon im Körper <m>\Omega</m> nicht in Primfactoren
             ersten Grades zerfallen, auch nicht im Classenkörper in Primfactoren
             ersten Grades zerfallen können, so ist damit für den Fall der Ordnungsgruppen
-            die Frage erledigt.<!-- Original: footnote *) on page 99 --><fn xml:id="weber-1897-fn-8">Ueber die hier benutzten Sätze vergl. mein Buch <pubtitle>Elliptische Functionen und algebraische Zahlen</pubtitle> Braunschweig 1890. §§ 88, 109, 110f. Die dort auf anderem Wege bewiesene Irreductibilität der Classengleichung ist hier aufs neue bewiesen.</fn>
+            die Frage erledigt.<!-- Original: footnote *) on page 99 --><fn xml:id="weber-1897-fn-8">Ueber die hier benutzten Sätze vergl. mein Buch <articletitle>Elliptische Functionen und algebraische Zahlen</articletitle><!-- printed in quotation marks, so set as articletitle, which PreTeXt quotes --> Braunschweig 1890. §§ 88, 109, 110f. Die dort auf anderem Wege bewiesene Irreductibilität der Classengleichung ist hier aufs neue bewiesen.</fn>
         </p>
 
         <p>
