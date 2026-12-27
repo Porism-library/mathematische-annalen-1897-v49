@@ -1,0 +1,10 @@
+entry: morley-1897
+decisions:
+  - pdf_page: 603
+    where: "§ 4, first line of p. 599: \"To obtain a geometric meaning\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page clearly prints \"geometric meaning\". This article is in English, so \"geometric\" is the right word; the 51 \"Geometrie\" hits come from the volume's German articles."
+summary: "Neither reviewer reported anything. The checks' one flag ('geometric' on PDF 603) is the English word the page prints, so it is rejected and the transcription is unchanged."
