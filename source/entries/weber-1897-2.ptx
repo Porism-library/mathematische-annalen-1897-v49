@@ -79,7 +79,7 @@
                 <md>
                     <mrow>r_{s,\mu+1}^t \quad (s = \mu + 2 \dots m,\ \ t = 1 \dots \nu)</mrow>
                 </md>
-                abhängen; ersetzen wir diese Grössen durch ihre vorhin gefundenen Werthe <m>\psi_{\mu+1,s}^t</m>, so sind schliesslich alle einfach principalen 2. Ableitungen <m>r_{al}^b</m> dargestellt durch ganze lineare Ausdrücke <m>\psi_{al}^b</m> in den parametrischen 2. Ableitungen; die Coefficienten der letzteren sind Functionen von <m>x</m>, <m>z</m>, <m>p_g^h</m>.
+                abhängen; ersetzen wir diese Grössen durch ihre vorhin gefundenen Werthe <m>\psi_{\mu+1,s}^t</m>, so sind schliesslich alle einfach principalen 2. Ableitungen <m>r_{al}^b</m> dargestellt durch ganze lineare Ausdrücke <m>\psi_{al}^b</m> in den parametrischen 2. Ableitungen; die Coefficienten der letzteren sind Functionen von <m>x</m>, <m>z</m>, <m>p_g^n</m><!-- Printed p_g^n, a misprint for p_g^h; kept as printed. -->.
             </p>
         </paragraphs>
 
@@ -393,10 +393,10 @@
                     <mrow>\frac{\partial z^k}{\partial y_i} = q_i^k, \ \ \psi_a^b \equiv \varphi_a^b(\overline{x}_1 + y_1,\ \overline{x}_2 + y_1 y_2 \dots .\, z^1, \dots z^n, p_g^h)</mrow>
                 </md>
                 gesetzt, so geht das System (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) über in das folgende:
-                <!-- The superscript of the first \psi_1 is printed like a t or l, beside the b of the following \psi^b_2; read as b. -->
+                <!-- The superscript of the first \psi_1 is printed as t (beside the b of the following \psi^b_2), a misprint for b; kept as printed. -->
                 <md>
                     <mrow xml:id="weber-1897-2-eq-A2">\left\{\begin{array}{l}
-                    -q_1^b + \psi_1^b + y_2 \psi_2^b + \cdots y_\mu \psi_\mu^b = 0, \quad b = 1 \cdots n;\\
+                    -q_1^b + \psi_1^t +y_2 \psi_2^b + \cdots y_\mu \psi_\mu^b = 0, \quad b = 1 \cdots n;\\
                     -q_{\mu+1}^c + \psi_{\mu+1}^c = 0, \quad c = 1 \dots \nu;
                     \end{array}\right. \tag{A''}</mrow>
                     <mrow>\quad -q_k^b + y_k \psi_k^b = 0, \quad k = 2, 3 \dots \mu;\ b = 1 \dots n.</mrow>
