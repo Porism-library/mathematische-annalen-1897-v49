@@ -1,0 +1,28 @@
+entry: horn-1897
+decisions:
+  - pdf_page: 465
+    where: "§ 1, display after \"und allgemein\" (x^ν d^να_n/dx^ν (ν = 0, 1, 2, ...))"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "Checked again in the 400-dpi photograph (zooms nu465c, nu465d). The sign in x^ν, d^ν, dx^ν and (ν = 0, 1, 2, ...) is sharp and has the same shape each time: a heavy left stroke with a short serif at the top, a nearly pointed bottom, and a thin right stroke that flares up to the right and ends in a ball. Compared with the italic text v printed nearby (PDF 468, \"convergirt\" and \"von\", zooms v468conv, v468vontight), it lacks the text v's looped entry stroke and is heavier. But this entry prints no Latin mathematical italic v to set beside it, and conventions.md leaves v / ν open for the whole book, so the photograph does not decide it. The file keeps \\nu. That choice rests on context, not on the print: the sign is a derivative-order index set among Greek letters (μ, λ, α). Someone must settle the book-wide v / ν rule in conventions.md. Either reading gives the same mathematics."
+  - pdf_page: 467
+    where: "§ 1, text after formula (13): x^ν d^νβ_n/dx^n (ν = 1, 2, ...)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "In the 400-dpi photograph (zoom nu467b), the sign in x^ν, d^ν and (ν = 1, 2, ...) is sharp and has exactly the shape seen on PDF 465: a heavy left stroke, a nearly pointed bottom, and a right stroke ending in a ball. The photograph also confirms dx^n in the denominator, which is already kept with a comment. No Latin mathematical italic v is printed nearby to compare, so the print does not decide v against ν. The file keeps \\nu on context (it is the same index as on PDF 465), waiting on the book-wide rule in conventions.md."
+  - pdf_page: 468
+    where: "§ 1, Satz, last sentence: x^ν d^να_n/dx^ν and x^ν d^νβ_n/dx^ν (ν = 1, 2, ...)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "In the 400-dpi photograph (zooms nu468, nu468tight), the sign in (ν = 1, 2, ...) has the same shape as on PDF 465 and 467. On the same line, the italic text v of \"von\" (zoom v468vontight) has a looped entry stroke and a rounder bottom, which this sign lacks. But that is the text italic, not a mathematical italic v, so the print does not decide v against ν. The file keeps \\nu on context (it is the same index as on PDF 465), waiting on the book-wide rule in conventions.md."
+  - pdf_page: 470
+    where: "§ 2, display after \"setzt man x = re^{-πi}, so ist\", middle member"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi, the small superscript digit in e^{-2πiλ₂-(λ₂+1)(log r-πi)} has exactly the same shape as the 2 in e^{-2πiλ₂} at the start of the line. In this font the superscript 2 has a rounded bowl. The mathematics also needs 2: with log x = log r - πi, the exponent equals -(λ₂+1)(log r+πi) + 2πi, which a 3 would not give."
+summary: "I made no changes to the transcription. The possible digit 3 on PDF 470 is the font's superscript 2, the same glyph as elsewhere on that line, and the mathematics needs 2. The 400-dpi photographs of PDF 465, 467 and 468 show the v/ν sign sharply and with the same shape in every place, but there is no Latin mathematical italic v to compare it with. It is kept as \\nu on context, and the three places stay open questions until conventions.md rules on v / ν. Codex reported nothing."
