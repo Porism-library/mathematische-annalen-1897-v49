@@ -1,0 +1,10 @@
+entry: netto-1897
+decisions:
+  - pdf_page: 152
+    where: "paragraph 1, 'zwei anderen κ, κ′' and the second display (3κ, 3κ′)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi all four glyphs show the curled ϰ form, with hooked ends on both strokes. In context they are the two further unknowns beside j, j′, named in Greek like λ, λ′. \\varkappa stands. The book-wide x/ϰ rule in conventions.md is still open, and only a person can settle it there; either reading leaves the mathematics unchanged."
+summary: "The one finding, the four ϰ that the conventions say must be flagged, was checked on the scan and rejected: the transcription's \\varkappa matches the page. Codex found nothing. The file is unchanged, and the printed misprint 247 (for 274) is still kept with its comment."
