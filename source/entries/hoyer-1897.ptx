@@ -1,8 +1,191 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="hoyer-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- The article is in German: xml:lang sets PreTeXt's own words (Satz, Abschnitt) in German. -->
+<!-- Throughout, the page prints most "greater or equal" signs with a double bar (≧) and some with a single bar; both are \geq, as transcription/conventions.md writes them. Likewise ≦ is \leq. -->
+<!-- "≷" between two indices (α ≷ β, "not equal") is \gtrless. -->
+<chapter xml:id="hoyer-1897" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 39 (PDF 43) -->
     <title>Anwendungen der Theorie des Zusammenhanges in Reihen auf die Theorie der Substitutionengruppen</title>
+    <!-- Byline as printed: "Von P. Hoyer in Burg b./Magdeburg." -->
     <author>P. Hoyer</author>
-    <p>
-        Not yet transcribed (printed pages 39-48).
-    </p>
+
+    <!-- Original: § 1. -->
+    <section xml:id="hoyer-1897-section-1">
+        <title>Basisreihen (Einleitung)</title>
+        <p>
+            Wählt man, was stets möglich ist, unter den Substitutionen einer Gruppe <m>G</m> die Substitutionen <m>S_1 \ldots S_k</m> so aus, dass zwischen denselben keine Gleichung von der Form <m>S_\alpha = S_\beta^\gamma \, (\alpha \gtrless \beta)</m> besteht, dagegen jede Substitution der Gruppe als Potenz einer dieser Substitutionen darstellbar ist, so bilden die ausgewählten Substitutionen eine Basis der Gruppe. Werden die Substitutionen einer Gruppenbasis in ihre Circularsubstitutionen zerlegt und wird aus den Buchstabencomplexen dieser eine Reihe<!-- Original: footnote *) --><fn xml:id="hoyer-1897-fn-reihe">Ergiebt diese Zerlegung dieselbe Circularsubstitution <m>m</m> mal, so wird deren Buchstabencomplex auch <m>m</m> mal als Reihenglied aufgenommen.</fn> gebildet, so erhält man eine zur Gruppenbasis gehörige Reihe. Sind <m>S_1 \ldots S_k</m> und <m>S_1' \ldots S_l'</m> zwei Basen derselben Gruppe, und ist <m>l > k</m>, so reichen die Potenzen von weniger als <m>l</m> der Substitutionen <m>S_1' \ldots S_l'</m> zur Darstellung der Substitutionen <m>S_1 \ldots S_k</m> aus, es giebt also unter den Substitutionen <m>S_1' \ldots S_l'</m> wenigstens eine <m>S_\alpha'</m>, die, weil als Potenz einer der Substitutionen <m>S_1 \ldots S_k</m>, auch als Potenz einer Substitution <m>S_\beta' (\beta \gtrless \alpha)</m> darstellbar ist. Es kann also nicht <m>l > k</m> sein. Ebenso folgt, dass auch <m>k</m> nicht <m>> l</m> sein kann, es muss also <m>k = l</m> sein. Ebensowenig können zwei der Substitutionen <m>S_1 \ldots S_k</m>, etwa <m>S_\alpha, S_\beta (\alpha \gtrless \beta)</m> als Potenzen <em>einer</em> der Substitutionen <m>S_1' \ldots S_k'</m> darstellbar sein, denn sonst könnten <m>S_\alpha</m>, <m>S_\beta</m> durch diese Substitution ersetzt werden und es gäbe also eine Basis der Gruppe von weniger als <m>k</m> Substitutionen. Man kann daher
+            <md>
+                <mrow>S_1 = S_1'^{\alpha_1}, \; S_2 = S_2'^{\alpha_2} \ldots S_k = S_k'^{\alpha_k}</mrow>
+            </md>
+            setzen, und es sind folglich die Buchstabencomplexe der zu <m>S_1 \ldots S_k</m>
+            <!-- page 40 (PDF 44) -->
+            gehörigen Reihe enthalten unter denjenigen der zu <m>S_1' \ldots S_k'</m> gehörigen Reihe. Da auch das Umgekehrte gelten muss, so müssen die Buchstabencomplexe beider Reihen mit einander übereinstimmen, und beide Reihen können folglich, wenn man von der Aufeinanderfolge der Buchstaben in den Complexen abstrahirt, als identisch betrachtet werden. Diese Reihe, die also die Buchstabencomplexe der durch Zerlegen der Substitutionen einer Gruppenbasis erhaltenen Circularsubstitutionen zu Gliedern hat, soll die <q><em>Basisreihe</em></q> der Gruppe heissen.
+        </p>
+        <p>
+            Beim Aufstellen einer Substitutionengruppe bestimmt man die Substitutionen durch Angabe ihrer Circularsubstitutionen und diese durch Angabe ihrer Buchstabencomplexe. Es ist indessen meines Wissens bisher kein Versuch gemacht worden, <em>allgemeine</em> Eigenschaften der Reihe dieser Complexe zu entwickeln. Dies liegt wohl weniger an der Unwichtigkeit des Gegenstandes <mdash/> in der That würde die allgemeine Bestimmung dieser Reihen einen wesentlichen Theil des Problems der Bestimmung aller Gruppen bilden <mdash/> als vielmehr an der Schwierigkeit des Gegenstandes und an dem Umstande, dass eine Theorie zur Auffindung solcher Eigenschaften gefehlt hat, eine Theorie, die also die wissenschaftliche Betrachtung einer Reihe von Buchstabencomplexen, d. h. die durch die Art und Weise der Zusammenfassung der Buchstaben zu Complexen bedingten Verhältnisse zum Gegenstande hat. In der Abhandlung<!-- Original: footnote *) --><fn xml:id="hoyer-1897-fn-abhandlung"><pubtitle>Math. Annalen</pubtitle> Bd. 40.<!-- XREF: Math. Ann. Bd. 40, not in this book --></fn> <q>Ueber den Zusammenhang in Reihen etc.</q> habe ich den Versuch zu einer solchen Theorie gemacht, und werde dieselbe in einer demnächst erscheinenden Programmabhandlung<!-- Original: footnote **) --><fn xml:id="hoyer-1897-fn-programm">Programm des Victoriagymnasiums in Burg, Ostern 1897.</fn> etwas weiter ausführen. Bei der Anwendung derselben zur Untersuchung der Substitutionengruppen empfiehlt es sich indessen, nicht die durch Zerlegung der Substitutionen der Gruppe unmittelbar sich ergebende Reihe, sondern die oben eingeführte Basisreihe zum Gegenstande der Untersuchung zu machen, weil diese wesentlich einfacher ist und die Gruppenbasis zur Charakteristik der Gruppe völlig ausreicht. Diese Untersuchung kann nun nach zwei Richtungen geführt werden. Entweder es kann die besondere Art des Zusammenhanges in der Reihe untersucht werden <mdash/> dahin würde z. B. der leicht zu beweisende Satz gehören, dass jede Basisreihe wenigstens ein vollständiges System linear unabhängiger Cyklen besitzt, von denen jeder höchstens drei Buchstabenpaare enthält <mdash/> oder es kann allein die numerische Seite des Zusammenhanges, d. h. also der Grad des Zusammenhanges zum Gegenstande der Untersuchung gemacht werden. Einen kleinen Versuch in dieser Richtung bietet die vorliegende Abhandlung
+            <!-- page 41 (PDF 45) -->
+            dar, in der ich einige auf den Grad <m>g</m> des Zusammenhanges der Basisreihe bezügliche Sätze entwickeln werde. Durch die Zahl <m>g</m> wird also, ausser den bisherigen numerischen Elementen <mdash/> Ordnung und Grad einer Gruppe <mdash/> ein neues numerisches Element zur Bestimmung einer Gruppe eingeführt. Erwägt man nun, dass für die Beurtheilung der Beschaffenheit einer Reihe ihr Grad des Zusammenhanges offenbar von wesentlicher Bedeutung is, <!-- The page prints "is, .so": "is" (for "ist") as printed; the stray full stop before "so" is left out. -->so dürfte die Einführung gerade dieses Elements nicht ganz ohne Interesse sein. Vor der Entwickelung der allgemeinen Sätze indessen möchte es sich empfehlen, einige Beispiele der Bestimmung von Gruppen für gegebene Werthe von <m>g</m> anzuführen, und ich wähle hierzu die Bestimmung der transitiven Gruppen für die Werthe <m>g = 0</m> bis 6. Da ich indessen die zu entwickelnden Sätze hierbei theilweise gebrauche, erlaube ich mir dieselben bereits hier anzuführen:
+        </p>
+
+        <!-- The three statements are printed italic, headed only by the numerals I., II., III. -->
+        <!-- Original: I. -->
+        <theorem xml:id="hoyer-1897-theorem-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Ist der Grad des Zusammenhanges der Basisreihe gleich Null, so wird die Gruppe von den Potenzen einer einzigen Substitution gebildet (m. a. W. Basisreihen vom Grade des Zusammenhanges Null, deren Glieder Buchstaben gemeinsam haben, sind unmöglich).
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: II. -->
+        <theorem xml:id="hoyer-1897-theorem-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Ist der Grad des Zusammenhanges der Basisreihe grösser als Null, so enthält die Gruppenbasis drei oder mehr Substitutionen.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: III. -->
+        <theorem xml:id="hoyer-1897-theorem-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    Ist der Grad des Zusammenhanges einer transitiven Gruppe grösser als Null, so ist derselbe mit einer einzigen Ausnahme mindestens gleich dem Grade der Gruppe. Eine Ausnahme bildet nur die Gruppe
+                    <md>
+                        <!-- As printed: "((x_1 x_2)", with one opening parenthesis that is never closed (PDF 45, checked at 540 dpi). -->
+                        <mrow>\bigl(1, ((x_1 x_2) (x_3 x_4), \; (x_1 x_3) (x_2 x_4), \; (x_1 x_4) (x_2 x_3)\bigr),</mrow>
+                    </md>
+                    deren Basisreihe vom Grade des Zusammenhanges drei ist.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Daraus folgt nun sofort, dass eine transitive Gruppe, für die <m>g = 0</m> ist, von den Potenzen einer einzigen Circularsubstitution gebildet wird. Für <m>g = 1</m> und <m>g = 2</m> existiren keine transitiven Gruppen, denn die Gruppe <m>\bigl(1, (x_1 x_2)\bigr)</m> hat als Basisreihe <m>A_1 = x_1 x_2</m>, gehört also zu <m>g = 0</m>. Für <m>g = 3</m> existiren zwei transitive Gruppen. Die eine ist die symmetrische Gruppe von drei Elementen, deren Basisreihe
+            <md>
+                <mrow>A_1 = x_1 x_2 x_3, \quad A_2 = x_1 x_2, \quad A_3 = x_1 x_3, \quad A_4 = x_2 x_3</mrow>
+            </md>
+            ist, die andere die in <xref ref="hoyer-1897-theorem-3" text="custom">III</xref> angeführte Gruppe, deren Basisreihe
+            <md>
+                <mrow>A_1 = x_1 x_2, \; A_2 = x_1 x_3, \; A_3 = x_1 x_4, \; A_4 = x_3 x_4, \; A_5 = x_2 x_4, \; A_6 = x_2 x_3</mrow>
+            </md>
+            ist. Ausser dieser Gruppe giebt es transitive Gruppen vom Grade 4, für die <m>g > 0</m> ist, nur die folgenden: Erstens die Gruppe
+            <md>
+                <!-- The fourth element is printed (x_1 x_4 x_3 x_2) here and (x_1 x_4 x_2 x_3) in the same group on PDF 47; both as printed. -->
+                <mrow>\bigl(1, (x_1 x_2 x_3 x_4), \; (x_1 x_2) (x_3 x_4), \; (x_1 x_4) (x_2 x_3), \; (x_1 x_4 x_3 x_2), \; (x_1 x_3) (x_2 x_4),</mrow>
+                <mrow>(x_1 x_3), \; (x_2 x_4)\bigr)</mrow>
+            </md>
+            und die ihr ähnlichen, deren Basisreihe aus der vorigen durch Hinzufügen eines Gliedes <m>A_7 = x_1 x_2 x_3 x_4</m> hervorgeht, für die also <m>g = 6</m> ist,
+            <!-- page 42 (PDF 46) -->
+            ferner die alternirende Gruppe, deren Basisreihe aus der der Vierergruppe durch Hinzufügen der vier Glieder <m>x_1 x_2 x_3</m>, <m>x_1 x_2 x_4</m>, <m>x_1 x_3 x_4</m>, <m>x_2 x_3 x_4</m> hervorgeht, für die also <m>g = 11</m> ist, und endlich die symmetrische Gruppe, deren Basisreihe aus der vorigen durch dreimaliges Hinzufügen des Complexes aller vier Buchstaben <m>\bigl(</m>entsprechend den Substitutionen <m>(x_1 x_2 x_3 x_4)</m>, <m>(x_1 x_4 x_2 x_3)</m>, <m>(x_1 x_3 x_4 x_2)\bigr)</m> hervorgeht, für die also <m>g = 20</m> ist. Die beiden letzten Gruppen kommen für die gegenwärtige Bestimmung nicht in Betracht, es fragt sich also nur noch, ob unter den transitiven Gruppen vom Grade <m>n = 5</m> und 6 solche, für die <m>g = 5</m> oder 6 ist, enthalten sind. Unter den transitiven Gruppen vom Grade <m>n = 5</m> haben zunächst die Potenzen einer Circularsubstitution als Basisreihe ein einziges Glied, das den Complex aller fünf Buchstaben bildet, sie gehören also zu <m>g = 0</m>. Die Basisreihe der transitiven Gruppen zehnter Ordnung geht aus der vorigen durch Hinzufügen der 10 Combinationen der Buchstaben <m>x_1, x_2, x_3, x_4, x_5</m> zu zweien hervor, sie gehören also zu <m>g = 10</m>. So könnte man fortfahren. Wir wollen indessen die Untersuchung der übrigen Gruppen durch ein Verfahren erledigen, das auch für <m>n = 6</m> anwendbar ist. Sind <m>O_1, O_2 \ldots O_k</m> resp. die Ordnungen der Substitutionen <m>S_1 \ldots S_k</m> der Basisreihe einer Gruppe von der Ordnung <m>O</m> und dem Grade <m>n</m>, so ist
+            <md>
+                <mrow>\sum_{\alpha=1}^{k} (O_\alpha - 1) \geq O - 1.</mrow>
+            </md>
+            Ist weiter <m>e_\alpha</m> der Excess von <m>S_\alpha</m> (<m>n</m> vermindert um die Anzahl der Circularsubstitutionen von <m>S_\alpha</m> mit Einschluss der identischen), so ist für eine transitive Basisreihe
+            <md>
+                <!-- The footnote mark *) is printed inside this display, after "(n - 1)"; PreTeXt allows no footnote in a display, so it hangs just after it. -->
+                <mrow>g = \sum_{\alpha=1}^{k} e_\alpha - (n - 1).</mrow>
+            </md>
+            <!-- Original: footnote *) --><fn xml:id="hoyer-1897-fn-excess">Vergl. die zu Anf. cit. Abhandl. B § 1 (<pubtitle>Math. Ann.</pubtitle> Bd. 40).<!-- XREF: Math. Ann. Bd. 40, not in this book --></fn>
+            Haben nun <m>S_1 \ldots S_k</m> keine anderen Ordnungen, als 2, 3, 4, 5, so ist <m>e_\alpha \geq O_\alpha - 1</m>, folglich <m>g \geq O - n</m>. Daraus ergiebt sich sofort für die noch übrigen transitiven Gruppen 5. Grades, deren Ordnung ein grösseres Vielfaches von 5, als 10 ist, dass auch für sie <m>g > 6</m> sein muss. Es bleiben also noch die Gruppen vom Grade <m>n = 6</m> zu untersuchen. Unter diesen haben die transitiven Gruppen 6. Ordnung, die nicht als Potenzen einer einzigen Circularsubstitution darstellbar sind, als Basisreihe zwei Glieder von je drei Buchstaben z. B. <m>x_1 x_2 x_3</m> und <m>x_4 x_5 x_6</m> und gewisse neun der 15 Combinationen der 6 Buchstaben <m>x_1 x_2 x_3 x_4 x_5 x_6</m> zu zweien, sie gehören also zu <m>g = 8</m>. Ist die Ordnung grösser als 6 und versetzt jede der Substitutionen <m>S_1 \ldots S_k</m> der Gruppenbasis alle 6 Buchstaben,
+            <!-- page 43 (PDF 47) -->
+            so ist <m>e_\alpha > O_\alpha - 1</m>, wenn nicht <m>S_\alpha</m> eine Circularsubstitution 6. Ordnung ist, in welchem Falle <m>e_\alpha = O_\alpha - 1 = 5</m> ist. Wären alle Substitutionen <m>S_1 \ldots S_k</m> Circularsubstitutionen 6. Ordnung, so wäre <m>g \geq 10</m> wegen <m>k \geq 3</m>. Entgegengesetzten Falles muss wenigstens ein <m>e_\alpha > O_\alpha - 1</m>, folglich <m>g > O - n</m>, also jedenfalls <m>g > 6</m> sein. Versetzt eine der Substitutionen <m>S_1 \ldots S_k</m> nicht alle 6 Buchstaben, so kann unter ihnen eine Substitution <m>S_\alpha</m> von der 6. Ordnung sein, die nur 5 Buchstaben versetzt. Dann ist für diese <m>e_\alpha = 3 > \frac{O_\alpha - 1}{2}</m>. Wir können also in diesem Falle nur <m>g > \frac{O - 1}{2} - (n - 1)</m> setzen. Da aber jetzt <m>O \geq 36</m> sein muss, so folgt wieder, dass <m>g > 6</m> ist. Ist keine der Substitutionen <m>S_1 \ldots S_k</m>, die nicht alle 6 Buchstaben versetzen, von der Ordnung 6, aber eine von einer der Ordnungen 5, 4, 3, so ist jedenfalls <m>O > 12</m> und <m>g \geq O - n</m>, also wieder <m>g > 6</m>. Sind dieselben nur von der Ordnung 2, aber wenigstens eine ein Product zweier Transpositionen, so ist für diese <m>e_\alpha > O_\alpha - 1</m> folglich <m>g > O - n</m>, und aus <m>O \geq 12</m> folgt wieder <m>g > 6</m>. Ist jede der Substitutionen <m>S_1 \ldots S_k</m>, die nicht alle 6 Buchstaben versetzt, eine Transposition, die Anzahl dieser aber grösser als Eins, so ist <m>O > 12</m>, <m>g \geq O - n</m>, <m>g > 6</m>. Ist unter den Substitutionen <m>S_1 \ldots S_k</m> nur eine Substitution vorhanden, die nicht alle 6 Buchstaben versetzt, und ist diese eine Transposition, so ist für die übrigen Substitutionen, wenn dieselben nicht sämmtlich Circularsubstitutionen 6. Ordnung sind, wenigstens ein <m>e_\alpha > O_\alpha - 1</m>, folglich <m>g > O - n</m>, und da wir nur noch den Fall <m>O \geq 12</m> betrachten, so ist <m>g > 6</m>. Sind die übrigen Substitutionen nämlich Circularsubstitutionen 6. Ordnung, und ist deren Anzahl <m>\geq 3</m>, so muss <m>g > 10</m> sein; der Fall endlich, dass die Anzahl dieser Circularsubstitutionen gleich 2, <m>k = 3</m> und die dritte Substitution eine Transposition sei, ist unmöglich, denn das Product zweier Circularsubstitutionen 6. Ordnung kann keine Transposition ergeben.
+        </p>
+        <p>
+            Damit ist die Aufgabe gelöst, alle transitiven Gruppen zu ermitteln, für die <m>g</m> gleich einer der Zahlen 0, 1, 2, 3, 4, 5, 6 ist. Sehen wir von den Gruppen <m>g = 0</m>, deren jede von den Potenzen einer einzigen Substitution gebildet wird, ab, und verstehen wir unter einem Gruppentypus die Gesammtheit aller Gruppen, die sich nur durch die Bezeichnung der Elemente unterscheiden, so ergiebt sich aus der vorstehenden Untersuchung, dass nur drei Typen transitiver Gruppen existiren, für die <m>g</m> gleich einer der Zahlen 1, 2, 3, 4, 5, 6 ist, nämlich:
+        </p>
+        <!-- The three types are printed as indented paragraphs beginning "1.", "2.", "3."; the numerals are kept as words of the paragraphs. -->
+        <p>
+            1. Der Typus der Gruppe
+            <md>
+                <!-- "(x_1 x_4 x_2 x_3)": printed so here (PDF 47, checked at 800 dpi); the same group on PDF 45 has (x_1 x_4 x_3 x_2). -->
+                <mrow>\bigl(1, (x_1 x_2 x_3 x_4), \; (x_1 x_2) (x_3 x_4), \; (x_1 x_4) (x_2 x_3), \; (x_1 x_4 x_2 x_3), \; (x_1 x_3) (x_2 x_4),</mrow>
+                <mrow>(x_1 x_3), \; (x_2 x_4)\bigr).</mrow>
+            </md>
+            Er ist völlig bestimmt dadurch, dass die Gruppe transitiv und <m>g = 6</m> ist.
+        </p>
+        <!-- page 44 (PDF 48) -->
+        <p>
+            2. Der Typus der Gruppe
+            <md>
+                <mrow>\bigl(1, (x_1 x_2) (x_3 x_4), \; (x_1 x_3) (x_2 x_4), \; (x_1 x_4) (x_2 x_3)\bigr).</mrow>
+            </md>
+            Er ist völlig bestimmt dadurch, dass die Gruppe transitiv und <m>\frac{g}{n} = \frac{3}{4}</m> ist.
+        </p>
+        <p>
+            3. Der Typus der symmetrischen Gruppe von drei Elementen. Er ist völlig bestimmt dadurch, dass die Gruppe transitiv und <m>\frac{g}{n + 1} = \frac{3}{4}</m> ist<!-- Original: footnote *) --><fn xml:id="hoyer-1897-fn-dreiviertel">Da <m>g = n + \alpha</m>, <m>\alpha \geq 0</m> ist, so folgt aus <!-- The page sets this formula on a line of its own inside the footnote; a footnote holds no display, so it is inline here. --><m>\frac{g}{n + 1} = \frac{n + \alpha}{n + 1} = \frac{3}{4}</m>, dass <m>\alpha = 0</m>, <m>n = 3</m> und <m>g = 3</m><!-- UNREADABLE: PDF page 48, footnote: the last "3" (of g = 3) is broken in the print; supplied, since n + α with α = 0, n = 3 forces it. --> sein muss.<!-- "muss": the small type is blurred at the scan's resolution and the OCR reads "muse"; the sensible reading is kept. --></fn>.
+        </p>
+        <p>
+            Dabei bezeichnet <m>n</m> stets den Grad der Gruppe.
+        </p>
+        <p>
+            Diese Beispiele mögen genügen, die Verwendung der neu eingeführten numerischen Elemente zur Bestimmung der Gruppen zu illustriren.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="hoyer-1897-section-2">
+        <title>Transitivität der Basisreihe</title>
+        <p>
+            Kann der Buchstabe <m>a</m> einer Gruppe, die als Basis die Substitutionen <m>S_1 \ldots S_k</m> hat, durch den Buchstaben <m>b</m> ersetzt werden, so giebt es ein Product <m>S_{\alpha_1}^{\beta_1} S_{\alpha_2}^{\beta_2} \ldots S_{\alpha_l}^{\beta_l}</m>, wo <m>S_{\alpha_1} \ldots S_{\alpha_l}</m> irgend welche der Substitutionen <m>S_1 \ldots S_k</m> bezeichnen, das <m>a</m> durch <m>b</m> ersetzt. Es existirt daher eine die Buchstaben <m>a</m> und <m>b</m> enthaltende Reihenkette von Gliedern der Basisreihe, und die Buchstaben <m>a</m> und <m>b</m> gehören folglich einer der transitiven Gruppen der Basisreihe an. Ist umgekehrt dies der Fall, so existirt auch ein den Buchstaben <m>a</m> durch <m>b</m> ersetzendes Product <m>S_{\alpha_1}^{\beta_1} \ldots S_{\alpha_l}^{\beta_l}</m> von Substitutionen der Basisreihe, und die Buchstaben <m>a</m> und <m>b</m> gehören also einem der Systeme der Transitivität der Gruppe an. Es stimmen also die Systeme der Transitivität einer Gruppe überein mit den vollständigen Systemen verschiedener Buchstaben der transitiven Gruppen ihrer Basisreihe.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="hoyer-1897-section-3">
+        <title>Die Gruppen <m>g = 0</m></title>
+        <p>
+            Sind <m>S_1</m>, <m>S_2</m> zwei Substitutionen einer Gruppenbasis, so ist <m>S_1 S_2 = S_3^\alpha</m>, wo <m>S_3</m> ebenfalls der Gruppenbasis angehört. Da weder <m>S_1</m> als Potenz von <m>S_2</m>, noch <m>S_2</m> als Potenz von <m>S_1</m> darstellbar ist, so muss <m>S_3</m> sowohl von <m>S_1</m>, als auch von <m>S_2</m> verschieden sein. Da <m>S_1</m> von der Identität
+            <!-- page 45 (PDF 49) -->
+            verschieden ist, so wird es einen Buchstaben <m>a</m> geben, den <m>S_1</m> durch einen von <m>a</m> verschiedenen Buchstaben <m>b</m> ersetzt. Ersetzt dann <m>S_2</m> den Buchstaben <m>b</m> durch <m>c</m>, so ersetzt <m>S_3^{-\alpha}</m> den Buchstaben <m>c</m> durch <m>a</m>. Es giebt daher einen Cyklus <m>ab + bc + ca</m> der Basisreihe, in dem keine zwei der Paare <m>ab</m>, <m>bc</m>, <m>ca</m> demselben Reihengliede angehören. Dieser Cyklus könnte folglich nur dann gleich Null sein, wenn jedes dieser Paare gleich Null wäre. Es ist aber jedenfalls das erste Paar von Null verschieden, folglich auch der Cyklus selbst. Enthält daher eine Gruppenbasis zwei oder mehr Substitutionen, so ist der Grad <m>g</m> des Zusammenhanges der Basisreihe grösser als Null. Derselbe kann also nur dann gleich Null sein, wenn die Gruppe von den Potenzen einer einzigen Substitution gebildet wird. Ist umgekehrt diese Bedingung erfüllt, so enthält die Gruppenbasis nur eine einzige Substitution, und die Basisreihe wird folglich von den Buchstabencomplexen der Circularsubstitutionen einer Substitution gebildet, ihr Grad des Zusammenhanges ist daher gleich Null. Es ergiebt sich also, <em>dass die Gruppen <m>g = 0</m> mit der Gesammtheit derjenigen Gruppen übereinstimmen, von denen jede von den Potenzen einer einzigen Substitution gebildet wird, und dass jede Gruppe <m>g > 0</m> wenigstens drei Substitutionen</em>
+            <md>
+                <mrow>S_1 \ldots S_k \, (k \geq 3)</mrow>
+            </md>
+            <em>enthält, zwischen denen keine Gleichung von der Form</em>
+            <md>
+                <mrow>S_\alpha = S_\beta^\gamma \, (\alpha \gtrless \beta)</mrow>
+            </md>
+            <em>besteht.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="hoyer-1897-section-4">
+        <title>Die transitiven Gruppen <m>g > 0</m></title>
+        <p>
+            Enthält die Basisreihe einer transitiven Gruppe <m>g > 0</m> zwei Substitutionen <m>S_\alpha</m>, <m>S_\beta</m>, die für sich ein transitives Product <m>S_\alpha . S_\beta</m> bilden, und ist <m>S_\gamma</m> eine dritte Substitution der Basisreihe, für die <m>S_\alpha S_\beta S_\gamma^\delta = 1</m> ist, so ist der Grad des Zusammenhanges der zu <m>S_\alpha</m>, <m>S_\beta</m>, <m>S_\gamma^\delta</m> gehörigen Reihe <m>\geq n - 1</m>, wenn wie gewöhnlich <m>n</m> den Grad der Gruppe bezeichnet. Denn der Excess <m>E</m><!-- Original: footnote *) --><fn xml:id="hoyer-1897-fn-excess-e">S. d. z. Anf. cit. Abh. B. § 1.<!-- XREF: Math. Ann. Bd. 40, not in this book --></fn> dieses Products ist gleich <m>2n - 2 + 2k</m>, wo <m>k \geq 0</m>, und der Grad des Zusammenhanges gleich <m>E - (n - 1)</m>. Es können aber die Buchstabencomplexe von <!-- "S_β^δ" and "S_β": printed with β (PDF 49, compared at 590 dpi with the γ of the lines below); the argument would lead one to expect γ. Kept as printed. --><m>S_\beta^\delta</m> aus denen von <m>S_\beta</m> durch Spaltungen entstanden gedacht werden, wofern sie nicht mit ihnen übereinstimmen, und diese Spaltungen sind solche, die keine Vermehrung der transitiven Gruppen der zu <m>S_\alpha</m>, <m>S_\beta</m>, <m>S_\gamma</m> gehörigen Reihe zur Folge haben, da <m>S_\alpha . S_\beta</m> transitiv ist. Somit ist der Grad des Zusammenhanges der zu <m>S_\alpha</m>, <m>S_\beta</m>, <m>S_\gamma</m> gehörigen Reihe nicht kleiner, als derjenige der zu <m>S_\alpha</m>, <m>S_\beta</m>, <m>S_\gamma^\delta</m> gehörigen Reihe, und das Gleiche gilt
+            <!-- page 46 (PDF 50) -->
+            daher auch vom Grade des Zusammenhanges der Basisreihe. Dieser ist also <m>\geq n - 1</m>. Enthält die Basisreihe keine zwei Substitutionen, die ein transitives Product bilden, so sei <m>l</m> die kleinste Anzahl solcher Substitutionen und <m>\Pi = S_1 S_2 \ldots S_l</m> ein aus denselben gebildetes Product. Dann existirt in der Basisreihe eine Substitution <m>S_\alpha</m> für die <m>\Pi S_\alpha^\delta = 1</m> ist, und diese muss nothwendig verschieden von jeder der Substitutionen <m>S_1 \ldots S_l</m> sein. Denn wäre <m>S_\alpha = S_1</m>, so wären die Buchstabencomplexe der Circularsubstitutionen von <m>S_\alpha</m> enthalten unter denen der transitiven Gruppen der zu <m>S_1, S_2 \ldots S_{l-1}</m> gehörigen Reihe, und Gleiches müsste wegen <m>S_1^\delta S_2 \ldots S_{l-1} = S_l^{-1}</m> auch von den Buchstabencomplexen der Circularsubstitutionen von <m>S_l</m> gelten<!-- Original: footnote *) --><fn xml:id="hoyer-1897-fn-zwei-buchstaben">Zwei Buchstaben, die verschiedenen transitiven Gruppen eines Products angehören, können bei der Darstellung desselben durch die kleinste Anzahl von Circularsubstitutionen nicht in einer Circularsubstitution vereinigt sein.</fn>, d. h. <m>S_1 \ldots S_l</m> wäre intransitiv; wäre aber <m>S_\alpha = S_k</m>, <m>1 \lt k \leq l</m>, so wären die Buchstabencomplexe der Circularsubstitutionen von <m>S_\alpha</m> enthalten unter denen der transitiven Gruppen der zu <m>S_2 \ldots S_l</m> gehörigen Reihe, und Gleiches müsste wegen <m>S_1^{-1} = S_2 \ldots S_l S_\alpha^\delta</m> auch von den Buchstabencomplexen der Circularsubstitutionen von <m>S_1</m> gelten, es müsste also ebenfalls <m>S_1 \ldots S_l</m> intransitiv sein. Auf das Product <m>S_1 \ldots S_l S_\alpha^\delta</m> kann man nun dieselbe Schlussweise anwenden, wie auf das Product <m>S_\alpha S_\beta S_\gamma^\delta</m>, und da die zu <!-- The dots are printed unevenly here, the first raised; read as ordinary low dots. --><m>S_1, \ldots S_l, S_\alpha</m> gehörige Reihe in der Basisreihe enthalten ist, folgt wieder, dass der Grad des Zusammenhanges dieser <m>\geq n - 1</m> sein muss.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="hoyer-1897-section-5">
+        <title>Die transitiven Gruppen <m>g = n - 1</m></title>
+        <p>
+            Wir ermitteln jetzt noch die transitiven Gruppen <m>g = n - 1</m>.
+        </p>
+        <p>
+            Verstehen wir unter <m>l</m> die Zahl 2, falls die Gruppenbasis eine Circularsubstitution mit allen <m>n</m> Buchstaben enthalten sollte, andernfalls die kleinste Anzahl von Substitutionen der Gruppenbasis, die für sich ein transitives Product bilden, und unter <m>\Pi = S_1 S_2 \ldots S_l</m> ein transitives Product von Substitutionen der Gruppenbasis, so existirt zuf. <xref ref="hoyer-1897-section-4" text="custom">§ 4</xref> eine von den Substitutionen <m>S_1 \ldots S_l</m> verschiedene Substitution <m>S_\alpha</m> der Gruppenbasis, für die <m>\Pi S_\alpha^\delta = 1</m> ist. Zufolge <xref ref="hoyer-1897-section-4" text="custom">§ 4</xref> müsste ferner der Grad des Zusammenhangs der Basisreihe <m>> n - 1</m> sein, wenn die Buchstabencomplexe der Circularsubstitutionen von <m>S_\alpha^\delta</m> aus denen der Circularsubstitutionen von <m>S_\alpha</m> durch Spaltung entstanden wären, oder wenn die Gruppenbasis ausser den Substitutionen <m>S_1 \ldots S_l S_\alpha</m> noch andere Substitutionen enthielte. Keiner dieser beiden Fälle kann daher für die transitiven Gruppen <m>g = n - 1</m> zutreffen, die Gruppenbasis
+            <!-- page 47 (PDF 51) -->
+            muss <m>l + 1</m> Substitutionen enthalten, von denen <m>S_{l+1}</m> durch <m>S_{l+1}^\delta</m> ersetzt werden kann, sodass wir die Gruppenbasis aus <m>l + 1</m> Substitutionen <!-- "S ... S_{l+1}": the first S is printed without a subscript (PDF 51, checked at 800 dpi). --><m>S \ldots S_{l+1}</m> bestehend voraussetzen dürfen, für die <m>S_1 \ldots S_l S_{l+1} = 1</m> ist. Daraus folgt <m>S_k^{-1} = S_{k+1} \ldots S_l S_{l+1} S_1 \ldots S_{k-1}</m>. Wäre daher <m>S_{k+1} \ldots S_{l+1} S_1 \ldots S_{k-1}</m> intransitiv, so wäre auch <m>S_1 \ldots S_l S_{l+1}</m> intransitiv, es müssen also je <m>l</m> Substitutionen der Gruppenbasis ein transitives Product bilden. Sind ferner <m>S_\alpha</m>, <m>S_\beta</m> zwei beliebige Substitutionen der Gruppenbasis und ist <m>S_\gamma</m> eine dritte Substitution der Gruppenbasis für die <m>S_\alpha S_\beta S_\gamma^\delta = 1</m> ist, so folgt aus <m>S_\alpha^{-1} = S_\beta S_\gamma^\delta</m>, dass der Buchstabencomplex jeder Circularsubstitution von <m>S_\alpha</m> einer der transitiven Gruppen von <m>S_\beta S_\gamma</m> angehört. Es können daher <m>S_\alpha</m>, <m>S_\beta</m>, <m>S_\gamma</m> nicht in <m>l</m> Substitutionen der Gruppenbasis enthalten sein, weil sonst durch Fortlassen von <!-- The subscript is worn and could be read as σ; taken as α, the letter used throughout. --><m>S_\alpha</m> sich ein transitives Product von weniger als <m>l</m> Substitutionen ergeben würde. Es muss also <m>l = 2</m> sein und die Gruppenbasis von 3 Substitutionen gebildet werden, von denen je zwei ein transitives Product bilden.
+        </p>
+        <p>
+            Es seien ferner <m>S_\alpha</m>, <m>S_\beta</m> zwei Substitutionen der Gruppenbasis und <m>(A_1)</m> eine Circularsubstitution von <m>S_\alpha</m>, die mit einer Circularsubstitution <m>(A_2)</m> von <!-- "S": printed without a subscript, with a gap where one would stand (PDF 51, checked at 800 dpi). --><m>S</m> zwei (oder mehr) Buchstaben gemeinsam habe. Nun können wir jedenfalls voraussetzen, dass wenigstens eine dieser Circularsubstitutionen, etwa <m>(A_1)</m>, einen Buchstaben enthält, der nicht in der anderen enthalten ist. Denn andernfalls würden entweder <m>S_\alpha</m> und <m>S_\beta</m> ein intransitives Product bilden, oder jede dieser Substitutionen wäre eine Circularsubstitution mit allen <m>n</m> Buchstaben, der Grad des Zusammenhangs der zu ihnen gehörigen Reihe also bereits gleich <m>n - 1</m> und der der Basisreihe folglich grösser als <m>n - 1</m>. Es sei daher <m>a_0</m> ein in <m>(A_1)</m>, aber nicht in <m>(A_2)</m> enthaltener Buchstabe, dem ein auch in <m>(A_2)</m> enthaltener Buchstabe <m>a_1</m> folgt, und <m>a_m</m> sei ein zweiter in <m>(A_1)</m> und <m>(A_2)</m> enthaltener Buchstabe, also <m>(A_1) = (\cdots a_0 a_1 a_2 \cdots a_m)</m>, <m>(m \geq 2)</m>, <m>(A_2) = (a_m' \cdots a_1 a_1' \cdots a_m)</m>, wobei auch <m>a_1'</m> mit <m>a_m</m>, <m>a_m'</m> mit <m>a_1</m> identisch sein kann. Dem Vorigen zufolge können wir nun die dritte Substitution <m>S_\gamma</m> der Gruppenbasis so wählen, dass <m>S_\alpha S_\beta S_\gamma = 1</m> ist. Dann ersetzt <m>S_\alpha</m> den Buchstaben <m>a_0</m> durch <m>a_1</m>, <m>S_\beta</m> den Buchstaben <m>a_1</m> durch <m>a_1'</m> und <m>S_\gamma</m> den Buchstaben <m>a_1'</m> durch <m>a_0</m>. Durch das Product <m>S_\alpha^m S_\beta</m> wird ferner <m>a_0</m> durch <m>a_m'</m> ersetzt. Es könnte daher dies Product nicht gleich einer Potenz von <m>S_\beta</m> sein, weil <m>a_0</m> und <m>a_m'</m> nicht derselben Circularsubstitution von <m>S_\beta</m> angehören, ebensowenig könnte dies Product gleich einer Potenz von <m>S_\alpha</m> sein (weil sonst <m>S_\beta</m> als Potenz von <m>S_\alpha</m> darstellbar wäre), es müsste folglich <m>S_\alpha^m S_\beta</m> gleich einer Potenz von <m>S_\gamma</m>, oder <m>S_\alpha^m S_\beta S_\gamma^\delta = 1</m> sein, wo <m>S_\gamma^\delta</m> den Buchstaben <m>a_m'</m> durch <m>a_0</m> ersetzen müsste. Somit gehörten <m>a_1'</m> und <m>a_m'</m> derselben Circularsubstitution von <m>S_\gamma</m> an. Setzten wir nun <m>S_\beta = (a_1 a_m) S_\beta'</m>, indem wir
+            <md>
+                <mrow>(A_2) = (a_1 a_m) (a_m' \ldots a_1) (a_1' \ldots a_m)</mrow>
+            </md>
+            <!-- page 48 (PDF 52) -->
+            setzen; so wäre folglich auch <m>S_\beta' S_\gamma</m> ein transitives Product. Setzten wir ferner <m>S_\alpha = (a_1 a_m) S_\alpha'</m>, indem wir <m>(A_1) = (a_1 a_m) (\ldots a_0 a_1) (a_2 \ldots a_m)</m> setzten, und <m>S_\alpha S_\beta S_\gamma = (a_1 a_m) S_\alpha' (a_1 a_m) S_\beta' S_\gamma = (a_1 a_m) (a_1 a_m) S_\alpha'' S_\beta' S_\gamma</m>, wo <m>S_\alpha''</m> die durch <m>(a_1 a_m)</m> Transformirte von <m>S_\alpha'</m> bedeutet, so wäre auch <m>S_\alpha'' S_\beta' S_\gamma = 1</m> und also <!-- "S_β''": printed with two primes (PDF 52, checked at 650 dpi), where the line before has S_β'. --><m>S_\alpha'' S_\beta'' S_\gamma</m> ein transitives identisches Product. Der Grad des Zusammenhanges der zu den Substitutionen <m>S_\alpha'</m>, <m>S_\beta'</m>, <m>S_\gamma</m> gehörigen Reihe wäre ferner gleich <m>n - 3</m>, da diese Reihe aus der zu den Substitutionen <m>S_\alpha</m>, <m>S_\beta</m>, <m>S_\gamma</m> gehörigen durch zwei, die Anzahl der transitiven Gruppen der Reihe nicht vermehrende Spaltungen entsteht. Dies ist aber unmöglich, denn der Grad des Zusammenhanges der zu den Substitutionen eines identischen transitiven Products mit <m>n</m> Buchstaben gehörigen Reihe ist mindestens gleich <m>n - 1</m>. Zwei Circularsubstitutionen zweier Substitutionen der Gruppenbasis können also höchstens einen Buchstaben gemeinsam haben.
+        </p>
+        <p>
+            Daraus folgt, dass keine der Substitutionen <m>S_\alpha</m>, <m>S_\beta</m>, <m>S_\gamma</m> der Gruppenbasis eine Circularsubstitution dritter oder höherer Ordnung enthalten kann. Bezeichnet nämlich <m>m</m> den kleinsten von Null verschiedenen Exponenten, für den <m>S_\alpha^m = S_\beta^{m'}</m>, d. h. gleich einer Potenz von <m>S_\beta</m>, wird, so muss <m>m > 1</m> sein. Es kann aber nicht <m>m > 2</m> sein, denn sonst wäre sowohl <m>m - 1</m>, als auch <m>m - 2 > 0</m>, und aus <m>S_\alpha^{m-1} S_\beta = S_\gamma^\mu</m>, <m>S_\alpha^{m-2} S_\beta = S_\gamma^\nu</m> würde <m>S_\alpha = S_\gamma^{\mu - \nu}</m> folgen. Es muss also <m>m = 2</m> sein. Enthielte nun <m>S_\alpha</m> eine Circularsubstitution <m>(A)</m>, deren Ordnung ungerade und <m>> 1</m> wäre, so müssten sämmtliche Buchstaben von <m>(A)</m> in einer Circularsubstitution von <m>S_\beta</m> enthalten sein, weil <m>S_\alpha^2 = S_\beta^{m'}</m> ist. Enthielte <m>S_\alpha</m> eine Circularsubstitution <m>(A)</m>, deren Ordnung gerade und <m>> 2</m> wäre, so müsste aus demselben Grunde dies von der Hälfte der Buchstaben von <m>(A)</m> gelten, in jedem Fall also hätte eine Circularsubstitution von <m>S_\alpha</m> mit einer Circularsubstitution von <m>S_\beta</m> mehr als einen Buchstaben gemeinsam. Die Circularsubstitutionen von <m>S_\alpha</m>, <m>S_\beta</m>, <m>S_\gamma</m> können also nur solche erster und zweiter Ordnung sein, und die Anzahl der letzteren muss daher gleich dem Excess <m>E</m> der Basisreihe, folglich <m>E \leq \frac{3n}{2}</m> sein. Daraus ergiebt sich für den Grad des Zusammenhanges der Basisreihe <m>g \leq \frac{3n}{2} - (n - 1)</m>, und da <m>g = n - 1</m> sein soll, so muss <m>n - 1 \leq \frac{3n}{2} - (n - 1)</m>, mithin <m>n \leq 4</m> sein. Wie aus <xref ref="hoyer-1897-section-1" text="custom">§ 1</xref> hervorgeht, giebt es aber unter den transitiven Gruppen, deren Grad <m>n \leq 4</m> ist, nur einen einzigen Typus, für den der Grad des Zusammenhanges der Basisreihe <m>g = n - 1</m> ist, es ist derjenige der Gruppe <!-- The subscripts 4 of (x_3 x_4) and (x_1 x_4) are printed with a faint crossbar, but the archive's 400 dpi photograph shows the diagonal and stem of a 4, not the flagged 1 (PDF 52). --><m>\bigl(1, (x_1 x_2) (x_3 x_4), (x_1 x_3) (x_2 x_4), (x_1 x_4) (x_2 x_3)\bigr)</m>. <em>Für alle übrigen transitiven Gruppen, die nicht als Potenzen einer einzigen Circularsubstitution darstellbar sind, ist also <m>g > n - 1</m>.</em>
+        </p>
+        <!-- The closing place and date, set letter-spaced ("Burg") as printed. -->
+        <p>
+            Burg b./Magdeburg, 2. October 1896.
+        </p>
+    </section>
 </chapter>

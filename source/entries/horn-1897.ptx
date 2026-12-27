@@ -1,9 +1,1066 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. Verwendung asymptotischer Darstellungen zur Untersuchung der Integrale einer speciellen linearen Differentialgleichung. I -->
 <chapter xml:id="horn-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 453 (PDF 457) -->
     <title>Verwendung asymptotischer Darstellungen zur Untersuchung der Integrale einer speciellen linearen Differentialgleichung. I</title>
+    <!-- Byline as printed: "Von J. Horn in Charlottenburg." -->
     <author>J. Horn</author>
-    <p>
-        Not yet transcribed (printed pages 453-472).
-    </p>
+
+    <introduction>
+        <p>
+            Die Differentialgleichung
+            <md>
+                x \frac{d^2 y}{dx^2} + (a_1 x + b_1) \frac{dy}{dx} + (a_2 x + b_2) y = 0
+            </md>
+            sei unter der Voraussetzung, dass die Gleichung <m>\alpha^2 + a_1 \alpha + a_2 = 0</m>
+            zwei verschiedene Wurzeln besitzt, auf die Form gebracht:
+            <!-- Original: (A) -->
+            <!-- The footnote mark *) stands inside the display, after "= 0" and before the comma; PreTeXt allows no footnote in mathematics, so the note is attached after the display. -->
+            <md xml:id="horn-1897-eq-A">
+                x \frac{d^2 y}{dx^2} + (\lambda_1 + \lambda_2 + 2) \frac{dy}{dx} + \bigl(x + (\lambda_1 - \lambda_2) i\bigr) y = 0, \tag{A}
+            </md><!-- Original: footnote *) on page 453 --><!-- The footnote sets its three formulas as displays; PreTeXt allows no md in a footnote, so they are inline. --><fn>Dies wird erreicht durch die Substitution
+                <m>\displaystyle y = e^{-\frac{a_1}{2} x} y', \quad x = \frac{2x'}{\sqrt{4 a_2 - a_1^2}}.</m>
+                Für <m>\lambda_1 = \lambda_2 = n - \frac{1}{2}</m> ist <xref ref="horn-1897-eq-A" text="custom">(A)</xref> die Differentialgleichung
+                <m>\displaystyle x \frac{d^2 y}{d x^2} + (2n + 1) \frac{dy}{dx} + xy = 0,</m>
+                welche aus der Bessel'schen Differentialgleichung
+                <m>\displaystyle \frac{d^2 J}{d x^2} + \frac{1}{x} \frac{dJ}{dx} + \left(1 - \frac{n^2}{x^2}\right) J = 0</m>
+                durch die Substitution <m>J = x^n y</m> hervorgeht.</fn>
+            wobei der Einfachheit halber ganzzahlige Werthe von <m>\lambda_1</m>, <m>\lambda_2</m> und
+            <m>\lambda_1 + \lambda_2</m> ausgeschlossen seien. Die Differentialgleichung <xref ref="horn-1897-eq-A" text="custom">(A)</xref> besitzt
+            zwei linear unabhängige Integrale
+            <md>
+                <mrow>y_1 \amp = G_1(x)</mrow>
+                <mrow>y_2 \amp = x^{-\lambda_1 - \lambda_2 - 1} G_2(x),</mrow>
+            </md>
+            wo <m>G_1(x)</m>, <m>G_2(x)</m> ganze transcendente Functionen sind. Zweck des
+            Folgenden ist die <em>Untersuchung des Verhaltens der Integrale von</em> <xref ref="horn-1897-eq-A" text="custom">(A)</xref>
+            <em>in der Umgebung der singulären Stelle <m>x = \infty</m> unter Benutzung der
+            divergenten Reihen</em>
+            <!-- page 454 (PDF 458) -->
+            <md>
+                <mrow>S_1 \amp = e^{ix} x^{-\lambda_1 - 1} \left(A_0 + \frac{A_1}{x} + \frac{A_2}{x^2} + \cdots\right)</mrow>
+                <mrow>S_2 \amp = e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\right),</mrow>
+            </md>
+            durch welche die Differentialgleichung formell befriedigt wird.
+        </p>
+
+        <p>
+            Die Bedeutung, welche diesen Reihen trotz ihrer Divergenz zukommt, wurde zunächst
+            im Specialfall der Bessel'schen Differentialgleichung untersucht<!-- Original: footnote *) on page 454 --><fn>Poisson, <pubtitle>Journ. de l'Éc. Pol.</pubtitle>, cah. 19. <mdash/> Lipschitz, <pubtitle>Crelle's Journ.</pubtitle> Bd. 59. <mdash/> Hankel, <pubtitle>Math. Ann.</pubtitle> Bd. 1. <mdash/> Jordan, <pubtitle>Cours d'Analyse</pubtitle>, Bd. III (1887). <mdash/> Weber, <pubtitle>Math. Ann.</pubtitle> Bd. 37.</fn>;
+            namentlich sind aber die Untersuchungen von Poincaré<!-- Original: footnote **) on page 454 --><fn>Poincaré, <pubtitle>Amer. Journ.</pubtitle> Bd. 7, <pubtitle>Act. math.</pubtitle> Bd. 8. <mdash/> In Betreff des Rechnens mit asymptotischen Reihen sehe man auch Poincaré, <pubtitle>les méthodes nouvelles de la Mécanique céleste</pubtitle>, Bd. II. <mdash/> Auch die Untersuchungen von Kneser über gewisse lineare Differentialgleichungen zweiter Ordnung (<pubtitle>Crelle's Journ.</pubtitle> Bd. 116 und 117) gehören hierher.</fn>
+            über die asymptotische Darstellung der Integrale allgemeinerer linearer
+            Differentialgleichungen durch die Thomé'schen Normalreihen hervorzuheben<!-- Original: footnote ***) on page 454 --><fn>Dass auch für nicht lineare Differentialgleichungen divergente Reihen zur asymptotischen Darstellung der Integrale benutzt werden können, zeige ich in Aufsätzen, welche demnächst in <pubtitle>Crelle's Journal</pubtitle> erscheinen.</fn>.
+        </p>
+
+        <p>
+            Ich möchte zunächst zu den im Specialfall der Bessel'schen Functionen am weitesten
+            durchgeführten Entwickelungen<!-- Original: footnote † on page 454 --><fn>Jordan, <pubtitle>Cours d'Analyse</pubtitle>, Bd. III (1887), S. 253 ff.</fn>
+            einige Ergänzungen hinzufügen, wobei ich das Ziel verfolge, das Verhalten der
+            Integrale möglichst in der <em>ganzen Umgebung</em> der singulären Stelle
+            <m>x = \infty</m> zu untersuchen; ich ziehe jedoch vor, gleich die allgemeinere
+            Differentialgleichung <xref ref="horn-1897-eq-A" text="custom">(A)</xref> zu nehmen, weil die aus der Bessel'schen
+            Differentialgleichung hervorgehenden Reihen <m>S_1</m>, <m>S_2</m> wegen der
+            Uebereinstimmung der Potenzen <m>x^{-\lambda_1 - 1}</m>, <m>x^{-\lambda_2 - 1}</m> mit
+            Rücksicht auf die spätere Verwendung dieser Reihen zu speciell sind.
+        </p>
+
+        <p>
+            Der vorliegende erste Theil hat hauptsächlich den Zweck, die Grundlage für die im
+            <xref ref="horn-1897-2" text="custom">zweiten Theil</xref> zu behandelnden Anwendungen der asymptotischen Darstellungen zu
+            liefern; dabei handelt es sich namentlich um die Lage der Nullstellen der Integrale
+            der Differentialgleichung in der Umgebung der singulären Stelle <m>x = \infty</m> und
+            damit zusammenhängende Untersuchungen (z. B. über das Geschlecht der ganzen
+            transcendenten Functionen <m>G_1(x)</m>, <m>G_2(x)</m>).
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="horn-1897-section-1">
+        <title/>
+
+        <p>
+            Die Differentialgleichung <xref ref="horn-1897-eq-A" text="custom">(A)</xref> wird durch das Integral
+            <md>
+                y = \int_l (z - i)^{\lambda_1} (z + i)^{\lambda_2} e^{zx} \, dz
+            </md>
+            <!-- page 455 (PDF 459) -->
+            befriedigt, wenn der Integrationsweg <m>l</m> so gewählt wird, dass
+            <!-- The page sets the exponents as "λ+1" with the subscripts 1 and 2 below them, under the λ, at the foot of the brackets: (z − i)^{λ+1}_1 (z + i)^{λ+1}_2. Kept in that placement; it stands for λ_1 + 1 and λ_2 + 1. -->
+            <md>
+                \int_l d\bigl[(z - i)_1^{\lambda + 1} (z + i)_2^{\lambda + 1} e^{zx}\bigr] = 0
+            </md>
+            ist<!-- Original: footnote *) on page 455 --><fn>Jordan, <pubtitle>Cours d'Analyse</pubtitle>, Bd. III, S. 253 ff.</fn>.
+            Wir betrachten zunächst die beiden Integrale
+            <!-- Original: (1) -->
+            <md xml:id="horn-1897-eq-1" number="yes">
+                \eta_1 = \int_{l_1} (z - i)^{\lambda_1} (z + i)^{\lambda_2} e^{zx} \, dz
+            </md>
+            <!-- Original: (2) -->
+            <md xml:id="horn-1897-eq-2" number="yes">
+                \eta_2 = \int_{l_2} (z - i)^{\lambda_1} (z + i)^{\lambda_2} e^{zx} \, dz;
+            </md>
+            <m>l_1</m> (<m>l_2</m>) besteht aus der Geraden <m>G = \infty p</m>, welche mit der positiven
+            reellen Axe den Winkel <m>\pi - \arg x</m> bildet, einem in positivem Sinn
+            durchlaufenen Kreis <m>C</m> mit dem kleinen Radius <m>r</m> um den Punkt <m>z = i</m>
+            (bezw. <m>z = -i</m>) und der Geraden <m>G' = p \infty</m><!-- Original: footnote **) on page 455 --><fn>In <xref ref="horn-1897-figure-1" text="custom">Fig. 1</xref> sind die Integrationswege <m>l_1</m>, <m>l_2</m> für <m>\arg x = 0</m> dargestellt.</fn>.
+            Wir untersuchen das Verhalten von <m>\eta_1</m> und <m>\eta_2</m> für grosse Werthe von
+            <m>|x|</m>, indem wir die in Picard's <pubtitle>Traité d'Analyse</pubtitle>, Bd. III, S. 375 ff. im
+            Anschluss an die citirten Arbeiten Poincaré's gegebene Darstellung, welche sich
+            allerdings auf eine allgemeinere Differentialgleichung bezieht, für unsere Zwecke
+            ergänzen<!-- Original: footnote ***) on page 455 --><fn>Man sieht, dass auch ein Theil der folgenden auf die Differentialgleichung <xref ref="horn-1897-eq-A" text="custom">(A)</xref> bezüglichen Entwickelungen allgemeinere Gültigkeit besitzt.</fn>.
+        </p>
+
+        <!-- Original: Fig. 1, page 455 (PDF 459), set at the right of the text -->
+        <figure xml:id="horn-1897-figure-1">
+            <caption/>
+            <image source="horn-1897-figure-1" width="35%">
+                <description><p>The paths of integration <m>l_1</m> and <m>l_2</m> for <m>\arg x = 0</m>. A vertical axis and a horizontal axis cross. On the vertical axis, above the horizontal one, a small circle is drawn round the point <m>+i</m>, and below it a small circle round <m>-i</m>; beside each circle an arrow points upward on its right side, so each circle is traversed in the positive sense. From the left edge, marked <m>\infty</m>, a horizontal line runs to the circle round <m>+i</m>, meeting it at the point <m>P</m>; the line is labelled <m>l_1</m>, with <m>G</m> and an arrow pointing toward the circle below the line, and <m>G'</m> and an arrow pointing back toward <m>\infty</m> above it; the circle is labelled <m>C</m>. A second horizontal line, labelled <m>l_2</m>, runs in the same way from the left to the circle round <m>-i</m>, with arrows in both directions.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Um zunächst <m>\eta_1</m> für reelle positive Werthe von <m>x</m> (<m>\arg x = 0</m>) zu
+            erhalten, nehmen wir den geradlinigen Theil des Integrationsweges <m>l_1</m>
+            parallel zur reellen Axe an, und zwar von der linken Seite her aus dem
+            Unendlichen kommend. Die Werthe der vieldeutigen Ausdrücke
+            <m>(z - i)^{\lambda_1}</m>, <m>(z + i)^{\lambda_2}</m> seien dadurch bestimmt, dass am
+            Anfang des Weges <m>l_1</m> im Unendlichen <m>\arg (z - i) = \pi</m>,
+            <m>\arg (z + i) = \pi</m><!-- Original: footnote † on page 455 --><fn><m>\arg a</m> bedeutet das Argument <m>\varphi</m> der complexen Zahl <m>a = re^{i\varphi}</m>.</fn>
+            angenommen wird. Das Integral <xref ref="horn-1897-eq-1"/> stellt, ohne dass der zuletzt beschriebene
+            <!-- page 456 (PDF 460) -->
+            Integrationsweg geändert wird, die Function <m>\eta_1</m> dar, so lange <m>\arg x</m>
+            zwischen <m>-\frac{\pi}{2}</m> und <m>\frac{\pi}{2}</m> liegt. Zur Fortsetzung dieser Function
+            drehen wir den geradlinigen Theil des Integrationsweges <m>l_1</m> in beiderlei Sinn,
+            so weit es ohne Durchgang durch den Punkt <m>z = -i</m> möglich ist. Dabei kann
+            <m>\arg (z - i)</m> sowie <m>\arg (z + i)</m> am Anfang von <m>l_1</m> zwischen
+            <m>-\frac{\pi}{2}</m> und <m>\frac{3\pi}{2}</m> variiren. Für
+            <m>\arg (z - i) = \arg (z + i) = \omega</m> stellt das Integral <xref ref="horn-1897-eq-1"/> die
+            Function <m>\eta_1</m> für
+            <md>
+                \frac{\pi}{2} - \omega \lt \arg x \lt \frac{3\pi}{2} - \omega
+            </md>
+            dar. Wenn sich also <m>\omega</m> zwischen <m>-\frac{\pi}{2}</m> und <m>\frac{3\pi}{2}</m> bewegt,
+            so ist <m>\eta_1</m> für
+            <md>
+                -\pi \lt \arg x \lt 2\pi
+            </md>
+            dargestellt. Man kann also, mit reellen positiven Werthen von <m>x</m> beginnend, die
+            Veränderliche <m>x</m> nahezu eine halbe Umdrehung im negativen Sinn und nahezu eine
+            volle Umdrehung im positiven Sinn ausführen lassen, ohne dass die Gestalt des
+            Integrationsweges <m>l_1</m> geändert werden muss (abgesehen von der Richtung des
+            gradlinigen Theiles).
+        </p>
+
+        <p>
+            Wir nehmen, unter <m>\delta</m> eine beliebig kleine positive Grösse verstehend,
+            <m>\omega = \arg (z - i) = \arg (z + i)</m> am Anfang von <m>l_1</m> zwischen
+            <m>\frac{-\pi + \delta}{2}</m> und <m>\frac{3\pi - \delta}{2}</m> und lassen <m>\arg x</m> von
+            <m>\pi - \omega</m> nach beiderlei Richtung höchstens um <m>\frac{\pi - \delta}{2}</m>
+            abweichen, so dass die Function <m>\eta_1</m> durch die Formel <xref ref="horn-1897-eq-1"/> für
+            Argumente von <m>x</m> zwischen <m>-\pi + \delta</m> und <m>2\pi - \delta</m> dargestellt ist.
+        </p>
+
+        <!-- Original: Fig. 2, page 456 (PDF 460), set at the left of the text -->
+        <figure xml:id="horn-1897-figure-2">
+            <caption/>
+            <image source="horn-1897-figure-2" width="35%">
+                <description><p>The path of integration <m>l</m> of formula (3). A horizontal and a vertical axis cross at <m>0</m>, round which a small circle <m>C</m> is drawn, with an arrow along its lower left side. The point <m>-2i</m> is marked on the vertical axis below. From <m>\infty</m> at the upper left a straight line, labelled <m>l</m>, comes down to the circle and meets it at <m>P</m>; along it <m>G</m> with an arrow pointing toward the circle, and <m>G'</m> with an arrow pointing back toward <m>\infty</m>. A dashed arc with arrowheads, labelled <m>\omega</m>, runs from the positive real axis over the top to the line, marking the angle <m>\omega</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Setzt man in <xref ref="horn-1897-eq-1"/> <m>z</m> an Stelle von <m>z - i</m>, so hat man
+            <!-- Original: (3) -->
+            <md xml:id="horn-1897-eq-3" number="yes">
+                \eta_1 = e^{ix} \int_l z^{\lambda_1} (z + 2i)^{\lambda_2} e^{zx} \, dz
+            </md>
+            mit dem in <xref ref="horn-1897-figure-2" text="custom">Fig. 2</xref> angegebenen Integrationsweg <m>l</m> (aus den Theilen
+            <m>G</m>, <m>C</m>, <m>G'</m> bestehend), an dessen Anfang im Unendlichen jetzt
+            <m>\arg z = \omega</m>, <m>\arg (z + 2i) = \omega</m> ist. Im Anfangspunkt <m>p</m> des
+            Kreises <m>C</m>, dessen Radius <m>r</m> jedenfalls kleiner als 1 sein soll, ist
+            <m>\arg z = \omega</m>, <m>\arg (z + 2i)</m> nahezu gleich <m>\frac{\pi}{2}</m>. Für
+            <m>|z| \lt 1</m> ist
+            <!-- page 457 (PDF 461) -->
+            <!-- The footnote mark *) stands inside the first line of the display, after the exponent λ_2; it is attached after the display. -->
+            <md>
+                <mrow>(z + 2i)^{\lambda_2} \amp = (2i)^{\lambda_2} \left(1 + \frac{z}{2i}\right)^{\lambda_2}</mrow>
+                <mrow>\amp = \mathsf{A}_0 + \mathsf{A}_1 z + \mathsf{A}_2 z^2 + \cdots,</mrow>
+            </md><!-- Original: footnote *) on page 457 --><fn>Bei den hier auftretenden Potenzen von <m>2i</m> ist <m>\arg (2i) = \frac{\pi}{2}</m> anzunehmen; dann ist auf dem Kreis <m>C</m> <m>\arg \left(1 + \frac{z}{2i}\right)</m> nahezu gleich Null, d. h. es ist derjenige Werth der Potenz <m>\left(1 + \frac{z}{2i}\right)^{\lambda_2}</m> zu nehmen, welchen die Binomialreihe geliefert hat.</fn>
+            wo
+            <!-- Original: (4) -->
+            <md xml:id="horn-1897-eq-4" number="yes">
+                \mathsf{A}_\mu = \frac{\Gamma(\lambda_2 + 1)}{\Gamma(\mu + 1) \Gamma(\lambda_2 - \mu + 1)} \cdot (2i)^{\lambda_2 - \mu}; \quad \mathsf{A}_0 = (2i)^{\lambda_2}
+            </md>
+            gesetzt ist. Da indessen die Binomialreihe nicht auf dem ganzen Integrationsweg <m>l</m>
+            convergirt, so setzen wir
+            <!-- Original: (5) -->
+            <md xml:id="horn-1897-eq-5" number="yes">
+                (z + 2i)^{\lambda_2} = \mathsf{A}_0 + \mathsf{A}_1 z + \cdots + \mathsf{A}_n z^n + R_n;
+            </md>
+            auf dem geradlinigen Theil <m>G</m> von <m>l</m> setzen wir einfach
+            <md>
+                R_n = (z + 2i)^{\lambda_2} - \sum_{\mu = 0}^{n} \mathsf{A}_\mu z^\mu;
+            </md>
+            da zwei positive Grössen <m>g</m> und <m>\varrho</m> so vorhanden sind, dass
+            <md>
+                |\mathsf{A}_\mu| \lt g \varrho^\mu \quad (\mu = 0, 1, 2, \ldots)
+            </md>
+            ist, so ist auf dem Kreis <m>C</m>
+            <!-- The first relation sign is printed with two bars (≦); written \leq as the book's conventions ask. -->
+            <md>
+                |R_n| \leq \sum_{\mu = n + 1}^{\infty} |\mathsf{A}_\mu| \cdot |z|^\mu \lt \sum_{\mu = n + 1}^{\infty} g \varrho^\mu |z|^\mu = \frac{g \varrho^{n + 1}}{1 - r\varrho} |z|^{n + 1},
+            </md>
+            wenn <m>r\varrho \lt 1</m> angenommen wird.
+        </p>
+
+        <p>
+            Wir berechnen
+            <md>
+                <mrow>\eta_1 e^{-ix} x^{\lambda_1 + 1} = x^{\lambda_1 + 1} \int_l z^{\lambda_1} (z + 2i)^{\lambda_2} e^{zx} \, dz \amp = \sum_{\mu = 0}^{n} \mathsf{A}_\mu \cdot x^{\lambda_1 + 1} \int_l z^{\lambda_1 + \mu} e^{zx} \, dz</mrow>
+                <mrow>\amp \quad + x^{\lambda_1 + 1} \int_l R_n z^{\lambda_1} e^{zx} \, dz.</mrow>
+            </md>
+            Die Substitution <m>xz = -y</m> ergiebt
+            <!-- The footnote mark **) stands inside the display, after "dy"; it is attached after the display. -->
+            <md>
+                x^{\lambda_1 + 1} \int_l z^{\lambda_1 + \mu} e^{zx} \, dz = \frac{(-1)^{\lambda_1 + \mu + 1}}{x^\mu} \int_L y^{\lambda_1 + \mu} e^{-y} \, dy;
+            </md><!-- Original: footnote **) on page 457 --><fn>Hierbei ist <m>\arg (-1) = \pi</m> angenommen.</fn>
+            der Integrationsweg <m>L</m>, welcher aus <m>l</m> durch die Substitution <m>xz = -y</m>
+            hervorgeht, besteht aus der Geraden <m>\mathfrak{G} = \infty \mathfrak{p}</m>, an deren Anfang
+            <m>\arg y = \vartheta = \arg x + \omega - \pi</m> ist, dem Kreis <m>\mathfrak{C}</m> mit dem
+            Radius <m>r|x|</m> um <m>y = 0</m> und der Geraden <m>\mathfrak{G}' = \mathfrak{p} \infty</m>
+            (<xref ref="horn-1897-figure-3" text="custom">Fig. 3</xref>). Es ist
+            <md>
+                \frac{-\pi + \delta}{2} \lt \vartheta \lt \frac{\pi - \delta}{2},
+            </md>
+            <!-- page 458 (PDF 462) -->
+            da <m>\arg x</m> von <m>\pi - \omega</m> nach beiderlei Richtung höchstens um
+            <m>\frac{\pi - \delta}{2}</m> abweichen sollte. Wir haben<!-- Original: footnote *) on page 458 --><fn>Jordan, <pubtitle>Cours d'Analyse</pubtitle>, Bd. III, S. 257.</fn>
+            <md>
+                \int_L y^{\lambda_1 + \mu} e^{-y} \, dy = (e^{2\pi i \lambda_1} - 1) \Gamma(\lambda_1 + \mu + 1),
+            </md>
+            da der Integrationsweg <m>L</m> durch einen Weg ersetzt werden kann, welcher mit
+            <m>\arg y = 0</m> aus dem Unendlichen kommt, den Punkt <m>y = 0</m> umschliesst und
+            längs der positiven reellen Axe in's Unendliche geht.
+        </p>
+
+        <!-- Original: Fig. 3, page 458 (PDF 462) -->
+        <figure xml:id="horn-1897-figure-3">
+            <caption/>
+            <image source="horn-1897-figure-3" width="40%">
+                <description><p>The path of integration <m>L</m> in the <m>y</m>-plane. A horizontal and a vertical axis cross at <m>0</m>, the centre of a circle <m>\mathfrak{C}</m>, with an arrow along its upper left part pointing anticlockwise. A straight line comes from <m>\infty</m> at the upper right and meets the circle at the point <m>\mathfrak{p}</m>; beside it <m>\mathfrak{G}</m> with an arrow pointing toward the circle and <m>\mathfrak{G}'</m> with an arrow pointing back toward <m>\infty</m>. A dashed radius from <m>0</m> to <m>\mathfrak{p}</m> is marked <m>r|x|</m>, and a dashed arc between the positive real axis and this radius is marked <m>\vartheta</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Zur Bestimmung von
+            <!-- Original: (6) -->
+            <md xml:id="horn-1897-eq-6" number="yes">
+                \alpha_n = x^{\lambda_1 + n + 1} \int_l R_n z^{\lambda_1} e^{zx} \, dz
+            </md>
+            zerlegen wir den Integrationsweg <m>l</m> in den kreisförmigen Theil <m>C</m> und die
+            geradlinigen Theile <m>G</m>, <m>G'</m>. Wir haben zunächst
+            <md>
+                <mrow>\alpha_n' \amp = x^{\lambda_1 + n + 1} \int_C R_n(z) \cdot z^{\lambda_1} e^{zx} \, dz</mrow>
+                <mrow>\amp = (-1)^{\lambda_1 + 1} x^n \int_{\mathfrak{C}} R_n\left(-\frac{y}{x}\right) \cdot y^{\lambda_1} e^{-y} \, dy,</mrow>
+            </md>
+            also
+            <!-- The footnote mark **) stands inside the first line of the display, after the closing bar; it is attached after the display. -->
+            <md>
+                <mrow>|\alpha_n'| \amp \lt c \cdot |x|^n \int_{\mathfrak{C}} \frac{g \varrho^{n + 1}}{1 - r\varrho} \frac{|y|^{n + 1}}{|x|^{n + 1}} |y^{\lambda_1} e^{-y} \, dy|</mrow>
+                <mrow>\amp = \frac{c}{|x|} \frac{g \varrho^{n + 1}}{1 - r\varrho} \int_{\mathfrak{C}} |y^{\lambda_1 + n + 1} e^{-y} \, dy|</mrow>
+                <mrow>\amp \lt \frac{c}{|x|} \frac{g \varrho^{n + 1}}{1 - r\varrho} \int_L |y^{\lambda_1 + n + 1} e^{-y} \, dy|;</mrow>
+            </md><!-- Original: footnote **) on page 458 --><!-- The relation sign is printed with two bars (≧); written \geq as the book's conventions ask. --><fn>Dabei ist <m>c \geq |(-1)^{\lambda_1}|</m>.</fn>
+            <!-- page 459 (PDF 463) -->
+            das letzte Integral liegt aber für alle Werthe von <m>\vartheta</m> zwischen
+            <m>\frac{-\pi + \delta}{2}</m> und <m>\frac{\pi - \delta}{2}</m> unter einer bestimmten
+            endlichen Grenze. Nach Angabe einer beliebig kleinen positiven Grösse <m>\varepsilon</m>
+            lässt sich also eine positive Grösse <m>R</m> so bestimmen, dass für <m>|x| \gt R</m>
+            <m>|\alpha_n'| \lt \frac{\varepsilon}{3}</m> ist, welchen Werth zwischen <m>-\pi + \delta</m>
+            und <m>2\pi - \delta</m> auch das Argument von <m>x</m> haben mag, mit anderen Worten,
+            <m>\alpha_n'</m> convergirt für <m>\lim |x| = \infty</m> zur Grenze Null und zwar
+            gleichmässig für alle Argumente von <m>x</m> zwischen <m>-\pi + \delta</m> und
+            <m>2\pi - \delta</m>.
+        </p>
+
+        <p>
+            Wir betrachten ferner
+            <md>
+                \alpha_n'' = x^{\lambda_1 + n + 1} \int_G R_n z^{\lambda_1} e^{zx} \, dz,
+            </md>
+            wo
+            <md>
+                R_n = (z + 2i)^{\lambda_2} - \sum_{\mu = 0}^{n} \mathsf{A}_\mu z^\mu
+            </md>
+            ist. Es ist eine positive Grösse <m>h</m> so vorhanden, dass für
+            <md>
+                <mrow>|z| \gt r, \quad \frac{-\pi + \delta}{2} \lt \arg z \lt \frac{3\pi - \delta}{2}</mrow>
+                <mrow>\left|\frac{\lambda_1 \log z + \lambda_2 \log (z + 2i)}{z}\right| \lt h,</mrow>
+            </md>
+            also
+            <md>
+                |z^{\lambda_1} (z + 2i)^{\lambda_2}| \lt e^{h|z|}
+            </md>
+            ist. Wenn <m>\arg x = \varphi</m> von <m>\pi - \omega</m> höchstens um
+            <m>\frac{\pi - \delta}{2}</m> abweicht, ist
+            <md>
+                |e^{zx}| = e^{|z| \, |x| \cos (\omega + \varphi)} \lt e^{-|z| \, |x| \sin \frac{\delta}{2}},
+            </md>
+            also
+            <md>
+                <mrow>\left|\int_G z^{\lambda_1} (z + 2i)^{\lambda_2} e^{zx} \, dz\right| \amp \lt \int_r^\infty e^{-\left(|x| \sin \frac{\delta}{2} - h\right) |z|} \cdot d|z|</mrow>
+                <mrow>\amp = \frac{e^{-\left(|x| \sin \frac{\delta}{2} - h\right) r}}{|x| \sin \frac{\delta}{2} - h}.</mrow>
+            </md>
+            Für <m>\mu = 0, 1, \ldots n</m> ist
+            <md>
+                x^{\lambda_1 + n + 1} \int_G z^{\lambda_1 + \mu} e^{zx} \, dz = (-1)^{\lambda_1 + \mu + 1} x^{n - \mu} \int_{\mathfrak{G}} y^{\lambda_1 + \mu} e^{-y} \, dy.
+            </md>
+            Die Substitution <m>y = te^{i\vartheta}</m> ergiebt dafür
+            <md>
+                (-1)^{\lambda_1 + \mu + 1} x^{n - \mu} \cdot e^{i(\lambda_1 + \mu + 1)\vartheta} \int_{r|x|}^{\infty} t^{\lambda_1 + \mu} e^{-t(\cos \vartheta + i \sin \vartheta)} \, dt
+            </md>
+            mit einem absoluten Betrag kleiner als
+            <!-- page 460 (PDF 464) -->
+            <!-- The footnote mark *) stands inside the first line of the display, after "dt"; it is attached after the display. The relation signs ≦ on this page are printed with two bars; written \leq as the book's conventions ask. -->
+            <md>
+                <mrow>\amp k|x|^{n - \mu} \int_{r|x|}^{\infty} t^{\mathfrak{R}(\lambda_1 + \mu)} e^{-t \sin \frac{\delta}{2}} \, dt</mrow>
+                <mrow>\leq \amp k|x|^n \int_{r|x|}^{\infty} t^{\mathfrak{R}(\lambda_1 + n)} e^{-t \sin \frac{\delta}{2}} \, dt.</mrow>
+            </md><!-- Original: footnote *) on page 460 --><fn>Es ist <m>|(-1)^{\lambda_1 + \mu + 1} e^{i(\lambda_1 + \mu + 1)\vartheta}| \lt k</m> für <m>-\frac{\pi}{2} \lt \vartheta \lt \frac{\pi}{2}</m>.</fn>
+            Wir haben also
+            <md>
+                <mrow>|\alpha_n''| \amp \leq |x^{\lambda_1 + n + 1}| \cdot \left|\int_G z^{\lambda_1} (z + 2i)^{\lambda_2} e^{zx} \, dz\right|</mrow>
+                <mrow>\amp \quad + \sum_{\mu = 0}^{n} |\mathsf{A}_\mu| \cdot \left|x^{\lambda_1 + n + 1} \int_G z^{\lambda_1 + \mu} e^{zx} \, dz\right|</mrow>
+                <mrow>\amp \lt |x^{\lambda_1 + n + 1}| \frac{e^{-\left(|x| \sin \frac{\delta}{2} - h\right) r}}{|x| \sin \frac{\delta}{2} - h}</mrow>
+                <mrow>\amp \quad + \sum_{\mu = 0}^{n} |\mathsf{A}_\mu| \cdot k|x|^n \int_{r|x|}^{\infty} t^{\mathfrak{R}(\lambda_1 + n)} e^{-t \sin \frac{\delta}{2}} \, dt.</mrow>
+            </md>
+            Der letzte Ausdruck nähert sich mit unendlich wachsendem <m>|x|</m> der Grenze Null.
+            Man kann <m>R</m> so wählen, dass für
+            <md>
+                |x| \gt R, \quad -\pi + \delta \lt \arg x \lt 2\pi - \delta, \quad |\alpha_n''| \lt \frac{\varepsilon}{3}
+            </md>
+            ist. Schliesslich ist
+            <md>
+                <mrow>\alpha_n''' \amp = x^{\lambda_1 + n + 1} \int_{G'} R_n z^{\lambda_1} e^{zx} \, dz</mrow>
+                <mrow>\amp = -e^{2\pi i \lambda_1} x^{\lambda_1 + n + 1} \int_G R_n z^{\lambda_1} e^{zx} \, dz = -e^{2\pi i \lambda_1} \alpha_n'';</mrow>
+            </md>
+            es ist demnach, wenn <m>R</m> hinreichend gross genommen wird, für
+            <md>
+                |x| \gt R, \quad -\pi + \delta \lt \arg x \lt 2\pi - \delta, \quad |\alpha_n'''| \lt \frac{\varepsilon}{3}.
+            </md>
+        </p>
+
+        <p>
+            Nun ist <m>\alpha_n = \alpha_n' + \alpha_n'' + \alpha_n'''</m>; nach Annahme einer beliebig
+            kleinen positiven Grösse <m>\varepsilon</m> lässt sich also eine positive Grösse <m>R</m> so
+            bestimmen, dass
+            <md>
+                |\alpha_n| \lt \varepsilon
+            </md>
+            ist für
+            <md>
+                |x| \gt R, \quad -\pi + \delta \lt \arg x \lt 2\pi - \delta;
+            </md>
+            d. h. <m>\alpha_n</m> convergirt bei unendlich wachsendem <m>|x|</m> zur Grenze Null, und
+            zwar gleichmässig für alle Argumente von <m>x</m> zwischen <m>-\pi + \delta</m> und
+            <m>2\pi - \delta</m>. Es besteht nun die Gleichung
+            <!-- page 461 (PDF 465) -->
+            <md>
+                \eta_1 e^{-ix} x^{\lambda_1 + 1} = \sum_{\mu = 0}^{n} \frac{(-1)^{\lambda_1 + \mu + 1} (e^{2\pi i \lambda_1} - 1) \Gamma(\lambda_1 + \mu + 1) \mathsf{A}_\mu}{x^\mu} + \frac{\alpha_n}{x^n},
+            </md>
+            oder wenn
+            <!-- Original: (7) -->
+            <md xml:id="horn-1897-eq-7" number="yes">
+                A_\mu = (-1)^{\lambda_1 + \mu + 1} (e^{2\pi i \lambda_1} - 1) \Gamma(\lambda_1 + \mu + 1) \mathsf{A}_\mu
+            </md>
+            gesetzt wird,
+            <!-- Original: (8) -->
+            <md xml:id="horn-1897-eq-8" number="yes">
+                \eta_1 = e^{ix} x^{-\lambda_1 - 1} \left(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\right).
+            </md>
+        </p>
+
+        <p>
+            Wir sagen, die Function <m>\eta_1</m> werde durch die divergente Reihe
+            <!-- Original: (9) -->
+            <md xml:id="horn-1897-eq-9" number="yes">
+                S_1 = e^{ix} x^{-\lambda_1 - 1} \left(A_0 + \frac{A_1}{x} + \frac{A_2}{x^2} + \cdots\right)
+            </md>
+            für grosse Werthe von <m>|x|</m> asymptotisch dargestellt, und zwar gleichmässig für
+            <m>\arg x</m> zwischen <m>-\pi + \delta</m> und <m>2\pi - \delta</m>. <xref ref="horn-1897-figure-4" text="custom">Fig. 4</xref> veranschaulicht
+            das Gültigkeitsgebiet der asymptotischen Gleichung <m>\eta_1 \sim S_1</m><!-- Original: footnote *) on page 461 --><fn>In der unteren Halbebene ist die Function <m>\alpha_n</m> zweiwerthig; man erhält <m>\alpha_n'</m> oder <m>\alpha_n''</m>, je nachdem man sich von der positiven reellen Axe aus im negativen oder positiven Sinn dreht.</fn>.
+        </p>
+
+        <p>
+            Aus der Gleichung <xref ref="horn-1897-eq-6"/>
+            <md>
+                \alpha_n = x^{\lambda_1 + n + 1} \int_l R_n z^{\lambda_1} e^{zx} \, dz
+            </md>
+            erhält man
+            <md>
+                <mrow>x \frac{d\alpha_n}{dx} \amp = x^{\lambda_1 + n + 2} \int_l R_n z^{\lambda_1 + 1} e^{zx} \, dz</mrow>
+                <mrow>\amp \quad + (\lambda_1 + n + 1) x^{\lambda_1 + n + 1} \int_l R_n z^{\lambda_1} e^{zx} \, dz.</mrow>
+            </md>
+            Das zweite Glied dieser Summe convergirt für <m>\lim x = \infty</m> zur Grenze Null und
+            zwar gleichmässig für die angegebenen Argumente von <m>x</m>, ebenso das erste, wie
+            sich aus der bisherigen Entwickelung dadurch ergiebt, dass man <m>\lambda_1</m> durch
+            <m>\lambda_1 + 1</m> ersetzt. Demnach convergirt auch <m>x \frac{d\alpha_n}{dx}</m>
+            gleichmässig zur Grenze Null, ebenso
+            <md>
+                <mrow>x^2 \frac{d^2 \alpha_n}{dx^2} = x^{\lambda_1 + n + 3} \int_l R_n z^{\lambda_1 + 2} e^{zx} \, dz \amp + 2(\lambda_1 + n + 1) x^{\lambda_1 + n + 2} \int_l R_n z^{\lambda_1 + 1} e^{zx} \, dz</mrow>
+                <mrow>\amp + (\lambda_1 + n + 1)(\lambda_1 + n) x^{\lambda_1 + n + 1} \int_l R_n z^{\lambda_1} e^{zx} \, dz</mrow>
+            </md>
+            und allgemein
+            <md>
+                x^\nu \frac{d^\nu \alpha_n}{dx^\nu} \quad (\nu = 0, 1, 2, \ldots).
+            </md>
+            <!-- page 462 (PDF 466) -->
+            Die Ableitung <m>\frac{d\eta_1}{dx}</m> wird durch die Reihe
+            <md>
+                \frac{dS_1}{dx} = e^{ix} x^{-\lambda_1 - 1} \left(A_0' + \frac{A_1'}{x} + \frac{A_2'}{x^2} + \cdots\right),
+            </md>
+            welche durch formale Differentiation der Reihe <m>S_1</m> entsteht, in demselben
+            Sinne asymptotisch dargestellt, wie die Function <m>\eta_1</m> durch die Reihe
+            <m>S_1</m>. Durch Differentiation der Gleichung
+            <md>
+                \eta_1 = e^{ix} x^{-\lambda_1 - 1} \left(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\right)
+            </md>
+            erhält man
+            <md>
+                \frac{d\eta_1}{dx} = e^{ix} x^{-\lambda_1 - 1} \left(A_0' + \frac{A_1'}{x} + \cdots + \frac{A_n'}{x^n} + \frac{\alpha_n'}{x^n}\right),
+            </md>
+            wo
+            <md>
+                \alpha_n' = \frac{d\alpha_n}{dx} + i\alpha_n - \frac{(\lambda_1 + n + 1)\alpha_n}{x} - \frac{(\lambda_1 + n + 1) A_n}{x}
+            </md>
+            gesetzt ist. Letzterer Ausdruck convergirt aber nach dem Vorangehenden gleichmässig
+            zur Grenze Null. Man sieht so, dass die asymptotische Gleichung <m>\eta_1 \sim S_1</m>
+            beliebig oft differentiirt werden kann.
+        </p>
+
+        <!-- Original: Fig. 4, page 461 (PDF 465), set at the right of the text -->
+        <figure xml:id="horn-1897-figure-4">
+            <caption/>
+            <image source="horn-1897-figure-4" width="35%">
+                <description><p>The region of validity of <m>\eta_1 \sim S_1</m>, drawn as directions in the <m>x</m>-plane. A horizontal and a vertical axis cross at the centre of a circle; the circle meets the axes at points marked <m>0</m> (right), <m>\frac{\pi}{2}</m> (top), <m>\pi</m> (left) and <m>\frac{3\pi}{2}</m> (bottom). Two dashed rays leave the centre a little below the horizontal axis: one to the left, marked <m>\pi + \delta</m>, and one to the right, marked <m>2\pi - \delta</m>; a small angle at the right between the axis and the ray is marked <m>\delta</m>. A small arc inside the circle, below the centre, starts at the left with an arrowhead marked <m>-\pi + \delta</m> and is marked <m>(\alpha_n')</m> near its right end. Below and to the right, an arc marked <m>(\alpha_n'')</m> leaves the bottom of the circle and swings outside it up to the right ray at <m>2\pi - \delta</m>. The two arcs show the range of <m>\arg x</m> from <m>-\pi + \delta</m> to <m>2\pi - \delta</m>, which in the lower half-plane is covered twice.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Die Function <m>\eta_1</m> ist dadurch ausgezeichnet, dass sie, wenn <m>R</m> hinreichend
+            gross genommen wird, in dem Gebiet
+            <md>
+                |x| \gt R, \quad -\pi + \delta \lt \arg x \lt 2\pi - \delta
+            </md>
+            keine Nullstellen besitzt<!-- Original: footnote *) on page 462 --><fn>Diese Eigenschaft geht verloren, wenn <m>\arg x</m> nicht zwischen den angegebenen Grenzen bleibt.</fn>.
+            Es ist <m>\eta_1 = e^{ix} x^{-\lambda_1 - 1} (A_0 + \alpha_0)</m>; nach Annahme einer
+            positiven Grösse <m>\varepsilon \lt |A_0|</m> lässt sich eine Grösse <m>R</m> so bestimmen,
+            dass für <m>|x| \gt R</m>, <m>-\pi + \delta \lt \arg x \lt 2\pi - \delta</m>
+            <m>|\alpha_0| \lt \varepsilon</m>, also
+            <m>|A_0 + \alpha_0| \gt |A_0| - |\alpha_0| \gt |A_0| - \varepsilon \gt 0</m> ist; da auch der
+            Factor <m>e^{ix} x^{\lambda_1}</m><!-- As printed: x^{λ_1}, without the "−1" and with a plain λ_1, where the formula just before has x^{−λ_1−1}. -->
+            für keinen endlichen Werth von <m>x</m> in dem angegebenen Gebiet verschwindet, so gilt
+            das Gleiche für <m>\eta_1</m>.
+        </p>
+
+        <p>
+            Aehnlich ist die Function <m>\eta_2</m> zu behandeln. Wir nehmen zunächst
+            (<xref ref="horn-1897-figure-1" text="custom">Fig. 1</xref>) am Anfang des Integrationsweges <m>l_2</m> <m>\arg (z - i) = \pi</m>,
+            <m>\arg (z + i) = \pi</m> an, so dass das Integral <xref ref="horn-1897-eq-2"/> für
+            <m>-\frac{\pi}{2} \lt \arg x \lt \frac{\pi}{2}</m> einen Sinn hat. Der geradlinige Theil des
+            Weges <m>l_2</m> kann, ohne dass der Punkt <m>z = i</m> überschritten wird, in positivem
+            Sinn um 90<degree/> und in negativem Sinn um 270<degree/> gedreht werden, so dass das
+            Anfangsargument <m>\omega</m> von <m>z - i</m> und <m>z + i</m> zwischen <m>\frac{\pi}{2}</m> und
+            <m>\frac{5\pi}{2}</m> variirt. Das Integral <xref ref="horn-1897-eq-2"/> hat einen Sinn, so lange
+            <m>\arg x</m> um weniger als <m>\frac{\pi}{2}</m> von <m>\pi - \omega</m> abweicht, d. h. für
+            <m>\frac{\pi}{2} - \omega \lt \arg x \lt \frac{3\pi}{2} - \omega</m>. Die Function <m>\eta_2</m> ist
+            demnach, ohne dass die Gestalt des Integrationsweges <m>l_2</m> geändert zu werden
+            braucht, durch
+            <!-- page 463 (PDF 467) -->
+            das Integral <xref ref="horn-1897-eq-2"/> für <m>-2\pi \lt \arg x \lt \pi</m> dargestellt. Ersetzt man
+            in <xref ref="horn-1897-eq-2"/> <m>z + i</m> durch <m>z</m>, so hat man
+            <!-- Original: (10) -->
+            <md xml:id="horn-1897-eq-10" number="yes">
+                \eta_2 = e^{-ix} \int_l (z - 2i)^{\lambda_1} z^{\lambda_2} e^{zx} \, dz,
+            </md>
+            und zwar ist am Anfang des jetzt mit <m>l</m> bezeichneten Integrationsweges
+            (<xref ref="horn-1897-figure-5" text="custom">Fig. 5</xref>) <m>\arg z = \omega</m>, <m>\arg (z + 2i) = \omega</m><!-- As printed: "z + 2i", where formula (10) has z − 2i. -->
+            und in dem in der Nähe von 0 gelegenen Punkt <m>p</m> <m>\arg z = \omega</m>,
+            <m>\arg (z - 2i)</m> nahezu gleich <m>\frac{3\pi}{2}</m>. Wir setzen
+            <!-- The footnote mark *) stands inside the second line of the display, after the exponent λ_1; it is attached after the display. -->
+            <md>
+                <mrow>\amp (z - 2i)^{\lambda_1}</mrow>
+                <mrow>\amp = (-2i)^{\lambda_1} \left(1 - \frac{z}{2i}\right)^{\lambda_1}</mrow>
+                <mrow>\amp = \mathsf{B}_0 + \mathsf{B}_1 z + \mathsf{B}_2 z^2 + \cdots,</mrow>
+            </md><!-- Original: footnote *) on page 463 --><fn>Hierbei ist <m>\arg (-2i) = \frac{3\pi}{2}</m>.</fn>
+            indem wir die Bezeichnung benutzen:
+            <!-- Original: (11) -->
+            <md xml:id="horn-1897-eq-11" number="yes">
+                \mathsf{B}_\mu = \frac{\Gamma(\lambda_1 + 1)}{\Gamma(\mu + 1) \Gamma(\lambda_1 - \mu + 1)} \cdot (-2i)^{\lambda_1 - \mu}; \quad \mathsf{B}_0 = (-2i)^{\lambda_1}.
+            </md>
+            Genau wie oben finden wir
+            <md>
+                <mrow>\amp x^{\lambda_2 + 1} \int_l z^{\lambda_2} (z - 2i)^{\lambda_1} e^{zx} \, dz</mrow>
+                <mrow>\amp = \sum_{\mu = 0}^{n} \frac{(-1)^{\lambda_2 + \mu + 1} (e^{2\pi i \lambda_2} - 1) \Gamma(\lambda_2 + \mu + 1) \mathsf{B}_\mu}{x^\mu} + \frac{\beta_n}{x^n}</mrow>
+            </md>
+            oder, wenn
+            <!-- Original: (12) -->
+            <md xml:id="horn-1897-eq-12" number="yes">
+                B_\mu = (-1)^{\lambda_2 + \mu + 1} (e^{2\pi i \lambda_2} - 1) \Gamma(\lambda_2 + \mu + 1) \cdot \mathsf{B}_\mu
+            </md>
+            gesetzt wird,
+            <!-- Original: (13) -->
+            <md xml:id="horn-1897-eq-13" number="yes">
+                \eta_2 = e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\right),
+            </md>
+            wo <m>\beta_n</m> sowie <m>x^\nu \frac{d^\nu \beta_n}{dx^n}</m><!-- As printed: dx^n in the denominator, not dx^ν. -->
+            (<m>\nu = 1, 2, \ldots</m>) mit unendlich wachsendem <m>|x|</m> für alle Argumente von
+            <m>x</m> zwischen <m>-2\pi + \delta</m> und <m>\pi - \delta</m> gleichmässig zur Grenze Null
+            convergirt<!-- Original: footnote **) on page 463 --><fn>Die Function <m>\beta_n</m> ist in der oberen Halbebene zweideutig; man erhält <m>\beta_n'</m> oder <m>\beta_n''</m>, je nachdem man sich von der positiven reellen Axe aus in negativem oder positivem Sinn dreht.</fn>.
+            Die Function <m>\eta_2</m> ist dadurch ausgezeichnet, dass sie für hinreichend grosse
+            endliche Werthe von <m>|x|</m>
+            <!-- page 464 (PDF 468) -->
+            nicht verschwindet, wenn <m>\arg x</m> zwischen den bezeichneten Grenzen bleibt
+            (<xref ref="horn-1897-figure-6" text="custom">Fig. 6</xref>). Wir sagen, die Function <m>\eta_2</m> werde durch die Reihe
+            <!-- Original: (14) -->
+            <md xml:id="horn-1897-eq-14" number="yes">
+                S_2 = e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\right)
+            </md>
+            für grosse Werthe von <m>|x|</m> asymptotisch dargestellt, und zwar gleichmässig für
+            alle Argumente von <m>x</m> zwischen
+            <!-- Set centred on a line of its own in the narrow column beside Fig. 6. -->
+            <md>
+                -2\pi + \delta \quad \text{und} \quad \pi - \delta.
+            </md>
+        </p>
+
+        <!-- Original: Fig. 5, page 463 (PDF 467), set at the right of the text -->
+        <figure xml:id="horn-1897-figure-5">
+            <caption/>
+            <image source="horn-1897-figure-5" width="35%">
+                <description><p>The path of integration <m>l</m> of formula (10). A horizontal and a vertical axis cross at <m>0</m>, round which a small circle is drawn, with an arrow along its lower right side pointing anticlockwise. The point <m>2i</m> is marked on the vertical axis above. From <m>\infty</m> at the upper left a straight line, labelled <m>l</m>, comes down to the circle and meets it at <m>P</m>; along it one arrow points toward the circle and one back toward <m>\infty</m>.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 6, page 464 (PDF 468), set at the left of the text -->
+        <figure xml:id="horn-1897-figure-6">
+            <caption/>
+            <image source="horn-1897-figure-6" width="35%">
+                <description><p>The region of validity of <m>\eta_2 \sim S_2</m>, drawn as directions in the <m>x</m>-plane. A horizontal and a vertical axis cross at the centre of a circle; the circle meets the axes at points marked <m>-\pi</m> (left), <m>-\frac{3\pi}{2}</m> (top) and <m>-\frac{\pi}{2}</m> (bottom). Two dashed rays leave the centre a little above the horizontal axis: one to the left, marked <m>-\pi - \delta</m>, and one to the right, marked <m>-2\pi + \delta</m>; a small angle at the right between the axis and the ray is marked <m>\delta</m>. A small arc inside the circle, above the centre, starts at the left ray at a point marked <m>\pi - \delta</m> and is marked <m>(\beta_n'')</m>; a larger arc, marked <m>(\beta_n')</m>, runs from the top of the circle outside it to the right ray at <m>-2\pi + \delta</m>. The two arcs show the range of <m>\arg x</m> from <m>-2\pi + \delta</m> to <m>\pi - \delta</m>, which in the upper half-plane is covered twice.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Wir fassen das Bisherige in den Satz zusammen:
+        </p>
+
+        <!-- Original: unnumbered Satz, italic, without a heading, page 464 (PDF 468) -->
+        <theorem xml:id="horn-1897-theorem-asymptotic-eta">
+            <statement>
+                <p>
+                    Das Integral <m>\eta_1</m> der Differentialgleichung <xref ref="horn-1897-eq-A" text="custom">(A)</xref> wird durch die Reihe
+                    <md>
+                        <mrow>S_1 = e^{ix} x^{-\lambda_1 - 1}</mrow>
+                        <mrow>\cdot \left(A_0 + \frac{A_1}{x} + \frac{A_2}{x^2} + \cdots\right),</mrow>
+                    </md>
+                    das Integral <m>\eta_2</m> durch die Reihe
+                    <md>
+                        S_2 = e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\right)
+                    </md>
+                    für grosse Werthe von <m>|x|</m> asymptotisch dargestellt, und zwar <m>\eta_1</m>
+                    gleichmässig für <m>-\pi + \delta \lt \arg x \lt 2\pi - \delta</m>, <m>\eta_2</m>
+                    gleichmässig für <m>-2\pi + \delta \lt \arg x \lt \pi - \delta</m><!-- Original: footnote *) on page 464 --><fn>Hierbei ist <m>\delta</m> eine beliebig kleine positive Grösse. Vgl. <xref ref="horn-1897-figure-4" text="custom">Fig. 4</xref> und <xref ref="horn-1897-figure-6" text="custom">Fig. 6</xref>.</fn>;
+                    d. h. wenn man
+                    <md>
+                        <mrow>\eta_1 \amp = e^{ix} x^{-\lambda_1 - 1} \left(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\right)</mrow>
+                        <mrow>\eta_2 \amp = e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\right)</mrow>
+                    </md>
+                    setzt, so convergirt mit unendlich wachsendem <m>|x|</m> <m>\alpha_n</m> sowie
+                    <m>x^\nu \frac{d^\nu \alpha_n}{dx^\nu}</m> (<m>\nu = 1, 2, \ldots</m>) gleichmässig für alle
+                    Argumente von <m>x</m> zwischen <m>-\pi + \delta</m> und <m>2\pi - \delta</m>, dagegen
+                    <m>\beta_n</m> sowie <m>x^\nu \frac{d^\nu \beta_n}{dx^\nu}</m> (<m>\nu = 1, 2, \ldots</m>)
+                    gleichmässig für alle Argumente von <m>x</m> zwischen <m>-2\pi + \delta</m> und
+                    <m>\pi - \delta</m> zur Grenze Null.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="horn-1897-section-2">
+        <title/>
+
+        <p>
+            Bei einem positiven Umlauf der Veränderlichen <m>x</m> um <m>x = 0</m> (oder bei einem
+            negativen Umlauf um <m>x = \infty</m>) gehen <m>\eta_1</m>, <m>\eta_2</m> in lineare
+            Verbindungen <m>\eta_1'</m>, <m>\eta_2'</m> über. Es sei ursprünglich <m>\arg x = 0</m> und am
+            Anfang der Integrationswege <m>l_1</m>, <m>l_2</m> (<xref ref="horn-1897-figure-1" text="custom">Fig. 1</xref>) im Unendlichen sei
+            <m>\arg (z - i) = \arg (z + i) = \pi</m>. Einer positiven Drehung von <m>x</m> entspricht
+            <!-- page 465 (PDF 469) -->
+            eine ebenso grosse negative Drehung des geradlinigen Theiles des Integrationsweges
+            <m>l_1</m> bezw. <m>l_2</m>; man muss aber schliesslich die Form der Integrationswege
+            ändern, damit <m>l_1</m> den Punkt <m>z = -i</m> und <m>l_2</m> den Punkt <m>z = i</m> nicht
+            überschreitet. Man erhält sonach nach einer vollen Umdrehung von <m>x</m> die
+            Integrationswege <m>l_1'</m>, <m>l_2'</m> von <m>\eta_1'</m>, <m>\eta_2'</m>
+            (<xref ref="horn-1897-figure-7" text="custom">Fig. 7</xref> und <xref ref="horn-1897-figure-8" text="custom">8</xref>).
+        </p>
+
+        <!-- Original: Fig. 7, page 465 (PDF 469), set beside Fig. 8 -->
+        <figure xml:id="horn-1897-figure-7">
+            <caption/>
+            <image source="horn-1897-figure-7" width="30%">
+                <description><p>The path of integration <m>l_1'</m>. A line comes from <m>\infty</m> at the left, with an arrow pointing right, bends down and runs round the point <m>-i</m> in a loop that it leaves upward on the right, rising (arrow pointing up on the left branch) to the point <m>P</m> at the foot of a small circle round <m>+i</m>; an arrow on the circle's right side points upward, so the circle is traversed in the positive sense.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 8, page 465 (PDF 469), set beside Fig. 7 -->
+        <figure xml:id="horn-1897-figure-8">
+            <caption/>
+            <image source="horn-1897-figure-8" width="30%">
+                <description><p>The path of integration <m>l_2'</m>. A line comes from <m>\infty</m> at the lower left, with an arrow pointing right, curves up on the right and climbs round the point <m>+i</m>, which it encloses in a wide loop (an arrow on the right branch points down, toward the start), and comes down a straight stretch to the point <m>p</m> at the top of a small circle round <m>-i</m>; an arrow on the circle's left side points downward, so the circle is traversed in the positive sense.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            <m>l_1'</m> (<m>l_2'</m>) besteht aus der in <xref ref="horn-1897-figure-7" text="custom">Fig. 7</xref> (bezw. <xref ref="horn-1897-figure-8" text="custom">Fig. 8</xref>) dargestellten
+            Linie <m>\infty p</m>, einem kleinen Kreis um <m>z = i</m> (bezw. <m>z = -i</m>) und der Linie
+            <m>p \infty</m>. Indem man <m>l_1'</m>, <m>l_2'</m> auf <m>l_1</m>, <m>l_2</m> zurückführt, findet
+            man<!-- Original: footnote *) on page 465 --><fn>Dieselben Formeln ergeben sich aus dem in <xref ref="horn-1897-section-3" text="custom">§ 3</xref> dargestellten Zusammenhang zwischen <m>\eta_1</m>, <m>\eta_2</m> und <m>y_1</m>, <m>y_2</m>.</fn>
+            <!-- Original: (15) -->
+            <md xml:id="horn-1897-eq-15" number="yes">
+                \left\{\begin{aligned}
+                \eta_1' \amp = e^{-2\pi i \lambda_1} \eta_1 + e^{-2\pi i \lambda_2} (e^{-2\pi i \lambda_1} - 1) \eta_2\\
+                \eta_2' \amp = e^{-2\pi i \lambda_1} (1 - e^{2\pi i \lambda_2}) \eta_1 + (1 - e^{-2\pi i \lambda_1} + e^{-2\pi i (\lambda_1 + \lambda_2)}) \eta_2.
+                \end{aligned}\right.
+            </md>
+        </p>
+
+        <p>
+            Bleibt <m>\arg x</m> zwischen <m>-\pi + \delta</m> und <m>\pi - \delta</m>, so sind für grosse
+            Werthe von <m>|x|</m> <m>\eta_1</m> und <m>\eta_2</m> gleichzeitig von Nullstellen frei und es
+            bestehen gleichzeitig die asymptotischen Gleichungen
+            <md>
+                \eta_1 \sim S_1, \quad \eta_2 \sim S_2.
+            </md>
+            Dagegen ändert die Function <m>\eta_2</m> ihren Charakter, wenn <m>\arg x</m> von 0 aus um
+            <m>\pi</m> wächst, während sich der Charakter von <m>\eta_1</m> bei einer halben Umdrehung von
+            <m>x</m> in negativem Sinne ändert. Indessen lassen sich auch zwei Integrale
+            <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m> von <xref ref="horn-1897-eq-A" text="custom">(A)</xref> angeben, welche für hinreichend grosse Werthe
+            von <m>|x|</m> gleichzeitig von Nullstellen frei sind, wenn <m>\arg x</m> zwischen <m>\delta</m>
+            und <m>2\pi - \delta</m> liegt<!-- Original: footnote **) on page 465 --><fn xml:id="horn-1897-fn-zeros">Im <xref ref="horn-1897-2" text="custom">zweiten Theil</xref> wird gezeigt, dass jedes andere Integral von <xref ref="horn-1897-eq-A" text="custom">(A)</xref> unendlich viele Nullstellen <m>a_n</m> besitzt, so dass <m>\lim\limits_{n = \infty} |a_n| = \infty</m> und <m>\lim\limits_{n = \infty} \arg a_n = 0</m>, sowie unendlich viele Nullstellen <m>b_n</m> der Art, dass <m>\lim\limits_{n = \infty} |b_n| = \infty</m> und <m>\lim\limits_{n = \infty} \arg b_n = \pi</m> ist.</fn>.
+            <m>\eta_1</m> und <m>\eta_2</m> waren zuerst für <m>\arg x = 0</m>, d. h. auf der positiven reellen
+            Axe definirt; wir erhalten <m>\bar{\eta}_1</m> auf der negativen reellen Axe, indem wir in
+            <m>e^{2\pi i \lambda_1} \eta_1</m><!-- Original: footnote ***) on page 465; the mark is printed here and again after e^{-2πiλ_2}η_2 below, with one footnote, whose text speaks of both factors. --><fn>Die Factoren <m>e^{2\pi i \lambda_1}</m> und <m>e^{-2\pi i \lambda_2}</m> sind beigefügt, um in <xref ref="horn-1897-section-3" text="custom">§ 3</xref> eine einfachere Beziehung zwischen <m>y_1</m>, <m>y_2</m> und <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m> zu erhalten.</fn>
+            die Veränderliche <m>x</m> eine halbe positive Drehung machen lassen; wir erhalten
+            <m>\bar{\eta}_2</m> auf der negativen reellen Axe, indem in
+            <m>e^{-2\pi i \lambda_2} \eta_2</m><!-- The footnote mark ***) is printed here a second time; the note is attached at its first mark, above. -->
+            die Veränderliche
+            <!-- page 466 (PDF 470) -->
+            <m>x</m> von der positiven reellen Axe aus eine halbe negative Drehung
+            ausführt. Wenn wir nun auf der negativen reellen Axe <m>\arg x = \pi</m> annehmen, so
+            haben wir
+            <md>
+                <mrow>\bar{\eta}_1 \amp = e^{2\pi i \lambda_1} \int_{l_1} (z - i)^{\lambda_1} (z + i)^{\lambda_2} e^{zx} \, dz</mrow>
+                <mrow>\bar{\eta}_2 \amp = e^{-2\pi i \lambda_2} \int_{l_2} (z - i)^{\lambda_1} (z + i)^{\lambda_2} e^{zx} \, dz,</mrow>
+            </md>
+            und zwar ist am Anfang von <m>l_1</m> <m>\arg (z - i) = 0</m>, <m>\arg (z + i) = 0</m> und am
+            Anfang von <m>l_2</m> <m>\arg (z - i) = 2\pi</m>, <m>\arg (z + i) = 2\pi</m>. Hierfür können wir
+            schreiben
+            <!-- Original: (16) -->
+            <md xml:id="horn-1897-eq-16" number="yes">
+                \bar{\eta}_1 = \int_{l_1} (z - i)^{\lambda_1} (z + i)^{\lambda_2} e^{zx} \, dz
+            </md>
+            <!-- Original: (17) -->
+            <md xml:id="horn-1897-eq-17" number="yes">
+                \bar{\eta}_2 = \int_{l_2} (z - i)^{\lambda_1} (z + i)^{\lambda_2} e^{zx} \, dz,
+            </md>
+            wenn wir am Anfang von <m>l_1</m> sowohl wie von <m>l_2</m> <m>\arg (z - i) = 2\pi</m>,
+            <m>\arg (z + i) = 0</m> annehmen. Hiermit sind auch die Fortsetzungen der zunächst für
+            <m>\arg x = \pi</m> definirten Functionen <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m> bestimmt.
+            Bezeichnet man mit <m>{}'\eta_2</m> die durch eine negative Umdrehung aus <m>\eta_2</m>
+            hervorgehende Function, so ist
+            <md>
+                \bar{\eta}_1 = e^{2\pi i \lambda_1} \eta_1, \quad \bar{\eta}_2 = e^{-2\pi i \lambda_2} \, {}'\eta_2.
+            </md>
+            Nach <xref ref="horn-1897-eq-15"/> ist
+            <md>
+                e^{-2\pi i \lambda_2} \eta_2 = \eta_2' - (1 - e^{2\pi i \lambda_2}) \eta_1',
+            </md>
+            also
+            <md>
+                e^{-2\pi i \lambda_2} \, {}'\eta_2 = \eta_2 - (1 - e^{2\pi i \lambda_2}) \eta_1
+            </md>
+            und demnach
+            <!-- Original: (18) -->
+            <md xml:id="horn-1897-eq-18" number="yes">
+                \left\{\begin{aligned}
+                \bar{\eta}_1 \amp = e^{2\pi i \lambda_1} \eta_1\\
+                \bar{\eta}_2 \amp = \eta_2 + (e^{2\pi i \lambda_2} - 1) \eta_1,
+                \end{aligned}\right.
+            </md>
+        </p>
+
+        <p>
+            Für <m>-\pi + \delta \lt \arg x \lt 2\pi - \delta</m> haben wir
+            <m>\bar{\eta}_1 = e^{2\pi i \lambda_1} \eta_1</m>, also
+            <!-- Original: (19) -->
+            <md xml:id="horn-1897-eq-19" number="yes">
+                \bar{\eta}_1 = e^{ix} x^{-\lambda_1 - 1} e^{2\pi i \lambda_1} \left(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\right).
+            </md>
+            Auf der negativen reellen Axe ist, wenn <m>\arg x = -\pi</m> genommen wird,
+            <md>
+                \bar{\eta}_2 = e^{-2\pi i \lambda_2} \eta_2 = e^{-2\pi i \lambda_2} e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \cdots\right);
+            </md>
+            setzt man <m>x = re^{-\pi i}</m>, so ist
+            <md>
+                e^{-2\pi i \lambda_2} x^{-\lambda_2 - 1} = e^{-2\pi i \lambda_2 - (\lambda_2 + 1)(\log r - \pi i)} = e^{-(\lambda_2 + 1)(\log r + \pi i)},
+            </md>
+            d. i. der Werth von <m>x^{-\lambda_2 - 1}</m> mit <m>\arg x = \pi</m>. Es ist demnach für
+            <m>\arg x = \pi</m> und allgemeiner für <m>\delta \lt \arg x \lt 3\pi - \delta</m>
+            <!-- Original: (20) -->
+            <md xml:id="horn-1897-eq-20" number="yes">
+                \bar{\eta}_2 = e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\right).
+            </md>
+            <!-- page 467 (PDF 471) -->
+            Die Gebiete, in welchen in <xref ref="horn-1897-eq-19"/> und <xref ref="horn-1897-eq-20"/> <m>\alpha_n</m> und <m>\beta_n</m> zur
+            Null convergiren, sind in <xref ref="horn-1897-figure-4" text="custom">Fig. 4</xref> und <xref ref="horn-1897-figure-9" text="custom">Fig. 9</xref> dargestellt. Bleibt
+            <m>\arg x</m> zwischen <m>\delta</m> und <m>2\pi - \delta</m>, so sind die Formeln <xref ref="horn-1897-eq-19"/> und
+            <xref ref="horn-1897-eq-20"/> gleichzeitig gültig.
+        </p>
+
+        <!-- Original: unnumbered statement, italic, without a heading, page 467 (PDF 471) -->
+        <theorem xml:id="horn-1897-theorem-asymptotic-eta-bar">
+            <statement>
+                <p>
+                    Das Integral <m>\bar{\eta}_1</m> von <xref ref="horn-1897-eq-A" text="custom">(A)</xref> wird durch die Reihe
+                    <md>
+                        <mrow>e^{2\pi i \lambda_1} S_1 = e^{ix} x^{-\lambda_1 - 1} e^{2\pi i \lambda_1}</mrow>
+                        <mrow>\cdot \left(A_0 + \frac{A_1}{x} + \frac{A_2}{x^2} + \cdots\right),</mrow>
+                    </md>
+                    das Integral <m>\bar{\eta}_2</m> durch die Reihe
+                    <md>
+                        <mrow>S_2 = e^{-ix} x^{-\lambda_2 - 1}</mrow>
+                        <mrow>\cdot \left(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\right)</mrow>
+                    </md>
+                    für grosse Werthe von <m>|x|</m> asymptotisch dargestellt, und zwar <m>\bar{\eta}_1</m>
+                    gleichmässig für
+                    <!-- The two ranges are set on lines of their own in the narrow column beside Fig. 9. -->
+                    <md>
+                        -\pi + \delta \lt \arg x \lt 2\pi - \delta
+                    </md>
+                    und <m>\bar{\eta}_2</m> gleichmässig für
+                    <md>
+                        \delta \lt \arg x \lt 3\pi - \delta.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Fig. 9, page 467 (PDF 471), set at the right of the statement -->
+        <figure xml:id="horn-1897-figure-9">
+            <caption/>
+            <image source="horn-1897-figure-9" width="35%">
+                <description><p>The region of validity of formula (20), drawn as directions in the <m>x</m>-plane. A horizontal and a vertical axis cross at the centre of a circle; the circle meets the axes at points marked <m>\pi</m> (left), <m>\frac{3\pi}{2}</m> (bottom) and <m>2\pi</m> (right, inside), and its top is marked <m>\frac{\pi}{2}</m>. Two dashed rays leave the centre a little above the horizontal axis, one to the left and one to the right. A larger arc, marked <m>(\beta_n')</m>, runs over the top from the left to the right ray, ending there at a point marked <m>\delta</m>; a small arc inside the circle, marked <m>\frac{5\pi}{2}</m> at its top and <m>(\beta_n'')</m>, runs from the right back to the left ray, ending at a point marked <m>3\pi - \delta</m>. The arcs show the range of <m>\arg x</m> from <m>\delta</m> to <m>3\pi - \delta</m>, which in the upper half-plane is covered twice.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            In <xref ref="horn-1897-section-1" text="custom">§ 1</xref> und <xref ref="horn-1897-section-2" text="custom">§ 2</xref> ist noch der folgende Satz enthalten:
+        </p>
+
+        <!-- Original: unnumbered Satz, italic, without a heading, page 467 (PDF 471) -->
+        <theorem xml:id="horn-1897-theorem-zeros">
+            <statement>
+                <p>
+                    Die Integrale <m>\eta_1</m>, <m>\eta_2</m> besitzen in der Nähe der positiven reellen
+                    Axe<!-- Original: footnote *) on page 467 --><fn>D. h. zwischen zwei von 0 ausgehenden, gegen die positive reelle Axe unter den Winkeln <m>\vartheta</m> und <m>-\vartheta</m> (<m>\vartheta</m> klein) geneigten Strahlen.</fn>,
+                    die Integrale <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m> in der Nähe der negativen reellen Axe
+                    keine Nullstellen, deren absolute Beträge eine gewisse Grenze
+                    überschreiten<!-- Original: footnote **) on page 467 --><fn>Vgl. <xref ref="horn-1897-fn-zeros" text="custom">die zweite Fussnote auf der vorletzten Seite</xref>.</fn>.
+                    Die Werthe von <m>\bar{\eta}_1</m> und <m>\bar{\eta}_2</m> auf der negativen reellen Axe
+                    erhält man<!-- Original: footnote ***) on page 467 --><fn>Abgesehen von constanten Factoren.</fn>,
+                    indem man, von der positiven reellen Axe ausgehend, <m>\eta_1</m> im positiven,
+                    <m>\eta_2</m> im negativen Drehungssinn fortsetzt.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="horn-1897-section-3">
+        <title/>
+
+        <p>
+            Wir führen zwei weitere Integrale von <xref ref="horn-1897-eq-A" text="custom">(A)</xref> ein:
+            <!-- Original: (21) -->
+            <md xml:id="horn-1897-eq-21" number="yes">
+                y_1 = \int_{L_1} (z - i)^{\lambda_1} (z + i)^{\lambda_2} e^{zx} \, dz
+            </md>
+            <!-- Original: (22) -->
+            <md xml:id="horn-1897-eq-22" number="yes">
+                y_2 = \int_{L_2} (z - i)^{\lambda_1} (z + i)^{\lambda_2} e^{zx} \, dz.
+            </md>
+            Der Integrationsweg <m>L_2</m> von <m>y_2</m>
+            besteht aus einer Geraden, welche aus dem Unendlichen kommt und mit der positiven
+            reellen Axe den Winkel <m>\pi - \arg x</m> bildet, einem die Punkte <m>z = i</m> und
+            <m>z = -i</m> enthaltenden Kreis um <m>z = 0</m>, und der in entgegengesetztem Sinn
+            durchlaufenen
+            <!-- page 468 (PDF 472) -->
+            Geraden. Ist (<xref ref="horn-1897-figure-10" text="custom">Fig. 10</xref>) <m>\arg x = 0</m>, fällt also der geradlinige Theil
+            von <m>L_2</m> in die negative reelle Axe, so kann <m>L_2</m> durch die nacheinander
+            durchlaufenen Wege <m>l_2</m> und <m>l_1</m> (<xref ref="horn-1897-figure-1" text="custom">Fig. 1</xref>) ersetzt werden; war am Anfang von
+            <m>L_2</m>
+            <md>
+                <mrow>\arg (z - i) = \pi,</mrow>
+                <mrow>\arg (z + i) = \pi,</mrow>
+            </md>
+            angenommen, so hat sich nach Durchlaufung des den Punkt <m>z = -i</m> umgebenden
+            Weges <m>l_2</m> <m>\arg (z + i)</m> um <m>2\pi</m> vermehrt, während <m>\arg (z - i)</m>
+            ungeändert geblieben ist; es ist daher
+            <md>
+                y_2 = \eta_2 + e^{2\pi i \lambda_2} \eta_1.
+            </md>
+        </p>
+
+        <!-- Original: Fig. 10, page 468 (PDF 472), set at the left of the text -->
+        <figure xml:id="horn-1897-figure-10">
+            <caption/>
+            <image source="horn-1897-figure-10" width="40%">
+                <description><p>The path of integration <m>L_2</m> for <m>\arg x = 0</m>. A horizontal and a vertical axis cross at <m>0</m>, the centre of a circle that encloses the points <m>+i</m> and <m>-i</m>, both marked on the vertical axis. The path, labelled <m>L_2</m>, comes along the negative real axis from the left (arrow pointing right, toward the circle), runs round the circle, with an arrow on its lower right pointing up and one on its upper left pointing down and left, so in the positive sense, and goes back along the negative real axis (arrow pointing left).</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Der Integrationsweg <m>L_1</m> von <m>y_1</m> setzt sich zusammen (<xref ref="horn-1897-figure-11" text="custom">Fig. 11</xref>) aus
+            einem von 0 ausgehenden, den Punkt <m>z = -i</m> in positivem Sinn umlaufenden und
+            nach 0 zurückkehrenden Weg <m>s_2</m>, einem von 0 ausgehenden und nach einem positiven
+            Umlauf um <m>z = i</m> dahin zurückkehrenden Weg <m>s_1</m>, dem entgegengesetzt
+            durchlaufenen Weg <m>s_2</m> und dem entgegengesetzt durchlaufenen Weg <m>s_1</m>. Am
+            Anfang von <m>L_1</m> in 0 sei
+            <md>
+                <mrow>\arg (z - i) = \frac{3\pi}{2},</mrow>
+                <mrow>\arg (z + i) = \frac{\pi}{2}.</mrow>
+            </md>
+            Nehmen wir <m>\arg x = 0</m> an, so können wir dem Weg <m>L_1</m> eine in die negative
+            reelle Axe fallende, im Unendlichen mit <m>\arg (z - i) = \pi</m>, <m>\arg (z + i) = \pi</m>
+            beginnende und in 0 endigende Gerade <m>l</m> vorangehen lassen, wenn wir auch am Ende
+            von <m>L_1</m> die entgegengesetzt zu durchlaufende Gerade <m>l^{-1}</m> hinzufügen; man
+            kann
+            <!-- page 469 (PDF 473) -->
+            ferner zwischen zwei Schleifen die Wege <m>l^{-1}</m> und <m>l</m> einfügen, so dass man
+            erhält:
+            <md>
+                L_1 = l s_2 l^{-1} l s_1 l^{-1} l s_2^{-1} l^{-1} l s_1^{-1} l^{-1} = l_2 l_1 l_2^{-1} l_1^{-1};
+            </md>
+            am Anfang von <m>l_2</m> ist <m>\arg (z - i) = \pi</m>, <m>\arg (z + i) = \pi</m>, am Anfang
+            von <m>l_1</m> ist <m>\arg (z + i)</m> um <m>2\pi</m> grösser, am Ende von <m>l_2^{-1}</m> hat
+            <m>\arg (z + i)</m> wieder den ursprünglichen Werth, während der anfängliche Werth von
+            <m>\arg (z - i)</m> um <m>2\pi</m> gewachsen ist, und am Ende von <m>l^{-1}</m> haben beide
+            Argumente wieder ihre Anfangswerthe; es ist also
+            <md>
+                y_1 = \eta_2 + e^{2\pi i \lambda_2} \eta_1 - e^{2\pi i \lambda_1} \eta_2 - \eta_1
+            </md>
+            oder
+            <md>
+                y_1 = (e^{2\pi i \lambda_2} - 1) \eta_1 - (e^{2\pi i \lambda_1} - 1) \eta_2.
+            </md>
+            Der Zusammenhang zwischen <m>y_1</m>, <m>y_2</m> und <m>\eta_1</m>, <m>\eta_2</m> ist also durch
+            die Formel dargestellt:
+            <!-- Original: (23) -->
+            <!-- The footnote mark *) stands inside the display, after the last η_2 and before the full stop; it is attached after the display. -->
+            <md xml:id="horn-1897-eq-23" number="yes">
+                \left\{\begin{aligned}
+                y_1 \amp = (e^{2\pi i \lambda_2} - 1) \eta_1 - (e^{2\pi i \lambda_1} - 1) \eta_2\\
+                y_2 \amp = e^{2\pi i \lambda_2} \eta_1 + \eta_2.
+                \end{aligned}\right.
+            </md><!-- Original: footnote *) on page 469 --><!-- The footnote sets its determinant as a display; PreTeXt allows no md in a footnote, so it is inline. --><fn>Da der Voraussetzung nach <m>\lambda_1 + \lambda_2</m> keine ganze Zahl ist, so ist <m>\displaystyle \begin{vmatrix} e^{2\pi i \lambda_2} - 1, \amp -(e^{2\pi i \lambda_1} - 1)\\ e^{2\pi i \lambda_2}, \amp 1 \end{vmatrix} = e^{2\pi i (\lambda_1 + \lambda_2)} - 1</m> von Null verschieden, also <m>y_1</m> und <m>y_2</m> linear unabhängig.</fn>
+            Unter Benutzung der Beziehung <xref ref="horn-1897-eq-18"/> zwischen <m>\eta_1</m>, <m>\eta_2</m> und
+            <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m> erhält man
+            <!-- Original: (24) -->
+            <md xml:id="horn-1897-eq-24" number="yes">
+                \left\{\begin{aligned}
+                y_1 \amp = (e^{2\pi i \lambda_2} - 1) \bar{\eta}_1 - (e^{2\pi i \lambda_1} - 1) \bar{\eta}_2\\
+                y_2 \amp = e^{-2\pi i \lambda_1} \bar{\eta}_1 + \bar{\eta}_2.
+                \end{aligned}\right.
+            </md>
+            Nach <xref ref="horn-1897-eq-21"/> ist<!-- Original: footnote **) on page 469; the mark is printed here and again after "xz = u" below, with one footnote. --><fn>Man sehe Pochhammer, <pubtitle>Math. Ann.</pubtitle> Bd. 36, wo nur eine von <xref ref="horn-1897-eq-A" text="custom">(A)</xref> verschiedene Normalform bei der Untersuchung von <m>y_1</m> und <m>y_2</m> benutzt ist. Die Reihen <m>G_1(x)</m>, <m>G_2(x)</m> werden bei Benutzung dieser Normalform einfacher als bei uns.</fn>
+            <!-- Original: (25) -->
+            <md xml:id="horn-1897-eq-25" number="yes">
+                y_1 = G_1(x) = a_0 + a_1 x + a_2 x^2 + \cdots
+            </md>
+            eine ganze transcendente Function; für <m>y_2</m> findet man unter Benutzung der
+            Substitution <m>xz = u</m><!-- The footnote mark **) is printed here a second time; the note is attached at its first mark, after "Nach (21) ist". -->
+            <!-- Original: (26) -->
+            <md xml:id="horn-1897-eq-26" number="yes">
+                y_2 = x^{-\lambda_1 - \lambda_2 - 1} G_2(x) = x^{-\lambda_1 - \lambda_2 - 1} (b_0 + b_1 x + b_2 x^2 + \cdots),
+            </md>
+            wo <m>G_2(x)</m> eine ganze transcendente Function bedeutet.
+        </p>
+
+        <!-- Original: Fig. 11, page 468 (PDF 472), set at the left of the text -->
+        <figure xml:id="horn-1897-figure-11">
+            <caption/>
+            <image source="horn-1897-figure-11" width="35%">
+                <description><p>The path of integration <m>L_1</m>. A horizontal and a vertical axis cross at <m>0</m>, where <m>L_1</m> is marked. On the vertical axis a small circle is drawn round <m>+i</m> above and one round <m>-i</m> below; each is joined to <m>0</m> by the stretch of the axis between them, the upper loop marked <m>s_1</m> and the lower <m>s_2</m>. The sides of the circles are marked (I) on the left and (III) on the right of the circle round <m>-i</m>, (II) on the right and (IV) on the left of the circle round <m>+i</m>, with an arrow beside each side.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Wir benutzen den Zusammenhang <xref ref="horn-1897-eq-23"/> zwischen <m>y_1</m>, <m>y_2</m> und
+            <m>\eta_1</m>, <m>\eta_2</m>, sowie den Zusammenhang <xref ref="horn-1897-eq-24"/> zwischen <m>y_1</m>,
+            <m>y_2</m> und <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m>, ersteren für <m>\arg x</m> zwischen
+            <m>-\pi + \delta</m> und <m>\pi - \delta</m>, letzteren für <m>\arg x</m> zwischen <m>\delta</m> und
+            <m>2\pi - \delta</m>, wobei <m>\delta</m> jedesmal eine beliebig kleine positive Grösse
+            bedeutet; setzen wir für <m>\eta_1</m>, <m>\eta_2</m> die Ausdrücke <xref ref="horn-1897-eq-8"/>, <xref ref="horn-1897-eq-13"/>, für
+            <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m> die Ausdrücke <xref ref="horn-1897-eq-19"/>, <xref ref="horn-1897-eq-20"/> ein, so erhalten wir
+            <!-- page 470 (PDF 474) -->
+            <!-- Original: (27) -->
+            <md xml:id="horn-1897-eq-27" number="yes">
+                \begin{aligned}
+                y_1 = (e^{2\pi i \lambda_2} - 1) e^{ix} x^{-\lambda_1 - 1} \amp \left(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\right)\\
+                - (e^{2\pi i \lambda_1} - 1) e^{-ix} x^{-\lambda_2 - 1} \amp \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\right),
+                \end{aligned}
+            </md>
+            <!-- Original: (28) -->
+            <!-- As printed: the last fraction of each line has x_n (subscript n) in the denominator, not x^n. -->
+            <md xml:id="horn-1897-eq-28" number="yes">
+                \begin{aligned}
+                y_2 = e^{2\pi i \lambda_2} e^{ix} x^{-\lambda_1 - 1} \amp \left(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x_n}\right)\\
+                + e^{-ix} x^{-\lambda_2 - 1} \amp \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x_n}\right)
+                \end{aligned}
+            </md>
+            für <m>-\pi + \delta \lt \arg x \lt \pi - \delta</m>, d. h. in der ganzen Ebene mit
+            Ausschluss eines beliebig kleinen, die negative reelle Axe enthaltenden Sectors,
+            ferner
+            <!-- Original: (29) -->
+            <md xml:id="horn-1897-eq-29" number="yes">
+                \begin{aligned}
+                y_1 = (e^{2\pi i \lambda_2} - 1) e^{ix} x^{-\lambda_1 - 1} \cdot e^{2\pi i \lambda_1} \amp \left(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\right)\\
+                - (e^{2\pi i \lambda_1} - 1) e^{-ix} x^{-\lambda_2 - 1} \amp \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\right),
+                \end{aligned}
+            </md>
+            <!-- Original: (30) -->
+            <md xml:id="horn-1897-eq-30" number="yes">
+                \begin{aligned}
+                y_2 = e^{ix} x^{-\lambda_1 - 1} \amp \left(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\right)\\
+                + e^{-ix} x^{-\lambda_2 - 1} \amp \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\right)
+                \end{aligned}
+            </md>
+            für <m>\delta \lt \arg x \lt 2\pi - \delta</m>, d. h. in der ganzen Ebene mit Ausschluss
+            eines beliebig kleinen, die positive reelle Axe enthaltenden Sectors.
+        </p>
+
+        <p>
+            Bezeichnen wir mit <m>y</m> ein particuläres Integral von <xref ref="horn-1897-eq-A" text="custom">(A)</xref>, z. B. <m>y_1</m>
+            oder <m>y_2</m> und setzen wir
+            <md>
+                y = c_1 \eta_1 + c_2 \eta_2
+            </md>
+            so haben wir, wenn <m>c_2</m> von Null verschieden ist, bei Beschränkung auf das Gebiet
+            <m>\delta \lt \arg x \lt \pi - \delta</m>
+            <md>
+                <mrow>y \amp = c_2 e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\right)</mrow>
+                <mrow>\amp \quad + c_2 e^{-ix} x^{-\lambda_2 - 1} \cdot \frac{c_1}{c_2} e^{2ix} x^{\lambda_2 - \lambda_1} (A_0 + \alpha_0).</mrow>
+            </md>
+            Setzt man
+            <md>
+                \sigma_n = \beta_n + \frac{c_1}{c_2} e^{2ix} x^{\lambda_2 - \lambda_1 + n} (A_0 + \alpha_0),
+            </md>
+            so ist
+            <md>
+                y = c_2 e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\sigma_n}{x^n}\right),
+            </md>
+            und <m>\sigma_n</m> convergirt für <m>\delta \lt \arg x \lt \pi - \delta</m> gleichmässig zur
+            Grenze Null, wenn <m>|x|</m> unendlich gross wird<!-- Original: footnote *) on page 470 --><fn>Die benutzten Functionen <m>\beta_n</m>, <m>\sigma_n</m> wären der Deutlichkeit halber mit <m>\beta_n''</m>, <m>\sigma_n''</m> zu bezeichnen. Würde man für <m>\delta \lt \arg x \lt \pi - \delta</m> <m>y</m> durch <m>\bar{\eta}_1</m>, <m>\bar{\eta}_2</m> ausdrücken, so würde <m>\beta_n'</m> auftreten.</fn>.
+            D. h. in der oberen Halbebene
+            <!-- page 471 (PDF 475) -->
+            wird jedes Integral von <xref ref="horn-1897-eq-A" text="custom">(A)</xref>, abgesehen von der mit einem constanten
+            Factor multiplicirten Function <m>\eta_1</m>, durch die mit einem geeigneten
+            constanten Factor multiplicirte Reihe <m>S_2</m> asymptotisch dargestellt.<!-- A speck in the print before "dar-" at the line end; not a mark of the text. -->
+            Wir haben demnach für <m>\delta \lt \arg x \lt 2\pi - \delta</m> die asymptotischen
+            Gleichungen
+            <!-- Original: (31) -->
+            <md xml:id="horn-1897-eq-31" number="yes">
+                y_1 \sim -(e^{2\pi i \lambda_1} - 1) e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\right),
+            </md>
+            <!-- Original: (32) -->
+            <md xml:id="horn-1897-eq-32" number="yes">
+                y_2 \sim e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\right).
+            </md>
+            Ebenso erkennt man, dass in der unteren Halbebene jedes Integral, abgesehen von der
+            mit einem constanten Factor multiplicirten Function <m>\eta_2</m>, durch die mit einem
+            constanten Factor versehene Reihe <m>S_1</m> asymptotisch dargestellt wird und dass
+            insbesondere für <m>-\pi + \delta \lt \arg x \lt -\delta</m> die asymptotischen
+            Gleichungen bestehen:
+            <!-- Original: (33) -->
+            <md xml:id="horn-1897-eq-33" number="yes">
+                y_1 \sim (e^{2\pi i \lambda_2} - 1) e^{ix} x^{-\lambda_1 - 1} \left(A_0 + \frac{A_1}{x} + \frac{A_2}{x^2} + \cdots\right),
+            </md>
+            <!-- Original: (34) -->
+            <md xml:id="horn-1897-eq-34" number="yes">
+                y_2 \sim e^{2\pi i \lambda_2} e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\right).
+            </md>
+        </p>
+
+        <p>
+            Die gefundenen Resultate über das Verhalten der Integrale <m>y_1</m>, <m>y_2</m> fassen
+            wir in den folgenden Satz zusammen:
+        </p>
+
+        <!-- Original: unnumbered Satz, italic, without a heading, pages 471-472 (PDF 475-476) -->
+        <theorem xml:id="horn-1897-theorem-asymptotic-y">
+            <statement>
+                <p>
+                    Sind <m>S_1</m>, <m>S_2</m> die der Differentialgleichung <xref ref="horn-1897-eq-A" text="custom">(A)</xref> genügenden
+                    divergenten Reihen
+                    <md>
+                        <mrow>S_1 \amp = e^{ix} x^{-\lambda_1 - 1} \left(A_0 + \frac{A_1}{x} + \frac{A_2}{x^2} + \cdots\right)</mrow>
+                        <mrow>S_2 \amp = e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\right)</mrow>
+                    </md>
+                    und setzt man
+                    <md>
+                        <mrow>S_1' \amp = (e^{2\pi i \lambda_2} - 1) S_1, \amp S_2' \amp = -(e^{2\pi i \lambda_1} - 1) S_2,</mrow>
+                        <mrow>S_1'' \amp = e^{2\pi i \lambda_2} S_1, \amp S_2'' \amp = S_2,</mrow>
+                    </md>
+                    so bestehen für grosse Werthe von <m>|x|</m> die asymptotischen Gleichungen
+                    <!-- The ditto marks of the last column are printed as „ and written \text{,,}. -->
+                    <md>
+                        \begin{array}{lll}
+                        y_1 \sim S_1', \amp y_2 \sim S_1'' \amp \text{für } \arg x = -\frac{\pi}{2},\\
+                        y_1 \sim S_1' + S_2', \amp y_2 \sim S_1'' + S_2'' \amp \text{,,} \quad \arg x = 0,\\
+                        y_1 \sim S_2', \amp y_2 \sim S_2'' \amp \text{,,} \quad \arg x = \frac{\pi}{2},\\
+                        y_1 \sim e^{2\pi i \lambda_1} S_1' + S_2', \amp y_2 \sim e^{-2\pi i \lambda_2} S_1'' + S_2'' \amp \text{,,} \quad \arg x = \pi,\\
+                        y_1 \sim e^{2\pi i \lambda_1} S_1', \amp y_2 \sim e^{-2\pi i \lambda_2} S_1'' \amp \text{,,} \quad \arg x = \frac{3\pi}{2}.
+                        \end{array}
+                    </md>
+                    Die für <m>\arg x = (2k + 1) \frac{\pi}{2}</m> bestehenden asymptotischen Darstellungen
+                    gelten gleichmässig in dem Gebiet
+                    <!-- page 472 (PDF 476) -->
+                    <md>
+                        k\pi + \delta \lt \arg x \lt (k + 1)\pi - \delta,
+                    </md>
+                    die für <m>\arg x = k\pi</m> angegebenen gelten gleichmässig in dem Gebiet
+                    <md>
+                        (k - 1)\pi + \delta \lt \arg x \lt (k + 1)\pi - \delta,
+                    </md>
+                    wo <m>\delta</m> eine beliebig kleine positive Grösse bedeutet.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die aufgestellten asymptotischen Darstellungen werden im <xref ref="horn-1897-2" text="custom">zweiten Theil</xref> zur
+            genaueren Untersuchung des Verhaltens der Integrale der Differentialgleichung
+            <xref ref="horn-1897-eq-A" text="custom">(A)</xref> in der Umgebung der singulären Stelle <m>x = \infty</m> benutzt.
+        </p>
+
+        <p>
+            Später folgt eine Ausdehnung der Untersuchung auf allgemeinere lineare
+            Differentialgleichungen unter Benutzung der Laplace'schen Transformirten im
+            Anschluss an die Arbeiten Poincaré's.
+        </p>
+
+        <!-- "Cronberg" is letterspaced in the print. -->
+        <p>
+            Cronberg, 4. Januar 1897.
+        </p>
+    </section>
 </chapter>

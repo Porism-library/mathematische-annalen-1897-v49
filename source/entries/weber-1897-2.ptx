@@ -1,8 +1,1235 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="weber-1897-2" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Theorie der Involutionssysteme partieller Differentialgleichungen erster Ordnung in beliebig vielen abhängigen und unabhängigen Variabeln (Erste Abhandlung)</title>
+    <!-- page 543 (PDF 547) -->
+    <!-- Printed title: "Theorie der Involutionssysteme partieller Differentialgleichungen erster Ordnung in beliebig vielen abhängigen und unabhängigen Veränderlichen. (Erste Abhandlung.)" -->
+    <title>Theorie der Involutionssysteme partieller Differentialgleichungen erster Ordnung in beliebig vielen abhängigen und unabhängigen Veränderlichen (Erste Abhandlung)</title>
+    <!-- Byline as printed: "Von E. v. Weber in München." -->
     <author>E. v. Weber</author>
-    <p>
-        Not yet transcribed (printed pages 543-572).
-    </p>
+
+    <introduction xml:id="weber-1897-2-intro">
+        <p>
+            Jedes beliebige System partieller Differentialgleichungen kann durch Einführung geeigneter abhängiger Variabeln in ein System von Gleichungen <em>erster</em> Ordnung verwandelt werden. Unter den letztgenannten Systemen beanspruchen die von Lie<fn xml:id="weber-1897-2-fn-1">Vgl. <pubtitle>Leipz. Ber.</pubtitle> 47, p. 53<ndash/>128 (1895).</fn> so bezeichneten <q>Involutionssysteme</q> das hauptsächlichste Interesse. Wir betrachten im Folgenden nur solche Systeme I. O. in den Independenten <m>x_1 \dots x_m</m> und den unbekannten Functionen <m>z^1 \dots z^n</m>, die sich in gewisser Weise nach den Ableitungen der <m>z^i</m> auflösen lassen<fn xml:id="weber-1897-2-fn-2">Einen Specialfall hiervon untersucht Herr König, <pubtitle>Math. Ann.</pubtitle> 23, p. 520, den allgemeinen Fall für <em>lineare</em> Systeme Herr Bourlet, <pubtitle>Ann. de l'Ec. Norm.</pubtitle> (3) VIII (1891) Supplém. p. 43ff.</fn>; die Involutionseigenschaft kann dann kurz dahin charakterisirt werden, dass ein solches System die grösstmögliche, mit seiner Form verträgliche Mannigfaltigkeit von Integralen <m>z^1 \,.\, z^n</m> besitzt. Die vorliegende <em>erste</em> Abhandlung beschäftigt sich mit folgenden Gegenständen:
+        </p>
+        <p>
+            Das <em>erste</em> Capitel behandelt die algebraischen Definitionsgleichungen eines Involutionssystems, und die Frage nach der Existenz eines allgemeinen Integrals, wobei wir uns im Wesentlichen auf die grundlegenden Untersuchungen des H. Bourlet<!-- The page prints a second footnote mark "**)" here; it refers to the same footnote **), attached above to "lassen". --> stützen.
+        </p>
+        <p>
+            Das <em>zweite</em> Capitel ist der Betrachtung einer für die ganze Theorie fundamentalen <em>Matrix</em> gewidmet. Die Eigenschaften dieser Matrix führen uns in Cap. <xref ref="weber-1897-2-cap-3" text="custom">III</xref> zu einer Theorie der charakteristischen Mannigfaltigkeiten, insbesondere zur Definition einer besonderen Categorie von Involutionssystemen, der sog. <q><em>Normalsysteme</em></q>. Für diese letzteren skizziren wir in Cap. <xref ref="weber-1897-2-cap-4" text="custom">IV</xref> eine <em>Integrationstheorie</em>, indem wir zeigen,
+            <!-- page 544 (PDF 548) -->
+            wie man unter der Annahme der Integrabilität gewisser totaler Differentialgleichungen eine <em>Reduction der Anzahl der Independenten</em> herbeiführen kann<fn xml:id="weber-1897-2-fn-3">Diese Theorie findet sich skizzirt in meiner Note: <q>Sur l'intégration etc.</q>, <pubtitle>Comptes Rendus</pubtitle> vom 3. August 1896.</fn>.
+        </p>
+        <p>
+            Die weitere Durchführung dieses Ansatzes, die Besprechung der mannigfachen Analogien, die unsere Theorie zu derjenigen der partiellen Differentialgleichungen I. O. mit <em>einer</em> Unbekannten darbietet, endlich die Untersuchung der <em>linearen</em> Involutionssysteme soll einer <em>zweiten</em> Abhandlung vorbehalten bleiben.
+        </p>
+    </introduction>
+
+    <!-- Original: Capitel I. -->
+    <section xml:id="weber-1897-2-cap-1">
+        <title>Die Definitionsgleichungen und das allgemeine Integral des Involutionssystems</title>
+
+        <!-- Original: Nr. 1 -->
+        <paragraphs xml:id="weber-1897-2-art-1">
+            <title>1</title>
+            <p>
+                Wir bezeichnen mit <m>z^1, z^2, \dots, z^n</m> Functionen der <m>m</m> unabhängigen Veränderlichen <m>x_1, x_2, \dots, x_m</m>, setzen:
+                <md>
+                    <mrow>p_i^k \equiv \frac{\partial z^k}{\partial x_i}</mrow>
+                </md>
+                und betrachten das folgende System partieller Differentialgleichungen erster Ordnung:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-A">f_1(x_1 \dots x_m,\ \ z^1 \dots z^n,\ \ p_1^1 \dots p_m^n) = 0, \quad f_2 = 0 \dots f_N = 0. \tag{A}</mrow>
+                </md>
+                Die Anzahl <m>N</m> dieser Gleichungen sei kleiner als <m>mn</m>, aber nicht kleiner als <m>n</m>, so dass wir schreiben können:
+                <md>
+                    <mrow>N = \mu n + \nu \quad (0 \leq \nu \leq n - 1;\ \ 1 \leq \mu \leq m - 1),</mrow>
+                </md>
+                <em>Es werde nun angenommen, dass die Gleichungen</em> (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) <em>sich in folgender Weise auflösen lassen:</em>
+                <!-- In the third column the page prints p (not \varphi) in "-p^b_\mu + p^b_\mu = 0", in all three rows; kept as printed.  The single centred dot between the second and third columns is as printed. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-A1">\left\{\begin{array}{llll}
+                    -p_1^1 + \varphi_1^1 = 0, \amp -p_2^1 + \varphi_2^1 = 0 \cdot \amp -p_\mu^1 + p_\mu^1 = 0, \amp -p_{\mu+1}^1 + \varphi_{\mu+1}^1 = 0,\\
+                    -p_1^2 + \varphi_1^2 = 0, \amp -p_2^2 + \varphi_2^2 = 0 \cdot \amp -p_\mu^2 + p_\mu^2 = 0, \amp \qquad \cdot\\
+                    \qquad \cdot \amp \qquad \cdot \amp \quad \cdot \qquad \cdot \amp -p_{\mu+1}^\nu + \varphi_{\mu+1}^\nu = 0,\\
+                    -p_1^n + \varphi_1^n = 0, \amp -p_2^n + \varphi_2^n = 0 \cdot \amp -p_\mu^n + p_\mu^n = 0, \amp
+                    \end{array}\right. \tag{A'}</mrow>
+                </md>
+                Hierin bedeuten die <m>\varphi_a^b</m> gewisse Functionen der Variabeln <m>x_i</m>, <m>z^k</m>, <m>p_{\mu+1}^{\nu+1} \cdot p_{\mu+1}^n</m>, <m>p_{\mu+2}^1 \dots p_m^n</m>. Der von den Herrn Méray und Riquier<fn xml:id="weber-1897-2-fn-4"><pubtitle>Ann. de l'Ec. Norm.</pubtitle> (3) VII (1890).</fn> eingeführten Terminologie folgend nennen wir die <m>N</m> Grössen <m>p_1^1 \dots p_1^n</m>, <m>p_2^1 \dots p_\mu^n</m>, <m>p_{\mu+1}^1 \dots p_{\mu+1}^\nu</m> <q><em>principale</em></q>, die übrigen <m>mn - N</m> Grössen <m>p_i^k</m> <q><em>parametrische</em></q> Ableitungen 1. O.; die ersteren werden im Folgenden generell mit <m>p_a^b</m>, die letzteren mit <m>p_g^h</m> bezeichnet. Dementsprechend
+                <!-- page 545 (PDF 549) -->
+                theilen wir die <m>mn</m> Indicespaare <m>(i, k)</m> <m>(i = 1 \dots m,\ k = 1 \dots n)</m> in zwei Classen, indem wir die <m>N</m> Paare <m>(a, b)</m> der ersten, die Paare <m>(g, h)</m> der zweiten zuzählen; endlich werde die zweite Ableitung
+                <md>
+                    <mrow>r_{ij}^k \equiv \frac{\partial^2 z^k}{\partial x_i \, \partial x_j}</mrow>
+                </md>
+                <q>parametrisch</q> oder <q>einfach principal</q> oder <q>doppelt principal</q> genannt, je nachdem von den beiden Zahlenpaaren <m>(i, k)</m> <m>(j, k)</m> keines oder eines oder alle beide der ersten Classe angehören.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 2 -->
+        <paragraphs xml:id="weber-1897-2-art-2">
+            <title>2</title>
+            <p>
+                Indem wir die Gleichungen (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) partiell nach <m>x_{\mu+2} \dots x_m</m> differentiiren, wobei <m>z^i</m>, <m>p_i^k</m> als Functionen der <m>x</m> zu betrachten sind, erhalten wir die einfach principalen Ableitungen
+                <md>
+                    <mrow>r_{a,\mu+2}^b,\ r_{a,\mu+3}^b \dots r_{a,m}^b</mrow>
+                </md>
+                ausgedrückt als ganze lineare Functionen <m>\psi_{a,\mu+2}^b \dots \psi_{a,m}^b</m> der parametrischen 2. Ableitungen, deren Coefficienten von den Variabeln <m>x</m>, <m>z</m>, <m>p_g^h</m> abhängen. Durch Differentiation der Gleichungen
+                <md>
+                    <mrow>-p_\alpha^\beta + \varphi_\alpha^\beta = 0 \quad (\beta = \nu + 1 \dots n,\ \ \alpha = 1 \dots \mu)</mrow>
+                </md>
+                nach <m>x_{\mu+1}</m> gewinnen wir für die noch übrigen einfach principalen Ableitungen <m>r_{\alpha,\mu+1}^\beta</m> Ausdrücke, die ausser von parametrischen Derivirten noch von einfach principalen Ableitungen
+                <md>
+                    <mrow>r_{s,\mu+1}^t \quad (s = \mu + 2 \dots m,\ \ t = 1 \dots \nu)</mrow>
+                </md>
+                abhängen; ersetzen wir diese Grössen durch ihre vorhin gefundenen Werthe <m>\psi_{\mu+1,s}^t</m>, so sind schliesslich alle einfach principalen 2. Ableitungen <m>r_{al}^b</m> dargestellt durch ganze lineare Ausdrücke <m>\psi_{al}^b</m> in den parametrischen 2. Ableitungen; die Coefficienten der letzteren sind Functionen von <m>x</m>, <m>z</m>, <m>p_g^n</m><!-- Printed p_g^n, a misprint for p_g^h; kept as printed. -->.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 3 -->
+        <paragraphs xml:id="weber-1897-2-art-3">
+            <title>3</title>
+            <p>
+                Sind <m>(a, b)</m> <m>(a', b)</m> Zahlenpaare der ersten Classe, so gewinnt man durch partielle Differentiation der Gleichung:
+                <md>
+                    <mrow>-p_a^b + \varphi_a^b = 0</mrow>
+                </md>
+                nach <m>x_{a'}</m> für die doppelt principale Ableitung <m>r_{aa'}^b</m> einen Ausdruck, der zunächst noch von den parametrischen und einfach principalen 2. Derivirten abhängt, aber, indem man letztere durch ihre obigen Werthe ersetzt, in eine Linearfunction <m>\psi_{aa'}^b</m> der parametrischen <m>r_{ij}^k</m> übergeht. Ein ähnlicher Ausdruck <m>\psi_{a'a}^b</m> ergibt sich für <m>r_{aa'}^b</m> aus der Gleichung
+                <md>
+                    <mrow>-p_{a'}^b + \varphi_{a'}^b = 0</mrow>
+                </md>
+                durch Differentiation nach <m>x_a</m>. Indem wir verlangen, dass die Identitäten
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-I-1">\psi_{aa'}^b \equiv \psi_{a'a}^b \tag{1}</mrow>
+                </md>
+                keine Relation zwischen den parametrischen Ableitungen begründen, d. h. unabhängig von den Werthen derselben erfüllt seien, erhalten
+                <!-- page 546 (PDF 550) -->
+                wir das nachstehende System von Bedingungsgleichungen, worin zur Abkürzung:
+                <!-- A speck before K^{bt}_{aa'r} in the first line is not transcribed. -->
+                <md>
+                    <mrow>P_{ag}^{bh} \equiv \frac{\partial \varphi_a^b}{\partial p_g^h}, \quad K_{aa'r}^{bt} \equiv \sum_{h=\nu+1}^{n} P_{a,\mu+1}^{bh} P_{a'r}^{ht} \begin{pmatrix} r = \mu + 2 \dots m\\ t = 1 \dots \nu \end{pmatrix}</mrow>
+                    <mrow>M_{al}^b \equiv \frac{\partial \varphi_a^b}{\partial x_l} + \sum_{h=1}^{n} p_l^h \frac{\partial \varphi_a^b}{\partial z^h}</mrow>
+                </md>
+                <!-- The footnote mark *) stands at the end of the display above. -->
+                <fn xml:id="weber-1897-2-fn-5">Für die principalen 1. Ableitungen sind hierin ihre Werthe aus (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) zu substituiren.</fn>
+                gesetzt ist:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-B">\left\{\begin{array}{l}
+                    (1)\ \ \sum_{t=1}^{\nu} \Big[ (K_{aa'r}^{bt} - K_{a'ar}^{bt}) P_{\mu+1,s}^{tl} + (K_{aa's}^{bt} - K_{a'as}^{bt}) P_{\mu+1,r}^{tl} \Big]\\
+                    \qquad \equiv \sum_{h=1}^{n} (P_{as}^{hl} P_{a'r}^{bh} - P_{a's}^{hl} P_{ar}^{bh} + P_{ar}^{hl} P_{a's}^{bh} - P_{a'r}^{hl} P_{as}^{bh}),\\[1ex]
+                    (2)\ \ \sum_{t=1}^{\nu} (K_{aa'r}^{bt} - K_{a'ar}^{bt}) P_{\mu+1,\mu+1}^{tj} + \sum_{h=\nu+1}^{n} (P_{a'r}^{hj} P_{a,\mu+1}^{bh} - P_{ar}^{hj} P_{a',\mu+1}^{bh})\\
+                    \qquad \equiv \sum_{h=1}^{n} (P_{a'r}^{bh} P_{a,\mu+1}^{hj} - P_{ar}^{bh} P_{a',\mu+1}^{hj}),\\[1ex]
+                    (3)\ \ \sum_{h=\nu+1}^{n} (P_{a,\mu+1}^{bh} P_{a',\mu+1}^{hj} - P_{a',\mu+1}^{bh} P_{a,\mu+1}^{hj}) = 0,\\[1ex]
+                    (a,\ a' = 1 \dots \mu;\ \ b = 1 \dots n;\ \ r, s = \mu + 2 \dots m;\ \ l = 1 \dots n;\\
+                    \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad j = \nu + 1 \dots n).
+                    \end{array}\right. \tag{B}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-B1">M_{aa'}^b - M_{a'a}^b + \sum_{g,h} (P_{ag}^{bh} M_{a'g}^h - P_{a'g}^{bh} M_{ag}^h) \tag{B'}</mrow>
+                    <mrow>\qquad \equiv \sum_{s=\mu+2}^{m} \sum_{t=1}^{\nu} (K_{a'as}^{bt} - K_{aa's}^{bt}) M_{\mu+1,s}^t</mrow>
+                    <mrow>\qquad (a,\ a' = 1 \dots \mu;\ \ b = 1 \dots n),</mrow>
+                </md>
+                <!-- The system (C) is printed in two braces, each labelled (C): lines (1) on page 546, lines (2), (3) and the ranges on page 547. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-C">\left\{\begin{array}{l}
+                    (1)\ \sum_{t=1}^{\nu} [(P_{ar}^{bt} - K_{\mu+1,ar}^{bt}) P_{\mu+1,s}^{tl} + (P_{as}^{bt} - K_{\mu+1,as}^{bt}) P_{\mu+1,r}^{tl}]\\
+                    \qquad \equiv \sum_{h=1}^{n} (P_{\mu+1,r}^{bh} P_{as}^{hl} + P_{\mu+1,s}^{bh} P_{ar}^{hl}),
+                    \end{array}\right. \tag{C}</mrow>
+                </md>
+                <!-- page 547 (PDF 551) -->
+                <md>
+                    <mrow>\left\{\begin{array}{l}
+                    (2)\ P_{ar}^{bj} \quad + \sum_{t=1}^{\nu} (P_{ar}^{bt} - K_{\mu+1,ar}^{bt}) P_{\mu+1,\mu+1}^{tj}\\
+                    \qquad \equiv \sum_{h=\nu+1}^{n} P_{ar}^{hj} P_{\mu+1,\mu+1}^{bh} + \sum_{h=1}^{n} P_{\mu+1,r}^{bh} P_{a,\mu+1}^{hj},\\[1ex]
+                    (3)\ P_{a,\mu+1}^{bj} \equiv \sum_{h=\nu+1}^{n} P_{a,\mu+1}^{hj} P_{\mu+1,\mu+1}^{bh},\\[1ex]
+                    (a = 1 \dots \mu;\ b = 1 \dots \nu;\ l = 1 \dots n;\ r, s = \mu + 2 \dots m;\\
+                    \qquad\qquad\qquad\qquad\qquad\qquad j = \nu + 1 \dots n),
+                    \end{array}\right. \tag{C}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-C1">M_{\mu+1,a}^b - M_{a,\mu+1}^b + \sum_{g\,h} P_{\mu+1,g}^{bh} M_{ag}^h \tag{C'}</mrow>
+                    <mrow>\equiv \sum_{s=\mu+2}^{m} \sum_{t=1}^{\nu} (P_{as}^{bt} - K_{\mu+1,as}^{bt}) M_{\mu+1,s}^t \quad (a = 1 \dots \mu;\ b = 1 \dots \nu).</mrow>
+                </md>
+                Für <m>\mu = 1</m> kommen die Relationen (<xref ref="weber-1897-2-eq-B" text="custom">B</xref>) (<xref ref="weber-1897-2-eq-B1" text="custom">B'</xref>), für <m>\nu = 0</m> (<xref ref="weber-1897-2-eq-C" text="custom">C</xref>) (<xref ref="weber-1897-2-eq-C1" text="custom">C'</xref>) in Wegfall; ist <m>\mu = 1</m>, <m>\nu = 0</m>, so bestehen überhaupt keine Relationen für die partiellen Ableitungen der <m>\varphi_a^b</m>; ist <m>\mu = m - 1</m> oder <m>\nu = 0</m>, so verschwinden alle von den Grössen <m>K_{aa's}^{bt}</m> abhängenden Terme.
+            </p>
+            <p>
+                Sind die Bedingungen (<xref ref="weber-1897-2-eq-B" text="custom">B</xref>) (<xref ref="weber-1897-2-eq-B1" text="custom">B'</xref>), (<xref ref="weber-1897-2-eq-C" text="custom">C</xref>) (<xref ref="weber-1897-2-eq-C1" text="custom">C'</xref>), wie wir fortab voraussetzen, identisch, d. h. für beliebige Werthe der <m>x, z, p_g^h</m> erfüllt, so werde (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) ein <term>Involutionssystem</term> genannt, und zur Abkürzung mit <m>J</m> bezeichnet.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 4 -->
+        <paragraphs xml:id="weber-1897-2-art-4">
+            <title>4</title>
+            <p>
+                Ueberträgt man die Benennungen <q>parametrisch</q>, <q>einfach principal</q> u. s. w. auf die dritten Ableitungen <m>r_{ijl}^k</m> der <m>z^k</m>, so erkennt man leicht, dass nunmehr vermöge der Gleichungen, die aus (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) durch zweimalige partielle Ableitung nach den <m>x</m> entstehen, sich auch für jede einfach, zweifach und dreifach principale 3. Ableitung <m>r_{ijl}^k</m> je ein und nur ein in den parametrischen 3. Ableitungen linearer Ausdruck ergiebt, dessen Coefficienten von <m>x, z</m>, und den parametrischen 1. und 2. Ableitungen abhängen; Analoges gilt für die Derivierten beliebiger Ordnung<fn xml:id="weber-1897-2-fn-6">Bourlet, l. c. pag. 36.</fn>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 5 -->
+        <paragraphs xml:id="weber-1897-2-art-5">
+            <title>5</title>
+            <p>
+                Die Relationen (<xref ref="weber-1897-2-eq-C" text="custom">C</xref>) (<xref ref="weber-1897-2-eq-C1" text="custom">C'</xref>) zeigen, dass jedes einzelne der <m>\mu</m> Systeme von Gleichungen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-I-2">\left\{\begin{array}{l}
+                    -p_\alpha^1 \ \ + \varphi_\alpha^1 \ \ = 0, \dots, -p_\alpha^n \ \ + \varphi_\alpha^n \ \ = 0,\\
+                    -p_{\mu+1}^1 + \varphi_{\mu+1}^1 = 0, \dots, -p_{\mu+1}^\nu + \varphi_{\mu+1}^\nu = 0
+                    \end{array}\right. \tag{2}</mrow>
+                </md>
+                für sich genommen ein Involutionssystem bildet, wenn man darin die Grössen <m>x_1 \dots x_{\alpha-1}</m>, <m>x_{\alpha+1} \dots x_\mu</m> als constante Parameter betrachtet; die Gleichungen (<xref ref="weber-1897-2-eq-I-2" text="custom">2</xref>) mögen als <q>Theilsystem <m>J_\alpha</m></q> bezeichnet werden.
+            </p>
+            <!-- page 548 (PDF 552) -->
+            <p>
+                Sind ferner <m>\alpha_1 \dots \alpha_s</m> irgend welche Zahlen der Reihe <m>1, 2 \dots \mu</m>, so bilden die <m>sn + \nu</m> Gleichungen, aus welchen die Theilsysteme <m>J_{\alpha_1}, J_{\alpha_2}, \dots, J_{\alpha_s}</m> bestehen, ebenfalls ein Involutionssystem, wenn man die ausser <m>x_{\alpha_1} \dots x_{\alpha_s}</m> noch vorhandenen Grössen der Reihe <m>x_1 \dots x_\mu</m> als Parameter ansieht.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 6 -->
+        <paragraphs xml:id="weber-1897-2-art-6">
+            <title>6</title>
+            <p>
+                Für die unaufgelöste Form (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) von <m>J</m> lassen sich die Bedingungen der Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> folgendermassen formuliren: durch einmalige partielle Differentiation von (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) nach <m>x_1 \dots x_m</m> erhält man <m>m\mathsf{N}</m> in den <m>\frac{1}{2} m(m + 1)n</m> Unbekannten <m>r_{il}^k</m> lineare Gleichungen:
+                <!-- M, P and N are printed in a sans-serif face in this number (M_{il}, P^k_{ij}, mN, N'), beside the italic N of "i = 1 ... N". -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-I-3">f_{il} \equiv \mathsf{M}_{il} + \sum_{k=1}^{n} \sum_{j=1}^{m} \mathsf{P}_{ij}^k r_{jl}^k = 0; \quad i = 1 \dots N;\ l = 1 \dots m, \tag{3}</mrow>
+                </md>
+                worin
+                <md>
+                    <mrow>\mathsf{M}_{il} \equiv \frac{\partial f_i}{\partial x_l} + \sum_{k=1}^{n} \frac{\partial f_i}{\partial z^k} p_l^k, \qquad \mathsf{P}_{ij}^k \equiv \frac{\partial f_i}{\partial p_j^k}</mrow>
+                </md>
+                gesetzt ist. Diese Gleichungen sollen nun alle parametrischen Ableitungen <m>r_{jl}^k</m> willkürlich lassen; die Anzahl derselben ist
+                <md>
+                    <mrow>(m - \mu)\,(n - \nu) + \tfrac{1}{2} n(m - \mu)\,(m - \mu - 1),</mrow>
+                </md>
+                mithin sind genau
+                <md>
+                    <mrow>\mathsf{N}' = \mu\nu + \tfrac{1}{2} n\mu(\mu - 1),</mrow>
+                </md>
+                der Relationen (<xref ref="weber-1897-2-eq-I-3" text="custom">3</xref>) eine Consequenz der übrigen, d. h. es verschwinden alle <m>(m\mathsf{N} - \mathsf{N}' + 1)</m> reihigen, aber nicht alle <m>(m\mathsf{N} - \mathsf{N}')</m> reihigen Determinanten der zu dem Gleichungssystem (<xref ref="weber-1897-2-eq-I-3" text="custom">3</xref>) gehörigen Matrix, die aus <m>m\mathsf{N}</m> Zeilen und <m>\frac{1}{2} n(m + 1)m + 1</m> Colonnen besteht<fn xml:id="weber-1897-2-fn-7">Dies folgt auch daraus, dass <m>\mathsf{N}'</m> die Anzahl der verschiedenen Identitäten (<xref ref="weber-1897-2-eq-I-1" text="custom">1</xref>) ist.</fn>.
+            </p>
+            <p>
+                Offenbar sind auch umgekehrt die so erhaltenen Bedingungsgleichungen mit denjenigen der Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> völlig äquivalent.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 7 -->
+        <paragraphs xml:id="weber-1897-2-art-7">
+            <title>7</title>
+            <p>
+                Wir stellen in dieser Nr. einige der von Herrn Bourlet veröffentlichten Resultate und Bezeichnungen zusammen<fn xml:id="weber-1897-2-fn-8">Vgl. die Anmerkung <xref ref="weber-1897-2-fn-6" text="custom">pag. 547</xref>.</fn>.
+            </p>
+            <p>
+                Jedes System von linearen partiellen Differentialgleichungen in <m>m</m> unabhängigen Variabeln <m>x_1 \dots x_m</m> und <m>p</m> unbekannten Functionen <m>u_1 \dots u_p</m> kann durch Auflösung nach einer gewissen Zahl von Ableitungen <m>\frac{\partial u_i}{\partial x_k}</m> auf eine Form gebracht werden, in der es nur Gleichungen der folgenden Art enthält:
+                <!-- page 549 (PDF 553) -->
+                <!-- The last fraction is printed \partial u_j / \partial x_k (subscript k, not h); kept as printed. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-I-4">\frac{\partial u_i}{\partial x_k} = a_{00}^{ik} + \sum_{j=i+1}^{p} a_{jk}^{ik} \frac{\partial u_j}{\partial x_k} + \sum_{j=1}^{p} \sum_{h=k+1}^{m} a_{jh}^{ik} \frac{\partial u_j}{\partial x_k}; \tag{4}</mrow>
+                </md>
+                die Coefficienten <m>a_{rs}^{ik}</m> sind Functionen der <m>x</m> und <m>u</m>.
+            </p>
+            <p>
+                Ein solches System heisst <em>canonisch</em>; die Variable <m>x_k</m> heisst <q><em>principal</em></q> oder <q><em>parametrisch</em></q> <em>in Bezug auf</em> <m>u_i</m>, je nachdem <m>\frac{\partial u_i}{\partial x_k}</m> auf der linken Seite einer der Gleichungen (<xref ref="weber-1897-2-eq-I-4" text="custom">4</xref>) auftritt oder nicht, und entsprechend wird auch die Ableitung <m>\frac{\partial u_i}{\partial x_k}</m> principal oder parametrisch genannt; eine zweite Ableitung <m>\frac{\partial^2 u_i}{\partial x_k \, \partial u_l}</m><!-- The denominator is printed \partial x_k \, \partial u_l; kept as printed. --> wird parametrisch, einfach oder doppelt principal genannt, je nachdem keine, oder eine oder alle beide Variabeln <m>x_k</m>, <m>x_l</m> in Bezug auf <m>u_i</m> principal sind. Die einfach principalen 2. Ableitungen können mit Hülfe der Gleichungen, die aus (<xref ref="weber-1897-2-eq-I-3" text="custom">3</xref>) durch partielle Differentiation nach den <m>x</m> folgen, als Linearfunctionen der parametrischen 2. Ableitungen dargestellt werden, deren Coefficienten von den <m>x</m>, <m>u</m> und von parametrischen 1. Ableitungen abhängen. Für die doppelt principalen Derivirten erhält man dagegen im allgemeinen zwei verschiedene derartige Darstellungen; sind diese für alle Werthe der <m>x</m>, <m>u</m> und der 1. und 2. parametrischen Ableitungen identisch, so heisst das canonische System (<xref ref="weber-1897-2-eq-I-4" text="custom">4</xref>) <em>unbeschränkt integrabel</em>.
+            </p>
+            <!-- Set in italics in the original, without a heading. -->
+            <theorem xml:id="weber-1897-2-thm-bourlet">
+                <statement>
+                    <p>
+                        Sind die Coefficienten <m>a_{rs}^{ik}</m> in der Umgebung der Stelle <m>x_h = x_h^0</m>, <m>u_k = u_k^0</m> holomorph, und ist <m>\varphi_i</m> eine arbiträre Function der in Bezug auf <m>u_i</m> parametrischen Variabeln <m>x_h</m>, die an der Stelle <m>x_j = x_j^0</m> holomorph ist und den Werth <m>u_i^0</m> annimmt, so giebt es ein und nur ein System von Functionen <m>u_i</m> der Variabeln <m>x_h</m>, die an der Stelle <m>x_h = x_h^0</m> holomorph sind, dem unbeschränkt integrabeln System (<xref ref="weber-1897-2-eq-I-4" text="custom">4</xref>) identisch genügen, und sich resp. auf <m>\varphi_i</m> reduciren, wenn die in Bezug auf <m>u_i</m> principalen Variabeln <m>x_l</m> die Werthe <m>x_l^0</m> annehmen.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 8 -->
+        <paragraphs xml:id="weber-1897-2-art-8">
+            <title>8</title>
+            <p>
+                Indem wir zu den Bezeichnungen der Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> zurückkehren, betrachten wir das folgende System linearer partieller Differentialgleichungen 1. O.:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-I-5">\left\{\begin{array}{ll}
+                    \dfrac{\partial p_a^b}{\partial x_{a'}} = \psi_{aa'}^b, \amp \dfrac{\partial p_{a'}^b}{\partial x_a} = \psi_{aa'}^b,\\[2ex]
+                    \dfrac{\partial p_a^b}{\partial x_l} = \psi_{al}^b, \amp \dfrac{\partial p_l^b}{\partial x_a} = \psi_{al}^b,\\[2ex]
+                    \dfrac{\partial p_g^h}{\partial x_{g'}} = \dfrac{\partial p_{g'}^h}{\partial x_g}, \amp \dfrac{\partial z^k}{\partial x_i} = p_i^k. \quad (i = 1 \dots m;\ k = 1 \dots n)
+                    \end{array}\right. \tag{5}</mrow>
+                </md>
+                In diesen Gleichungen durchlaufen die Zahlenpaare <m>(a, b)</m> <m>(a' b)</m> alle Paare der 1. Classe; für jedes einzelne Werthsystem <m>(a, b)</m> ist
+                <!-- page 550 (PDF 554) -->
+                ferner <m>l</m> auf alle mögliche Arten so zu wählen, dass <m>(l, b)</m> der 2. Classe angehört. Die Zahlenpaare <m>(g, h)</m> <m>(g', h)</m> durchlaufen alle Paare der 2. Classe, und zwar so, dass stets <m>g' \lt g</m>; in den Ausdrücken <m>\varphi_{ij}^k</m><!-- Printed \varphi^k_{ij} (not \psi); kept as printed. --> endlich sind die parametrischen Ableitungen in der Form <m>\frac{\partial p_{g'}^b}{\partial x_g}</m> zu schreiben, wo <m>g' \leq g</m>.
+            </p>
+            <p>
+                Bezeichnen wir nun die Grössen
+                <md>
+                    <mrow>z^1 \dots z^n,\ p_1^1 \dots p_1^n,\ p_2^1 \dots p_m^n</mrow>
+                </md>
+                in der hier hingeschriebenen Reihenfolge mit <m>u_1, u_2 \dots u_p</m> <m>\big(p = n(m + 1)\big)</m>, so geht das System (<xref ref="weber-1897-2-eq-I-5" text="custom">5</xref>) über in ein unbeschränkt integrables canonisches System der Form (<xref ref="weber-1897-2-eq-I-4" text="custom">4</xref>), wie aus den Bemerkungen der Nr. <xref ref="weber-1897-2-art-4" text="custom">4</xref> und der Entstehungsweise der Ausdrücke <m>\psi_{ij}^k</m> unmittelbar hervorgeht, und zwar sind in Bezug auf die Functionen <m>z</m>, <m>p_a^b</m> alle Variabeln <m>x</m> principal, dagegen:
+                <md>
+                    <mrow>\begin{array}{llll}
+                    \text{für } p_{\mu+1}^{\nu+1} \dots p_{\mu+1}^n\colon \amp x_1 \dots x_\mu \amp \text{principal}, \ x_{\mu+1} \dots x_m \amp \text{parametrisch};\\
+                    \text{„ } \ p_{\mu+2}^1 \dots p_{\mu+2}^n\colon \amp x_1 \dots x_{\mu+1} \amp \quad\text{„}\quad, \ x_{\mu+2} \dots x_m \amp \qquad\text{„}\qquad ;\\
+                    \cdot \ \ \cdot \ \ \cdot \ \ \cdot \ \ \cdot \ \ \cdot \amp \cdot \ \ \cdot \ \ \cdot \ \ \cdot \amp \cdot \ \ \cdot \ \ \cdot \ \ \cdot \ \ \cdot \ \ \cdot \amp \cdot \ \ \cdot \ \ \cdot \ \ \cdot \ \ \cdot\\
+                    \text{„ } \ p_m^1 \ \dots p_m^n \ \colon \amp x_1 \dots x_{m-1} \amp \quad\text{„}\quad, \ x_m \amp \qquad\text{„}\qquad .
+                    \end{array}</mrow>
+                </md>
+                Wir verstehen nun unter <m>\overline{x}_i</m>, <m>\overline{z}^k</m>, <m>\overline{p}_i^k</m> <m>n(m + 1) + m</m> willkürliche Constante, ferner für jedes Zahlenpaar <m>(g, h)</m> der II. Classe unter <m>\pi_g^h</m> eine arbiträre Function der Variabeln <m>x_g</m>, <m>x_{g+1} \dots x_m</m>, die sich an der Stelle <m>x_i = \overline{x}_i</m> holomorph verhält und auf die Constante <m>\overline{p}_g^h</m> reducirt; sind nun die Functionen <m>\varphi_a^b</m> in der Umgebung der Stelle <m>\overline{x}, \overline{z}, \overline{p}_g^h</m> holomorph, so existirt nach Nr. <xref ref="weber-1897-2-art-7" text="custom">7</xref> ein und nur ein den Gleichungen (<xref ref="weber-1897-2-eq-I-5" text="custom">5</xref>) identisch genügendes System von Functionen <m>z^i, p_i^k</m> von der Beschaffenheit, dass <m>z^i</m>, <m>p_a^b</m> für <m>x_1 = \overline{x}_1 \dots x_m = \overline{x}_m</m> bez. die Werthe <m>\overline{z}^i</m>, <m>\overline{p}_a^b</m> annehmen, während sich die Grössen <m>p_g^h</m> für <m>x_1 = \overline{x}_1 \dots x_{g-1} = \overline{x}_{g-1}</m> bez. auf die arbiträren Funktionen <m>\pi_g^h</m> reduciren. Substituiren wir die so definirten Functionen <m>z^i</m>, <m>p_i^k</m> in die Gleichungen (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>), so gehen die linken Seiten derselben über in Functionen von <m>x_1 \dots x_n</m><!-- Printed x_n; kept as printed. -->, deren Ableitungen wegen (<xref ref="weber-1897-2-eq-I-5" text="custom">5</xref>) identisch verschwinden, d. h. in Constante; die vorhin erhaltenen Functionen <m>z^1 \dots z^n</m> sind also Integrale des gegebenen Systems <m>J</m>, wenn die Integrationsconstanten den Bedingungen
+                <md>
+                    <mrow>-\overline{p}_a^b + \varphi_a^b(\overline{x}, \overline{z}, \overline{p}_g^h) = 0</mrow>
+                </md>
+                unterworfen werden.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 9 -->
+        <paragraphs xml:id="weber-1897-2-art-9">
+            <title>9</title>
+            <p>
+                Man kann mit Hülfe von Quadraturen <m>\nu</m> Functionen <m>\zeta^i (i = 1 \dots \nu)</m>, der Variabeln <m>x_{\mu+2} \dots x_m</m> auf eine einzige Weise so bestimmen, dass man identisch hat:
+                <md>
+                    <mrow>\frac{\partial \zeta^i}{\partial x_{\mu+2}} \equiv \pi_{\mu+2}^i,</mrow>
+                </md>
+                <!-- page 551 (PDF 555) -->
+                dass sich ferner die Ableitungen
+                <md>
+                    <mrow>\frac{\partial \zeta^i}{\partial x_{\mu+s}} \quad (s = 3, 4 \dots m - \mu)</mrow>
+                </md>
+                für
+                <md>
+                    <mrow>x_{\mu+2} = \overline{x}_{\mu+2} \dots x_{\mu+s-1} = \overline{x}_{\mu+s-1}</mrow>
+                </md>
+                bez. auf die arbiträren Functionen <m>\pi_{\mu+s}^i</m> reduciren, und überdies <m>\zeta^i</m> an der Stelle <m>\overline{x}</m> den Werth <m>\overline{z}^i</m> annimmt; desgleichen giebt es ein einziges System von Functionen <m>\zeta^k (k = \nu + 1 \dots n)</m> der Variabeln <m>x_{\mu+1} \dots x_m</m>, derart, dass:
+                <md>
+                    <mrow>\frac{\partial \zeta^k}{\partial x_{\mu+1}} \equiv \pi_{\mu+1}^k,</mrow>
+                </md>
+                ferner die Ableitungen
+                <md>
+                    <mrow>\frac{\partial \zeta^k}{\partial x_{\mu+s}} \quad (s = 2, 3 \dots m - \mu)</mrow>
+                </md>
+                für
+                <md>
+                    <mrow>x_{\mu+1} = \overline{x}_{\mu+1} \dots x_{\mu+s-1} = \overline{x}_{\mu+s-1}</mrow>
+                </md>
+                bez. in die Ausdrücke <m>\pi_{\mu+s}^k</m> übergehen, endlich <m>\zeta^k</m> an der Stelle <m>\overline{x}</m> den Werth <m>\overline{z}^k</m> erhält; umgekehrt sind bei willkürlicher Wahl der Functionen <m>\zeta</m> die <m>\pi_g^h</m> durch obige Bedingungen eindeutig bestimmt; hieraus ergiebt sich mit Hülfe der vorigen Nr. das folgende Theorem:
+            </p>
+            <!-- The original prints this statement in italics, inside quotation marks „...“, as part of the paragraph. -->
+            <theorem xml:id="weber-1897-2-thm-allg-integral">
+                <statement>
+                    <p>
+                        Es seien <m>\zeta^1 \dots \zeta^\nu</m> arbiträre Functionen von <m>x_{\mu+2} \dots x_m</m>, ferner <m>\zeta^{\nu+1} \dots \zeta^n</m> ebensolche von <m>x_{\mu+1} \dots x_m</m>; für <m>x_i = \overline{x}_i</m> gehe <m>\zeta^i</m> in <m>\overline{z}^i</m>, <m>\frac{\partial \zeta^h}{\partial x_g}</m> in <m>\overline{p}_g^h</m> über. Sind dann die Functionen <m>\varphi_a^b</m> an der Stelle <m>\overline{x}</m>, <m>\overline{z}</m>, <m>\overline{p}_g^h</m> holomorph, so giebt es ein und nur ein an der Stelle <m>\overline{x}_1 \dots \overline{x}_m</m> reguläres Integralsystem <m>z^1 \dots z^n</m> des Involutionssystems <m>J</m>, von der Beschaffenheit, dass <m>z^1 \dots z^\nu</m> für
+                        <md>
+                            <mrow>x_1 = \overline{x}_1 \dots x_{\mu+1} = \overline{x}_{\mu+1}</mrow>
+                        </md>
+                        sich bez. auf <m>\zeta^1 \dots \zeta^\nu</m>, ferner <m>z^{\nu+1} \dots z^n</m> für
+                        <md>
+                            <mrow>x_1 = \overline{x}_1 \dots x_\mu = \overline{x}_\mu</mrow>
+                        </md>
+                        bez. auf <m>\zeta^{\nu+1} \dots \zeta^n</m> reduciren. Wir nennen das so definirte System <m>z^1 \dots z^n</m> das <term>allgemeine Integral</term> von <m>J</m>, in das sonach <m>n - \nu</m> willkürliche Functionen von <m>m - \mu</m> Argumenten, sowie <m>\nu</m> willkürliche Functionen von je <m>m - \mu - 1</m> Argumenten eingehen.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 10 -->
+        <paragraphs xml:id="weber-1897-2-art-10">
+            <title>10</title>
+            <p>
+                Ein Werthsystem <m>z^1 \dots z^n\ x_1 \dots x_m\ p_1^1 \dots p_m^n</m> heisst nach Lie ein <q><em>Element</em></q>; zwei benachbarte.<!-- A full stop is printed here, before "Elemente", with no space. --> Elemente <m>x + dx</m>, <m>z + dz</m>, <m>p_i^k + dp_i^k</m> heissen <q><em>vereinigt liegend</em></q>, wenn die Relationen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-I-6">dz^k = \sum_{i=1}^{m} p_i^k \, dx_i \tag{6}</mrow>
+                </md>
+                erfüllt sind. Eine <m>m - q</m>-fach ausgedehnte Mannigfaltigkeit von Elementen, die den totalen Differentialgleichungen (<xref ref="weber-1897-2-eq-I-6" text="custom">6</xref>) identisch genügt,
+                <!-- page 552 (PDF 556) -->
+                heisse eine <q><em>Element-<m>M_{m-q}</m></em></q>. In der vorliegenden Arbeit wollen wir ausdrücklich nur solche Elementmannigfaltigkeiten betrachten, welche durch Gleichungen der Form:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-I-7">\left\{\begin{array}{ll}
+                    x_s = \xi_s(x_{q+1},\ x_{q+2} \dots x_m), \amp \quad (s = 1 \dots q)\\
+                    z^i = z^i(x_{q+1} \dots x_m), \amp\\
+                    p_i^k = p_i^k\,(x_{q+1} \dots x_m) \amp
+                    \end{array}\right. \tag{7}</mrow>
+                </md>
+                definirt werden können, deren zugehörige Punktmannigfaltigkeit also ebenfalls <m>m - q</m>-fach ausgedehnt ist.
+            </p>
+            <p>
+                Eine Element-<m>M_{m-q}</m>, die den Gleichungen (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) identisch genügt, heisse eine <q><em>Integral-<m>M_{m-q}</m></em></q> von <m>J</m>. Unter Beibehaltung der Bezeichnungsweise der vorigen Nr. existirt eine und nur eine Integral-<m>M_{m-\mu}</m> von <m>J</m>, unter deren Definitionsgleichungen die folgenden enthalten sind:
+                <!-- The last subscript in the second equation is printed as \omega (or an italic w), where m is to be expected; kept as printed. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-I-8">x_s = \overline{x}_s\ (s = 1 \dots \mu); \quad z^k = \zeta^k(x_{\mu+1} \dots x_\omega)\ (k = \nu + 1 \dots n) \tag{8}</mrow>
+                </md>
+                und welche der Bedingung genügt, dass sich die Ausdrücke von <m>z^1 \dots z^\nu</m> für <m>x_{\mu+1} = \overline{x}_{\mu+1}</m> bez. auf <m>\zeta^1 (x_{\mu+2} \dots x_m)</m>, <m>\zeta^2 \dots \zeta^\nu</m> reduciren. Denn das System von <m>\nu</m> Gleichungen in den abhängigen Variabeln <m>z^1 \dots z^\nu</m> und den Independenten <m>x_{\mu+1} \dots x_m</m>, das man erhält, wenn man in den Relationen
+                <md>
+                    <mrow>\frac{\partial z^i}{\partial x_{\mu+1}} = \varphi_{\mu+1}^i \quad (i = 1 \dots \nu)</mrow>
+                </md>
+                für die <m>x_s</m> und <m>z^k</m> ihre Ausdrücke (<xref ref="weber-1897-2-eq-I-8" text="custom">8</xref>) substituirt, besitzt nach der vor. Nr. ein und nur ein System von Integralen <m>z^i(x_{\mu+1} \dots x_m)</m>, das den obigen Festsetzungen entspricht, worauf die noch fehlenden Definitionsgleichungen der gesuchten Integral-<m>M_{m-\mu}</m> sich unmittelbar aus (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) ergeben, wenn man in die Functionen <m>\varphi_a^b</m> für <m>x_1 \dots x_\mu\ z^1 \dots z^n</m> die erhaltenen Ausdrücke in <m>x_{\mu+1} \dots x_m</m> einsetzt. Ebenso erhält man durch Integration des <q>Theilsystems <m>J_\mu</m></q> (vgl. Nr. <xref ref="weber-1897-2-art-5" text="custom">5</xref>) eine und nur eine Integral-<m>M_{m-\mu+1}</m>, welche die soeben bestimmte <m>M_{m-\mu}</m> umfasst; ferner durch Integration des Systems von Gleichungen, aus denen die Theilsysteme <m>J_{\mu-1}</m>, <m>J_\mu</m> bestehen, eine ganz bestimmte Integral-<m>M_{m-\mu+2}</m> etc. Man erkennt so, dass durch die zuerst gefundene Integral-<m>M_{m-\mu}</m> successive eine ganz bestimmte Serie von Integralmannigfaltigkeiten <m>M_{m-\mu+1} \dots M_m</m> festgelegt ist, deren jede die vorhergehende ganz in sich enthält.
+            </p>
+            <p>
+                Der Fall, dass die ersten <m>\mu</m> Definitionsgleichungen der Ausgangs-<m>M_{m-\mu}</m> die allgemeinere Form
+                <md>
+                    <mrow>x_s = \xi_s(x_{\mu+1} \dots x_m) \quad (s = 1 \dots \mu)</mrow>
+                </md>
+                besitzen, wird auf den vorhergehenden zurückgeführt, indem man vermöge der Gleichungen:
+                <!-- page 553 (PDF 557) -->
+                <md>
+                    <mrow>X_s - \overline{X}_s = x_s - \xi_s, \quad s = 1 \dots \mu;</mrow>
+                    <mrow>X_t - \overline{X}_t = x_t - \overline{x}_t, \quad t = \mu + 1 \dots m,</mrow>
+                </md>
+                neue unabhängige Veränderliche <m>X_1 \dots X_m</m> einführt, wodurch weder die Involutionseigenschaft noch die Gestalt der Gleichungen (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) geändert wird.
+            </p>
+            <!-- Set in italics in the original, without a heading. -->
+            <theorem xml:id="weber-1897-2-thm-integral-m">
+                <statement>
+                    <p>
+                        Die allgemeinste Integral-<m>M_{m-\mu}</m> der Form (<xref ref="weber-1897-2-eq-I-7" text="custom">7</xref>) ergiebt sich somit durch Integration eines Hülfssystems von <m>\nu</m> Gleichungen in <m>\nu</m> abhängigen und <m>m - \mu</m> unabhängigen Variabeln, im Falle <m>\nu = 0</m> also ohne jede Integration; die allgemeinste Integral-<m>M_{m-\mu+s}</m> von <m>J</m> durch Integration eines Involutionssystems, bestehend aus <m>\mathsf{N} - sn</m> Gleichungen in <m>n</m> abhängigen und <m>m - \mu + s</m> unabhängigen Veränderlichen.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 11 -->
+        <paragraphs xml:id="weber-1897-2-art-11">
+            <title>11</title>
+            <p>
+                Führt man in das System (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) vermöge der Mayer'schen Transformationsformeln:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-I-9">x_2 = \overline{x}_2 + y_1 y_2 \dots x_\mu = \overline{x}_\mu + y_1 y_\mu, \tag{9}</mrow>
+                    <mrow>x_1 = \overline{x}_1 + y_1,\ x_{\mu+1} = \overline{x}_{\mu+1} + y_{\mu+1} \dots x_m = \overline{x}_m + y_m</mrow>
+                </md>
+                neue Independente <m>y_1 \dots y_m</m> ein, und wird:
+                <md>
+                    <mrow>\frac{\partial z^k}{\partial y_i} = q_i^k, \ \ \psi_a^b \equiv \varphi_a^b(\overline{x}_1 + y_1,\ \overline{x}_2 + y_1 y_2 \dots .\, z^1, \dots z^n, p_g^h)</mrow>
+                </md>
+                gesetzt, so geht das System (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) über in das folgende:
+                <!-- The superscript of the first \psi_1 is printed as t (beside the b of the following \psi^b_2), a misprint for b; kept as printed. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-A2">\left\{\begin{array}{l}
+                    -q_1^b + \psi_1^t +y_2 \psi_2^b + \cdots y_\mu \psi_\mu^b = 0, \quad b = 1 \cdots n;\\
+                    -q_{\mu+1}^c + \psi_{\mu+1}^c = 0, \quad c = 1 \dots \nu;
+                    \end{array}\right. \tag{A''}</mrow>
+                    <mrow>\quad -q_k^b + y_k \psi_k^b = 0, \quad k = 2, 3 \dots \mu;\ b = 1 \dots n.</mrow>
+                </md>
+            </p>
+            <!-- Set in italics in the original, without a heading; the proof follows, beginning "In der That". -->
+            <theorem xml:id="weber-1897-2-thm-J0">
+                <statement>
+                    <p>
+                        Die <m>n + \nu</m> Gleichungen (<xref ref="weber-1897-2-eq-A2" text="custom">A''</xref>) bilden nun für sich genommen ein Involutionssystem <m>J_0</m> in den<!-- The e of "den" is damaged in the print. --> unabhängigen Variabeln <m>y_1, y_{\mu+1}, y_{\mu+2}, \dots y_m</m>, und zwar für beliebige Werthe der als Parameter zu betrachtenden Grössen <m>y_2 \dots y_\mu</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In der That: die Relationen (<xref ref="weber-1897-2-eq-C" text="custom">C</xref>) (<xref ref="weber-1897-2-eq-C1" text="custom">C'</xref>) der Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> bestehen der Annahme nach für alle Werthe der Variabeln <m>x, z, p_g^h</m>, also auch, wenn man die <m>x</m> durch ihre Ausdrücke (<xref ref="weber-1897-2-eq-I-9" text="custom">9</xref>), die <m>p_g^h</m> durch <m>q_g^h</m> ersetzt. Wir fassen nun nach erfolgter Substitution eine bestimmte der Relationen (<xref ref="weber-1897-2-eq-C" text="custom">C</xref>) oder (<xref ref="weber-1897-2-eq-C1" text="custom">C'</xref>) ins Auge, lassen darin <m>a</m> successive die Werthe <m>1, 2 \dots \mu</m> annehmen, multipliciren die so erhaltenen, den Indices <m>a = 2, 3 \dots \mu</m> entsprechenden Gleichungen bez. mit <m>y_2 \dots y_\mu</m> und addiren sie zu der dem Index <m>a = 1</m> entsprechenden Gleichung; verfahren wir analog mit allen Beziehungen (<xref ref="weber-1897-2-eq-C" text="custom">C</xref>) (<xref ref="weber-1897-2-eq-C1" text="custom">C'</xref>), so erhalten wir gerade die Bedingungen dafür, dass die Gleichungen (<xref ref="weber-1897-2-eq-A2" text="custom">A''</xref>) ein Involutionssystem darstellen. Nach Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> besitzen dieselben also ein und nur ein Integral <m>z_0^1(y_1 \dots y_m) \dots z_0^n(y_1 \dots y_m)</m> von der Beschaffenheit, dass <m>z_0^s (s = 1 \dots \nu)</m> für <m>y_1 = 0</m>, <m>y_{\mu+1} = 0</m> in den arbiträren
+                <!-- page 554 (PDF 558) -->
+                Ausdruck <m>\zeta^s(\overline{x}_{\mu+2} + y_{\mu+2}, \dots \overline{x}_m + y_m)</m> übergeht, während sich die Functionen <m>z_0^t (t = \nu + 1 \dots n)</m> für <m>y_1 = 0</m> bezw. auf die willkürlichen Functionen <m>\zeta^t(\overline{x}_{\mu+1} + y_{\mu+1} \dots \overline{x}_m + y_m)</m> reduciren. Ersetzt man in den <m>z_0^i</m>, welche die Parameter <m>y_2 \dots y_\mu</m> augenscheinlich nur in den Verbindungen <m>y_1 y_2, \dots y_1 y_\mu</m> enthalten, die <m>y_i</m> durch ihre aus (<xref ref="weber-1897-2-eq-I-9" text="custom">9</xref>) folgenden Ausdrücke, so erhält man gerade wieder die in Nr. <xref ref="weber-1897-2-art-9" text="custom">9</xref> definirten Integralfunctionen <m>z^1 \dots z^n</m> des gegebenen Systems <m>J</m>.
+            </p>
+            <!-- Set in italics in the original, without a heading. -->
+            <theorem xml:id="weber-1897-2-thm-reduction">
+                <statement>
+                    <p>
+                        Die Integration von <m>J</m> kann sonach auf diejenige eines Involutionssystems <m>J_0</m> von <m>n + \nu</m> Gleichungen in <m>n</m> abhängigen und <m>m - \mu + 1</m> unabhängigen Variabeln zurückgeführt werden.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Capitel II. -->
+    <section xml:id="weber-1897-2-cap-2">
+        <title>Die charakteristische Matrix</title>
+
+        <!-- Original: Nr. 12 -->
+        <paragraphs xml:id="weber-1897-2-art-12">
+            <title>12</title>
+            <p>
+                Indem wir die Bezeichnungen und Voraussetzungen des vorigen Capitels beibehalten, schreiben wir
+                <!-- L and P are printed upright (roman) here, M in the theorem below sans-serif. -->
+                <md>
+                    <mrow>\mathrm{L}_i^k \equiv \sum_{s=1}^{m} \mathrm{P}_{is}^k \lambda_s \quad (\text{vgl. Nr. } 6),</mrow>
+                </md>
+                worin <m>\lambda_1 \dots \lambda_m</m> unbestimmte Grössen bedeuten. Das rechteckige Schema
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-D">\left\| \begin{array}{l} \mathrm{L}_1^1,\ \mathrm{L}_2^1 \dots \mathrm{L}_N^1\\ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot\\ \mathrm{L}_1^n,\ \mathrm{L}_2^n \dots \mathrm{L}_N^n \end{array} \right\| \tag{D}</mrow>
+                </md>
+                werde die <q><em>charakteristische Matrix</em></q> des Involutionssystems <m>J</m> genannt. Wir wollen nunmehr folgendes Theorem beweisen:
+            </p>
+            <!-- The original prints both statements in italics, each inside quotation marks „...“, joined by the upright words "mit andern Worten:". -->
+            <theorem xml:id="weber-1897-2-thm-char-matrix">
+                <statement>
+                    <p>
+                        Bedeuten die Grössen <m>x, z, p_i^k</m> irgend welche den Relationen (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) genügende Constanten, und interpretirt man die Variabeln <m>\lambda_1, \lambda_2 \dots \lambda_m</m> als homogene Punktcoordinaten eines <m>m - 1</m>-fach ausgedehnten Raums, so stellen die Gleichungen, die man durch Nullsetzen aller <m>n</m>-reihigen Determinanten der charakteristischen Matrix (<xref ref="weber-1897-2-eq-D" text="custom">D</xref>) erhält, eine <m>m - \mu - 1</m>-fach ausgedehnte Punktmannigfaltigkeit <m>\mathsf{M}</m> der Ordnung <m>n - \nu</m> dar, mit andern Worten: Zu jedem beliebig gewählten System von Werthen <m>\lambda_{\mu+1}, \lambda_{\mu+2} \dots \lambda_m</m> giebt es <m>n - \nu</m> Werthsysteme der Variabeln <m>\lambda_1 \dots \lambda_\mu</m>, welche alle <m>n</m>-reihigen Determinanten von (<xref ref="weber-1897-2-eq-D" text="custom">D</xref>) annulliren.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 13 -->
+        <paragraphs xml:id="weber-1897-2-art-13">
+            <title>13</title>
+            <p>
+                Für die aufgelöste Form (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) von <m>J</m> hat die charakteristische Matrix folgende Gestalt
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-D1">\left\| \begin{array}{l} L_1^{11} \dots L_1^{n1},\ L_2^{11} \dots L_\mu^{n1},\ L_{\mu+1}^{11} \dots L_{\mu+1}^{\nu 1}\\ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\ L_1^{1n} \dots L_1^{nn},\ L_2^{1n} \dots L_\mu^{nn},\ L_{\mu+1}^{1n} \dots L_{\mu+1}^{\nu n} \end{array} \right\|, \tag{D'}</mrow>
+                </md>
+                <!-- page 555 (PDF 559) -->
+                worin gesetzt ist:
+                <!-- In the second line the superscript of P is printed l h (not b h); kept as printed. -->
+                <md>
+                    <mrow>L_a^{bj} \equiv \lambda_a \delta_{bj} + \sum_{s=\mu+2}^{m} \lambda_s P_{as}^{bj}, \quad j = 1, 2 \dots \nu,</mrow>
+                    <mrow>L_a^{bh} \equiv \lambda_a \delta_{bh} + \sum_{s=\mu+2}^{m} \lambda_s P_{as}^{lh}, \quad h = \nu + 1 \dots n</mrow>
+                    <mrow>\qquad\qquad (\delta_{ik} = 0,\ \delta_{ii} = -1).</mrow>
+                </md>
+                Substituiren wir nun in die Relationen (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) für die <m>p_a^b</m> ihre aus (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) folgenden Werthe und differentiiren die erhaltenen Identitäten nach <m>p_g^h</m>, so kommt:
+                <md>
+                    <mrow>\sum_{a,b} \mathrm{P}_{ia}^b P_{ag}^{bh} + \mathrm{P}_{ig}^h = 0,</mrow>
+                </md>
+                woraus sofort folgt:
+                <md>
+                    <mrow>\mathrm{L}_i^k \equiv \sum_{a,b} \mathrm{P}_{ia}^b L_a^{bk} \quad (i = 1 \dots N,\ k = 1 \dots n).</mrow>
+                </md>
+                Umgekehrt lassen sich die <m>nN</m> Grössen <m>L_a^{bk}</m> linear durch die <m>\mathrm{L}_i^k</m> darstellen, da die <m>N</m>-reihige Determinante:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-II-1">\left\| \begin{array}{l} \mathrm{P}_{11}^1 \dots \mathrm{P}_{11}^n,\ \mathrm{P}_{12}^1 \dots \mathrm{P}_{1\mu}^n,\ \mathrm{P}_{1,\mu+1}^1 \dots \mathrm{P}_{1,\mu+1}^\nu\\ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\ \mathrm{P}_{N1}^1 \dots \mathrm{P}_{N1}^n,\ \mathrm{P}_{N2}^1 \dots \mathrm{P}_{N\mu}^n,\ \mathrm{P}_{N,\mu+1}^1 \dots \mathrm{P}_{N,\mu+1}^\nu \end{array} \right\| \tag{1}</mrow>
+                </md>
+                der Annahme nach vermöge (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) nicht Null ist. Die <m>n</m>-reihigen Determinanten der Matrices (<xref ref="weber-1897-2-eq-D" text="custom">D</xref>) (<xref ref="weber-1897-2-eq-D1" text="custom">D'</xref>) verschwinden also bez. für dieselben Werthe der <m>\lambda_s</m>, wenn das Element <m>x, z, p_i^k</m> innerhalb der durch (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) definirten Mannigfaltigkeit beliebig gewählt ist, und es genügt somit, das Theorem der vorigen Nr. für die Matrix (<xref ref="weber-1897-2-eq-D1" text="custom">D'</xref>) zu erweisen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 14 -->
+        <paragraphs xml:id="weber-1897-2-art-14">
+            <title>14</title>
+            <p>
+                Wir betrachten die folgenden beiden Matrices, von denen die erste einen Bestandtheil von (<xref ref="weber-1897-2-eq-D1" text="custom">D'</xref>) bildet:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-alpha">\left\| \begin{array}{l} L_a^{11} \ \dots L_a^{n1} \ ,\ L_{\mu+1}^{11} \dots L_{\mu+1}^{\nu 1}\\ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\ L_a^{1n} \ \dots L_a^{nn} \ ,\ L_{\mu+1}^{1n} \dots L_{\mu+1}^{\nu n} \end{array} \right\|, \tag{$\alpha$}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-beta">\left\| \begin{array}{l} L_{\mu+1}^{11} \dots L_{\mu+1}^{1n},\ \Theta_a^{11} \ \dots \Theta_a^{1\nu}\\ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\ L_{\mu+1}^{\nu 1} \dots L_{\mu+1}^{\nu n},\ \Theta_a^{\nu 1} \ \dots \Theta_a^{\nu\nu} \end{array} \right\| \tag{$\beta$}</mrow>
+                </md>
+                hierin ist
+                <md>
+                    <mrow>\Theta_a^{ik} \equiv -L_a^{ik} + \sum_{s=\mu+2}^{m} \lambda_s K_{\mu+1,as}^{ik}</mrow>
+                </md>
+                <!-- page 556 (PDF 560) -->
+                gesetzt, die Grössen <m>K_{\mu+1,as}^{ik}</m> haben die in Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> erklärte Bedeutung; unter <m>a</m> ist eine beliebige Zahl der Reihe <m>1 \dots \mu</m> zu verstehen. Die Relationen (<xref ref="weber-1897-2-eq-C" text="custom">C</xref>) der Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> drücken aus, dass für beliebige Werthe der <m>\lambda_i</m> und für alle Indices <m>h = 1, 2, \dots n</m>; <m>l = 1, 2, \dots \nu</m> die folgende Identität besteht:
+                <md>
+                    <mrow>\sum_{s=1}^{n} L_a^{sh} L_{\mu+1}^{ls} + \sum_{t=1}^{\nu} L_{\mu+1}^{th} \Theta_a^{lt} \equiv 0,</mrow>
+                </md>
+                d. h. also, dass die beiden Matrices (<xref ref="weber-1897-2-eq-alpha" text="custom"><m>\alpha</m></xref>) (<xref ref="weber-1897-2-eq-beta" text="custom"><m>\beta</m></xref>) für jedes Werthsystem der <m>\lambda</m> einander <em>correspondiren</em><fn xml:id="weber-1897-2-fn-9">Vgl. z. B. Gordan-Kerschensteiner, <pubtitle>Vorlesungen über Invariantentheorie</pubtitle> I Leipzig 1885. pag. 94ff.</fn>. Eine beliebige <m>n</m>-reihige Determinante des Schema's (<xref ref="weber-1897-2-eq-alpha" text="custom"><m>\alpha</m></xref>) ist demnach bis auf das Zeichen identisch gleich dem Product einer Function <m>K_a</m> der Variabeln <m>\lambda</m> in die complementäre <m>\nu</m>-reihige Determinante von (<xref ref="weber-1897-2-eq-beta" text="custom"><m>\beta</m></xref>). Aber die ganz-rationalen homogenen Functionen der <m>\lambda</m>, welche durch die <m>\nu</m>-reihigen Determinanten von (<xref ref="weber-1897-2-eq-beta" text="custom"><m>\beta</m></xref>) dargestellt werden, besitzen keinen gemeinsamen, von den <m>\lambda_i</m> abhängigen Factor, da die beiden Determinanten, welche aus den ersten, resp. letzten <m>\nu</m> Colonnen von (<xref ref="weber-1897-2-eq-beta" text="custom"><m>\beta</m></xref>) bestehen, von <m>\lambda_a</m> bezw. <m>\lambda_{\mu+1}</m> frei sind, und resp. die Glieder <m>(-\lambda_{\mu+1})^\nu</m>, <m>(-\lambda_a)^\nu</m> enthalten. <em>Der gemeinschaftliche Factor <m>K_a</m> aller <m>n</m>-reihigen Determinanten von</em> (<xref ref="weber-1897-2-eq-alpha" text="custom"><m>\alpha</m></xref>) <em>ist demnach ein ganzrationaler homogener Ausdruck <m>n - \nu</m>. Grades in <m>\lambda_a, \lambda_{\mu+1}, \lambda_{\mu+2} \dots \lambda_m</m>,</em> der augenscheinlich das Glied <m>(-\lambda_a)^{n-\nu}</m> enthält, und dessen Coefficienten in den Grössen <m>P_{ag}^{bh}</m> rational sind.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 15 -->
+        <paragraphs xml:id="weber-1897-2-art-15">
+            <title>15</title>
+            <p>
+                Durch die erhaltenen Resultate ist unser Theorem im Falle <m>\mu = 1</m> bereits bewiesen. In diesem Falle nämlich ist das Verschwinden aller <m>n</m>-reihigen Determinanten von (<xref ref="weber-1897-2-eq-alpha" text="custom"><m>\alpha</m></xref>) äquivalent mit einer einzigen ganzrationalen homogenen Gleichung <m>n - \nu</m>. Grades in <m>\lambda_1 \lambda_2 \dots \lambda_m</m>:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-II-2">K(\lambda_1, \lambda_2 \dots \lambda_m) = 0. \tag{2}</mrow>
+                </md>
+                Wir wollen die Form <m>K</m> gelegentlich als die <q><em>charakteristische Form</em></q> des Involutionssystems <m>J</m> <m>(\mu = 1)</m> bezeichnen.
+            </p>
+            <p>
+                Diese Thatsache lässt sich auch unmittelbar aus den Bemerkungen der Nr. <xref ref="weber-1897-2-art-6" text="custom">6</xref> erschliessen. Darnach existiren nämlich <m>\mathsf{N}' = \nu</m> linear unabhängige Systeme von je <m>m\mathsf{N}</m> Functionen <m>\alpha_{il}^s (s = 1 \dots \nu)</m> der Grössen <m>x, z, p_i^k</m> von der Beschaffenheit, dass für beliebige Werthe der zweiten Ableitungen <m>r_{ij}^k</m> die Identitäten stattfinden:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-II-3">\sum_{i=1}^{N} \sum_{l=1}^{m} \alpha_{il}^s f_{il} = 0 \quad (s = 1 \dots \nu) \tag{3}</mrow>
+                </md>
+                Hieraus folgen die Beziehungen:
+                <!-- page 557 (PDF 561) -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-II-4">\sum_{i=1}^{N} \sum_{l=1}^{m} \alpha_{il}^s \mathsf{M}_{il} \equiv 0, \quad \sum_{i=1}^{N} \alpha_{ij}^s \, \mathsf{P}_{il}^k + \sum_{i=1}^{N} \alpha_{il}^s \, \mathsf{P}_{ij}^k \equiv 0 \tag{4}</mrow>
+                    <mrow>\qquad\qquad (l, j = 1 \dots m;\ k = 1 \dots n).</mrow>
+                </md>
+                Setzt man demnach
+                <md>
+                    <mrow>\pi_i^s \equiv \lambda_1 \alpha_{i1}^s + \lambda_2 \alpha_{i2}^s + \cdots + \lambda_m \alpha_{im}^s,</mrow>
+                </md>
+                so hat man für <m>s = 1 \dots \nu</m>, <m>k = 1 \dots n</m> die Identität
+                <md>
+                    <mrow>\sum \pi_i^s L_i^k \equiv 0,</mrow>
+                </md>
+                d. h. die Matrix der Ausdrücke <m>\pi_i^s</m> ist zu (<xref ref="weber-1897-2-eq-D" text="custom">D</xref>) correspondirend, woraus das Theorem der Nr. <xref ref="weber-1897-2-art-12" text="custom">12</xref> für den Fall <m>\mu = 1</m> wie oben gefolgert wird.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 16 -->
+        <paragraphs xml:id="weber-1897-2-art-16">
+            <title>16</title>
+            <p>
+                Wir wenden uns nun zu dem allgemeinen Fall <m>\mu \gt 1</m>. Da sich unter den Definitionsgleichungen der im Theorem genannten Mannigfaltigkeit <m>\mathsf{M}</m> die <m>\mu</m> Gleichungen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-II-5">K_1 = 0,\ K_2 = 0 \dots K_\mu = 0 \tag{5}</mrow>
+                </md>
+                vorfinden, so ist die Dimensionszahl von <m>\mathsf{M}</m> sicher <m>\leq m - \mu - 1</m>; erreicht sie diese Zahl und ist <m>r</m> die Ordnung von <m>\mathsf{M}</m>, so dass bei beliebigen Werthen von <m>\lambda_{\mu+1} \dots \lambda_m</m> die ev. theilweise coincidirenden <m>r</m> Werthsysteme <m>\lambda_1^{(s)} \dots \lambda_\mu^{(s)} (s = 1 \dots r)</m> alle <m>n</m>-reihigen Determinanten von (<xref ref="weber-1897-2-eq-D1" text="custom">D'</xref>), also auch von (<xref ref="weber-1897-2-eq-D" text="custom">D</xref>) annulliren, so ist der in den <m>\lambda_a, \lambda_{\mu+1} \dots \lambda_m</m> ganzrationale homogene Ausdruck
+                <md>
+                    <mrow>\prod_{s=1}^{r} (-\lambda_a + \lambda_a^{(s)})</mrow>
+                </md>
+                augenscheinlich als Factor in <m>K_a</m> enthalten, also ist <m>r \leq n - \nu</m>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 17 -->
+        <paragraphs xml:id="weber-1897-2-art-17">
+            <title>17</title>
+            <p>
+                Um den Beweis für <m>\mu \gt 1</m> zu Ende zu führen, verstehen wir unter <m>a'</m> eine von <m>a</m> verschiedene Zahl der Reihe <m>1 \dots \mu</m> und setzen:
+                <md>
+                    <mrow>\mathsf{H}_{aa'}^{bk} \equiv \sum_{s=\mu+2}^{m} \lambda_s (K_{aa's}^{bk} - K_{a'as}^{bk});</mrow>
+                </md>
+                dann sagen die Relationen (<xref ref="weber-1897-2-eq-B" text="custom">B</xref>) der Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> aus, dass für beliebige <m>\lambda</m> und alle Indicespaare <m>p, q = 1 \dots n</m> die Identität
+                <md>
+                    <mrow>0 \equiv \sum_{s=1}^{n} (-L_a^{sp} L_{a'}^{qs} + L_{a'}^{sp} L_a^{qs})</mrow>
+                    <mrow>\quad + \sum_{l=1}^{\nu} L_{\mu+1}^{lp} \mathsf{H}_{aa'}^{ql}</mrow>
+                </md>
+                stattfindet. Hieraus und aus den Entwickelungen der Nr. <xref ref="weber-1897-2-art-14" text="custom">14</xref> ergiebt sich, dass die folgenden beiden Matrices:
+                <!-- page 558 (PDF 562) -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-gamma">\left\| \begin{array}{l} L_a^{11} \ \dots \ L_a^{n1} \ ,\ L_{a'}^{11} \dots L_{a'}^{n1},\ L_{\mu+1}^{11} \dots L_{\mu+1}^{\nu 1}\\ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\ L_a^{1n} \ \dots \ L_a^{nn} \ ,\ L_{a'}^{1n} \dots L_{a'}^{nn},\ L_{\mu+1}^{1n} \dots L_{\mu+1}^{\nu n} \end{array} \right\|, \tag{$\gamma$}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-delta">\left\| \begin{array}{l}
+                    -L_{a'}^{11} \ \cdots -L_{a'}^{1n} \ ,\ L_a^{11} \cdots L_a^{1n},\ \mathsf{H}_{aa'}^{11} \ \cdots \ \mathsf{H}_{aa'}^{1\nu}\\
+                    \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\
+                    -L_{a'}^{n1} \ \cdots -L_{a'}^{nn} \ ,\ L_a^{n1} \cdots L_a^{nn},\ \mathsf{H}_{aa'}^{n1} \ \cdots \ \mathsf{H}_{aa'}^{n\nu}\\
+                    \ \ L_{\mu+1}^{11} \cdots \ \ L_{\mu+1}^{1n},\ 0, \cdots 0, \ \ \Theta_a^{11} \ \cdots \Theta_a^{1\nu}\\
+                    \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\
+                    \ \ L_{\mu+1}^{\nu 1} \cdots \ \ L_{\mu+1}^{\nu n},\ 0, \cdots 0, \ \ \Theta_a^{\nu 1} \ \cdots \Theta_a^{\nu\nu}
+                    \end{array} \right\| \tag{$\delta$}</mrow>
+                </md>
+                für beliebige <m>\lambda</m> einander correspondiren, und zwar ist jede <m>n + \nu</m>-reihige Determinante von (<xref ref="weber-1897-2-eq-delta" text="custom"><m>\delta</m></xref>) bis aufs Zeichen identisch gleich der zu ihr complementären <m>n</m>-reihigen Determinante von (<xref ref="weber-1897-2-eq-gamma" text="custom"><m>\gamma</m></xref>) multiplicirt mit der Determinante
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-II-6">|\Theta_a^{ik}| \quad i, k = 1, 2 \dots \nu \tag{6}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 18 (the first of two numbers printed "18.") -->
+        <paragraphs xml:id="weber-1897-2-art-18">
+            <title>18</title>
+            <p>
+                Wir machen nun für den Augenblick die Annahme, dass wenigstens <em>eine</em> der <m>\mu</m> Gleichungen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-II-7">\Delta_a \equiv \left| \begin{array}{l} L_a^{11} \cdots L_a^{n1}\\ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot\\ L_a^{1n} \cdots L_a^{nn} \end{array} \right| = 0 \tag{7}</mrow>
+                </md>
+                nicht für <em>beliebige</em> Werthe <m>\lambda_{\mu+1} \dots \lambda_m</m> mehrfach zählende Wurzeln <m>\lambda_a</m> besitze; dass diese Voraussetzung <q>im Allgemeinen</q> zutrifft, folgt schon daraus, dass sich aus den Bedingungen (<xref ref="weber-1897-2-eq-B" text="custom">B</xref>), (<xref ref="weber-1897-2-eq-C" text="custom">C</xref>) der Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> für die Coefficienten eines einzelnen Schemas <m>\Delta_a</m> keine Relationen ableiten lassen.
+            </p>
+            <p>
+                Es genüge also die dem Index <m>a</m> entsprechende Gleichung (<xref ref="weber-1897-2-eq-II-7" text="custom">7</xref>) der genannten Bedingung; substituiren wir nun in die Relation
+                <md>
+                    <mrow>K_a = 0</mrow>
+                </md>
+                für <m>\lambda_{\mu+1} \dots \lambda_m</m> beliebige Constante <m>\lambda_{\mu+1}^0 \dots \lambda_m^0</m> und bezeichnen wir mit <m>\lambda_a^0</m> irgend eine der <m>n - \nu</m> Wurzeln der so erhaltenen algebraischen Gleichung für <m>\lambda_a</m>, so dürfen wir nach dem eben gesagten annehmen, dass für die Werthe <m>\lambda_a^0, \lambda_{\mu+1}^0 \dots \lambda_m^0</m> nicht alle ersten Hauptunterdeterminanten von <m>\Delta_a</m> verschwinden; es sei etwa der zum Element <m>L_a^{11}</m> gehörige Minor nicht null. Ist jetzt (<m>\alpha'</m>) die Matrix, die aus (<xref ref="weber-1897-2-eq-alpha" text="custom"><m>\alpha</m></xref>) entsteht, wenn man ihr die <m>n + 1^{\text{te}}</m> Colonne von (<xref ref="weber-1897-2-eq-gamma" text="custom"><m>\gamma</m></xref>) hinzufügt, so verschwinden alle <m>n</m>-reihigen Determinanten von (<m>\alpha'</m>), wenn man <m>\lambda_a, \lambda_{\mu+1} \dots \lambda_m</m> resp. durch <m>\lambda_a^0, \lambda_{\mu+1}^0 \dots \lambda_m^0</m> und <m>\lambda_{a'}</m> durch einen Werth <m>\lambda_{a'}^0</m> ersetzt, der sich durch <m>\lambda_a^0 \dots \lambda_m^0</m> rational darstellen lässt. Nach dem
+                <!-- page 559 (PDF 563) -->
+                Ergebniss der vor. Nummer verschwinden nun für die genannten Werthe der <m>\lambda</m> auch alle <m>n + \nu</m>-reihigen Determinanten von (<xref ref="weber-1897-2-eq-delta" text="custom"><m>\delta</m></xref>), welche zu den (auch in (<xref ref="weber-1897-2-eq-gamma" text="custom"><m>\gamma</m></xref>) enthaltenen) Determinanten von (<m>\alpha'</m>) bezw. complementär sind, d. h. die <m>n + 2^{\text{te}}</m>, <m>n + 3^{\text{te}} \dots 2n^{\text{te}}</m> Colonne miteinander gemein haben, mithin, da unter den <m>n - 1</m>-reihigen aus diesen Colonnen gebildeten Determinanten auch der oben genannte nicht verschwindende Minor von <m>\Delta_a</m> sich vorfindet, <em>überhaupt alle <m>n + \nu</m>-reihigen Determinanten von</em> (<xref ref="weber-1897-2-eq-delta" text="custom"><m>\delta</m></xref>). Aber die Determinante (<xref ref="weber-1897-2-eq-II-6" text="custom">6</xref>) ist für das wiederholt genannte Werthsystem der <m>\lambda</m> von Null verschieden, da sonst wegen:
+                <md>
+                    <mrow>\Delta_a \equiv K_a \cdot |\Theta_a^{ik}|</mrow>
+                </md>
+                die Gleichung (<xref ref="weber-1897-2-eq-II-7" text="custom">7</xref>) für <m>\lambda_{\mu+1} = \lambda_{\mu+1}^0 \dots \lambda_m = \lambda_m^0</m> entgegen unserer Voraussetzung die <em>mehrfach</em> zählende Wurzel <m>\lambda_a^0</m> besässe; <em>es giebt also nach Nr. <xref ref="weber-1897-2-art-17" text="custom">17</xref> zu jedem beliebigen System von Constanten <m>\lambda_{\mu+1}^0 \dots \lambda_m^0</m> <m>n - \nu</m> verschiedene Werthepaare <m>\lambda_a^0</m>, <m>\lambda_{a'}^0</m> von der Beschaffenheit, dass diese Werthe der <m>\lambda</m> alle <m>n</m>-reihigen Determinanten von</em> (<xref ref="weber-1897-2-eq-gamma" text="custom"><m>\gamma</m></xref>) <em>annulliren.</em> Lässt man nun den Index <m>a'</m> alle Zahlen <m>1 \dots \mu</m> mit Ausnahme von <m>a</m> durchlaufen, so folgt die Richtigkeit unseres Theorems unter den zu Anfang dieser Nr. gemachten Voraussetzungen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 18 (printed "18." a second time; the next number is 19) -->
+        <paragraphs xml:id="weber-1897-2-art-18b">
+            <title>18</title>
+            <p>
+                Besitzen alle <m>\mu</m> Gleichungen (<xref ref="weber-1897-2-eq-II-7" text="custom">7</xref>) für beliebige Werthe von <m>\lambda_{\mu+1} \dots \lambda_m</m> mehrfach zählende Wurzeln, so denken wir uns die Constanten <m>P_{ag}^{bh}</m> unendlich wenig derart variirt, dass diese Besonderheit nicht mehr stattfindet, die Bedingungen (<xref ref="weber-1897-2-eq-B" text="custom">B</xref>), (<xref ref="weber-1897-2-eq-C" text="custom">C</xref>) der Nr. <xref ref="weber-1897-2-art-3" text="custom">3</xref> aber nach wie vor erfüllt sind. Für die charakteristische Matrix, die mit Hülfe der variirten Grössen <m>P_{ag}^{bh}</m> gebildet wird, gilt nun das Theorem der Nr. <xref ref="weber-1897-2-art-12" text="custom">12</xref>; durch Rückübergang ergiebt sich sofort, dass die Dimensions- und Ordnungszahl der zur ursprünglichen Matrix gehörigen Punktmannigfaltigkeit <m>\mathsf{M}</m> nicht kleiner sind als bezw. <m>m - \mu - 1</m> und <m>n - \nu</m>, also nach Nr. <xref ref="weber-1897-2-art-16" text="custom">16</xref> mit diesen Zahlen übereinstimmen, vorausgesetzt, dass eventuell irreducible <m>m - \mu - 1</m>-fach ausgedehnte Bestandtheile von <m>\mathsf{M}</m> mit geeigneter Vielfachheit in Rechnung gezogen werden.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 19 -->
+        <paragraphs xml:id="weber-1897-2-art-19">
+            <title>19</title>
+            <p>
+                Wir schreiben
+                <md>
+                    <mrow>\Omega_{ij}^k \equiv \lambda_1 \mathsf{P}_{i1}^k + \lambda_2 \mathsf{P}_{i2}^k + \cdots + \lambda_\mu \mathsf{P}_{i\mu}^k + \lambda_j \mathsf{P}_{ij}^k</mrow>
+                </md>
+                und bilden die <m>m - \mu</m> Matrices:
+                <!-- The label (E_j) has "j = \mu + 1 \cdots m." printed beneath it. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-Ej">\left\| \begin{array}{llll} \Omega_{1j}^1 \amp \Omega_{1j}^2 \amp \cdots \amp \Omega_{1j}^n\\ \ \cdot \amp \ \ \cdot \amp \ \cdot \ \ \ \cdot \amp \ \ \cdot\\ \Omega_{Nj}^1 \amp \Omega_{Nj}^2 \amp \cdots \amp \Omega_{Nj}^n \end{array} \right\|, \tag*{$(E_j)$ $j = \mu + 1 \cdots m.$}</mrow>
+                </md>
+                deren <m>n</m>-reihige Determinanten nach dem Theorem der Nr. <xref ref="weber-1897-2-art-12" text="custom">12</xref> resp. für <m>n - \nu</m> im allgemeinen verschiedene Werthsysteme
+                <!-- page 560 (PDF 564) -->
+                <!-- The page prints the labels (6) and (7) a second time here, after (6) and (7) of Nr. 17 and 18. -->
+                <!-- The index written \varkappa here and in the rest of this number is a letter distinct in shape from the italic x of x_1 on the same page (conventions.md: x / \varkappa not settled). -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-II-6b">\Lambda_{1j}^{(\varkappa)},\ \Lambda_{2j}^{(\varkappa)} \cdots \Lambda_{\mu j}^{(\varkappa)} \quad (\varkappa = 1, 2 \cdots n - \nu) \tag{6}</mrow>
+                </md>
+                der Verhältnisse:
+                <md>
+                    <mrow>-\lambda_1 : \lambda_j,\ -\lambda_2 : \lambda_j,\ \cdots -\lambda_\mu : \lambda_j</mrow>
+                </md>
+                sämmtlich verschwinden. Es sei nun <m>(E)</m> die aus <m>N</m> Zeilen und <m>(m - \mu)\,n</m> Colonnen bestehende Matrix, die durch Nebeneinanderstellung der <m>m - \mu</m> Schemata <m>(E_{\mu+1}) \dots (E_m)</m> erhalten wird. Wir nehmen für den Augenblick an, <em>dass alle <m>n</m>-reihigen Determinanten von <m>(E)</m> verschwinden, wenn in jedem der Theilschemata</em> (<xref ref="weber-1897-2-eq-Ej" text="custom"><m>E_j</m></xref>) <em>die Verhältnisse</em>
+                <md>
+                    <mrow>-\lambda_1 : \lambda_j \cdots -\lambda_\mu : \lambda_j</mrow>
+                </md>
+                <em>resp. durch die Grössen</em> (<xref ref="weber-1897-2-eq-II-6b" text="custom">6</xref>) <em>ersetzt werden, vorausgesetzt, dass der Index</em> <m>(\varkappa)</m> <em>in allen Theilschematen gleich gewählt wird und der Reihe nach die Werthe</em> <m>1, 2, \dots n - \nu</m> <em>annimmt.</em> Durch diese Voraussetzung legen wir den Grössen <m>\mathsf{P}_{ij}^k</m> natürlich eine Serie neuer algebraischer Bedingungen auf. Sind diese erfüllt, <em>so zerfällt die Punktmannigfaltigkeit <m>\mathsf{M}</m> der Nr. 22<!-- Printed "Nr. 22"; the manifold M was introduced in the theorem of Nr. 12. Kept as printed, without a link. --> in <m>n - \nu</m> lineare <m>m - \mu - 1</m>-fach ausgedehnte Punktmannigfaltigkeiten</em>, die bez. durch die Gleichungen:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-II-7b">\lambda_1 + \sum_{j=\mu+1}^{m} \Lambda_{1j}^{(\varkappa)} \lambda_j = 0 \cdots \lambda_\mu + \sum_{j=\mu+1}^{m} \Lambda_{\mu j}^{(\varkappa)} \lambda_j = 0; \quad \varkappa = 1 \cdots n - \nu \tag{7}</mrow>
+                </md>
+                definirt werden; in der That folgt aus unseren Voraussetzungen sofort, dass alle <m>n</m>-reihigen Determinanten von (<xref ref="weber-1897-2-eq-D" text="custom">D</xref>) für beliebige Werthe der Variabeln <m>\lambda_{\mu+1}, \lambda_{\mu+2} \dots \lambda_\mu</m><!-- Printed \lambda_\mu as the last term; kept as printed. --> verschwinden, wenn man für <m>\lambda_1, \dots \lambda_\mu</m> ihre aus (<xref ref="weber-1897-2-eq-II-7b" text="custom">7</xref>) hervorgehenden Werthe substituirt.<fn xml:id="weber-1897-2-fn-10">Das Theorem lässt sich nicht umkehren.</fn>
+            </p>
+            <p>
+                Im Falle <m>\mu = 1</m> zerfällt also unter den gemachten Annahmen die charakteristische Form <m>K</m> in <m>n - \nu</m> lineare Factoren, d. h. man hat identisch:
+                <!-- The third term is printed \Lambda_3^{(\varkappa)} \lambda_2; kept as printed. -->
+                <md>
+                    <mrow>K \equiv \pm \Lambda_1 \Lambda_2 \dots \Lambda_{n-\nu},</mrow>
+                    <mrow>\Lambda_\varkappa \equiv \lambda_1 + \Lambda_2^{(\varkappa)} \lambda_2 + \Lambda_3^{(\varkappa)} \lambda_2 + \cdots + \Lambda_m^{(\varkappa)} \lambda_m;</mrow>
+                </md>
+                hierin bedeuten <m>\Lambda_s^{(1)} \dots \Lambda_s^{(n-\nu)}</m> die Werthe des Verhältnisses <m>-\lambda_1 : \lambda_s</m>, welche die Form <m>K</m> annulliren, nachdem man darin alle <m>\lambda_i</m> mit Ausnahme von <m>\lambda_1</m> und <m>\lambda_s</m> durch Null ersetzt hat.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Capitel III. -->
+    <section xml:id="weber-1897-2-cap-3">
+        <title>Die Charakteristiken</title>
+
+        <!-- Original: Nr. 20 -->
+        <paragraphs xml:id="weber-1897-2-art-20">
+            <title>20</title>
+            <p>
+                Durch ein System von Gleichungen zwischen den Grössen <m>x, z, p_i^k</m>, welches <m>x_m, z^1 \dots z^n, p_1^1 \dots p_m^n</m> als Functionen der Variabeln <m>x_1, x_2 \dots x_{m-1}</m> auszudrücken gestattet, sei eine beliebige Integralmannigfaltigkeit <m>M_{m-1}</m> des gegebenen Involutionssystems <m>J</m> definirt
+                <!-- page 561 (PDF 565) -->
+                (vgl. Nr. <xref ref="weber-1897-2-art-10" text="custom">10</xref>). Die genannten Functionen von <m>x_1 \dots x_{m-1}</m> genügen dann den aus den Relationen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-1">dz^k = p_1^k \, dx_1 + \cdots + p_m^k \, dx_m \tag{1}</mrow>
+                </md>
+                hervorgehenden Differentialgleichungen:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-2">\frac{\partial z^k}{\partial x_l} - p_m^k \frac{\partial x_m}{\partial x_l} - p_l^k = 0; \quad k = 1 \dots n;\ l = 1, \dots m - 1. \tag{2}</mrow>
+                </md>
+                Da nach Nr. <xref ref="weber-1897-2-art-10" text="custom">10</xref> durch eine beliebige Integral-<m>M_{m-1}</m> von <m>J</m> im Allgemeinen eine und nur eine Integral-<m>M_m</m> hindurchgeht<fn xml:id="weber-1897-2-fn-11">Wobei allerdings vorausgesetzt wird, dass die Relation, die <m>x_m</m> als Function von <m>x_1 \dots x_{m-1}</m> darstellt, nach <m>x_1</m> auflösbar sei.</fn>, so ist durch jedes Element <m>x, z, p_i^k</m> unserer <m>M_{m-1}</m> ein einziges System von Werthen <m>r_{ij}^k</m> definirt, welche den Gleichungen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-3">f_{il} = 0 \quad (\text{vgl. Nr. } 6) \tag{3}</mrow>
+                </md>
+                sowie den aus den Beziehungen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-4">dp_i^k = r_{i1}^k \, dx_1 + \cdots + r_{im}^k \, dx_m \tag{4}</mrow>
+                </md>
+                folgenden Relationen:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-5">\frac{\partial p_l^k}{\partial x_j} - r_{lm}^k \frac{\partial x_m}{\partial x_j} - r_{lj}^k = 0; \tag{5}</mrow>
+                    <mrow>j = 1 \dots m - 1;\ l = 1 \dots m;\ k = 1 \dots n,</mrow>
+                </md>
+                Genüge leisten. Durch Elimination der <m>r_{ij}^k</m> folgen hieraus, beiläufig bemerkt, die für jede Element-<m>M_{m-1}</m> gültigen Beziehungen:
+                <!-- UNREADABLE: PDF page 565, the subscript of p in the first fraction of (6) is broken (it shows as a colon); l is supplied, as the second fraction \partial p^k_j / \partial x_l requires. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-6">\frac{\partial p_l^k}{\partial x_j} - \frac{\partial p_j^k}{\partial x_l} + \frac{\partial p_m^k}{\partial x_j} \frac{\partial x_m}{\partial x_l} - \frac{\partial p_m^k}{\partial x_l} \frac{\partial x_m}{\partial x_j} = 0 \tag{6}</mrow>
+                    <mrow>(l, j = 1, 2, \dots m - 1;\ k = 1 \dots n),</mrow>
+                </md>
+                die sich übrigens auch leicht aus (<xref ref="weber-1897-2-eq-III-2" text="custom">2</xref>) ableiten lassen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 21 -->
+        <paragraphs xml:id="weber-1897-2-art-21">
+            <title>21</title>
+            <p>
+                Aus den Combinationen
+                <md>
+                    <mrow>f_{il} + \frac{\partial x_m}{\partial x_l} f_{im} = 0 \quad (l = 1 \dots m - 1,\ i = 1 \dots n)</mrow>
+                </md>
+                fallen die Grössen <m>r_{ij}^k</m> vermöge (<xref ref="weber-1897-2-eq-III-5" text="custom">5</xref>) heraus, und es folgen die Beziehungen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-7">\mathsf{M}_{il} + \frac{\partial x_m}{\partial x_l} \mathsf{M}_{im} + \sum_{k=1}^{n} \sum_{s=1}^{m} \mathsf{P}_{is}^k \frac{\partial p_s^k}{\partial x_l} = 0, \tag{7}</mrow>
+                </md>
+                die natürlich für jede Integral-<m>M_{m-1}</m> von <m>J</m> identisch erfüllt sind. Um die <m>r_{ij}^k</m> aus (<xref ref="weber-1897-2-eq-III-3" text="custom">3</xref>) und (<xref ref="weber-1897-2-eq-III-5" text="custom">5</xref>) zu berechnen, genügt es sonach, die Relationen
+                <md>
+                    <mrow>f_{1m} = 0,\ f_{2m} = 0 \,.\,,\,.\, f_{Nm} = 0</mrow>
+                </md>
+                zu betrachten, aus denen vermöge (<xref ref="weber-1897-2-eq-III-5" text="custom">5</xref>) für die Ableitungen <m>r_{mm}^k</m> das folgende Gleichungssystem hervorgeht:
+                <!-- page 562 (PDF 566) -->
+                <!-- \Pi is printed in a sans-serif face in this and the following numbers; written as plain \Pi. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-8">\mathsf{M}_{im} + \sum_{k=1}^{n} \sum_{s=1}^{m-1} \mathsf{P}_{is}^k \frac{\partial p_m^k}{\partial x_s} - \sum_{k=1}^{n} \Pi_i^k r_{mm}^k = 0 \tag{8}</mrow>
+                    <mrow>(i = 1, 2 \dots N).</mrow>
+                </md>
+                Hierin ist
+                <md>
+                    <mrow>\Pi_i^k \equiv -\mathsf{P}_{im}^k + \sum_{j=1}^{m-1} \mathsf{P}_{ij}^k \frac{\partial x_m}{\partial x_j}</mrow>
+                </md>
+                gesetzt. Nach dem oben gesagten lassen sich die Unbekannten <m>r_{mm}^k</m> hieraus eindeutig bestimmen, worauf die übrigen Ableitungen <m>r_{ij}^k</m> mit Hülfe von (<xref ref="weber-1897-2-eq-III-5" text="custom">5</xref>) ermittelt werden.
+            </p>
+            <p>
+                Nennen wir ein Werthsystem <m>x, z, p_r^s, r_{ij}^k</m> ein <q><em>Element 2. Ordnung</em></q>, welches das Element 1. Ordnung <m>x, z, p_r^s</m> <q><em>enthält</em></q>, so können wir sagen: <em>zu jedem Element 1. O. der betrachteten Integral-<m>M_{m-1}</m> gehört ein und nur ein Element 2. O., das jenes Element 1. O. und alle <m>\infty^{m-2}</m> dazu benachbarten Elemente von <m>M_{m-1}</m> enthält, und den Relationen</em> (<xref ref="weber-1897-2-eq-III-3" text="custom">3</xref>) <em>Genüge leistet.</em>
+            </p>
+            <p>
+                Es existiren im Allgemeinen zu jedem Werthsystem <m>x, z, p_i^k</m> unserer Integral-<m>M_{m-1}</m> <m>\mathsf{N} - n</m> linear unabhängige Lösungssysteme
+                <md>
+                    <mrow>l_{1,s},\ l_{2,s} \dots l_{N,s} \quad (s = 1 \dots N - n)</mrow>
+                </md>
+                der linearen Gleichungen in den Unbekannten <m>l_i</m>:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-9">\sum l_i \Pi_i^k = 0 \quad (k = 1 \dots n), \tag{9}</mrow>
+                </md>
+                und es ergiebt sich somit, dass jede beliebige Integral-<m>M_{m-1}</m> der betrachteten Art auch die aus (<xref ref="weber-1897-2-eq-III-8" text="custom">8</xref>) folgenden <m>\mathsf{N} - n</m> Relationen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-10">\sum_{i=1}^{N} \left( \mathsf{M}_{im} + \sum_{k=1}^{n} \sum_{j=1}^{m-1} \mathsf{P}_{ij}^k \frac{\partial p_m^k}{\partial x_j} \right) l_{i,s} = 0 \tag{10}</mrow>
+                </md>
+                erfüllen muss.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 22 -->
+        <paragraphs xml:id="weber-1897-2-art-22">
+            <title>22</title>
+            <p>
+                Anders verhält sich die Sache, wenn für alle Elemente <m>x, z, p_i^k</m> der betrachteten Integral-<m>M_{m-1}</m> die sämmtlichen <m>n</m>-reihigen Determinanten der aus den Grössen <m>\Pi_i^k</m> gebildeten Matrix verschwinden, was wir durch die symbolische Gleichung:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-11">\| \Pi_i^k \| = 0 \tag{11}</mrow>
+                </md>
+                andeuten wollen. Die Relationen (<xref ref="weber-1897-2-eq-III-3" text="custom">3</xref>) und (<xref ref="weber-1897-2-eq-III-5" text="custom">5</xref>) reichen jetzt zur Bestimmung der Unbekannten <m>r_{ij}^k</m> nicht mehr hin. Sollen die Gleichungen (<xref ref="weber-1897-2-eq-III-8" text="custom">8</xref>) überhaupt von endlichen Werthsystemen der <m>r_{ij}^k</m> befriedigt werden, so müssen auch alle Relationen (<xref ref="weber-1897-2-eq-III-10" text="custom">10</xref>), deren Anzahl nunmehr <m>\gt \mathsf{N} - n</m> ist, für die Elemente unserer <m>M_{m-1}</m> erfüllt sein. Eine derartige <m>M_{m-1}</m> heisse <em>eine <m>m - 1</m>-fach ausgedehnte</em> <term>charakteristische Mannigfaltigkeit</term> <em>oder</em> <term>Charakteristik</term> <em>des Involutionssystems <m>J</m></em> und werde generell mit <m>C_{m-1}</m> bezeichnet.
+            </p>
+            <!-- page 563 (PDF 567) -->
+            <!-- Set in italics in the original, without a heading. -->
+            <theorem xml:id="weber-1897-2-thm-C">
+                <statement>
+                    <p>
+                        Eine <m>C_{m-1}</m> ist demnach dadurch gekennzeichnet, dass es unbegrenzt viele Elemente 2. Ordnung giebt, welche ein beliebiges Element 1. O. von <m>C_{m-1}</m>, sowie alle dazu benachbarten enthalten und den Beziehungen (<xref ref="weber-1897-2-eq-III-3" text="custom">3</xref>) genügen.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 23 -->
+        <paragraphs xml:id="weber-1897-2-art-23">
+            <title>23</title>
+            <p>
+                Es erhebt sich vor allem die Frage, ob Charakteristiken <m>C_{m-1}</m> für ein beliebig gegebenes Involutionssystem <m>J</m> überhaupt existiren. Wir machen zunächst die Annahme <m>\mu = 1</m>. Nach den Ergebnissen der Nr. <xref ref="weber-1897-2-art-15" text="custom">15</xref> sind dann die Bedingungen (<xref ref="weber-1897-2-eq-III-11" text="custom">11</xref>) äquivalent mit der <em>einen</em> Gleichung:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-12">K\left( \frac{\partial x_m}{\partial x_1}, \frac{\partial x_m}{\partial x_2}, \cdots \frac{\partial x_m}{\partial x_{m-1}}, -1 \right) = 0. \tag{12}</mrow>
+                </md>
+                Drücken wir hierin mit Hülfe der Definitionsgleichungen einer beliebigen Integral-<m>M_m</m> von <m>J</m> die Grössen <m>z, p_i^k</m> als Functionen von <m>x_1 \dots x_m</m> aus, so ergiebt sich eine partielle Differentialgleichung I. O. mit der unbekannten Function <m>x_m</m> und der Independenten <m>x_1 \dots x_{m-1}</m>. Sind die <m>x_i</m> cartesische Punktcoordinaten eines <m>R_m</m>, so sind dem Grade <m>n - \nu</m> der Gleichung (<xref ref="weber-1897-2-eq-III-12" text="custom">12</xref>) entsprechend nach bekannten Sätzen durch eine im <m>R_m</m> beliebig gewählte Punktmannigfaltigkeit <m>\pi</m> von <m>m - 2</m> Dimensionen <m>n - \nu</m> sie enthaltende Zweige
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-13">x_m = \psi_i(x_1 \dots x_{m-1}) \quad i = 1 \dots n - \nu \tag{13}</mrow>
+                </md>
+                einer <m>m - 1</m>-dimensionalen Integralmannigfaltigkeit von (<xref ref="weber-1897-2-eq-III-12" text="custom">12</xref>) festgelegt; dieselbe projicirt sich auf die oben betrachtete Integral-<m>M_m</m> von <m>J</m> offenbar als eine Charakteristik, d. h. jede der Relationen (<xref ref="weber-1897-2-eq-III-13" text="custom">13</xref>) stellt zusammen mit den Definitionsgleichungen von <m>M_m</m>, die <m>z, p_i^k</m> als Functionen der <m>x</m> bestimmen, eine <m>C_{m-1}</m> von <m>J</m> dar. Da sich ebenso die Mannigfaltigkeit <m>\pi</m> als beliebige <m>m - 2</m>-dimensionale Mannigfaltigkeit auf <m>M_m</m> projicirt, so haben wir das Theorem:
+            </p>
+            <!-- The original prints this statement in italics, inside quotation marks „...“. -->
+            <theorem xml:id="weber-1897-2-thm-mu1">
+                <statement>
+                    <p>
+                        Im Falle <m>\mu = 1</m> gehen durch eine beliebige <m>m - 2</m>-fach ausgedehnte Elementenmannigfaltigkeit, die auf einer Integral-<m>M_m</m> des Involutionssystems <m>J</m> verläuft, im allgemeinen <m>n - \nu</m> vollständig bestimmte Zweige einer ganz auf <m>M_m</m> enthaltenen Charakteristik <m>C_{m-1}</m> hindurch.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 24 -->
+        <paragraphs xml:id="weber-1897-2-art-24">
+            <title>24</title>
+            <p>
+                Ist <m>\mu \gt 1</m>, so sind die Relationen (<xref ref="weber-1897-2-eq-III-11" text="custom">11</xref>) mit <m>\mu</m> verschiedenen partiellen Differentialgleichungen für <m>x_m</m> äquivalent. Auf die Frage, ob diese Gleichungen gemeinsame Integrale besitzen, gehen wir an dieser Stelle nicht näher ein.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 25 -->
+        <paragraphs xml:id="weber-1897-2-art-25">
+            <title>25</title>
+            <p>
+                Es ist leicht, die Entwickelungen der Nrn. <xref ref="weber-1897-2-art-22" text="custom">22</xref> und <xref ref="weber-1897-2-art-23" text="custom">23</xref> zu verallgemeinern. Betrachten wir zunächst, falls <m>m \gt 2</m>, eine Integral-<m>M_{m-2}</m> von <m>J</m>, die auf irgend einer Integral-<m>M_m</m> verlaufen möge, und durch deren Definitionsgleichungen die Grössen <m>x_{m-1}, x_m, z, p</m> als Functionen der Variabeln <m>x_1, x_2, \dots x_{m-2}</m> dargestellt seien. Aus den Relationen (<xref ref="weber-1897-2-eq-III-3" text="custom">3</xref>) und
+                <!-- page 564 (PDF 568) -->
+                <md>
+                    <mrow>\frac{\partial p_l^k}{\partial x_j} - r_{l,m-1}^k \frac{\partial x_{m-1}}{\partial x_j} - r_{l,m}^k \frac{\partial x_m}{\partial x_j} - r_{l,j}^k = 0</mrow>
+                </md>
+                ergeben sich sofort die folgenden:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-14">\mathsf{M}_{il} + \frac{\partial x_{m-1}}{\partial x_l} \mathsf{M}_{i,m-1} + \frac{\partial x_m}{\partial x_l} \mathsf{M}_{im} + \sum_{k=1}^{n} \sum_{s=1}^{m} \mathsf{P}_{is}^k \frac{\partial p_s^k}{\partial x_l} = 0 \tag{14}</mrow>
+                    <mrow>(l = 1, 2 \dots m - 2),</mrow>
+                </md>
+                welche für ein Integral-<m>M_{m-2}</m> eo ipso erfüllt sind, ferner noch die Beziehungen:
+                <!-- A stray mark after the first + of (15) is not transcribed. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-15">\mathsf{M}_{i,m-1} + \sum_{k=1}^{n} \sum_{s=1}^{m-2} \mathsf{P}_{is}^k \frac{\partial p_{m-1}^k}{\partial x_s} = \sum_{k=1}^{n} \Phi_i^k r_{m-1,m-1}^k + \sum_{k=1}^{n} \Psi_i^k r_{m-1,m}^k, \tag{15}</mrow>
+                    <mrow xml:id="weber-1897-2-eq-III-16">\mathsf{M}_{i,m} + \sum_{k=1}^{n} \sum_{s=1}^{m-2} \mathsf{P}_{is}^k \frac{\partial p_m^k}{\partial x_s} = \sum_{k=1}^{n} \Phi_i^k r_{m-1,m}^k + \sum_{k=1}^{n} \Psi_i^k r_{mm}^k, \tag{16}</mrow>
+                </md>
+                worin
+                <md>
+                    <mrow>\Phi_i^k \equiv -\mathsf{P}_{i,m-1}^k + \sum_{s=1}^{m-2} \mathsf{P}_{is}^k \frac{\partial x_{m-1}}{\partial x_s},</mrow>
+                    <mrow>\Psi_i^k \equiv -\mathsf{P}_{im}^k \quad + \sum_{s=1}^{m-2} \mathsf{P}_{is}^k \frac{\partial x_m}{\partial x_s}</mrow>
+                </md>
+                gesetzt wird. Wir wollen die betrachtete Integral-<m>M_{m-2}</m> eine <m>C_{m-2}</m>, d. h. eine <q><em><m>m - 2</m>-fach ausgedehnte Charakteristik</em></q> nennen, wenn alle <m>n</m>-reihigen Determinanten der Matrix
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-17">\left\| \begin{array}{l} \Phi_1^1 \dots \Phi_1^n,\ \Psi_1^1 \dots \Psi_1^n\\ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\ \Phi_N^1 \dots \Phi_N^n,\ \Psi_N^1 \dots \Psi_N^n \end{array} \right\| \tag{17}</mrow>
+                </md>
+                identisch Null sind. Diese Annahme liefert ein System partieller Differentialgleichungen I. O. mit den abhängigen Variabeln <m>x_{m-1}</m>, <m>x_m</m> und den unabhängigen Variabeln <m>x_1 \cdots x_{m-2}</m>, wenn man die in den Coefficienten <m>\mathsf{P}_{is}^k</m> auftretenden Grössen <m>z, p</m> durch die Ausdrücke in <m>x_1 \dots x_m</m> ersetzt, welche der oben erwähnten Integral-<m>M_m</m> zukommen. Die erhaltenen partiellen Differentialgleichungen sind aber selbst im Falle <m>\mu = 1</m> (und a fortiori für <m>\mu \gt 1</m>) <em>im Allgemeinen</em> nicht miteinander verträglich. Dies lehrt schon der einfache Fall <m>\mu = 1</m>, <m>\nu = 0</m>, <m>m = 3</m>; die charakteristische Form <m>K</m> ist hier identisch mit der <m>n</m>-reihigen Determinante, die aus dem (nunmehr quadratischen) Schema (<xref ref="weber-1897-2-eq-D" text="custom">D</xref>) <xref ref="weber-1897-2-eq-D" text="custom">p. 554</xref> gebildet wird; d. h. mit einer vollständig allgemeinen Form <m>n</m>. Grades in <m>\lambda_1 \lambda_2 \lambda_3</m>, während das Verschwinden aller <m>n</m>-reihigen Determinanten der zugehörigen Matrix (<xref ref="weber-1897-2-eq-III-17" text="custom">17</xref>) nach Nr. <xref ref="weber-1897-2-art-19" text="custom">19</xref> die Zerlegbarkeit der Form <m>K</m> im Gefolge hätte.
+            </p>
+            <!-- page 565 (PDF 569) -->
+            <!-- Set in italics in the original, without a heading. -->
+            <theorem xml:id="weber-1897-2-thm-no-C">
+                <statement>
+                    <p>
+                        Auch für Involutionssysteme <m>\mu = 1</m> enthält somit eine beliebige Integral-<m>M_m</m> im allgemeinen keine Charakteristiken <m>C_{m-2}</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 26 -->
+        <paragraphs xml:id="weber-1897-2-art-26">
+            <title>26</title>
+            <p>
+                In der vorliegenden ersten Abhandlung werden fortan nur solche Involutionssysteme <m>J</m> betrachtet, <em>für welche die Zahl <m>\mu</m> den Werth eins besitzt.</em><!-- "eins" is set spaced in the italic. --> Nach Nr. <xref ref="weber-1897-2-art-11" text="custom">11</xref> kann jedes beliebige Involutionssystem mit Hülfe der Mayer'schen Transformation auf diesen Fall zurückgeführt werden.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 27 -->
+        <paragraphs xml:id="weber-1897-2-art-27">
+            <title>27</title>
+            <p>
+                Durch leichte Verallgemeinerung der in den vor. Nummern durchgeführten Rechnungen gelangt man zu einer ganz analogen Definition der Charakteristiken <m>C_{m-3}</m>, <m>C_{m-4}</m> etc.; wir betrachten ausführlich den Fall der Charakteristiken <m>C_1</m>.
+            </p>
+            <p>
+                Es seien die Grössen <m>x_2, x_3 \dots x_m, z, p</m> als Functionen der unabhängigen Variabeln <m>x_1</m> so bestimmt, dass die Relationen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-18">dz^k = p_1^k \, dx_1 + \cdots + p_m^k \, dx_m \quad (k = 1 \dots n) \tag{18}</mrow>
+                </md>
+                identisch bestehen. Die so definirte Element-<m>M_1</m>, die wir gelegentlich auch als <q><em>Streifen</em></q> bezeichnen wollen, ist eine Integralmannigfaltigkeit von <m>J</m>, wenn die Bedingungen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-19">df_1 = 0,\ df_2 = 0 \dots df_{n+\nu} = 0 \tag{19}</mrow>
+                </md>
+                erfüllt sind, und ausserdem <em>ein</em> Element des Streifens die Relationen (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) erfüllt. Ist <m>M_m</m> eine <m>m</m>-fach ausgedehnte Integralmannigfaltigkeit, welche unsere <m>M_1</m> enthält, so ist jedem Element von <m>M_1</m> durch die <m>M_m</m> ein bestimmtes System von Werthen <m>r_{ij}^k</m> zugeordnet, welche den Relationen (<xref ref="weber-1897-2-eq-III-3" text="custom">3</xref>) sowie den folgenden:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-20">dp_i^k = r_{i1}^k \, dx_1 + \cdots + r_{im}^k \, dx_m \quad (k = 1 \cdots n,\ i = 1 \cdots m) \tag{20}</mrow>
+                </md>
+                Genüge leisten. Die Elimination der Grössen <m>r_{i1}^k</m> aus (<xref ref="weber-1897-2-eq-III-3" text="custom">3</xref>) und (<xref ref="weber-1897-2-eq-III-20" text="custom">20</xref>) führt auf die schon betrachteten Beziehungen (<xref ref="weber-1897-2-eq-III-19" text="custom">19</xref>), sowie auf die nachfolgenden <m>m - 1</m> Systeme von je <m>\mathsf{N} = n + \nu</m> Gleichungen:
+                <!-- The label (F_h) has "h = 2, 3 \cdots m" printed beneath it. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-Fh">\left\{ \begin{array}{c} \mathsf{M}_{ih} + \displaystyle\sum_{k=1}^{n} \mathsf{P}_{i1}^k \frac{dp_h^k}{dx_1} + \sum_{k=1}^{n} \sum_{j=2}^{m} r_{hj}^k \left( \mathsf{P}_{ij}^k - \frac{dx_j}{dx_1} \mathsf{P}_{i1}^k \right) = 0\\ (i = 1, 2 \dots \mathsf{N}). \end{array} \right. \tag*{$(F_h)$ $h = 2, 3 \cdots m$}</mrow>
+                </md>
+                Wir nennen den Streifen <m>M_1</m> einen <q><em>charakteristischen Streifen</em></q> oder eine <m>C_1</m> von <m>J</m>, wenn sich die <m>\mathsf{N}</m> Gleichungen eines jeden der Systeme <m>(F_2) \dots (F_m)</m> auf nur <m>n - 1</m> in Bezug auf die Unbekannten <m>r_{ij}^k</m> linear unabhängige Relationen reduciren.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 28 -->
+        <paragraphs xml:id="weber-1897-2-art-28">
+            <title>28</title>
+            <p>
+                Nach Nr. <xref ref="weber-1897-2-art-19" text="custom">19</xref> hat man für eine <m>C_1</m> die Beziehungen
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-21">\frac{dx_2}{dx_1} = \Lambda_2^{(\varkappa)},\ \frac{dx_3}{dx_1} = \Lambda_3^{(\varkappa)} \cdots \frac{dx_m}{dx_1} = \Lambda_m^{(\varkappa)}, \tag{21}</mrow>
+                </md>
+                unter <m>\varkappa</m> einen der Indices <m>1, 2, \dots n - \nu</m> verstanden, und es müssen die in jener Nr. angegebenen algebraischen Bedingungsgleichungen
+                <!-- page 566 (PDF 570) -->
+                erfüllt sein, d. h. es müssen alle <m>n</m>-reihigen Determinanten der aus <m>n + \nu</m> Zeilen und <m>n(m - 1)</m> Colonnen bestehenden Matrix
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-G">\left\| \begin{array}{l}
+                    \mathsf{P}_{12}^1 - \Lambda_2^{(\varkappa)} \mathsf{P}_{11}^1 \ ,\dots \mathsf{P}_{12}^n - \Lambda_2^{(\varkappa)} \mathsf{P}_{11}^n \dots \mathsf{P}_{1m}^n - \Lambda_m^{(\varkappa)} \mathsf{P}_{11}^n\\
+                    \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\
+                    \mathsf{P}_{N2}^1 - \Lambda_2^{(\varkappa)} \mathsf{P}_{N1}^1, \dots \mathsf{P}_{N2}^n - \Lambda_2^{(\varkappa)} \mathsf{P}_{N1}^n \dots \mathsf{P}_{Nm}^n - \Lambda_m^{(\varkappa)} \mathsf{P}_{N1}^n
+                    \end{array} \right\| \tag{$G_\varkappa$}</mrow>
+                </md>
+                für alle Indices <m>\varkappa = 1, 2 \dots n - \nu</m> vermöge (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) Null sein.
+            </p>
+            <p>
+                Die charakteristische Form <m>K</m> zerfällt dann in <m>n - 1</m> Linearfactoren <m>\Lambda_1 \dots \Lambda_{n-\nu}</m>, <em>die wir fortab ausdrücklich als von einander verschieden voraussetzen wollen.</em> Dann ist klar, dass in keinem der <m>n - \nu</m> Schemata (<xref ref="weber-1897-2-eq-G" text="custom"><m>G_\varkappa</m></xref>) alle <m>n - 1</m>-reihigen Determinanten verschwinden können, da andernfalls der Factor <m>\Lambda_\varkappa</m> in <m>K</m> mehrfach auftreten würde.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 29 -->
+        <paragraphs xml:id="weber-1897-2-art-29">
+            <title>29</title>
+            <p>
+                Unter den soeben gemachten Annahmen besitzen die <m>n(m - 1)</m> Gleichungen in den Unbekannten <m>l_1^{(\varkappa)} \dots l_N^{(\varkappa)}</m>
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-22">\sum_{i=1}^{N} l_i^{(\varkappa)} (\mathsf{P}_{ij}^k - \Lambda_j^{(\varkappa)} \mathsf{P}_{i1}^k) = 0, \quad j = 2 \dots m,\ k = 1 \dots n \tag{22}</mrow>
+                </md>
+                für jeden der Indices <m>\varkappa = 1, 2, \dots, n - \nu</m> genau <m>\nu + 1</m> linear unabhängige Lösungssysteme
+                <md>
+                    <mrow>l_{1s}^{(\varkappa)}\ l_{2s}^{(\varkappa)} \dots l_{Ns}^{(\varkappa)} \quad (s = 1, 2, \dots \nu + 1).</mrow>
+                </md>
+            </p>
+            <p>
+                Die Elimination der Unbekannten <m>r_{ij}^k</m> aus den Relationen (<xref ref="weber-1897-2-eq-Fh" text="custom"><m>F_h</m></xref>) führt sonach auf die folgenden totalen Differentialgleichungen, denen jeder Streifen <m>C_1</m> ebenfalls genügen muss:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-23">\sum_{i=1}^{N} l_{is}^{(\varkappa)} \mathsf{M}_{ih} + \sum_{i=1}^{N} \sum_{k=1}^{n} l_{is}^{(\varkappa)} \mathsf{P}_{i1}^k \frac{dp_h^k}{dx_1} = 0, \tag{23}</mrow>
+                    <mrow>(h = 2, \dots m;\ \ s = 1, 2, \dots, \nu + 1).</mrow>
+                </md>
+                Aber diese <m>(\nu + 1)\,(m - 1)</m> Relationen sind nicht alle unabhängig von den Gleichungen (<xref ref="weber-1897-2-eq-III-19" text="custom">19</xref>); denn unter den Lösungen <m>l_i^{(\varkappa)}</m> der Gleichungen (<xref ref="weber-1897-2-eq-III-22" text="custom">22</xref>) befinden sich, wie aus den Bemerkungen der Nr. <xref ref="weber-1897-2-art-15" text="custom">15</xref> sofort folgt, u. a. die sämmtlichen <m>(m - 1)\,\nu</m> Grössensysteme:
+                <md>
+                    <mrow>\alpha_{1j}^s - \Lambda_j^{(\varkappa)} \alpha_{11}^s, \quad \alpha_{2j}^s - \Lambda_j^{(\varkappa)} \alpha_{21}^s \cdots \alpha_{Nj}^s - \Lambda_j^{(\varkappa)} \alpha_{N1}^s,</mrow>
+                    <mrow>(s = 1 \dots \nu;\ \ j = 2 \dots m);</mrow>
+                </md>
+                mithin sind die <m>\nu</m> Ausdrücke
+                <md>
+                    <mrow>\sum_{j=2}^{m} \sum_{i=1}^{N} \left( \alpha_{ij}^s - \Lambda_j^{(\varkappa)} \alpha_{i1}^s \right) \mathsf{M}_{ij} + \sum_{j=2}^{m} \sum_{i=1}^{N} \sum_{k=1}^{n} \mathsf{P}_{i1}^k \left( \alpha_{ij}^s - \Lambda_j^{(\varkappa)} \alpha_{i1}^s \right) \frac{dp_j^k}{dx_1}</mrow>
+                </md>
+                lineare Combinationen der linken Seiten von (<xref ref="weber-1897-2-eq-III-23" text="custom">23</xref>). Aber diese
+                <!-- page 567 (PDF 571) -->
+                Ausdrücke sind andererseits zufolge der Relationen (<xref ref="weber-1897-2-eq-II-4" text="custom">4</xref>) der Nr. <xref ref="weber-1897-2-art-15" text="custom">15</xref> mit den folgenden identisch:
+                <md>
+                    <mrow>-\sum_{i=1}^{N} \alpha_{i1}^s \frac{df_i}{dx_1};</mrow>
+                </md>
+                dabei ist in <m>df_i</m> für <m>dz^k</m> sein aus (<xref ref="weber-1897-2-eq-III-18" text="custom">18</xref>), (<xref ref="weber-1897-2-eq-III-21" text="custom">21</xref>) folgender Werth
+                <md>
+                    <mrow>\left( p_1^k + p_2^k \Lambda_2^{(\varkappa)} + \cdots + p_m^k \Lambda_m^{(\varkappa)} \right) dx_1</mrow>
+                </md>
+                einzusetzen. Demnach sind <m>\nu</m> unabhängige Linearcombinationen der Gleichungen (<xref ref="weber-1897-2-eq-III-23" text="custom">23</xref>), <mdash/> und wie leicht ersichtlich auch nicht mehr <mdash/> eine Folge von (<xref ref="weber-1897-2-eq-III-19" text="custom">19</xref>). Also sind die Gleichungen (<xref ref="weber-1897-2-eq-III-19" text="custom">19</xref>), (<xref ref="weber-1897-2-eq-III-23" text="custom">23</xref>) für jeden Index <m>\varkappa</m> zusammen nur mit <m>(m - 1)\,(\nu + 1) + n</m> unabhängigen Relationen für die Ableitungen <m>\frac{dp_j^k}{dx_1}</m> äquivalent.
+            </p>
+            <p>
+                <em>Wir bezeichnen ein Involutionssystem der Form</em> (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) <em>als ein</em> <term>Normalsystem</term>, <em>wenn die Zahl <m>\mu = 1</m> ist und die algebraischen Bedingungsgleichungen der Nr. <xref ref="weber-1897-2-art-19" text="custom">19</xref> erfüllt sind.</em> Dann können wir folgenden Satz aussprechen:
+            </p>
+            <!-- The original prints this statement in italics, inside quotation marks „...“. -->
+            <theorem xml:id="weber-1897-2-thm-normal">
+                <statement>
+                    <p>
+                        Jedes Normalsystem besitzt <m>n - \nu</m> im allgemeinen<!-- One letter of "allgemeinen" is broken in the print. --> verschiedene Systeme charakteristischer Streifen <m>C_1</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 30 -->
+        <paragraphs xml:id="weber-1897-2-art-30">
+            <title>30</title>
+            <p>
+                Wir wollen die <m>n - \nu</m> Systeme von Definitionsgleichungen der <m>C_1</m> der Uebersicht halber noch einmal zusammenstellen:
+                <!-- H in the label is sans-serif; the label has "\varkappa = 1, 2, \dots, n - \nu" printed beneath it. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-H">\left\{ \begin{array}{l}
+                    \text{a)}\ \ \dfrac{dx_2}{dx_1} = \Lambda_2^{(\varkappa)}, \ \dots, \ \dfrac{dx_m}{dx_1} = \Lambda_m^{(\varkappa)},\\[2ex]
+                    \text{b)}\ \ \dfrac{dz^k}{dx_1} = p_1^k + \displaystyle\sum_{j=2}^{m} \Lambda_j^{(\varkappa)} p_j^k, \qquad (k = 1 \dots n)\\[2ex]
+                    \text{c)}\ \ df_1 = 0, \ \ df_2 = 0, \ \dots, \ df_{n+\nu} = 0,\\[1ex]
+                    \text{d)}\ \ \displaystyle\sum_{i=1}^{N} l_{is}^{(\varkappa)} \mathsf{M}_{ih} + \sum_{i=1}^{N} \sum_{k=1}^{n} l_{is}^{(\varkappa)} \mathsf{P}_{i1}^k \frac{dp_h^k}{dx_1} = 0,\\[2ex]
+                    \ \ (h = 2, 3, \dots, m;\ \ s = 1, 2, \dots, \nu + 1).
+                    \end{array} \right. \tag*{$(\mathsf{H}_\varkappa)$ $\varkappa = 1, 2, \dots, n - \nu$}</mrow>
+                </md>
+                Man kann die Gleichungen c) aus diesem System weglassen und die Grössen <m>p_1^1 \dots p_1^n</m>, <m>p_2^1 \dots p_2^\nu</m> nebst ihren Differentialen vermöge des aufgelösten Systems (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) aus (<xref ref="weber-1897-2-eq-H" text="custom"><m>\mathsf{H}_\varkappa</m></xref>) entfernen. Das so modificirte Gleichungssystem (<xref ref="weber-1897-2-eq-H" text="custom"><m>\mathsf{H}_\varkappa</m></xref>) werden wir später mit (<m>\mathsf{H}_\varkappa'</m>) bezeichnen. Es besteht aus <m>(m - 1)\,(\nu + 1) - \nu + n + m - 1</m> unabhängigen Gleichungen zwischen den <m>(m - 1) + n + (mn - n - \nu)</m> Ableitungen <m>\frac{dx_j}{dx_1}</m>, <m>\frac{dz^k}{dx_1}</m>, <m>\frac{dp_g^h}{dx_1}</m>; die Zahl der letzteren ist somit um <m>(m - 1)(n - \nu - 1)</m> grösser als die der ersteren, also gleich derselben nur im Falle <m>\nu = n - 1</m>.
+            </p>
+            <!-- page 568 (PDF 572) -->
+            <!-- The original prints this statement in italics, inside quotation marks „...“. -->
+            <theorem xml:id="weber-1897-2-thm-schaar">
+                <statement>
+                    <p>
+                        Ein Normalsystem <m>\nu = n - 1</m> besitzt demnach eine Schaar von eindimensionalen Charakteristiken, die nur von einer endlichen Parameterzahl abhängt.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 31 -->
+        <paragraphs xml:id="weber-1897-2-art-31">
+            <title>31</title>
+            <p>
+                Ihrer Entstehungsweise nach sind die Definitionsgleichungen (<xref ref="weber-1897-2-eq-H" text="custom"><m>\mathsf{H}_\varkappa</m></xref>) der <m>C_1</m> völlig äquivalent mit den folgenden:
+                <!-- (25) and (26) are printed without a factor dx_1 on the right; kept as printed. -->
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-24">dx_j = \Lambda_j^{(\varkappa)} \, dx_1, \quad j = 2 \dots m; \tag{24}</mrow>
+                    <mrow xml:id="weber-1897-2-eq-III-25">dz^k = p_1^k + \sum_{l=2}^{m} p_l^k \Lambda_l^{(\varkappa)}, \qquad k = 1 \dots n; \tag{25}</mrow>
+                    <mrow xml:id="weber-1897-2-eq-III-26">dp_i^k = r_{i1}^k + \sum_{l=2}^{m} r_{il}^k \Lambda_l^{(\varkappa)}, \qquad k = 1 \dots n, \quad i = 1 \dots m; \tag{26}</mrow>
+                </md>
+                wenn unter den <m>r_{il}^k</m> beliebige Grössen verstanden werden, die den Beziehungen (<xref ref="weber-1897-2-eq-III-3" text="custom">3</xref>) genügen. Jede eindimensionale Mannigfaltigkeit von <q>Punkten</q> <m>x_1 \dots x_m</m>, <m>z_1 \dots z_n</m>, welche den Differentialgleichungen (<xref ref="weber-1897-2-eq-III-24" text="custom">24</xref>) genügt und einer Integral-<m>M_m</m> von <m>J</m> angehört, bestimmt also mit den ihr zugehörigen Elementen 1. O. von <m>M_m</m> eine Charakteristik <m>C_1</m>; wir schliessen daraus sofort:
+            </p>
+            <!-- The original prints this statement in italics, inside quotation marks „...“. -->
+            <theorem xml:id="weber-1897-2-thm-erzeugt">
+                <statement>
+                    <p>
+                        Jede Integral-<m>M_m</m> des Normalsystems <m>J</m> ist erzeugt von je <m>\infty^{m-1}</m> Streifen <m>C_1</m> eines jeden der <m>n - \nu</m> Charakteristikensysteme, in dem Sinne, dass für <m>\varkappa = 1, 2 \dots, n - \nu</m> durch jedes Element <m>x, z, p</m> von <m>M_m</m> ein und nur ein Streifen hindurchgeht, welcher dem <m>\varkappa^{\text{ten}}</m> Charakteristikensystem angehört und ganz auf <m>M_m</m> enthalten ist.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 32 -->
+        <paragraphs xml:id="weber-1897-2-art-32">
+            <title>32</title>
+            <p>
+                Die partielle Differentialgleichung (<xref ref="weber-1897-2-eq-III-12" text="custom">12</xref>) der Charakteristiken <m>C_{m-1}</m> unseres Normalsystems <m>J</m> zerfällt in die <m>n - \nu</m> linearen Gleichungen:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-III-27">\frac{\partial x_m}{\partial x_1} + \Lambda_2^{(\varkappa)} \frac{\partial x_m}{\partial x_2} + \cdots + \Lambda_{m-1}^{(\varkappa)} \frac{\partial x_m}{\partial x_{m-1}} = \Lambda_m^{(\varkappa)}, \tag{27}</mrow>
+                    <mrow>(\varkappa = 1, 2 \dots n - \nu).</mrow>
+                </md>
+                Ersetzt man in den Functionen <m>\Lambda_j^{(\varkappa)}</m> die Grössen <m>z, p</m> vermöge der Definitionsgleichungen irgend einer Integral-<m>M_m</m> von <m>J</m> durch Functionen der <m>x</m>, so entstehen lineare partielle Differentialgleichungen für <m>x_m</m>, deren <q>Charakteristiken</q> im gewöhnlichen Sinn durch (<xref ref="weber-1897-2-eq-III-24" text="custom">24</xref>) definirt werden. Man schliesst daraus unmittelbar:
+            </p>
+            <!-- The original prints this statement in italics, inside quotation marks „...“. -->
+            <theorem xml:id="weber-1897-2-thm-Cm1">
+                <statement>
+                    <p>
+                        Ein Normalsystem besitzt <m>n - \nu</m> verschiedene <m>C_{m-1}</m>-Systeme; die allgemeinste <m>C_{m-1}</m>, die auf einer beliebigen Integral-<m>M_m</m> von <m>J</m> enthalten ist, wird von <m>\infty^{m-2}</m> Charakteristiken <m>C_1^{(\varkappa)}</m> erzeugt, die ganz auf <m>M_m</m> verlaufen und bezw. von den Elementen einer beliebigen, auf <m>M_m</m> gelegenen <m>M_{m-2}</m> ausgehen.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Für die <m>m - s</m>-dimensionalen Charakteristiken <m>C_{m-s}</m> hat man ebenso die <m>n - \nu</m> Systeme von je <m>s</m> Gleichungen:
+                <!-- page 569 (PDF 573) -->
+                <md>
+                    <mrow>\frac{\partial x_{m-s+j}}{\partial x_1} + \Lambda_2^{(\varkappa)} \frac{\partial x_{m-s+j}}{\partial x_2} + \cdots + \Lambda_{m-s}^{(\varkappa)} \frac{\partial x_{m-s+j}}{\partial x_{m-s}} = \Lambda_{m-s+j}^{(\varkappa)},</mrow>
+                    <mrow>(j = 1, 2 \,.\, s),</mrow>
+                </md>
+                woraus wie oben folgt:
+            </p>
+            <!-- The original prints this statement in italics, inside quotation marks „...“. -->
+            <theorem xml:id="weber-1897-2-thm-Cms">
+                <statement>
+                    <p>
+                        Es gibt für ein Normalsystem <m>n - \nu</m> verschiedene Systeme von Charakteristiken <m>C_{m-s}</m>; die allgemeinste, auf einer beliebigen Integral-<m>M_m</m> von <m>J</m> verlaufende <m>C_{m-s}</m> wird von <m>\infty^{m-s-1}</m> Charakteristiken <m>C_1^{(\varkappa)}</m> erzeugt, die bezw. von den Elementen einer willkürlichen, auf <m>M_m</m> gelegenen <m>M_{m-s-1}</m> auslaufen.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+    </section>
+
+    <!-- Original: Capitel IV. -->
+    <section xml:id="weber-1897-2-cap-4">
+        <title>Reduction der Anzahl der Independenten</title>
+
+        <!-- Original: Nr. 33 -->
+        <paragraphs xml:id="weber-1897-2-art-33">
+            <title>33</title>
+            <p>
+                Aus den Entwickelungen der Nr. <xref ref="weber-1897-2-art-30" text="custom">30</xref> und <xref ref="weber-1897-2-art-31" text="custom">31</xref> ergibt sich für Normalsysteme, deren Zahl <m>\nu</m> den Werth <m>n - 1</m> hat, eine Theorie, die derjenigen einer partiellen Differentialgleichung 1. O. mit <em>einer</em> unbekannten Function vollkommen analog ist, und auch thatsächlich in dieselbe übergeht, wenn wir im vorigen Capitel die Annahme <m>n = 1</m>, <m>\mu = 1</m>, <m>\nu = 0</m> machen. Für <m>\nu = n - 1</m> gibt es nämlich einerseits nach Nr. <xref ref="weber-1897-2-art-30" text="custom">30</xref> nur ein einziges System von eindimensionalen Charakteristiken, die durch <em>gewöhnliche</em> Differentialgleichungen definirt werden, und zwar ist jedes Flächenelement der durch (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) definirten Schaar auf einer und nur einer <m>C_1</m> enthalten; andererseits sind nach Nr. <xref ref="weber-1897-2-art-31" text="custom">31</xref> auf jeder Integral-<m>M_m</m> je <m>\infty^{m-1}</m> <m>C_1</m> gelegen, und es folgt:
+            </p>
+            <!-- Set in italics in the original, without a heading. -->
+            <theorem xml:id="weber-1897-2-thm-reduction-normal">
+                <statement>
+                    <p>
+                        Die allgemeinste Integral-<m>M_m</m> eines Normalsystems <m>\nu = n - 1</m> wird erzeugt von <m>\infty^{m-1}</m> Charakteristiken <m>C_1</m>, die bezw. durch die <m>\infty^{m-1}</m> Elemente einer beliebigen Integral-<m>M_{m-1}</m> bestimmt werden. Die Integration des Systems (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) ist so zurückgeführt auf diejenige eines gewöhnlichen Differentialgleichungssystems, auf ausführbare Operationen und auf die Herstellung der allgemeinsten Integral-<m>M_{m-1}</m> von <m>J</m>, die nach Nr. <xref ref="weber-1897-2-art-10" text="custom">10</xref> die Integration eines Hülfssystems von <m>n - 1</m> Gleichungen I. O. in <m>m - 1</m> Independenten und <m>n - 1</m> unbekannten Functionen erfordert.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 34 -->
+        <paragraphs xml:id="weber-1897-2-art-34">
+            <title>34</title>
+            <p>
+                Betrachten wir nunmehr den Fall <m>\nu \lt n - 1</m>. Die um eins verminderte Zahl der Differentiale <m>dx_1 \,.\, dx_m</m>, <m>dz^1 \,.\, dz^n</m>, <m>dp_2^{\nu+1} \dots dp_2^n</m>, <m>dp_3^1 \dots dp_m^n</m> übertrifft nunmehr nach Nr. <xref ref="weber-1897-2-art-30" text="custom">30</xref> diejenige der unabhängigen Gleichungen in dem System (<m>\mathsf{H}_\varkappa'</m>), und es sind gewisse Integrabilitätsbedingungen erforderlich, wenn sich aus den linken Seiten der (in den Differentialen homogen geschriebenen) Gleichungen (<m>\mathsf{H}_\varkappa'</m>) lineare Combinationen der Form <m>d\psi^{(\varkappa)}</m> sollen bilden lassen, unter <m>\varkappa</m> irgend eine der Zahlen <m>1 \,.\, n - \nu</m>, unter <m>\psi^{(\varkappa)}</m> eine Function der Grössen <m>x, z, p_g^h</m> verstanden. Nehmen wir nun an, es sei eine solche Combination vorhanden, von der Beschaffenheit, dass sich die Gleichung
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-IV-1">\psi^{(\varkappa)} = 0 \tag{1}</mrow>
+                </md>
+                <!-- page 570 (PDF 574) -->
+                in der Form
+                <md>
+                    <mrow>-p_2^{\nu+1} + \varphi_2^{\nu+1}(x, z, p_2^{\nu+2} \dots p_2^n, p_3^1 \cdot p_m^n) = 0</mrow>
+                </md>
+                auflösen lässt.
+            </p>
+            <!-- The statement is set in italics in the original, without a heading; the proof follows, beginning "Denn". -->
+            <theorem xml:id="weber-1897-2-thm-psi">
+                <statement>
+                    <p>
+                        Dann bilden die <m>n + \nu + 1</m> Relationen:
+                        <!-- A stray mark after p^b_1 in (2) is not transcribed. -->
+                        <md>
+                            <mrow xml:id="weber-1897-2-eq-IV-2">-p_1^b + \varphi_1^b = 0, \ -p_2^c + \varphi_2^c = 0 \ \ (b = 1 \dots n;\ c = 1 \dots \nu + 1) \tag{2}</mrow>
+                        </md>
+                        wieder ein Involutionssystem,
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                wenn man sich die Grösse <m>p_2^{\nu+1}</m> aus den ersten <m>\mathsf{N}</m> Gleichungen vermöge der letzten eliminirt denkt. Denn der Umstand, dass <m>d\psi^{(\varkappa)}</m> eine integrable Combination der linken Seiten des Systems (<m>\mathsf{H}_\varkappa'</m>) ist, lässt sich nach Nr. <xref ref="weber-1897-2-art-31" text="custom">31</xref> so ausdrücken: Der totale Differentialausdruck <m>d\psi^{(\varkappa)}</m> verschwindet vermöge der Relationen (<xref ref="weber-1897-2-eq-I-3" text="custom">3</xref>), pag. 6,<!-- Printed "pag. 6": the relations (3) are those of Nr. 6 (page 548); kept as printed. --> wenn man <m>dx_i</m>, <m>dz^k</m>, <m>dp_g^h</m> durch ihre Ausdrücke (<xref ref="weber-1897-2-eq-III-24" text="custom">24</xref>), (<xref ref="weber-1897-2-eq-III-25" text="custom">25</xref>), (<xref ref="weber-1897-2-eq-III-26" text="custom">26</xref>) des vor. Cap. ersetzt. Schreiben wir demnach:
+                <md>
+                    <mrow>\Psi_l^{(\varkappa)} \equiv \frac{\partial \psi^{(\varkappa)}}{\partial x_l} + \sum_{k=1}^{n} \frac{\partial \psi^{(\varkappa)}}{\partial z^k} p_l^k + \sum_{g,h} \frac{\partial \psi^{(\varkappa)}}{\partial p_g^h} r_{gl}^h,</mrow>
+                </md>
+                so besteht vermöge (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) eine Identität der Form
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-IV-3">\Psi_1^{(\varkappa)} + \Lambda_2^{(\varkappa)} \Psi_2^{(\varkappa)} + \cdots + \Lambda_m^{(\varkappa)} \Psi_m^{(\varkappa)} \equiv \sum_{l=1}^{m} \sum_{i=1}^{N} \sigma_{il} f_{il} \tag{3}</mrow>
+                </md>
+                für alle Werthe der <m>r_{ij}^k</m>; also gibt es nach Nr. <xref ref="weber-1897-2-art-6" text="custom">6</xref> zwischen den linken Seiten der <m>m(\mathsf{N} + 1)</m> Relationen, die durch partielle Ableitung aus:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-IV-4">f_1 = 0 \dots f_N = 0, \quad \psi^{(\varkappa)} = 0 \tag{4}</mrow>
+                </md>
+                erhalten werden, <m>\nu + 1</m> unabhängige lineare Identitäten, woraus die Involutionseigenschaft des Systems (<xref ref="weber-1897-2-eq-IV-4" text="custom">4</xref>) oder (<xref ref="weber-1897-2-eq-IV-2" text="custom">2</xref>) sofort folgt.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 35 -->
+        <paragraphs xml:id="weber-1897-2-art-35">
+            <title>35</title>
+            <p>
+                Die charakteristische Matrix des Involutionssystems (<xref ref="weber-1897-2-eq-IV-4" text="custom">4</xref>) hat folgende Gestalt:
+                <md>
+                    <mrow xml:id="weber-1897-2-eq-IV-5">\left\| \begin{array}{l}
+                    \mathrm{L}_1^1 \dots \mathrm{L}_N^1, \quad \lambda_1 \dfrac{\partial \psi^{(\varkappa)}}{\partial p_1^1} + \lambda_2 \dfrac{\partial \psi^{(\varkappa)}}{\partial p_2^1} + \cdots + \lambda_m \dfrac{\partial \psi^{(\varkappa)}}{\partial p_m^1}\\
+                    \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\
+                    \mathrm{L}_1^n \dots \mathrm{L}_N^n, \quad \lambda_1 \dfrac{\partial \psi^{(\varkappa)}}{\partial p_1^n} + \lambda_2 \dfrac{\partial \psi^{(\varkappa)}}{\partial p_2^n} + \cdots + \lambda_m \dfrac{\partial \psi^{(\varkappa)}}{\partial p_m^n}
+                    \end{array} \right\|, \tag{5}</mrow>
+                </md>
+                wobei in den Elementen der letzten Colonne die verschwindenden Ableitungen <m>\frac{\partial \psi^{(\varkappa)}}{\partial p_a^b}</m> nur der Symmetrie halber eingeführt wurden.
+            </p>
+            <p>
+                Aus (<xref ref="weber-1897-2-eq-IV-3" text="custom">3</xref>) folgert man nun die für beliebige <m>\lambda</m> bestehenden Identitäten:
+                <md>
+                    <mrow>\sum_{i=1}^{N} (\sigma_{i1} \lambda_1 + \cdots + \sigma_{im} \lambda_m) \, \mathrm{L}_i^k</mrow>
+                    <mrow>\quad - (\lambda_1 + \Lambda_2^{(\varkappa)} \lambda_2 + \cdots + \Lambda_m^{(\varkappa)} \lambda_m) \left( \lambda_1 \frac{\partial \psi^{(\varkappa)}}{\partial p_1^k} + \cdots + \lambda_m \frac{\partial \psi^{(\varkappa)}}{\partial p_m^k} \right) = 0,</mrow>
+                    <mrow>\qquad\qquad (k = 1, 2 \dots n).</mrow>
+                </md>
+                <!-- page 571 (PDF 575) -->
+                In der Bezeichnungsweise der Nr. <xref ref="weber-1897-2-art-15" text="custom">15</xref> schreibt sich demnach die zu (<xref ref="weber-1897-2-eq-IV-5" text="custom">5</xref>) correspondirende Matrix so:
+                <md>
+                    <mrow>\left\| \begin{array}{ccc}
+                    \sum_s \sigma_{1s} \lambda_s, \ \dots, \amp \sum_s \sigma_{Ns} \lambda_s, \amp -(\lambda_1 + \Lambda_2^{(\varkappa)} \lambda_2 + \cdots + \Lambda_m^{(\varkappa)} \lambda_m)\\
+                    \pi_1^1, \amp \pi_N^1, \amp 0\\
+                    \pi_1^2, \amp \pi_N^2, \amp 0\\
+                    \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \amp \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \amp \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot\\
+                    \pi_1^n, \amp \pi_N^n, \amp 0
+                    \end{array} \right\|,</mrow>
+                </md>
+                woraus sich ergibt, dass die charakteristische Form des Involutionssystems (<xref ref="weber-1897-2-eq-IV-4" text="custom">4</xref>) erhalten wird, indem man aus <m>K</m> den Factor <m>\Lambda_\varkappa</m> weglässt.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 36 -->
+        <paragraphs xml:id="weber-1897-2-art-36">
+            <title>36</title>
+            <p>
+                Die Resultate der vor. Nr. lassen sich leicht verallgemeinern.
+            </p>
+            <!-- Set in italics in the original, without a heading. -->
+            <theorem xml:id="weber-1897-2-thm-general">
+                <statement>
+                    <p>
+                        Es sei <m>s \lt n - \nu</m> und <m>\varkappa_1 \varkappa_2 \dots \varkappa_s</m> verschiedene Zahlen der Reihe <m>1, 2 \dots n - \nu</m>. Gestatten dann die Systeme
+                        <md>
+                            <mrow xml:id="weber-1897-2-eq-IV-6">(\mathsf{H}_{\varkappa_1}'),\ (\mathsf{H}_{\varkappa_2}') \dots (\mathsf{H}_{\varkappa_s}') \tag{6}</mrow>
+                        </md>
+                        je eine integrable Combination <m>d\psi^{(\varkappa_h)}</m> von der Beschaffenheit, dass die Gleichungen
+                        <md>
+                            <mrow>\psi^{(\varkappa_1)} = 0, \quad \psi^{(\varkappa_2)} = 0 \dots \psi^{(\varkappa_s)} = 0,</mrow>
+                        </md>
+                        in deren linke Seiten die Variabeln <m>x, z, p_2^{\nu+1} \cdot p_2^n, p_3^1 \dots p_m^n</m> eingehen, sich in der Form:
+                        <md>
+                            <mrow xml:id="weber-1897-2-eq-IV-7">-p_2^{\nu+1} + \varphi_2^{\nu+1} = 0 \dots -p_2^{\nu+s} + \varphi_2^{\nu+s} = 0 \tag{7}</mrow>
+                        </md>
+                        auflösen lassen, so stellen die Gleichungen:
+                        <md>
+                            <mrow xml:id="weber-1897-2-eq-IV-8">f_1 = 0, \dots, f_N = 0, \quad \psi^{(\varkappa_1)} = 0, \dots, \psi^{(\varkappa_s)} = 0 \tag{8}</mrow>
+                        </md>
+                        oder die damit äquivalenten Relationen (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) und (<xref ref="weber-1897-2-eq-IV-7" text="custom">7</xref>) ein Involutionssystem dar, dessen charakteristische Form mit dem Ausdruck
+                        <md>
+                            <mrow>\pm \frac{K}{\Lambda_{\varkappa_1} \Lambda_{\varkappa_2} \dots \Lambda_{\varkappa_s}}</mrow>
+                        </md>
+                        identisch ist.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: Nr. 37 -->
+        <paragraphs xml:id="weber-1897-2-art-37">
+            <title>37</title>
+            <p>
+                Sind <m>u^{(\varkappa)}, v^{(\varkappa)}</m> Integrale des Systems (<m>\mathsf{H}_\varkappa'</m>), so gilt dasselbe von jeder arbiträren Function <m>\varphi(u^{(\varkappa)}, v^{(\varkappa)})</m>. Nehmen wir nun an, dass jedes der <m>s</m> Gleichungssysteme (<xref ref="weber-1897-2-eq-IV-6" text="custom">6</xref>) je <m>m</m> unabhängige Integrale <m>u_1^{(\varkappa_h)} u_2^{(\varkappa_h)} \dots u_m^{(\varkappa_h)}</m> besitze, und verstehen wir unter <m>\psi^{(\varkappa_h)}</m> eine arbiträre Function dieser Ausdrücke, so bilden die Gleichungen (<xref ref="weber-1897-2-eq-IV-8" text="custom">8</xref>) natürlich wieder ein Involutionssystem, und es ist klar, dass jede Integral-<m>M_m</m> desselben auch das ursprüngliche System <m>J</m> erfüllt. Aber man kann auch umgekehrt die willkürlichen Functionen <m>\psi^{(\varkappa_h)}</m> so bestimmen, dass eine beliebige Integral-<m>M_m</m> von <m>J</m> auch das System (<xref ref="weber-1897-2-eq-IV-8" text="custom">8</xref>) befriedigt. Nach Nr. <xref ref="weber-1897-2-art-10" text="custom">10</xref> ist nämlich für jedes Involutionssystem eine Integral-<m>M_m</m> durch Angabe einer sie enthaltenden Integral-<m>M_{m-1}</m> vollständig bestimmt. Wir denken uns nun eine beliebige Integral-<m>M_{m-1}</m> von <m>J</m> ermittelt, was im Falle <m>\nu = 0</m> durch ausführbare Operationen, im Falle <m>\nu \gt 0</m>
+                <!-- page 572 (PDF 576) -->
+                durch Integration eines Hülfssystems in <m>m - 1</m> Independenten geschieht. Die Ausdrücke, die sich so für die Grössen <m>x</m><!-- A space is printed after x, before the comma, as if a subscript were missing; kept as x. -->, <m>z^1 \dots z^n</m>, <m>p_i^k</m> als Functionen der Variabeln <m>x_2 \dots x_m</m> ergeben, denken wir uns in die Relationen <m>\psi^{(\varkappa_h)} = 0</m> substituirt. Man kann dann die arbiträren Functionen auf eine und wesentlich nur eine Art so wählen, dass diese Relationen identisch, d. h. für beliebige Werthe der Variabeln <m>x_2, \dots, x_m</m> erfüllt sind, mit andern Worten: dass die erwähnte Integral-<m>M_{m-1}</m> auch dem Involutionssystem (<xref ref="weber-1897-2-eq-IV-8" text="custom">8</xref>) genügt. <em>Die Herstellung der allgemeinsten Integral-<m>M_m</m> von <m>J</m> ist somit auf die Integration des Involutionssystems</em> (<xref ref="weber-1897-2-eq-IV-8" text="custom">8</xref>) <em>zurückgeführt.</em> Ist die Zahl <m>s</m> insbesondere gleich <m>n - \nu</m>, so besteht das letztere System aus <m>2n</m> partiellen Differentialgleichungen in <m>n</m> unbekannten Functionen; indem man wie in Nr. <xref ref="weber-1897-2-art-11" text="custom">11</xref> in die aufgelöste Form
+                <md>
+                    <mrow>-p_a^b + \varphi_a^b = 0 \quad (a = 1, 2;\ b = 1, 2, \dots, n)</mrow>
+                </md>
+                desselben vermöge der Mayer'schen Transformationsformeln
+                <md>
+                    <mrow>x_1 = x_1^0 + y_1, \quad x_2 = x_2^0 + y_1 y_2, \quad x_3 = x_3^0 + y_3 \dots x_m = x_m^0 + y_m</mrow>
+                </md>
+                neue unabhängige Veränderliche <m>y_1 y_2 \dots y_m</m> einführt, gelingt es, die Integration dieses Systems auf diejenige eines Systems (<xref ref="weber-1897-2-eq-A2" text="custom">A''</xref>) von <m>n</m> Gleichungen in <m>n</m> abhängigen Veränderlichen <m>z^1 \dots z^n</m> und <m>m - 1</m> Independenten <m>y_1, y_3 \dots y_m</m> zurückzuführen.
+            </p>
+            <p>
+                Da man die Existenz etwaiger Integrale von (<m>\mathsf{H}_\varkappa'</m>) stets mit Hülfe von Differentiationen und Eliminationen feststellen, die Integrale selbst durch Integration gewöhnlicher Differentialgleichungen ermitteln kann, so ergibt sich folgendes Theorem:
+            </p>
+            <!-- The original prints this statement in italics, inside quotation marks „...“; the footnote mark stands before the closing mark. -->
+            <theorem xml:id="weber-1897-2-thm-final">
+                <statement>
+                    <p>
+                        Besitzt jedes der <m>n - \nu</m> Systeme totaler Differentialgleichungen, durch welche bezw. die <m>n - \nu</m> Systeme charakteristischer Streifen unseres Normalsystems definirt werden, <m>m</m> unabhängige Integrale, so kann die Integration des Normalsystems durch ausführbare Operationen und Integration gewöhnlicher Differentialgleichungssysteme auf Differentialprobleme in <m>m - 1</m> Independenten zurückgeführt werden, und es lässt sich stets durch Differentiationen und Eliminationen entscheiden, ob bei einem gegebenen Normalsystem dieser Ansatz zum Ziele führt oder nicht.<fn xml:id="weber-1897-2-fn-12">Weitere Resultate dieser Theorie habe ich in einer Note: <articletitle>Résumé einer Integrationstheorie höherer partieller Differentialprobleme</articletitle> <pubtitle>Leipz. Ber.</pubtitle> 1897 skizzirt.</fn>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                München, im Januar 1897.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>

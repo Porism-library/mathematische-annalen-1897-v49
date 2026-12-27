@@ -1,8 +1,232 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="morley-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 596 (PDF 600) -->
     <title>A construction by the ruler of a point covariant with five given points</title>
+    <!-- Byline as printed: "By F. Morley of Haverford (Pennsylvania)." (surname in small capitals) -->
     <author>F. Morley</author>
-    <p>
-        Not yet transcribed (printed pages 596-600).
-    </p>
+
+    <introduction>
+        <p>
+            The points which represent the zeros of a linear or quadratic covariant of a binary quantic can of course be constructed metrically when the zeros of the quantic itself are given as numbers <mdash/> real or complex <mdash/> attached to points of a plane. But such a metrical construction appears to afford little information in comparison with a projective construction. I propose to carry through a projective construction for a certain linear covariant of the binary quintic; using the ruler alone.
+        </p>
+        <p>
+            <!-- "each of four the five lines": so printed (no "of" before "the five"). -->
+            There is no limitation in taking the five given points on a conic. For if they lie on a line we can assume arbitrarily a ground point <m>g</m> and a point on each of four the five lines from <m>g</m> to the given points; the conic through these five points will cut the fifth line through <m>g</m> in a point determined by the ruler alone, by Pascal's theorem. I do not suppose the conic drawn; that is, when a line is given its intersections with the conic are not given; the determination of these intersections, from five points of the conic cannot of course be effected by the ruler, which is here sufficient.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="morley-1897-section-1">
+        <title>Identification of a covariant pair</title>
+        <p>
+            Let the conic be given by the equations
+            <md>
+                <mrow>x_1 : x_2 : x_3 = 1 : 2t : t^2.</mrow>
+            </md>
+            Taking any even number <m>2n</m> of points <m>t_\alpha</m> on the conic consider
+            <md>
+                <mrow>\prod_{\alpha} (\xi_1 + 2t_\alpha \xi_2 + t_\alpha^2 \xi_3) (4x_1x_3 - x_2^2)^n</mrow>
+            </md>
+            where <m>\xi_1</m> means a differentiation as to <m>x_1</m> and so on. The result is,
+            <!-- page 597 (PDF 601) -->
+            we know, an invariant of the points and of the conic. I say that it is of the second order in the coefficients of the equation giving <m>t_\alpha</m>.
+        </p>
+        <p>
+            For if
+            <md>
+                <mrow>\xi_1 + 2t_\alpha \xi_2 + t_\alpha^2 \xi_3 = \xi_3 (t - t_\alpha)(t' - t_\alpha)</mrow>
+            </md>
+            then <m>\xi_3^n \Pi (t - t_\alpha)</m> is linear in those coefficients; thus <m>\xi_3^{2n} \Pi (t - t_\alpha)(t' - t_\alpha)</m> is of the second order in the coefficients. Thus our invariant is of the second order in the coefficients: it is then the one whose vanishing expresses that the <m>2n</m> points are <em>self-apolar</em>.
+        </p>
+        <p>
+            Hence if we take the polar of <m>2n - 1</m> points on the conic <m>a_x^2 = 0</m> as to <m>(a_x^2)^n</m> we get a line which cuts out of the conic the points either of which forms with the given points a self-apolar system. Taking 5 points, the two points on the polar line are the zeros of that covariant which Salmon (<pubtitle>Higher Algebra</pubtitle> § 455<!-- XREF: Salmon, Lessons introductory to the modern higher algebra, § 455; not in this book -->) denotes by <m>S</m> and Clebsch (<pubtitle>Binäre Formen</pubtitle><!-- XREF: Clebsch, Theorie der binären algebraischen Formen; not in this book -->) by <m>i</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <!-- A speck after "§ 2." in the heading (PDF 601) is not transcribed. -->
+    <section xml:id="morley-1897-section-2">
+        <title>The conjugate-polar of a point as to four points</title>
+        <p>
+            Now for the construction of this line, which I shall call the <m>S</m>-line. First let us state what is necessary of the projective theory of four points.
+        </p>
+        <p>
+            Four points pair off the points of the plane into <em>conjugate</em> points; that is points conjugate with respect to all conics through the four points. Given a point <m>x</m>, its conjugate <m>y</m> is constructed at once as the intersection of its polars as to the line-pairs through the four points.
+        </p>
+        <p>
+            <!-- "given four": the page prints "gi venfour", the space misplaced. -->
+            Also four points pair off the lines and points of the plane, by taking for any point <m>x</m> its polar line <m>\xi</m> as to the diagonal triangle of the given four. Given a point or line, its polar is at once constructed in a well known elementary way.
+        </p>
+        <p>
+            <!-- "point y": the y is printed upright here, as a letter of the text. -->
+            Hence also we can pair off points and lines by taking for any point <m>y</m> the polar line <m>\xi</m> of its conjugate <m>x</m>. This line may be called the <em>conjugate-polar</em> line of <m>y</m>, with regard to the four points.
+        </p>
+        <p>
+            If we take the four given points as <m>1, \pm 1, \pm 1</m> then for conjugate points
+            <md>
+                <mrow>x_1 y_1 = x_2 y_2 = x_3 y_3,</mrow>
+            </md>
+            for the polar point and line
+            <md>
+                <mrow>x_1 \xi_1 = x_2 \xi_2 = x_3 \xi_3,</mrow>
+            </md>
+            and hence if <m>\xi</m> is the polar of the conjugate of <m>y</m>
+            <md>
+                <mrow>y_1 : y_2 : y_3 = \xi_1 : \xi_2 : \xi_3.</mrow>
+            </md>
+            Thus <m>y</m> and <m>\xi</m> are polar as to the imaginary conic
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="morley-1897-eq-1" number="yes">x_1^2 + x_2^2 + x_3^2 = 0.</mrow>
+            </md>
+            This covariant conic is the one discussed by Gundelfinger, <pubtitle>Analytische Geometrie</pubtitle>, p. 208<!-- XREF: Gundelfinger, Vorlesungen aus der analytischen Geometrie der Kegelschnitte, p. 208; not in this book -->.
+        </p>
+    </section>
+
+    <!-- page 598 (PDF 602) -->
+    <!-- Original: § 3. -->
+    <section xml:id="morley-1897-section-3">
+        <title>Construction of the covariant line</title>
+        <p>
+            Taking now four points <m>1, \pm 1, \pm 1</m> and a conic through them,
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="morley-1897-eq-2" number="yes">c_1 x_1^2 + c_2 x_2^2 + c_3 x_3^2 = 0</mrow>
+            </md>
+            where
+            <md>
+                <mrow>c_1 + c_2 + c_3 = 0,</mrow>
+            </md>
+            the polar conic of the four points, as to
+            <md>
+                <mrow>(\Sigma c_\alpha x_\alpha^2)^3,</mrow>
+            </md>
+            is
+            <md>
+                <mrow>(\xi_1 + \xi_2 + \xi_3)(-\xi_1 + \xi_2 + \xi_3)(\xi_1 - \xi_2 + \xi_3)(\xi_1 + \xi_2 - \xi_3)(\Sigma c_\alpha x_\alpha^2)^3 = 0</mrow>
+            </md>
+            or
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="morley-1897-eq-3" number="yes">\Sigma c_1 (3c_1^2 - c_2 c_3) x_1^2 = 0</mrow>
+            </md>
+            or, since
+            <md>
+                <mrow>c_1^2 - c_2 c_3 = - \Sigma c_2 c_3,</mrow>
+            </md>
+            <md>
+                <mrow>- 3(\Sigma c_2 c_3) \Sigma c_1 x_1^2 + 2 c_1 c_2 c_3 \Sigma x_1^2 = 0.</mrow>
+            </md>
+            <!-- "point y", "at y": the y is printed upright in both places. -->
+            Hence the conics <xref ref="morley-1897-eq-1"/>, <xref ref="morley-1897-eq-2"/>, <xref ref="morley-1897-eq-3"/> belong to a pencil. Hence taking any fifth point <m>y</m> on the conic <xref ref="morley-1897-eq-2"/> its polar as to <xref ref="morley-1897-eq-3"/>, which is the sought covariant line, passes through the intersection of the tangent of <xref ref="morley-1897-eq-2"/> at <m>y</m> with the line
+            <md>
+                <mrow>\Sigma y_\alpha x_\alpha = 0.</mrow>
+            </md>
+            Therefore, <em>given five points on a conic, the tangent at any one meets the conjugate-polar line of that point with regard to the other four on the sought covariant line.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="morley-1897-section-4">
+        <title>Construction of six points apolar with a triple pair</title>
+        <p>
+            We can obtain a single covariant point by taking the polar of the five given points in succession as to the points <m>S</m> each taken thrice; that is by constructing a sixth point on the conic such that the six points are apolar with <m>S^3</m>. I suppose that the <m>S</m>-points are the circular points; the conic is then the circle
+            <md>
+                <mrow>x_1 : x_2 : x_3 = 1 : 2t : t^2</mrow>
+            </md>
+            the <m>S</m>-points are <m>t = 0</m> and <m>t = \infty</m>, and <m>x_3/x_2</m> may be the stroke from the centre of the circle, whose diameter is 1, to any point. The condition that <m>t_1 \dots t_6</m> be apolar with <m>0^3</m> and <m>\infty^3</m> is simply
+            <!-- The point after the eta-cubed is a dot between the factors, written \cdot. -->
+            <md>
+                <mrow>\xi^3 \eta^3 \cdot \Pi (x - t_\alpha y),</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\Sigma t_1 t_2 t_3 = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 599 (PDF 603) -->
+            To obtain a geometric meaning, divide the 6 points into a set of four, <m>t_1 t_2 t_3 t_4</m>, and a set of two. Let, for the four points,
+            <md>
+                <mrow>s_1 = \Sigma t_1, \quad s_2 = \Sigma t_1 t_2, \dots</mrow>
+            </md>
+            Then
+            <md>
+                <mrow>s_3 + s_2 (t_5 + t_6) + s_1 t_5 t_6 = 0.</mrow>
+            </md>
+            Now the polar of the line <m>t_5 t_6</m>, as to the circle, is
+            <md>
+                <mrow>y_1 : y_2 : y_3 = 1 : t_5 + t_6 : t_5 t_6.</mrow>
+            </md>
+            Hence this polar lies on the line
+            <md>
+                <mrow>s_3 y_1 + s_2 y_2 + s_1 y_3 = 0.</mrow>
+            </md>
+            and this line <m>P</m> is to be constructed.
+        </p>
+        <p>
+            Let us obtain the directrix <m>D</m> of the parabola which touches the tangents of the circle at <m>t_1 t_2 t_3 t_4</m>. Among the conics which touch these four lines is the point-pair
+            <md>
+                <mrow>1 : t_1 + t_2 : t_1 t_2 \quad \text{and} \quad 1 : t_3 + t_4 : t_3 t_4.</mrow>
+            </md>
+            The director circle of this conic is, writing <m>x</m> for the stroke <m>x_3/x_2</m> and <m>y</m> for the conjugate stroke <m>x_1/x_2</m>,
+            <md>
+                <mrow>\left(x - \tfrac{t_1 t_2}{t_1 + t_2}\right) \left(y - \tfrac{1}{t_1 + t_2}\right) + \left(x - \tfrac{t_3 t_4}{t_3 + t_4}\right) \left(y - \tfrac{1}{t_3 + t_4}\right)</mrow>
+                <mrow>= \left(\tfrac{t_1 t_2}{t_1 + t_2} - \tfrac{t_3 t_4}{t_3 + t_4}\right) \left(\tfrac{1}{t_1 + t_2} - \tfrac{1}{t_3 + t_4}\right),</mrow>
+            </md>
+            this equation merely expressing Euclid I, 47; or is
+            <md>
+                <mrow>2xy - \tfrac{x s_1 + y s_3}{(t_1 + t_2)(t_3 + t_4)} + \tfrac{t_1 t_2 + t_3 t_4}{(t_1 + t_2)(t_3 + t_4)} = 0.</mrow>
+            </md>
+            The director circle of the given circle is
+            <md>
+                <mrow>2xy = 1.</mrow>
+            </md>
+            Hence the line of intersection is
+            <md>
+                <mrow>x s_1 + y s_3 - s_2 = 0,</mrow>
+            </md>
+            and this is the equation of the directrix.
+        </p>
+        <p>
+            But in the same notation the line sought was
+            <md>
+                <mrow>x s_1 + y s_3 + s_2 = 0;</mrow>
+            </md>
+            so that the lines are parallel and equidistant from the centre of the circle.
+        </p>
+        <p>
+            To construct the directrix we use the property that perpendicular tangents of the parabola intersect on it.
+        </p>
+        <p>
+            Thus in projective statement the construction of the 6 points is as follows. We draw the tangents of <m>a_x^2</m> at the points <m>1, 2, 3, 4</m>. We consider the conic <m>\alpha_\xi^2</m> which touches these and the <m>S</m>-line. We know, on this line, an involution of point-pairs of which the double points are the (undetermined) <m>S</m>-points. From such a pair of points we draw by Brianchon's theorem the remaining tangents to <m>\alpha_\xi^2</m>. Their intersection determines a line <m>D</m>, meeting <m>S</m> at a point <m>DS</m>. Let <m>s</m> be
+            <!-- page 600 (PDF 604) -->
+            the polar of <m>S</m> as to <m>a_x^2</m>; this is constructed by Pascal's theorem. Let the polar of <m>D</m>, as to <m>S</m> and the line <m>DS.s</m>, be <m>P</m>. From the point where <m>P</m> meets the tangent of <m>a_x^2</m> at <m>t_5</m> draw the other tangent. Its point of contact is <m>t_6</m>.
+        </p>
+        <p>
+            It will be observed that we have not made use of the special nature of the <m>S</m>-points; they might be, in this section, any two points of the conic.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="morley-1897-section-5">
+        <title>Identification of the covariant point</title>
+        <p>
+            We have constructed in <xref ref="morley-1897-section-3" text="custom">§ 3</xref> a <em>line</em> representing <m>S</m>; and in <xref ref="morley-1897-section-4" text="custom">§ 4</xref> a <em>point on the conic</em> representing a linear covariant. To identify this covariant, we have to take the polar of
+            <md>
+                <mrow>a_1 x_1^5 + a_2 x_2^5 + a_3 x_3^5</mrow>
+            </md>
+            as to
+            <md>
+                <mrow>(\Sigma a_2 a_3 x_2 x_3)^3.</mrow>
+            </md>
+        </p>
+        <p>
+            We write <m>\xi_2 - \xi_3</m> for <m>x_1</m> and effect the differentiations; and readily find that the covariant is the second of the linear covariants of Salmon's list, namely
+            <md>
+                <mrow>a_1 a_2 a_3 \Sigma (a_2^2 a_3^2 + a_1^2 a_2 a_3)(x_2 - x_3).</mrow>
+            </md>
+            The polar of this as to <m>S</m> is another fundamental linear covariant <mdash/> the first of Salmon's list. But the construction of the zeros of the other two fundamental linear covariants depends on another problem, namely the construction of the canonizant.
+        </p>
+    </section>
 </chapter>

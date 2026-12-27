@@ -1,8 +1,762 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="kneser-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- The article is in German: xml:lang sets PreTeXt's own words (Satz, Abschnitt) in German. -->
+<chapter xml:id="kneser-1897" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 383 (PDF 387) -->
     <title>Einige Sätze über die asymptotische Darstellung von Integralen linearer Differentialgleichungen</title>
+    <!-- Byline as printed: "Von Adolf Kneser in Dorpat." -->
     <author>Adolf Kneser</author>
-    <p>
-        Not yet transcribed (printed pages 383-399).
-    </p>
+
+    <introduction>
+        <!-- Letter-spaced names (Poincaré, Picard, Kneser, Stieltjes, Stolz, Kirchhoff) are typography: plain text. -->
+        <p>
+            Die reelle Function <m>f(x)</m> sei für alle oberhalb einer gewissen Grenze liegenden Werthe von <m>x</m> endlich und stetig; dasselbe gelte von ihrer ersten Ableitung, und es sei
+            <md>
+                \lim f(x) = a^2
+            </md>
+            eine bestimmte positive Grösse, wobei das Zeichen lim ohne nähere Charakterisirung, wie fortan immer, den Grenzübergang für <m>x = +\infty</m> bedeute. Alsdann besteht, wie Poincaré<!-- Original: footnote *) --><fn xml:id="kneser-1897-fn-poincare">Poincaré, Sur les équations linéaires aux différences ordinaires et aux différences finies, <pubtitle>American Journal of Math.</pubtitle> Bd. VII, S. 204; Picard, <pubtitle>Traité d'analyse</pubtitle> Bd. III, S. 368.</fn> gezeigt hat, für jedes Integral der Differentialgleichung
+            <md>
+                <mrow xml:id="kneser-1897-eq-1" number="yes">y'' = yf(x)</mrow>
+            </md>
+            eine der Gleichungen
+            <md>
+                \lim \frac{y'}{y} = \pm a.
+            </md>
+        </p>
+        <p>
+            Dass es Integrale, für welche dieser Grenzwerth negativ ist, wirklich giebt, habe ich bewiesen<!-- Original: footnote **) --><fn xml:id="kneser-1897-fn-kneser">Kneser, Untersuchung und asymptotische Darstellung der Integrale gewisser Differentialgleichungen bei grossen reellen Werthen des Arguments, (Erster Aufsatz) <pubtitle>Crelle's Journal</pubtitle> Bd. CXVI, S. 192.</fn>; in derselben Abhandlung habe ich für den Fall, dass die Function <m>f(x) - a^2</m> nicht oberhalb jeder positiven Grenze ihr Zeichen wechselt und das Integral
+            <md>
+                <mrow xml:id="kneser-1897-eq-2" number="yes">\int_x^{+\infty} \bigl(f(x) - a^2\bigr)\, dx</mrow>
+            </md>
+            endlich ist, gezeigt, dass die Integrale der Gleichung <xref ref="kneser-1897-eq-1"/> in einer der Formen
+            <md>
+                Be^{\pm ax}(1 + \varepsilon)
+            </md>
+            <!-- page 384 (PDF 388) -->
+            darstellbar sind, wobei <m>B</m> eine Constante bedeutet und die Gleichungen
+            <md>
+                \lim \varepsilon = \lim \varepsilon' = 0
+            </md>
+            gelten. Ein ähnliches Resultat leite ich im folgenden ab, ohne das Integral <xref ref="kneser-1897-eq-2"/> als endlich vorauszusetzen.
+        </p>
+        <p>
+            Wird ferner die speciellere Voraussetzung eingeführt, es sei
+            <md>
+                <!-- "a^2/x^2": the third term's numerator is printed a with a raised 2 (perhaps meant a_2); kept as printed. -->
+                f(x) = a^2 + \frac{a_1}{x} + \frac{a^2}{x^2} + \cdots
+            </md>
+            eine reelle für hinreichend grosse Werthe von <m>|x|</m> convergente Potenzreihe des Arguments <m>1:x</m>, so habe ich unter der Annahme
+            <md>
+                <mrow xml:id="kneser-1897-eq-3" number="yes">a_1 = 0</mrow>
+            </md>
+            gezeigt, dass die Grösse <m>\varepsilon</m> durch eine nach fallenden Potenzen von <m>x</m> geordnete, im Allgemeinen divergente Reihe asymptotisch dargestellt werden kann im Sinne der von Stieltjes<!-- Original: footnote *) --><fn xml:id="kneser-1897-fn-stieltjes">Stieltjes, Recherches sur quelques séries sémiconvergentes, <pubtitle>Annales de l'école normale supérieure</pubtitle> Ser. 3, Bd. III (1886), S. 201.</fn> und Poincaré<!-- Original: footnote **) --><fn xml:id="kneser-1897-fn-poincare-acta">Poincaré, Sur les intégrales irrégulières des équations linéaires, <pubtitle>Acta math.</pubtitle> Bd. VIII, S. 295.</fn> gegebenen Definition. Auch diesem Resultat stelle ich auf den folgenden Blättern ein allgemeineres zur Seite, indem ich die Annahme <xref ref="kneser-1897-eq-3"/> fallen lasse.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="kneser-1897-section-1">
+        <title>Die Integrale der Gleichung (1) nach ihren Grössenverhältnissen bei grossen positiven Werthen des Arguments</title>
+        <p>
+            Es sei <m>a</m> ein beliebiger Werth der Quadratwurzel der positiven Grösse <m>a^2</m>; man setze
+            <md>
+                <mrow xml:id="kneser-1897-eq-4" number="yes">f(x) = a^2 + \varphi(x) = a^2 + \frac{1}{x}\bigl(a_1 + \varphi_1(x)\bigr),</mrow>
+            </md>
+            und nehme an, <m>a_1</m> sei eine reelle nicht verschwindende Constante; die reelle Function <m>\varphi_1(x)</m> bleibe, sobald <m>x</m> eine gewisse Grenze überschritten hat, nebst ihrer ersten Ableitung stetig, und sei so beschaffen, dass
+            <md>
+                \lim \varphi_1(x) = 0
+            </md>
+            und das Integral
+            <md>
+                \int_{x_0}^{x} \frac{\varphi_1(x)}{x}\, dx
+            </md>
+            dem absoluten Betrage nach unterhalb einer festen Grösse verbleibt, wenn <m>x</m> unbegrenzt wächst. Ist dann <m>y</m> ein Integral der Gleichung <xref ref="kneser-1897-eq-1"/>, für welches
+            <md>
+                <mrow xml:id="kneser-1897-eq-5" number="yes">\lim \frac{y'}{y} = a,</mrow>
+            </md>
+            und setzt man
+            <!-- page 385 (PDF 389) -->
+            <md>
+                y = e^{ax} s, \quad \frac{y'}{y} = a + \sigma,
+            </md>
+            so hat man die Gleichungen
+            <md>
+                <mrow number="no">\sigma = \frac{s'}{s}, \quad \lim \sigma = 0,</mrow>
+                <mrow xml:id="kneser-1897-eq-6" number="yes">s'' + 2as' = s\varphi(x).</mrow>
+            </md>
+            Die Function <m>y</m> kann der Gleichung <xref ref="kneser-1897-eq-5"/> zufolge nicht oberhalb jeder Grenze verschwinden; man darf daher annehmen, dass <m>y</m> und <m>s</m> positive Werthe haben, sobald <m>x</m> eine gewisse Grenze überschritten hat, oder, wie wir sagen wollen, für grosse Werthe von <m>x</m>.
+        </p>
+        <p>
+            Aus der Gleichung <xref ref="kneser-1897-eq-6"/> folgt nun leicht
+            <md>
+                <mrow xml:id="kneser-1897-eq-7" number="yes">\bigl[s' e^{2ax}\bigr]_{x_0}^{x} = \int_{x_0}^{x} s e^{2ax} \varphi(x)\, dx;</mrow>
+            </md>
+            daraus ergiebt sich, da <m>\varphi(x)</m> bei unsern Voraussetzungen nicht mehr oberhalb jeder Grenze verschwindet, dass dasselbe von dem Product <m>s' e^{2ax}</m> gilt, welches den Sinn seiner Aenderung der Gleichung <xref ref="kneser-1897-eq-7"/> zufolge für grosse Werthe von <m>x</m> beibehält. Somit sind auch die Grössen <m>s'</m> und <m>\sigma</m> für grosse Werthe von <m>x</m> von Null verschieden und haben ein constantes Zeichen. Dies festgestellt, leiten wir aus der Identität
+            <md>
+                \left(\frac{y'}{y}\right)' = \frac{y''}{y} - \left(\frac{y'}{y}\right)^2
+            </md>
+            die folgenden Gleichungen ab:
+            <md>
+                <mrow>\sigma' \amp = a^2 + \varphi(x) - (a + \sigma)^2</mrow>
+                <mrow>\amp = \varphi(x) - \sigma(2a + \sigma),</mrow>
+            </md>
+            <md>
+                \sigma - \sigma_0 = \int_{x_0}^{x} \varphi(x)\, dx - \int_{x_0}^{x} \sigma(2a + \sigma)\, dx;
+            </md>
+            dabei sei <m>\sigma_0</m> der Werth von <m>\sigma</m> für <m>x = x_0</m>. Ist letzterer Werth hinreichend gross und <m>x \gt x_0</m>, so kann auf das letzte Integral der erste Mittelwerthsatz angewandt werden; ist <m>\sigma_m</m> ein Werth von <m>\sigma</m> in dem Intervall von <m>x_0</m> bis <m>x</m>, so kann man setzen
+            <md>
+                \sigma - \sigma_0 = \int_{x_0}^{x} \varphi(x)\, dx - (2a + \sigma_m) \int_{x_0}^{x} \sigma\, dx,
+            </md>
+            oder, was genau dasselbe bedeutet
+            <md>
+                <mrow xml:id="kneser-1897-eq-8" number="yes">(2a + \sigma_m) \lg \frac{s}{s_0} = a_1 \lg x + \int_{x_0}^{x} \frac{\varphi_1(x)}{x}\, dx + \sigma_0 - \sigma.</mrow>
+            </md>
+            <!-- page 386 (PDF 390) -->
+            Das Integral auf der rechten Seite bleibt nach Voraussetzung zwischen endlichen Grenzen, wenn man <m>x</m> über alle Grenzen wachsen lässt; die ganze rechte Seite hat daher für grosse Werthe von <m>x</m> das Zeichen des ersten Gliedes oder der Grösse <m>a_1</m>. Da nun <m>|\sigma_m|</m> beliebig klein ist, wenn <m>x_0</m> hinreichend gross genommen wird, so zeigt die Gleichung <xref ref="kneser-1897-eq-8"/>, dass die Function <m>s</m> für grosse Werthe des Arguments <m>x</m> mit diesem zugleich wächst oder abnimmt und dass die Grössen <m>s'</m> und <m>\sigma</m> positiv oder negativ sind, jenachdem die Grösse
+            <md>
+                \varrho = \frac{a_1}{2a}
+            </md>
+            positiv oder negativ ist. Behufs genauerer Discussion der Gleichung <xref ref="kneser-1897-eq-8"/> unterscheiden wir die vier möglichen Combinationen von Zeichen der Grössen <m>a</m> und <m>a_1</m>.
+        </p>
+        <p>
+            1) Wenn die Ungleichungen
+            <md>
+                a \gt 0, \quad a_1 \gt 0, \quad \varrho \gt 0
+            </md>
+            bestehen, und <m>c</m> eine beliebig kleine Constante ist, kann man annehmen
+            <md>
+                0 \lt \sigma_m \lt c,
+            </md>
+            also
+            <md>
+                2a + c \gt 2a + \sigma_m \gt 2a,
+            </md>
+            und die Gleichung <xref ref="kneser-1897-eq-8"/> ergiebt
+            <md>
+                <!-- A speck after the first "lg" of the first line is not part of the formula. -->
+                <mrow xml:id="kneser-1897-eq-9" number="yes">\lg \frac{s}{s_0} \amp \gt \frac{a_1}{2a + c} \lg x + R_1,</mrow>
+                <mrow number="no">\lg \frac{s}{s_0} \amp \lt \varrho \lg x + R_2,</mrow>
+            </md>
+            dabei mögen durch <m>R</m>, wie fortan immer, Grössen bezeichnet werden, deren absolute Beträge unterhalb einer festen Grenze bleiben, wenn man <m>x</m> unbegrenzt wachsen lässt.
+        </p>
+        <p>
+            Da nun <m>c</m> beliebig klein sein kann, so kann man setzen
+            <md>
+                \frac{a_1}{2a + c} = \varrho - \gamma,
+            </md>
+            wenn fortan unter <m>\gamma</m> eine beliebig klein gegebene positive Grösse verstanden wird, und die Ungleichungen <xref ref="kneser-1897-eq-9"/> ergeben, dass bei passender Wahl der positiven Constanten <m>\Gamma</m> die Ungleichungen
+            <md>
+                <mrow xml:id="kneser-1897-eq-10" number="yes">sx^{-\varrho} \lt \Gamma_1, \quad sx^{-\varrho + \gamma} \gt \Gamma_2</mrow>
+            </md>
+            für grosse Werthe von <m>x</m> bestehen.
+        </p>
+        <p>
+            2) Wenn ferner
+            <md>
+                a \gt 0, \quad a_1 \lt 0, \quad \varrho \lt 0,
+            </md>
+            so kann man annehmen
+            <md>
+                -c \lt \sigma_m \lt 0,
+            </md>
+            also
+            <md>
+                2a - c \lt 2a + \sigma_m \lt 2a;
+            </md>
+            <!-- page 387 (PDF 391) -->
+            schreibt man daher die Gleichung <xref ref="kneser-1897-eq-8"/> in der Form
+            <md>
+                (2a + \sigma_m) \lg \frac{s_0}{s} = -a_1 \lg x + \cdots,
+            </md>
+            so ergiebt sich
+            <md>
+                <mrow xml:id="kneser-1897-eq-11" number="yes">\lg \frac{s_0}{s} \amp \gt -\varrho \lg x + R_3,</mrow>
+                <mrow xml:id="kneser-1897-eq-12" number="yes">\lg \frac{s_0}{s} \amp \lt \frac{-a_1}{2a - c} \lg x + R_4;</mrow>
+            </md>
+            da nun offenbar
+            <md>
+                \frac{-a_1}{2a - c} - \frac{-a_1}{2a} \gt 0,
+            </md>
+            so kann die Ungleichung <xref ref="kneser-1897-eq-12"/> geschrieben werden
+            <md>
+                \lg \frac{s_0}{s} \lt (-\varrho + \gamma) \lg x + R_4;
+            </md>
+            hieraus aber und aus der Relation <xref ref="kneser-1897-eq-11"/> folgen auch hier die Ungleichungen <xref ref="kneser-1897-eq-10"/>, wenn die Grössen <m>\Gamma</m> passend gewählt werden.
+        </p>
+        <p>
+            3) Hat man
+            <md>
+                a \lt 0, \quad a_1 \gt 0, \quad \varrho \lt 0,
+            </md>
+            so ist <m>\sigma_m</m> negativ, und demnach
+            <md>
+                -2a + c \gt -2a - \sigma_m \gt -2a.
+            </md>
+            Die Gleichung <xref ref="kneser-1897-eq-8"/> schreiben wir in der Form
+            <md>
+                (-2a - \sigma_m) \lg \frac{s_0}{s} = a_1 \lg x + \cdots;
+            </md>
+            dann ergeben die letzten Ungleichungen
+            <md>
+                <mrow>\lg \frac{s_0}{s} \amp \gt \frac{a_1}{-2a + c} \lg x + R_5,</mrow>
+                <mrow>\lg \frac{s_0}{s} \amp \lt -\varrho \lg x + R_6,</mrow>
+            </md>
+            und da man setzen kann
+            <md>
+                \frac{a_1}{-2a + c} = -\varrho - \gamma,
+            </md>
+            so nimmt die vorletzte Ungleichung folgende Gestalt an:
+            <md>
+                \lg \frac{s_0}{s} \gt (-\varrho - \gamma) \lg x + R_5.
+            </md>
+            Geht man von den Logarithmen zu den Zahlen über, so hat man also bei passender Wahl der positiven Constanten <m>\Gamma</m> die Ungleichungen
+            <md>
+                <mrow xml:id="kneser-1897-eq-13" number="yes">sx^{-\varrho} \gt \Gamma_1, \quad sx^{-\varrho - \gamma} \lt \Gamma_2.</mrow>
+            </md>
+        </p>
+        <p>
+            4) Dasselbe Resultat ergiebt sich auch unter der Annahme
+            <md>
+                a \lt 0, \quad a_1 \lt 0, \quad \varrho \gt 0.
+            </md>
+            Dann ist nämlich
+            <md>
+                -2a \gt -2a - \sigma_m \gt -2a - c
+            </md>
+            <!-- page 388 (PDF 392) -->
+            und die Gleichung <xref ref="kneser-1897-eq-8"/> in der Form
+            <md>
+                (-2a - \sigma_m) \lg \frac{s}{s_0} = -a_1 \lg x + \cdots
+            </md>
+            ergiebt sofort
+            <md>
+                <mrow xml:id="kneser-1897-eq-14" number="yes">\lg \frac{s}{s_0} \amp \gt \varrho \lg x + R_7,</mrow>
+                <mrow number="no">\lg \frac{s}{s_0} \amp \lt \frac{a_1}{2a + c} \lg x + R_8,</mrow>
+            </md>
+            oder auch
+            <md>
+                <mrow xml:id="kneser-1897-eq-15" number="yes">\lg \frac{s}{s_0} \lt (\varrho + \gamma) \lg x + R_8,</mrow>
+            </md>
+            da offenbar
+            <md>
+                \frac{-a_1}{-2a - c} \gt \frac{-a_1}{-2a};
+            </md>
+            die Ungleichungen <xref ref="kneser-1897-eq-14"/> und <xref ref="kneser-1897-eq-15"/> beweisen aber die ausgesprochene Behauptung.
+        </p>
+        <p>
+            Die unter <xref ref="kneser-1897-eq-10"/> und <xref ref="kneser-1897-eq-13"/> erhaltenen Resultate können in folgendem Satze zusammengefasst werden.
+        </p>
+        <!-- Original: no heading; the statement is set in italic. -->
+        <theorem xml:id="kneser-1897-theorem-1">
+            <statement>
+                <p>
+                    Die reelle Function <m>\varphi_1(x)</m> sei nebst ihrer ersten Ableitung stetig, sobald <m>x</m> eine gewisse Grenze überschritten hat; ferner sei
+                    <md>
+                        \lim_{x = +\infty} \varphi_1(x) = 0,
+                    </md>
+                    und der absolute Betrag des Integrals
+                    <md>
+                        \int_{x_0}^{x} \frac{\varphi_1(x)}{x}\, dx
+                    </md>
+                    bleibe unterhalb einer festen Grenze, wenn man <m>x</m> unendlich gross werden lässt. Die Constanten <m>a</m> und <m>a_1</m> seien reell und von Null verschieden und man setze
+                    <md>
+                        \varrho = \frac{a_1}{2a};
+                    </md>
+                    ist dann <m>y</m> ein Integral der Gleichung
+                    <md>
+                        \frac{d^2 y}{dx^2} = y\left(a^2 + \frac{1}{x}\bigl(a_1 + \varphi_1(x)\bigr)\right),
+                    </md>
+                    für welches die Gleichung
+                    <md>
+                        \lim_{x = +\infty} \frac{y'}{y} = a
+                    </md>
+                    besteht, so gelten für <m>a \gt 0</m> die Ungleichungen
+                    <md>
+                        |y|\, e^{-ax} x^{-\varrho} \lt \Gamma_1, \quad |y|\, e^{-ax} x^{-\varrho + \gamma} \gt \Gamma_2,
+                    </md>
+                    für <m>a \lt 0</m> die Ungleichungen
+                    <md>
+                        |y|\, e^{-ax} x^{-\varrho} \gt \Gamma_1, \quad |y|\, e^{-ax} x^{-\varrho - \gamma} \lt \Gamma_2,
+                    </md>
+                    sobald <m>x</m> eine gewisse Grenze überschritten hat. Dabei seien <m>\gamma</m> und <m>\Gamma</m> positive Constante, von denen die erste beliebig klein gegeben, die andern in passender Weise bestimmt sein mögen.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 389 (PDF 393) -->
+        <p>
+            Eine andere Form dieses Satzes erhält man, wenn man gleichzeitig zwei Integrale <m>y_1</m> und <m>y_2</m> betrachtet, für welche die Gleichungen
+            <md>
+                \lim \frac{y_1'}{y_1} = a, \quad \lim \frac{y_2'}{y_2} = -a
+            </md>
+            bestehen. Setzt man dann
+            <md>
+                |y_1|\, e^{-ax} x^{-\varrho} = s_1, \quad |y_2|\, e^{ax} x^{\varrho} = s_2,
+            </md>
+            so folgt aus dem obigen Satze, wenn <m>a</m> positiv ist,
+            <md>
+                <mrow>s_1 \amp \lt \Gamma_1, \amp s_1 x^{\gamma} \amp \gt \Gamma_2,</mrow>
+                <mrow>s_2 \amp \gt \Gamma_3, \amp s_2 x^{-\gamma} \amp \lt \Gamma_4;</mrow>
+            </md>
+            wenn <m>a</m> negativ ist, hat man in diesen Ungleichungen links die Indices 1 und 2 zu vertauschen.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="kneser-1897-section-2">
+        <title>Asymptotische Darstellung durch semiconvergente Reihen</title>
+        <p>
+            Unter die betrachteten Differentialgleichungen fällt speciell die folgende
+            <md>
+                <!-- "a^2/x^2": the numerator is printed a with a raised 2, as on PDF 388; kept as printed. -->
+                <mrow xml:id="kneser-1897-eq-16" number="yes">y'' = y\left(a^2 + \frac{a_1}{x} + \frac{a^2}{x^2} + \cdots\right) = y\bigl(a^2 + \varphi(x)\bigr)</mrow>
+            </md>
+            wenn der Factor von <m>y</m> eine reelle, für grosse Werthe von <m>x</m> convergente Potenzreihe des Arguments <m>1:x</m> ist; denn sie geht aus der Gleichung <xref ref="kneser-1897-eq-1"/> bei der Annahme <xref ref="kneser-1897-eq-4"/> hervor wenn man setzt
+            <md>
+                \varphi_1(x) = \frac{a_2}{x} + \frac{a_3}{x^2} + \cdots,
+            </md>
+            wobei die in <xref ref="kneser-1897-section-1" text="custom">§ 1</xref> an die Function <m>\varphi_1(x)</m> gestellten Anforderungen offenbar erfüllt sind.
+        </p>
+        <p>
+            Macht man nun in der Gleichung <xref ref="kneser-1897-eq-16"/> die Substitution
+            <md>
+                y = ux^{\varrho} e^{ax},
+            </md>
+            indem man <m>\varrho</m> wie bisher durch die Gleichung
+            <md>
+                2a\varrho - a_1 = 0
+            </md>
+            definirt, so ergiebt sich
+            <md>
+                u'' + 2\left(a + \frac{\varrho}{x}\right) u' + u\left(\frac{\varrho(\varrho - 1)}{x^2} - \varphi(x)\right) = 0,
+            </md>
+            oder, indem man neue Constanten <m>b</m> einführt,
+            <md>
+                <!-- As printed: the factor 2 of the line above is missing before the bracket. -->
+                <mrow xml:id="kneser-1897-eq-17" number="yes">u'' + \left(a + \frac{\varrho}{x}\right) u' + u\left(\frac{b_2}{x^2} + \frac{b_3}{x^3} + \cdots\right) = 0.</mrow>
+            </md>
+            Die linke Seite dieser Gleichung werde, auch wenn <m>u</m> eine beliebige Function von <m>x</m> ist, durch <m>\Theta(u)</m> bezeichnet; setzt man unter <m>\alpha_0, \alpha_1, \ldots</m> von <m>x</m> unabhängige Grössen verstehend
+            <md>
+                \mathfrak{R} = \alpha_0 + \frac{\alpha_1}{x} + \frac{\alpha_2}{x^2} + \cdots,
+            </md>
+            <!-- page 390 (PDF 394) -->
+            und bildet rein formal den Ausdruck <m>\Theta(\mathfrak{R})</m>, so erhält man
+            <md>
+                \Theta(\mathfrak{R}) = \frac{A_2}{x^2} + \frac{A_3}{x^3} + \cdots,
+            </md>
+            und eine leichte Rechnung ergiebt
+            <md>
+                <mrow>A_n = b_2\alpha_{n-2} + b_3\alpha_{n-3} + \cdots + b_n\alpha_0 - 2[(n-1)a\alpha_{n-1} + (n-2)\varrho\alpha_{n-2}]</mrow>
+                <mrow>\quad + (n-1)(n-2)\alpha_{n-2}.</mrow>
+            </md>
+            Hieraus ist ersichtlich, dass die Grössen <m>A_2, A_3, \ldots A_{n+1}</m> ungeändert bleiben, wenn man alle Grössen <m>\alpha</m>, deren Index grösser als <m>n</m> ist, gleich Null setzt. Bezeichnet man daher durch <m>\mathfrak{P}</m> fortan immer eine Potenzreihe des beigefügten Arguments, welche für von Null verschiedene Werthe desselben convergirt, so kann man setzen
+            <md>
+                <!-- "alpha_n/x_n": the last denominator is printed x with a subscript n (x^n in the same sum on PDF 394, below); kept as printed. -->
+                <mrow xml:id="kneser-1897-eq-18" number="yes">\Theta\left(\alpha_0 + \frac{\alpha_1}{x} + \cdots + \frac{\alpha_n}{x_n}\right) = \frac{A_2}{x^2} + \frac{A_3}{x^3} + \cdots + \frac{A_{n+1}}{x^{n+1}} + \frac{1}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Jetzt bestimme man die Grössen <m>\alpha</m> so, dass für jeden Werth von <m>n</m> die Gleichung
+            <md>
+                <mrow xml:id="kneser-1897-eq-19" number="yes">A_n = 0</mrow>
+            </md>
+            besteht; aus der Form ihrer linken Seite ist ersichtlich, dass alle Grössen <m>\alpha</m> eindeutig bestimmt sind, sobald man <m>\alpha_0</m> willkürlich festgelegt hat. Dann braucht die Reihe <m>\mathfrak{R}</m> keineswegs zu convergiren; es gilt aber die rein formale Gleichung
+            <md>
+                \Theta(\mathfrak{R}) = 0
+            </md>
+            und in demselben Sinne besteht die Gleichung <xref ref="kneser-1897-eq-16"/>, wenn man für <m>y</m> den Ausdruck
+            <md>
+                <mrow xml:id="kneser-1897-eq-20" number="yes">e^{ax} x^{\varrho} \mathfrak{R}</mrow>
+            </md>
+            einsetzt. Dass eine derartige formale Integration möglich ist, auch bei allgemeineren Differentialgleichungen, ist bekannt. Wir richten unsre Aufmerksamkeit auf die Frage, ob der Ausdruck <xref ref="kneser-1897-eq-20"/>, obwohl im Allgemeinen divergent, nicht zur asymptotischen Darstellung der Grösse <m>y</m> dienen kann, d. h. ob nicht, wenn man setzt
+            <md>
+                u = \alpha_0 + \frac{\alpha_1}{x} + \cdots + \frac{\alpha_n}{x^n} + w,
+            </md>
+            bei passender Wahl von <m>\alpha_0</m> die Gleichung
+            <md>
+                \lim (wx^n) = 0
+            </md>
+            besteht.
+        </p>
+        <p>
+            Um diese Frage beurtheilen zu können, schreiben wir die Gleichung <xref ref="kneser-1897-eq-17"/> in folgender Form
+            <md>
+                \Theta(u) = \Theta(w) + \Theta\left(\alpha_0 + \frac{\alpha_1}{x} + \cdots + \frac{\alpha_n}{x^n}\right) = 0,
+            </md>
+            <!-- page 391 (PDF 395) -->
+            woraus nach <xref ref="kneser-1897-eq-18"/> bei der Annahme <xref ref="kneser-1897-eq-19"/> folgt
+            <md>
+                <mrow xml:id="kneser-1897-eq-21" number="yes">\Theta(w) = \frac{1}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right).</mrow>
+            </md>
+            Bildet man nun die Grösse
+            <md>
+                wx^n = v,
+            </md>
+            so ergiebt sich leicht
+            <md>
+                <!-- "b_1 + n(n+1)": the page prints b with subscript 1 here, b_2 in Q below; kept as printed. -->
+                <mrow>\Theta(w) = \Theta\left(\frac{v}{x^n}\right) = \frac{1}{x^n}\Bigl[v'' + 2\left(a + \frac{\varrho - n}{x}\right) v'</mrow>
+                <mrow>\qquad + v\left(-\frac{2an}{x} + \frac{b_1 + n(n+1)}{x^2} + \frac{b_3}{x^3} + \cdots\right)\Bigr],</mrow>
+            </md>
+            also nach <xref ref="kneser-1897-eq-21"/>
+            <md>
+                <mrow xml:id="kneser-1897-eq-22" number="yes">v'' + Pv' + Qv = \frac{1}{x^2} \mathfrak{P}\left(\frac{1}{x}\right),</mrow>
+            </md>
+            wenn man setzt
+            <md>
+                P = 2\left(a + \frac{\varrho - n}{x}\right), \quad Q = -\frac{2an}{x} + \frac{b_2 + n(n+1)}{x^2} + \frac{b_3}{x^3} + \cdots.
+            </md>
+            Substituirt man weiter
+            <md>
+                v = e^{-\frac{1}{2}\int P\, dx} z = e^{-ax} x^{n-\varrho} z,
+            </md>
+            so erhält man
+            <md>
+                e^{-\frac{1}{2}\int P\, dx} \left\{z'' + z\left(Q - \frac{1}{2}P' - \frac{1}{4}P^2\right)\right\} = \frac{1}{x^2} \mathfrak{P}\left(\frac{1}{x}\right),
+            </md>
+            oder
+            <md>
+                <mrow xml:id="kneser-1897-eq-23" number="yes">z'' + z\left(-a^2 - \frac{2a\varrho}{x} + \frac{1}{x^2} \mathfrak{P}_0\left(\frac{1}{x}\right)\right) = e^{ax} x^{\varrho - n - 2} \mathfrak{P}\left(\frac{1}{x}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Diese Gleichung kann bekanntlich durch Quadraturen aufgelöst werden, wenn man die Integrale der homogenen Gleichung
+            <md>
+                <mrow xml:id="kneser-1897-eq-24" number="yes">Y'' = Y\left(a^2 + \frac{2a\varrho}{x} - \frac{1}{x^2} \mathfrak{P}_0\left(\frac{1}{x}\right)\right)</mrow>
+            </md>
+            kennt; sind <m>Y_1</m> und <m>Y_2</m> zwei linear unabhängige für grosse Werthe von <m>x</m> positive Integrale, für welche man die Gleichung
+            <md>
+                Y_1 Y_2' - Y_2 Y_1' = \pm 1
+            </md>
+            voraussetzen darf, so wird das allgemeine Integral der Gleichung <xref ref="kneser-1897-eq-23"/> für grosse Werthe von <m>x</m> durch folgenden Ausdruck dargestellt
+            <md>
+                <mrow>\pm z = -Y_1 \int_{x_0}^{x} Y_2 e^{ax} x^{\varrho - n - 2} \mathfrak{P}\left(\frac{1}{x}\right) dx + Y_2 \int_{x_1}^{x} Y_1 e^{ax} x^{\varrho - n - 2} \mathfrak{P}\left(\frac{1}{x}\right) dx</mrow>
+                <mrow>\quad + C_1 Y_1 + C_2 Y_2.</mrow>
+            </md>
+            Dabei sind <m>x_0, x_1, C_1, C_2</m> Constante, von denen die beiden ersten innerhalb des Convergenzbereichs der Reihe <m>\mathfrak{P}\left(\frac{1}{x}\right)</m> liegen mögen.
+        </p>
+        <!-- page 392 (PDF 396) -->
+        <p>
+            Man kann nun nach den in der Einleitung erwähnten Sätzen die Integrale <m>Y_1</m> und <m>Y_2</m> so wählen, dass
+            <md>
+                \lim \frac{Y_1'}{Y_1} = a, \quad \lim \frac{Y_2'}{Y_2} = -a;
+            </md>
+            setzt man dabei
+            <md>
+                Y_1 e^{-ax} x^{-\varrho} = S_1, \quad Y_2 e^{ax} x^{\varrho} = S_2,
+            </md>
+            so ist offenbar
+            <md>
+                <mrow xml:id="kneser-1897-eq-25" number="yes">\lim \frac{S_1'}{S_1} = \lim \frac{S_2'}{S_2} = 0,</mrow>
+            </md>
+            Da ferner die Gleichung <xref ref="kneser-1897-eq-24"/> zu den in <xref ref="kneser-1897-section-1" text="custom">§ 1</xref> behandelten gehört, indem der Ausdruck
+            <md>
+                \varphi_1(x) = -\frac{1}{x} \mathfrak{P}_0\left(\frac{1}{x}\right)
+            </md>
+            den dort an die Function <m>\varphi_1(x)</m> gestellten Anforderungen genügt und die Buchstaben <m>a</m> und <m>\varrho</m> ihre Bedeutung behalten, so besteht eins der folgenden beiden Systeme von Ungleichungen für grosse Werthe von <m>x</m>
+            <md>
+                <mrow xml:id="kneser-1897-eq-26" number="yes">\left\{\begin{array}{lll} a \gt 0, \amp S_1 \lt \Gamma_1, \amp S_1 x^{\gamma} \gt \Gamma_2, \\ \amp S_2 \gt \Gamma_3, \amp S_2 x^{-\gamma} \lt \Gamma_4, \end{array}\right.</mrow>
+                <mrow xml:id="kneser-1897-eq-27" number="yes">\left\{\begin{array}{lll} a \lt 0, \amp S_1 \gt \Gamma_1, \amp S_1 x^{-\gamma} \lt \Gamma_2, \\ \amp S_2 \lt \Gamma_3, \amp S_2 x^{\gamma} \gt \Gamma_4; \end{array}\right.</mrow>
+            </md>
+            dabei haben <m>\gamma</m> und <m>\Gamma</m> dieselbe Bedeutung wie in <xref ref="kneser-1897-section-1" text="custom">§ 1</xref> und es besteht in beiden Fällen eine Relation
+            <md>
+                <mrow xml:id="kneser-1897-eq-28" number="yes">S_1 S_2 x^{-\gamma} \lt \Gamma_0^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Von diesen Resultaten ausgehend betrachten wir den Ausdruck
+            <md>
+                v = ze^{-ax} x^{n-\varrho},
+            </md>
+            der sich nach Einführung der Grössen <m>S</m> folgendermassen gestaltet:
+            <md>
+                <!-- "S_3" in the first integral: the subscript has the rounded foot of the page's 3 (compare Gamma_3 in (26)), not the flat foot of its 2; read as 3, as printed. -->
+                <mrow>\pm v = -x^n S_1 \int_{x_0}^{x} \frac{S_3}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx + e^{-2ax} x^{n-2\varrho} S_2 \int_{x_1}^{x} \frac{e^{2ax} S_1}{x^{n-2\varrho+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx</mrow>
+                <mrow>\quad + x^n\bigl(C_1 S_1 + C_2 e^{-2ax} x^{n-2\varrho} S_2\bigr).</mrow>
+            </md>
+            Wir bemerken zunächst, dass das erste Integral auf der rechten Seite für <m>x = +\infty</m> gegen einen endlichen Grenzwerth convergirt. Das ist offenbar, wenn die Ungleichungen <xref ref="kneser-1897-eq-27"/> gelten, die Grösse <m>S_2</m> also, wenn man <m>x</m> unbegrenzt wachsen lässt, unterhalb einer festen Grenze verbleibt. Hat man dagegen mit den Ungleichungen <xref ref="kneser-1897-eq-26"/> zu rechnen, so sei <m>\gamma</m> ein echter Bruch, und das in Rede stehende Integral werde in der Form
+            <md>
+                <mrow xml:id="kneser-1897-eq-29" number="yes">\int_{x_0}^{x} S_2 x^{-\gamma} \mathfrak{P}\left(\frac{1}{x}\right) \frac{dx}{x^{n-\gamma+2}}</mrow>
+            </md>
+            <!-- page 393 (PDF 397) -->
+            geschrieben; da nun das Integral
+            <md>
+                \int_{x_0}^{+\infty} \mathfrak{P}\left(\frac{1}{x}\right) \frac{dx}{x^{n-\gamma+2}}
+            </md>
+            endlich und bestimmt ist, die Grösse <m>S_2 x^{-\gamma}</m> aber für <m>x = +\infty</m> nicht über alle Grenzen wächst, so convergirt auch jetzt das Integral <xref ref="kneser-1897-eq-29"/>, wenn man <m>x</m> unbegrenzt wachsen lässt, gegen einen bestimmten, endlichen Grenzwerth. Man kann daher für die Constanten <m>C</m> folgende specielle Wahl treffen
+            <md>
+                C_1 = \int_{x_0}^{+\infty} \frac{S_2}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx, \quad C_2 = 0,
+            </md>
+            und erhält dann als particuläres Integral der Gleichung <xref ref="kneser-1897-eq-22"/>
+            <md>
+                \pm v = x^n S_1 \int_{x}^{+\infty} \frac{S_2}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx + e^{-2ax} x^{n-2\varrho} S_2 \int_{x_1}^{x} \frac{e^{2ax} S_1}{x^{n-2\varrho+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx.
+            </md>
+        </p>
+        <p>
+            Dieser Ausdruck verschwindet, wie wir zeigen wollen, für <m>x = +\infty</m>. Zunächst gilt das von dem ersten Gliede; denn gelten erstens die Ungleichungen <xref ref="kneser-1897-eq-26"/> und ist <m>\gamma</m> ein positiver echter Bruch, so ist das Integral
+            <md>
+                \int_{x}^{+\infty} \frac{1}{x^{n+2-\gamma}} \mathfrak{P}\left(\frac{1}{x}\right) dx = \frac{1}{x^{n+1-\gamma}} \mathfrak{P}_1\left(\frac{1}{x}\right)
+            </md>
+            endlich, und man kann setzen
+            <md>
+                \int_{x}^{+\infty} \frac{S_2}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx = (S_2 x^{-\gamma})_m \int_{x}^{\infty} \frac{1}{x^{n+2-\gamma}} \mathfrak{P}\left(\frac{1}{x}\right) dx,
+            </md>
+            wobei der Index <m>m</m> bedeute, dass von der mit ihm versehenen Grösse einer der Werthe zu nehmen ist, die sie im Intervall von <m>x</m> bis <m>+\infty</m> annehmen kann. Man hat daher die Gleichung
+            <md>
+                M = x^n S_1 \int_{x}^{+\infty} \frac{S_2}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx = S_1 (S_2 x^{-\gamma})_m \frac{1}{x^{1-\gamma}} \mathfrak{P}_1\left(\frac{1}{x}\right),
+            </md>
+            und diese Grösse wird nach <xref ref="kneser-1897-eq-26"/> offenbar unendlich klein, wenn <m>x</m> über alle Grenzen wächst. Gelten zweitens die Ungleichungen <xref ref="kneser-1897-eq-27"/>, so kann man setzen
+            <md>
+                <mrow>M \amp = x^{n+\gamma} (S_1 x^{-\gamma}) (S_2)_m \int_{x}^{+\infty} \frac{1}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx</mrow>
+                <mrow>\amp = S_1 x^{-\gamma} (S_2)_m \frac{1}{x^{1-\gamma}} \mathfrak{P}_2\left(\frac{1}{x}\right),</mrow>
+            </md>
+            <!-- page 394 (PDF 398) -->
+            und da in diesem Falle die Grössen <m>S_2</m> und <m>S_1 x^{-\gamma}</m> bei wachsenden Werthen von <m>x</m> unterhalb endlicher Grenzen bleiben, so hat man hier wie im vorigen Falle
+            <md>
+                <mrow xml:id="kneser-1897-eq-30" number="yes">\lim M = 0.</mrow>
+            </md>
+            Hieraus folgt leicht
+            <md>
+                <mrow xml:id="kneser-1897-eq-31" number="yes">\lim M' = 0;</mrow>
+            </md>
+            denn es ist
+            <md>
+                M' = \left(\frac{n}{x} + \frac{S_1'}{S_1}\right) M - \frac{S_1 S_2}{x} \mathfrak{P}\left(\frac{1}{x}\right),
+            </md>
+            und es verschwinden die mit <m>M</m> multiplicirten Glieder nach <xref ref="kneser-1897-eq-25"/>, das letzte nach <xref ref="kneser-1897-eq-28"/> für <m>x = +\infty</m>.
+        </p>
+        <p>
+            Um eine ähnliche Discussion für das zweite Glied des Ausdruckes <m>v</m> durchzuführen, setzen wir
+            <md>
+                <mrow>\Phi(x) \amp = \int_{x_1}^{x} e^{2ax} S_1 x^{2\varrho - n - 2} \mathfrak{P}\left(\frac{1}{x}\right) dx,</mrow>
+                <mrow>\Psi(x) \amp = \frac{e^{2ax} x^{2\varrho - n}}{S_2},</mrow>
+            </md>
+            sodass man weiter hat
+            <md>
+                \Psi'(x) = \Psi(x)\left(2a + \frac{2\varrho - n}{x} - \frac{S_2'}{S_2}\right).
+            </md>
+            Dieser Ausdruck hat, wie <m>\Psi(x)</m>, für grosse Werthe von <m>x</m> ein constantes Zeichen, da die Klammer auf der rechten Seite nach <xref ref="kneser-1897-eq-25"/> das Zeichen der Grösse <m>2a</m> hat, sobald <m>x</m> eine gewisse Grenze überschritten hat. Daher wechselt die Function <m>\Psi(x)</m> nicht mehr oberhalb jeder Grenze den Sinn ihrer Aenderung. Nimmt man an, es sei <m>a \lt 0</m>, so setze man
+            <md>
+                \Psi(x) = \frac{e^{2ax} x^{2\varrho + \gamma - n}}{S_2 x^{\gamma}};
+            </md>
+            dann bleibt nach <xref ref="kneser-1897-eq-27"/> der Nenner oberhalb einer um Null verschiedenen Grenze, sodass die Gleichung
+            <md>
+                <mrow xml:id="kneser-1897-eq-32" number="yes">\lim \Psi(x) = 0</mrow>
+            </md>
+            resultirt. Wenn dagegen <m>a \gt 0</m> ist, so setze man
+            <md>
+                \Psi(x) = \frac{e^{2ax} x^{2\varrho - \gamma - n}}{S_2 x^{-\gamma}};
+            </md>
+            dann bleibt der Nenner unterhalb einer endlichen Grenze und es folgt
+            <md>
+                <mrow xml:id="kneser-1897-eq-33" number="yes">\lim \Psi(x) = +\infty.</mrow>
+            </md>
+            In beiden Fällen kann man einen in der Hauptsache von Stolz<!-- Original: footnote *) --><fn xml:id="kneser-1897-fn-stolz">Stolz, Ueber Grenzwerthe von Quotienten, <pubtitle>Math. Ann.</pubtitle> Bd. XV, S. 556.</fn> herrührenden Satz anwenden, nach welchem, wenn eine der Gleichungen
+            <!-- page 395 (PDF 399) -->
+            <xref ref="kneser-1897-eq-32"/> und <xref ref="kneser-1897-eq-33"/> besteht, wenn ferner <m>\Psi'(x)</m> nicht oberhalb jeder Grenze das Zeichen wechselt und der Grenzwerth
+            <md>
+                \lim \frac{\Phi'(x)}{\Psi'(x)}
+            </md>
+            bestimmt ist, die Gleichung
+            <md>
+                \lim \frac{\Phi(x)}{\Psi(x)} = \lim \frac{\Phi'(x)}{\Psi'(x)}
+            </md>
+            gilt und der links stehende Grenzwerth ebenfalls bestimmt ist. Nun hat man
+            <md>
+                <!-- A speck below the denominator, between "2 rho -" and "n", is not part of the formula. -->
+                \frac{\Phi'(x)}{\Psi'(x)} = \frac{\frac{1}{x} \mathfrak{P}\left(\frac{1}{x}\right) S_1 S_2}{2\varrho - n + x\left(2a - \frac{S_2'}{S_2}\right)},
+            </md>
+            also nach <xref ref="kneser-1897-eq-25"/> und <xref ref="kneser-1897-eq-28"/>
+            <md>
+                \lim \frac{\Phi'(x)}{\Psi'(x)} = 0;
+            </md>
+            der citirte Satz ergiebt also
+            <md>
+                <mrow xml:id="kneser-1897-eq-34" number="yes">\lim \frac{\Phi(x)}{\Psi(x)} = 0.</mrow>
+            </md>
+            Setzt man ferner
+            <md>
+                N = \frac{\Phi(x)}{\Psi(x)},
+            </md>
+            so dass
+            <md>
+                <mrow xml:id="kneser-1897-eq-35" number="yes">v = M + N,</mrow>
+            </md>
+            so ist
+            <md>
+                N' = N\left(-2a + \frac{n - 2\varrho}{x} + \frac{S_2'}{S_2}\right) + \frac{S_1 S_2}{x^2} \mathfrak{P}\left(\frac{1}{x}\right),
+            </md>
+            woraus nach <xref ref="kneser-1897-eq-34"/> und <xref ref="kneser-1897-eq-28"/> folgt
+            <md>
+                \lim N' = 0.
+            </md>
+            Diese Gleichung in Verbindung mit den unter <xref ref="kneser-1897-eq-30"/>, <xref ref="kneser-1897-eq-31"/>, <xref ref="kneser-1897-eq-34"/> und <xref ref="kneser-1897-eq-35"/> notirten ergiebt endlich
+            <md>
+                <mrow xml:id="kneser-1897-eq-36" number="yes">\lim v = \lim v' = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Einem particulären Integral <m>v</m> der Gleichung <xref ref="kneser-1897-eq-22"/> entspricht nun ein solches der Gleichung <xref ref="kneser-1897-eq-17"/>, welches mit jenem durch die Relation
+            <md>
+                u = \alpha_0 + \frac{\alpha_1}{x} + \cdots + \frac{\alpha_n}{x^n} + \frac{v}{x^n}
+            </md>
+            verbunden ist; die Gleichungen <xref ref="kneser-1897-eq-36"/> ergeben offenbar
+            <md>
+                \lim u = \alpha_0, \quad \lim u' = \lim \frac{u'}{u} = 0,
+            </md>
+            und für das entsprechende Integral der Gleichung <xref ref="kneser-1897-eq-16"/>,
+            <md>
+                y = ue^{ax} x^{\varrho}
+            </md>
+            <!-- page 396 (PDF 400) -->
+            ergiebt sich
+            <md>
+                <mrow>\amp \lim \frac{y'}{y} = a + \lim \left(\frac{\varrho}{x} + \frac{u'}{u}\right) = a,</mrow>
+                <mrow>\amp \lim (ye^{-ax} x^{-\varrho}) = \alpha_0.</mrow>
+            </md>
+        </p>
+        <!-- Original: no heading; the statement is set in italic. -->
+        <theorem xml:id="kneser-1897-theorem-2">
+            <statement>
+                <p>
+                    Wenn daher <m>a</m> ein beliebiger Werth der Quadratwurzel aus der positiven Grösse <m>a^2</m> ist, giebt es immer Integrale der Gleichung <xref ref="kneser-1897-eq-16"/>, für welche der Grenzwerth
+                    <md>
+                        \lim_{x = +\infty} \left(ye^{-ax} x^{-\frac{a_1}{2a}}\right)
+                    </md>
+                    endlich und bestimmt ist, und der Quotient <m>y' : y</m> für <m>x = +\infty</m> dem Grenzwerthe <m>a</m> zustrebt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Aber die obigen Resultate erlauben das Verhalten der Integrale <m>y</m> noch genauer zu charakterisiren. Die Formel
+            <md>
+                <mrow xml:id="kneser-1897-eq-37" number="yes">y = ue^{ax} x^{\varrho} = e^{ax} x^{\varrho} \left(\alpha_0 + \frac{\alpha_1}{x} + \cdots + \frac{\alpha_n}{x^n} + \frac{v}{x^n}\right)</mrow>
+            </md>
+            liefert zunächst ein particuläres Integral der Gleichung <xref ref="kneser-1897-eq-16"/>, welches von <m>n</m> abhängt. Indessen ist, wenn <m>a</m> negativ ist, diese Abhängigkeit nur scheinbar, da zwei durch jene Formel gegebene Integrale <m>y_1</m> und <m>y_2</m> ebenso wie ihre ersten Ableitungen für <m>x = +\infty</m> verschwinden, die Grösse <m>y_1 y_2' - y_2 y_1'</m> also, welche constant ist, den Werth Null haben muss, und offenbar die Gleichung
+            <md>
+                <mrow xml:id="kneser-1897-eq-38" number="yes">\lim \frac{y_1}{y_2} = 1</mrow>
+            </md>
+            besteht. Im Falle <m>a \lt 0</m> giebt es also, wenn man für <m>\alpha_0</m> einen willkürlichen Werth festsetzt, ein bestimmtes für <m>x = +\infty</m> verschwindendes Integral <m>y</m> der Gleichung <xref ref="kneser-1897-eq-16"/>, welches der Gleichung
+            <md>
+                \lim \left[\left(ye^{-ax} x^{-\varrho} - \alpha_0 - \frac{\alpha_1}{x} - \cdots - \frac{\alpha_n}{x^n}\right) x^n\right] = 0
+            </md>
+            für jeden Werth von <m>n</m> genügt, sodass die Grösse <m>ye^{-ax} x^{-\varrho}</m> durch die Reihe <m>\mathfrak{R}</m> asymptotisch dargestellt wird. Da ferner alle für <m>x = +\infty</m> verschwindenden Integrale, wie ich a. a. O.<!-- XREF: Kneser, Crelle's Journal Bd. CXVI, the paper of the footnote on page 383 (PDF 387); not in this book --> gezeigt habe, sich nur um constante Factoren unterscheiden, so ist klar, dass jedes derartige Integral multiplicirt mit <m>e^{-ax} x^{-\varrho}</m>, durch eine Reihe <m>\mathfrak{R}</m> asymptotisch dargestellt wird.
+        </p>
+        <p>
+            Wenn dagegen <m>a</m> positiv ist, so lehrt die Gleichung <xref ref="kneser-1897-eq-37"/> zunächst nur, dass zwei bei verschiedenen Werthen von <m>n</m> erhaltene Integrale <m>y_1</m> und <m>y_2</m> der Gleichung <xref ref="kneser-1897-eq-38"/> genügen. Beide werden für <m>x = +\infty</m> unendlich gross; ist daher <m>\overline{y}</m> ein Integral, für welches
+            <md>
+                <!-- As printed: e^{ax} x^{rho}, without minus signs in the exponents. -->
+                \lim \overline{y} e^{ax} x^{\varrho} = \lim \overline{u}
+            </md>
+            <!-- page 397 (PDF 401) -->
+            endlich ist <mdash/> und es giebt, wie gezeigt, solche Integrale <mdash/>, so kann das allgemeine Integral der Gleichung <xref ref="kneser-1897-eq-16"/> in der Form
+            <md>
+                C_0 y_1 + C\overline{y},
+            </md>
+            geschrieben werden, wobei <m>C</m> und <m>C_0</m> Constante sind. Man erhält daher das allgemeinste Integral <m>y_2</m>, für welches die Gleichung <xref ref="kneser-1897-eq-38"/> besteht, indem man setzt
+            <md>
+                C_0 = 1.
+            </md>
+            Hat man nun <m>y_1</m> etwa aus der Gleichung <xref ref="kneser-1897-eq-37"/> erhalten, indem man <m>n = n_1</m> setzt, wobei <m>v = v_1</m> werde, so folgt
+            <md>
+                <!-- "alpha_{a_1}": the subscript of the fourth term's numerator has the shape of the page's italic a, with subscript 1 (the denominators have n_1); kept as printed. -->
+                y_1 + C\overline{y} = e^{ax} x^{\varrho} \left\{\alpha_0 + \frac{\alpha_1}{x} + \cdots + \frac{\alpha_{a_1}}{x^{n_1}} + \frac{v_1}{x^{n_1}} + Ce^{-2ax} x^{-2\varrho} \overline{u}\right\}
+            </md>
+            und
+            <md>
+                \lim \left[x^{n_1} \left\{e^{-ax} x^{-\varrho} (y_1 + C\overline{y}) - \alpha_0 - \frac{\alpha_1}{x} - \cdots - \frac{\alpha_{n_1}}{x^{n_1}}\right\}\right] = 0.
+            </md>
+        </p>
+        <p>
+            Die Reihe <m>\mathfrak{R}</m> stellt also, wenn <m>a \gt 0</m>, alle Integrale asymptotisch dar, welche zu einem bestimmten durch die Gleichung <xref ref="kneser-1897-eq-37"/> definirten in Verhältnissen stehen, die für <m>x = +\infty</m> der Einheit zustreben. Da man ferner das allgemeinste für <m>x = +\infty</m> unendlich werdende Integral erhält, indem man den Ausdruck <m>y_1 + C\overline{y}</m> mit einer von Null verschiedenen Constanten multiplicirt, so sieht man, dass jedes derartige Integral multiplicirt mit <m>e^{-ax} x^{-\varrho}</m> durch eine Reihe <m>\mathfrak{R}</m> asymptotisch dargestellt wird.
+        </p>
+        <p>
+            Eine interessante Folge der zweiten Gleichung <xref ref="kneser-1897-eq-36"/> erhält man, wenn man die Gleichung <xref ref="kneser-1897-eq-37"/> differenzirt:
+            <md>
+                <!-- "alpha_1/x^3": the first denominator is printed x^3 (x^2 in the next display); kept as printed. -->
+                (ye^{-ax} x^{-\varrho})' = u' = -\frac{\alpha_1}{x^3} - \frac{2\alpha_2}{x^3} - \cdots - \frac{n\alpha_n}{x^{n+1}} - \frac{nv}{x^{n+1}} + \frac{v'}{x^n},
+            </md>
+            also
+            <md>
+                <!-- A speck after the exponent n of the last denominator of the first line is not part of the formula. -->
+                <mrow>\amp \lim \left[\left(u' + \frac{\alpha_1}{x^2} + \frac{2\alpha_2}{x^3} + \cdots + \frac{(n-1)\alpha_{n-1}}{x^n}\right) x^n\right]</mrow>
+                <mrow>\amp \qquad = \lim \left[-\frac{n\alpha_n}{x} - \frac{nv}{x} + v'\right] = 0.</mrow>
+            </md>
+            Die Grösse <m>u'</m> wird also asymptotisch dargestellt durch die Reihe
+            <md>
+                <!-- The exponent of the third denominator is faint and broken; read as 4. -->
+                \mathfrak{R}' = -\frac{\alpha_1}{x^2} - \frac{2\alpha_2}{x^3} - \frac{3\alpha_3}{x^4} - \cdots,
+            </md>
+            welche durch formale, gliedweise durchgeführte Differentiation der Reihe <m>\mathfrak{R}</m> entsteht. Da nun Reihen der hier betrachteten Beschaffenheit, welche zur asymptotischen Darstellung bestimmter Functionen geeignet sind, nach Poincaré rein formal addirt und multiplicirt werden
+            <!-- page 398 (PDF 402) -->
+            können, sowohl mit einander wie mit convergenten Potenzreihen des Arguments <m>1:x</m>, so wird der Ausdruck
+            <md>
+                u'' = -2\left(a + \frac{\varrho}{x}\right) u' - u\left(\frac{b_2}{x^2} + \frac{b_3}{x^3} + \cdots\right)
+            </md>
+            asymptotisch dargestellt durch den rein formal gebildeten Ausdruck
+            <md>
+                <!-- "b_2/x": the first denominator is printed x without exponent (x^2 in the lines above and below); kept as printed. -->
+                -2\left(a + \frac{\varrho}{x}\right) \mathfrak{R}' - \left(\frac{b_2}{x} + \frac{b_3}{x^3} + \cdots\right) \mathfrak{R}.
+            </md>
+            Andrerseits ist die Reihe <m>\mathfrak{R}</m> geradezu definirt durch die formale Gleichung
+            <md>
+                <mrow xml:id="kneser-1897-eq-39" number="yes">\Theta(\mathfrak{R}) = 0, \quad \mathfrak{R}'' = -2\left(a + \frac{\varrho}{x}\right) \mathfrak{R}' - \left(\frac{b_2}{x^2} + \frac{b_3}{x^3} + \cdots\right) \mathfrak{R};</mrow>
+            </md>
+            die Grösse <m>u''</m> wird also durch die formal gebildete Reihe <m>\mathfrak{R}''</m> asymptotisch dargestellt. Dass ein analoges Resultat für die höheren Differentialquotienten von <m>u</m> gilt, folgt leicht durch den Schluss von <m>n</m> auf <m>n + 1</m> aus den Gleichungen, welche man durch Differentiation der linearen
+            <md>
+                \Theta(u) = 0
+            </md>
+            und der formalen Gleichung <xref ref="kneser-1897-eq-39"/> erhält. Durch dieses Resultat und den analogen Satz<!-- Original: footnote *) --><fn xml:id="kneser-1897-fn-crelle117"><pubtitle>Crelle's Journal</pubtitle> Bd. CXVII, S. 98.</fn>, dass die zur Darstellung der Bessel'schen Functionen dienenden semiconvergenten Reihen gliedweise differenzirt werden dürfen, rechtfertigen sich beiläufig bemerkt die Operationen, welche Kirchhoff in seiner Theorie der schwingenden Kreisscheibe mit semiconvergenten Reihen durchführt<!-- Original: footnote **) --><fn xml:id="kneser-1897-fn-kirchhoff">Kirchhoff, <pubtitle>Ges. Abhandlungen</pubtitle> S. 274.</fn>.
+        </p>
+        <p>
+            Die wesentlichen Resultate dieser Entwicklungen fassen wir in folgendem Theorem zusammen.
+        </p>
+        <!-- Original: no heading; the statement is set in italic, in two paragraphs. -->
+        <theorem xml:id="kneser-1897-theorem-3">
+            <statement>
+                <p>
+                    In der Differentialgleichung
+                    <md>
+                        <mrow xml:id="kneser-1897-eq-A">\frac{d^2 y}{dx^2} = y\left(a_0 + \frac{a_1}{x} + \frac{a_2}{x^2} + \cdots\right) \tag{A}</mrow>
+                    </md>
+                    sei der Factor von <m>y</m> eine reelle Potenzreihe von nicht verschwindendem Convergenzbereich, ferner sei
+                    <md>
+                        a_0 \gt 0, \quad a_0 = a^2, \quad \varrho = \frac{a_1}{2a}.
+                    </md>
+                    Der Ausdruck
+                    <md>
+                        <mrow xml:id="kneser-1897-eq-B">e^{ax} x^{\varrho} \left(\alpha_0 + \frac{\alpha_1}{x} + \frac{\alpha_2}{x^2} + \cdots\right) \tag{B}</mrow>
+                    </md>
+                    in welchem <m>\alpha_0, \alpha_1, \ldots</m> Constante sind und <m>\alpha_0</m> willkürlich festgelegt sei, genüge, für <m>y</m> gesetzt, formal der Gleichung <xref ref="kneser-1897-eq-A" text="custom">(A)</xref>; dann wird durch ihn ein Integral <m>y</m> asymptotisch dargestellt in dem Sinne, dass für jeden Werth von <m>n</m> die Gleichung
+                    <md>
+                        \lim_{x = +\infty} \left[x^n \left(ye^{-ax} x^{-\varrho} - \alpha_0 - \frac{\alpha_1}{x} - \cdots - \frac{\alpha_n}{x^n}\right)\right] = 0
+                    </md>
+                    <!-- page 399 (PDF 403) -->
+                    besteht. Das Integral <m>y</m> ist eindeutig bestimmt, wenn <m>a \lt 0</m>; ist dagegen <m>a</m> positiv, so bestehen alle diese Gleichungen für eine Gruppe von Integralen <m>y</m>, deren Verhältnisse zu einander für <m>x = +\infty</m> dem Grenzwerth Eins zustreben.
+                </p>
+                <p>
+                    Jedes Integral der Gleichung <xref ref="kneser-1897-eq-A" text="custom">(A)</xref> kann durch einen Ausdruck <xref ref="kneser-1897-eq-B" text="custom">(B)</xref> asymptotisch dargestellt werden, indem man <m>\alpha_0</m> und <m>a</m> passend bestimmt, und es ist dann die Grösse
+                    <md>
+                        \lim_{x = +\infty} ye^{-ax} x^{-\varrho}
+                    </md>
+                    endlich, bestimmt und <m>= \alpha_0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Auf die Gleichung <xref ref="kneser-1897-eq-A" text="custom">(A)</xref> reducirt sich übrigens die allgemeinere
+            <md>
+                <mrow xml:id="kneser-1897-eq-40" number="yes">w'' + w'\left(B_0 + \frac{B_1}{x} + \cdots\right) + w\left(C_0 + \frac{C_1}{x} + \cdots\right) = 0,</mrow>
+            </md>
+            wenn die Coefficienten <m>B</m> und <m>C</m> reell sind und die Ungleichung
+            <md>
+                C_0 - \frac{1}{4} B_0^2 \lt 0
+            </md>
+            besteht, vermittelst der Substitution
+            <md>
+                w = ye^{-\frac{1}{2}\int dx \left(B_0 + \frac{B_1}{x} + \cdots\right)},
+            </md>
+            sodass dann auch jedes Integral der Gleichung <xref ref="kneser-1897-eq-40"/> asymptotisch dargestellt werden kann.
+        </p>
+        <p>
+            Dorpat, Oktober 1896.
+        </p>
+    </section>
 </chapter>

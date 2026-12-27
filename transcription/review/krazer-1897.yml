@@ -1,0 +1,24 @@
+entry: krazer-1897
+decisions:
+  - pdf_page: 405
+    where: "§ 1, the two quoted convergence criteria ('Eine Reihe ... ist')"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "Each quotation encloses a display (md), which PreTeXt's q cannot contain; lq/rq is the only way to keep the printed quotation marks, and the file already says so in a comment."
+  - pdf_page: 406
+    where: "§ 2, first display, subscript of a in the exponent"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints a_μ, a gap and a lone prime: the second μ did not print. Kept the reading a_{μμ'} (the next display has it), and added a comment recording the print defect."
+  - pdf_page: 419
+    where: "§ 5, footnote ***) (v. Dalwigk, Beiträge ...)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "'Dalwigk' is in plain type in the footnote, though it is letterspaced in the running text above it; removed the em in the footnote."
+summary: "Two of the three findings were real and are now fixed: a comment now records the print defect in the § 2 subscript, and the em on an unspaced name in a footnote is gone. The lq/rq quotation markup is rejected because q cannot hold a display."

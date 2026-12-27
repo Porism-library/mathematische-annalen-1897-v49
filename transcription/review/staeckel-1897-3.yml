@@ -1,0 +1,31 @@
+entry: staeckel-1897-3
+decisions:
+  - pdf_page: 270
+    where: "Nr. 10, theorem staeckel-1897-3-thm-translationsflaeche"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints an opening „ and no closing mark after 'sind.'; <q> supplied a closing mark. Replaced by <lq/> alone with a comment, as elsewhere in the entry."
+  - pdf_page: 288
+    where: "Nr. 24, display (C.), third line, the αβ term"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the glyph before β is the narrow Latin italic a of 'a² = α' above, not the wide α of line one. Kept as printed, a\\beta, with a comment marking it as a misprint for αβ (cf. (D.), (C'.))."
+  - pdf_page: 288
+    where: "ν throughout PDF 284–300"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Always in Greek company (λ, μ, ν multipliers, μ − ν); conventions say decide by context, and context gives ν. Reviewer claims no discrepancy."
+  - pdf_page: 290
+    where: "ϰ throughout PDF 290–313"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "A constant serving as modulus of sn, cn, dn with ϰ'² = 1 − ϰ²; conventions say decide by context, and context gives ϰ. Reviewer claims no discrepancy."
+summary: "Two real fixes: the closing quotation mark added by <q> on PDF 270 (now <lq/> alone), and the misprint 'aβ' in (C.) on PDF 288, which had been silently set right and is now kept as printed with a comment. The ν and ϰ flags were rejected because context settles both readings."

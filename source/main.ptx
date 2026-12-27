@@ -9,6 +9,10 @@
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
             \newcommand{\Lim}{\mathop{\mathrm{Lim}}\limits}
+            \newcommand{\Chr}[2]{\genfrac{\{}{\}}{0pt}{}{#1}{#2}}
+            \newcommand{\backcong}{\mathrel{≌}}
+            \newcommand{\gaussparallel}{\mathrel{/\!\!/\!\!/}}
+            \newcommand{\bly}[1]{\boldsymbol{#1}}
         </macros>
     </docinfo>
 
