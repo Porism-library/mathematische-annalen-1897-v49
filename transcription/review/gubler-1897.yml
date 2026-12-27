@@ -1,0 +1,10 @@
+entry: gubler-1897
+decisions:
+  - pdf_page: 588
+    where: "last display after 'Man bekommt somit', path drawing under the second integral"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does print the loop round 0 under the integral sign, joined to −∞. PreTeXt cannot put an image inside an md/mrow, so the drawing has to stand as a separate block after the paragraph (image is not allowed inside p). The XML comments on the display and above the figure already say where the original puts it and that it is unnumbered and uncaptioned. The figure's description names it as the path of that integral, so nothing is lost."
+summary: "One finding (codex): the path drawing under the last integral is set as a figure after the paragraph. Rejected because PreTeXt cannot express it any other way, and the comments already record where the original prints it. The claude reviewer found nothing, and the transcription is unchanged."

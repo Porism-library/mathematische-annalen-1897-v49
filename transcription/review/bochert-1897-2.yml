@@ -1,0 +1,10 @@
+entry: bochert-1897-2
+decisions:
+  - pdf_page: 143
+    where: "printed p. 139, line before the display Σ_z m² − Σ_x m² ≥ …: \"zur Quadratsumme Σ_z m² − Σ_x m² haben\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "At 300 dpi the second subscript has the same heavy crossed shape as the x in 'Σ_x m' earlier on that line and in 'durch Σ_x m²' two lines up. The tailed z subscripts in this font print thin and small, like the first Σ_z on the line. The page prints Σ_x, as transcribed, and the display that follows agrees."
+summary: "There was one finding, a doubtful Σ subscript on PDF 143. On the scan it reads x, as transcribed, so it is rejected and the file is unchanged. The second reviewer reported nothing."
