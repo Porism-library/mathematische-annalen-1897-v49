@@ -742,9 +742,9 @@
         Ueberhaupt also, da die hierbei nach einander auftretenden Bedingungen
         sämmtlich in der jeweiligen letzten enthalten sind und in
         die übereinstimmende Gestalt gebracht werden können:
-        <!-- The exponent in the first line is worn; it reads as 1, as the run 2^1, 2^2, 2^3 requires. -->
+        <!-- Misprint kept as printed: the exponent in the first line is a 4 on the page; the run 2^1, 2^2, 2^3 and "aus u_0' > 3" require 1. -->
         <md>
-            <mrow>u_0' \amp > 3(2^1 - 1) \amp\amp (\text{aus } u_0' > 3),</mrow>
+            <mrow>u_0' \amp > 3(2^4 - 1) \amp\amp (\text{aus } u_0' > 3),</mrow>
             <mrow>u_0' \amp > 3(2^2 - 1) \amp\amp \left(\text{aus } \frac{1}{2} u_0' - \frac{3}{2} > 3 \text{ oder } u_0' > 2 \cdot 3 + 3\right),</mrow>
             <mrow>u_0' \amp > 3(2^3 - 1) \amp\amp \left(\text{aus } \frac{1}{2^2} u_0' - \frac{1}{2^2} 3 - \frac{1}{2} 3 > 3 \text{ oder } u_0' > 2^2 \cdot 3 + 2 \cdot 3 + 3\right)</mrow>
             <mrow>\amp \amp\amp \text{u. s. f.,}</mrow>
