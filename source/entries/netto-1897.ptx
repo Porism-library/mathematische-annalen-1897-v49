@@ -1,8 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="netto-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Eine arithmetische Formel</title>
+    <!-- page 148 (PDF 152) -->
+    <!-- Byline as printed: "Von E. Netto in Giessen." The name is set in capitals and small capitals. -->
     <author>E. Netto</author>
+    <!-- The heading continues, centred under the byline, with the line below; the text
+         that follows is Study's, in the first person. -->
     <p>
-        Not yet transcribed (printed pages 148).
+        (Mitgetheilt von E. Study).
+    </p>
+    <p>
+        In meiner Abhandlung über Systeme von Kegelschnitten (<pubtitle>Math. Ann.</pubtitle> Bd. 40, S. 542)<!-- XREF: Mathematische Annalen Bd. 40 (E. Study, über Systeme von Kegelschnitten), not in this book --> ist ein Punkt unerledigt gelassen. Es wird nämlich dort für die Zahl <m>N(\lambda, \lambda')</m> der linear-unabhängigen Kegelschnittsysteme mit gegebenen Charakteristiken <m>\lambda</m>, <m>\lambda'</m> nur ein Ausdruck angegeben, der die Auflösung eines Systems diophantischer Gleichungen verlangt. Die gemeinte Formel ist
+        <md>
+            N(\lambda, \lambda') = \Sigma (2j+1)(2j'+1)(j+j'+1),
+        </md>
+        wo die Summe sich bezieht auf alle positiven ganzen Zahlen <m>j, j'</m>, die zusammen mit zwei anderen <m>\varkappa</m>, <m>\varkappa'</m> den Gleichungen
+        <md>
+            j + 2j' + 3\varkappa = \lambda + 2\lambda', \quad j' + 2j + 3\varkappa' = \lambda' + 2\lambda
+        </md>
+        genügen. Ich hatte aber bereits die Vermuthung ausgesprochen, dass diese Zahl, nach Analogie etwa der Zahl <m>\binom{n+3}{3}</m> der linear-unabhängigen Flächen <m>n</m>. Ordnung im Raume, eine ganze Function der Charakteristiken sein möchte. Herr Netto hat nun die Freundlichkeit gehabt, mir den folgenden Werth der obigen Summe mitzutheilen, den ich mit seiner Erlaubniss veröffentliche:
+        <md>
+            <mrow>120N = {} \amp (\lambda^5 + \lambda'^5) + 10(\lambda^4\lambda' + \lambda\lambda'^4) + 40(\lambda^3\lambda'^2 + \lambda^2\lambda'^3)</mrow>
+            <mrow>\amp + 15(\lambda^4 + \lambda'^4) + 120(\lambda^3\lambda' + \lambda\lambda'^3) + 240\lambda^2\lambda'^2</mrow>
+            <mrow>\amp + 85(\lambda^3 + \lambda'^3) + 430(\lambda^2\lambda' + \lambda\lambda'^2)</mrow>
+            <mrow>\amp + 225(\lambda^2 + \lambda'^2) + 600\lambda\lambda'</mrow>
+            <!-- As printed: 247. The expansion of 120 binom(lambda+5, 5) for lambda' = 0, which the last line asserts, has 274 here. -->
+            <mrow>\amp + 247(\lambda + \lambda')</mrow>
+            <mrow>\amp + 120.</mrow>
+        </md>
+        Für <m>\lambda' = 0</m> reducirt sich die Zahl <m>N</m>, wie a. a. O. angegeben, auf <m>\binom{\lambda+5}{5}</m>.
     </p>
 </chapter>
