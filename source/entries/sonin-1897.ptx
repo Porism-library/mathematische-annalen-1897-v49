@@ -296,10 +296,10 @@
             <md xml:id="sonin-1897-eq-19" number="yes">
                 \left\{\begin{aligned}
                 \amp \omega^2 \frac{\partial^2 f}{\partial z''^2} - 2\omega \frac{\partial^2 f}{\partial z'' \partial z'_{\prime}} + 2 \frac{\partial^2 f}{\partial z'' \partial z_{\prime\prime}} +\\
-                \amp + \frac{\partial^2 f}{\partial z'^2_{\prime}} - \frac{2}{\omega} \frac{\partial^2 f}{\partial z'_{\prime} \partial z_{\prime\prime}} + \frac{1}{\omega^2} \frac{\partial^2 f}{\partial z_{\prime\prime}^2} = 0\text{),}
+                \amp + \frac{\partial^2 f}{\partial z'^2_{\prime}} - \frac{2}{\omega} \frac{\partial^2 f}{\partial z'_{\prime} \partial z_{\prime\prime}} + \frac{1}{\omega^2} \frac{\partial^2 f}{\partial z_{\prime\prime}^2} = 0,
                 \end{aligned}\right.
             </md>
-            <!-- The footnote mark *) is printed inside (19), after "= 0" and before ")," which close the display; PreTeXt allows no footnote in a display, so the note hangs on the first word after it. -->
+            <!-- The footnote mark *) is printed inside (19), after "= 0" and before the comma that closes the display; PreTeXt allows no footnote in a display, so the note hangs on the first word after it. -->
             <!-- Russian original p. 293 -->
             <!-- Original: footnote *) --><fn xml:id="sonin-1897-fn-zusatz-18-19">Wenn wir auf Grund von <xref ref="sonin-1897-eq-16" text="custom">(16)</xref> die Grösse <m>z''</m> als Function von <m>z'_{\prime}</m> und <m>z_{\prime\prime}</m> betrachten, so verwandeln sich die Gleichungen <xref ref="sonin-1897-eq-18" text="custom">(18)</xref> und <xref ref="sonin-1897-eq-19" text="custom">(19)</xref> in die folgenden: <!-- The two formulas are displayed lines in the footnote; a footnote holds no display, so they are inline here. --><m>\omega + \frac{\partial z''}{\partial z'_{\prime}} - \frac{1}{\omega} \frac{\partial z''}{\partial z_{\prime\prime}} = 0</m>, <m>\omega \frac{\partial^2 z''}{\partial z'^2_{\prime}} - 2 \frac{\partial^2 z''}{\partial z'_{\prime} \partial z_{\prime\prime}} + \frac{1}{\omega} \frac{\partial^2 z''}{\partial z_{\prime\prime}^2} = 0</m>. Zusatz des Verf.</fn><em>und indem wir</em> <m>\omega</m> <em>aus diesen Gleichungen wegschaffen, erhalten wir eine partielle Differentialgleichung zweiter Ordnung, der die Function</em> <m>f</m> <em>genügt, wie auch die Functionen</em> <m>\Theta</m> <em>und</em> <m>\Psi</m> <em>beschaffen sein mögen.</em>
         </p>
