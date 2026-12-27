@@ -1,9 +1,329 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. Zur Theorie der linearen Substitutionen. II -->
 <chapter xml:id="loewy-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 448 (PDF 452) -->
     <title>Zur Theorie der linearen Substitutionen. II</title>
+    <!-- Byline as printed: "Von Alfred Loewy." (name in small capitals) -->
     <author>Alfred Loewy</author>
+
     <p>
-        Not yet transcribed (printed pages 448-452).
+        In einer unter dem gleichen Titel in diesen Annalen (Bd. 48, p. 97 ff.)<!-- XREF: Loewy, Zur Theorie der linearen Substitutionen (I), Math. Ann. 48, p. 97; not in this book -->
+        veröffentlichten Arbeit, welche ich im Folgenden mit I citire, habe ich folgendes
+        Theorem (p. 106)<!-- XREF: Loewy, part I, Math. Ann. 48, p. 106; not in this book -->
+        aufgestellt:
+    </p>
+
+    <!-- Original: unnumbered italic statement (the theorem of part I, p. 106), set in the paragraph -->
+    <theorem xml:id="loewy-1897-thm-1">
+        <statement>
+            <p>
+                Führen zwei ähnliche lineare Substitutionen <m>U_1</m> und <m>U_2</m> dieselbe
+                quadratische Form <m>S</m> von nicht verschwindender Determinante kogredient
+                in sich über, so können sie durch eine Substitution <m>R</m>, welche auch
+                ebendieselbe quadratische Form <m>S</m> in sich transformirt, in einander
+                übergeführt werden.
+                <md>
+                    <mrow>U_1 = RU_2R^{-1}.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Der Zweck der folgenden Zeilen ist es, einen neuen Beweis dieses Satzes zu geben.
+        Die Methode dieses Beweises gilt in unveränderter Weise wie für die symmetrischen so
+        auch für die <em>alternirenden</em> bilinearen Formen. Infolge dessen können genau
+        analoge Betrachtungen, wie wir sie in I, § 4<!-- XREF: Loewy, part I, Math. Ann. 48, § 4; not in this book -->
+        für die symmetrischen Formen anstellten, jetzt auch für die alternirenden Formen
+        durchgeführt werden. Hierdurch wird eine in Herrn Tabers Arbeit
+        <articletitle>On the Automorphic Linear Transformation of an Alternate Bilinear Form</articletitle><fn>
+            <pubtitle>Math. Annalen</pubtitle>, Bd. 46, Heft 4.
+        </fn>
+        offen gelassene Frage, nämlich nach den nothwendigen und zugleich hinreichenden
+        Bedingungen dafür, dass eine lineare Substitution, welche eine alternirende Form von
+        nicht verschwindender Determinante kogredient in sich überführt, als Quadrat einer
+        linearen Substitution, welche dieselbe alternirende Form in sich überführt,
+        darstellbar ist, zur Entscheidung gebracht.
+    </p>
+
+    <p>
+        Seien <m>U_1</m> und <m>U_2</m> die Symbole für zwei lineare Substitutionen, welche
+        beide dieselbe beliebige symmetrische [alternirende] bilineare Form <m>S</m> von
+        nicht verschwindender Determinante kogredient in sich transformiren; es sei:
+        <md>
+            <mrow>U_1'SU_1 = S;\quad U_2'SU_2 = S.</mrow>
+        </md>
+    </p>
+
+    <!-- page 449 (PDF 453) -->
+    <p>
+        Da <m>U_1</m> und <m>U_2</m> nach Voraussetzung ähnlich sind, so giebt es eine
+        Substitution <m>P</m>, dass:
+        <md>
+            <mrow>U_2 = P^{-1}U_1P</mrow>
+        </md>
+        wird. Setzt man diesen Wert des <m>U_2</m>, sowie
+        <md>
+            <mrow>U_2' = P'U_1'(P^{-1})'</mrow>
+        </md>
+        in die Gleichung:
+        <md>
+            <mrow>S = U_2'SU_2,</mrow>
+        </md>
+        so folgt:
+        <md>
+            <mrow>S = P'U_1'(P^{-1})'\,.\,S\,.\,P^{-1}U_1P.</mrow>
+        </md>
+        Führt man:
+        <md>
+            <mrow>U_1' = SU_1^{-1}S^{-1}</mrow>
+        </md>
+        ein, so ergiebt sich:
+        <md>
+            <mrow>S = P'SU_1^{-1}S^{-1}\,.\,(P^{-1})'SP^{-1}U_1P.</mrow>
+        </md>
+        Hieraus folgt:
+        <md>
+            <mrow>U_1(PS^{-1}P'S) = (PS^{-1}P'S)\,.\,U_1\,.</mrow>
+        </md>
+        Bedeutet nun:
+        <md>
+            <mrow>\chi(PS^{-1}P'S)</mrow>
+        </md>
+        eine beliebige ganze Funktion von:
+        <md>
+            <mrow>PS^{-1}P'S,</mrow>
+        </md>
+        so wird:
+        <md>
+            <mrow>\chi(PS^{-1}P'S)U_1 = U_1\chi(PS^{-1}P'S).</mrow>
+        </md>
+        Führen wir mit Herrn Frobenius<fn>
+            Frobenius, Ueber die cogredienten Transformationen der bilinearen Formen.
+            <pubtitle>Sitzungsberichte der Berliner Akademie</pubtitle>. 16.<!-- The page shows a heavy mark after "16" that may be a comma; read as the period of the date. -->
+            Januar 1896. § 1.
+        </fn>
+        auch gebrochene Potenzen linearer Substitutionen ein, so ist die mit
+        <md>
+            <mrow>(PS^{-1}P'S)^{\frac{1}{2}}</mrow>
+        </md>
+        bezeichnete Form auch eine ganze Funktion von
+        <md>
+            <mrow>PS^{-1}P'S;</mrow>
+        </md>
+        mithin wird:
+        <!-- The last exponent 1/2 is broken in the print (its 2 looks like "|2'"); read as 1/2, as in the left side. -->
+        <md>
+            <mrow>(PS^{-1}P'S)^{\frac{1}{2}}U_1 = U_1(PS^{-1}P'S)^{\frac{1}{2}}.</mrow>
+        </md>
+        Infolge dessen ergiebt sich, wenn
+        <md>
+            <mrow>R = (PS^{-1}P'S)^{-\frac{1}{2}}P</mrow>
+        </md>
+        gesetzt wird:
+        <md>
+            <mrow>R^{-1}U_1R \amp = P^{-1}\,.\,(PS^{-1}P'S)^{\frac{1}{2}}\,.\,U_1(PS^{-1}P'S)^{-\frac{1}{2}}P</mrow>
+            <mrow>\amp = P^{-1}U_1P = U_2,</mrow>
+            <mrow>U_1 \amp = RU_2R^{-1}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Ich behaupte nun, die Substitution:
+        <md>
+            <mrow>R = (PS^{-1}P'S)^{-\frac{1}{2}}P</mrow>
+        </md>
+        <!-- page 450 (PDF 454) -->
+        führt bei <em>beliebiger</em> Wahl von <m>P</m> die symmetrische [alternirende] Form
+        <m>S</m> cogredient in sich über; denn:
+        <md>
+            <mrow>R'SR \amp = P'(SPS^{-1}P')^{-\frac{1}{2}}S(PS^{-1}P'S)^{-\frac{1}{2}}P,</mrow>
+            <mrow>\amp = (P'SPS^{-1})^{-\frac{1}{2}}\,.\,P'SP(S^{-1}P'SP)^{-\frac{1}{2}}</mrow>
+            <mrow>\amp = (P'SPS^{-1})^{-\frac{1}{2}}\,.\,(P'SPS^{-1})\,.\,S(S^{-1}P'SP)^{-\frac{1}{2}}</mrow>
+            <mrow>\amp = (P'SPS^{-1})^{\frac{1}{2}}\,.\,(P'SPS^{-1})^{-\frac{1}{2}}\,.\,S</mrow>
+            <mrow>\amp = S.</mrow>
+        </md>
+        Hiermit ist unser Satz erwiesen. In dem Specialfall <m>S = E</m> hat Herr
+        Frobenius<fn>
+            Frobenius, a. a. O. § 3.
+        </fn>:
+        <md>
+            <mrow>(PP')^{-\frac{1}{2}}P</mrow>
+        </md>
+        als orthogonale Substitution angegeben.
+    </p>
+
+    <p>
+        Wenden wir uns nun zur ausschliesslichen Betrachtung der <em>alternirenden</em>
+        Formen von nicht verschwindender Determinante. Es gilt zunächst folgender Satz:
+    </p>
+
+    <!-- Original: unnumbered italic statement ("folgender Satz") -->
+    <theorem xml:id="loewy-1897-thm-2">
+        <statement>
+            <p>
+                Bildet man das Quadrat von allen nicht singulären Substitutionen, welche von
+                der Form<fn>
+                    Vgl. etwa Taber a. a. O. § 1 in Bezug auf diese Formel.
+                </fn>:
+                <md>
+                    <mrow>(S + Y)^{-1}(S - Y)</mrow>
+                </md>
+                sind, wo <m>Y</m> eine beliebige symmetrische Form ist, und welche die gegebene
+                alternirende Form <m>S</m> von nicht verschwindender Determinante cogredient in
+                sich überführen, so erhält man hierdurch von den singulären Substitutionen,
+                die <m>S</m> in sich überführen, ausnahmslos alle diejenigen, bei denen die
+                charakteristische Function die Elementartheiler <m>(\rho + 1)^{\delta}</m>
+                paarweise besitzt.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Der Beweis ist genau analog wie in I, § 4, p. 107 und 108<!-- XREF: Loewy, part I, Math. Ann. 48, § 4, pp. 107-108; not in this book -->
+        für symmetrische Formen zu führen. Es gelten bei alternirenden Formen folgende
+        Thatsachen: Ist ein Product von Elementartheilern der Art vorgegeben, dass diese
+        paarweise von gleichem Grade sind und für reciproke Werthe Null werden, mit Ausnahme
+        derer, welche für den Werth <m>+1</m> oder <m>-1</m> verschwinden und einen geraden
+        Exponenten haben, so giebt es stets eine Substitution <m>P_1</m> mit den
+        vorgeschriebenen Elementartheilern der charakteristischen Function, welche eine
+        alternirende Form <m>S_1</m> von nicht verschwindender Determinante cogredient in
+        sich überführt<fn>
+            Frobenius, Ueber lineare Substitutionen und bilineare Formen.
+            <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> Bd. 84, p. 41.
+        </fn>. Ferner sind auch alle alternirenden Formen von nicht verschwindender
+        Determinante congruent.
+    </p>
+
+    <!-- page 451 (PDF 455) -->
+    <p>
+        Da unser Beweis auch für <m>\delta = 0</m> gilt, so finden wir auf neue Art das
+        bereits von Herrn Taber<fn>
+            Taber, a. a. O. § 7.
+        </fn> ausgesprochene Resultat:
+    </p>
+
+    <!-- Original: unnumbered italic statement ("Resultat") -->
+    <theorem xml:id="loewy-1897-thm-3">
+        <statement>
+            <p>
+                Die nicht singulären Substitutionen, welche von der Form:
+                <md>
+                    <mrow>(S + Y)^{-1}(S - Y)</mrow>
+                </md>
+                sind, können ausnahmslos auch als Quadrate dargestellt werden.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Herr Taber<fn>
+            Taber, a. a. O. § 1 und § 7.
+        </fn> theilt die Gesammtheit der linearen Substitutionen, welche eine alternirende
+        Form <m>S</m> von nicht verschwindender Determinante cogredient in sich überführen und
+        welche eine Gruppe bilden, in zwei Arten ein. Er nennt eine Substitution von der
+        <em>ersten</em> oder <em>zweiten</em> Art, je nachdem dieselbe als Quadrat einer
+        linearen Substitution der Gruppe darstellbar ist oder sich dieser Darstellung
+        entzieht.
+    </p>
+
+    <p>
+        Nach I, § 3<!-- XREF: Loewy, part I, Math. Ann. 48, § 3; not in this book -->
+        sind keine weiteren Substitutionen als diejenigen, deren charakteristische Function
+        die Elementartheiler <m>(\rho + 1)^{\delta}</m> paarweise besitzt, [hierbei kann auch
+        <m>\delta = 0</m> sein, d. h. die charakteristische Function hat keinen
+        Elementartheiler <m>(\rho + 1)^{\delta}</m> und wir haben eine nicht singuläre
+        Substitution] als Quadrate nicht singulärer Substitutionen darstellbar.
+    </p>
+
+    <p>
+        Man zeigt auf dieselbe Art wie in I, § 3<!-- XREF: Loewy, part I, Math. Ann. 48, § 3; not in this book -->,
+        dass durch Quadriren von singulären Substitutionen dieser Kreis auch nicht erweitert
+        werden kann. Hieraus folgt:
+    </p>
+
+    <!-- Original: unnumbered italic statement ("Hieraus folgt") -->
+    <theorem xml:id="loewy-1897-thm-4">
+        <statement>
+            <p>
+                Die nothwendige und hinreichende Bedingung dafür, dass eine lineare
+                Substitution, welche eine alternirende Form <m>S</m> von nicht verschwindender
+                Determinante cogredient in sich überführt, nach der Taber'schen<!-- Hyphenated at the line end as "Taber-schen"; spelled with the apostrophe as the entry prints it elsewhere (PDF 455, 456). -->
+                Bezeichnung von der ersten Art ist, lautet: die charakteristische Function der
+                linearen Substitutionen muss die Elementartheiler der Form
+                <m>(\rho + 1)^{\delta}</m> paarweise besitzen.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Ferner gelten folgende Sätze:
+    </p>
+
+    <!-- Original: unnumbered italic statement ("folgende Sätze"; only one follows) -->
+    <theorem xml:id="loewy-1897-thm-5">
+        <statement>
+            <p>
+                Durch das negative Quadrat von <m>(S + Y)^{-1}(S - Y)</m> werden alle
+                singulären Substitutionen dargestellt, welche die alternirende Form <m>S</m> in
+                sich überführen und deren charakteristische Function die Elementartheiler der
+                Form <m>(\rho - 1)^{\gamma}</m> paarweise besitzt.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Das zuletzt angeführte Resultat der Darstellung als negatives Quadrat gilt auch für
+        <m>\gamma = 0</m>; diese Substitutionen, welche Herr Frobenius in seiner
+        grundlegenden Arbeit<fn>
+            <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> Bd. 84, p. 37.
+        </fn> in der Form:
+        <md>
+            <mrow>(S + Y)^{-1}(Y - S)</mrow>
+        </md>
+        als Normaltypus angiebt und welche wir auch nach unserer in I angewandten
+        Terminologie als nicht singuläre Substitutionen bezeichnen, können nach der
+        Taber'schen Bezeichnung von der zweiten Art sein; dies tritt ein, wenn die
+        charakteristische Function der Substitution
+        <!-- page 452 (PDF 456) -->
+        einen nicht paarweise auftretenden Elementartheiler <m>(\rho + 1)^{\alpha}</m>, wo
+        <m>\alpha \gt 1</m> ist, besitzt. [<m>\alpha = 1</m> ist unmöglich, denn dann würde der
+        Elementartheiler <m>(\rho + 1)</m> nach dem Frobenius'schen Fundamentalsatze<fn>
+            <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> Bd. 84, p. 41.
+        </fn> paarweise auftreten.]
+    </p>
+
+    <p>
+        Mit unseren Hilfsmitteln beweist man auf neue Art den bereits von Herrn Taber
+        ausgesprochenen Satz<fn>
+            Taber, a. a. O. § 7.
+        </fn>:
+    </p>
+
+    <!-- Original: unnumbered italic statement ("Satz") -->
+    <theorem xml:id="loewy-1897-thm-6">
+        <statement>
+            <p>
+                Jede Substitution, welche eine alternirende Form <m>S</m> von nicht
+                verschwindender Determinante cogredient in sich überführt, ist stets als
+                <m>2m + 1^{\text{te}}</m> Potenz einer Substitution, welche auch <m>S</m> in
+                sich transformirt, darstellbar; <m>m</m> kann hierbei jeden beliebigen
+                ganzzahligen Wert annehmen.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Rawitsch, im August 1896.
+    </p>
+
+    <!-- Set after the article, between two short rules, in smaller type: a correction to part I. -->
+    <p>
+        In meiner Arbeit: I (Bd. 48)<!-- XREF: Loewy, Zur Theorie der linearen Substitutionen (I), Math. Ann. 48; not in this book -->
+        ist folgender Druckfehler zu verbessern:
+    </p>
+    <p>
+        p. 104 Zeile 14<!-- XREF: Loewy, part I, Math. Ann. 48, p. 104; not in this book -->
+        lies: <m>-V + \rho E</m> statt <m>V + \rho E</m>.
     </p>
 </chapter>
