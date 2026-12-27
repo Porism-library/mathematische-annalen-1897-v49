@@ -1,0 +1,17 @@
+entry: hirsch-1897
+decisions:
+  - pdf_page: 54
+    where: "every \\sim in the entry (first at the definition of the notation, p. 50)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a tilde-shaped relation sign (∾-like ∼), which the author defines on p. 50 as 'the difference is an exact derivative'. \\sim is the right rendering; no other conventions rule applies to it."
+  - pdf_page: 55
+    where: "every v / ν in the entry"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "This is the flag conventions.md asks for while v/ν is unsettled. On the page the variation function v in (43)/(44) (PDF 69) is a lighter, rounder italic v. The index ν in 'ν < n' and in the display above (33) (PDF 66) is the heavier, pointed Greek form. The context agrees: v is paired with u, ν with λ and μ. The transcription's v/\\nu split matches the scan. The book-wide rule in conventions.md stays for a person to settle; it does not affect this entry's readings."
+summary: "Codex found nothing. Claude's v/ν flag and the checks' \\sim flag were both checked on the scan (PDF 54, 66, 69), and the transcription already matches, so nothing in the entry was changed."
