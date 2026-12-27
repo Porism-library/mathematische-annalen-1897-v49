@@ -1,8 +1,582 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="baur-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 73 (PDF 77) -->
     <title>Ueber den Zusammenhang zwischen der Dedekind-Weber'schen Normalbasis und dem Hensel'schen absoluten Fundamentalsystem</title>
+    <!-- Byline as printed: "Von Ludwig Baur in Darmstadt." -->
     <author>Ludwig Baur</author>
-    <p>
-        Not yet transcribed (printed pages 73-82).
-    </p>
+
+    <!-- Original: I. -->
+    <section xml:id="baur-1897-sec-1">
+        <title/>
+
+        <p>
+            Ist <m>\Theta</m> eine algebraische Function der unabhängigen Veränderlichen
+            <m>x</m>, so hängt <m>\Theta</m> mit <m>x</m> zusammen durch eine irreducibele Gleichung
+            <!-- Original: (1) -->
+            <md xml:id="baur-1897-eq-1" number="yes">
+                a_0 \Theta^n + a_1 \Theta^{n-1} + \cdots + a_n = 0,
+            </md>
+            worin die Coefficienten <m>a_0, a_1, \ldots, a_n</m> ganze rationale Functionen von
+            <m>x</m> ohne gemeinsamen Theiler sind. Die Gesammtheit aller rationalen
+            Functionen von <m>\Theta</m> und <m>x</m> bildet dann nach der Terminologie der Herren
+            Dedekind und Weber<!-- Original: footnote *) on page 73 --><fn>S. Dedekind und Weber, <articletitle>Theorie der algebraischen Functionen einer Veränderlichen</articletitle> (<pubtitle>Journal für die reine und angewandte Mathematik</pubtitle>, Bd. 92, § 1).</fn>
+            einen bestimmten <em>Körper <m>\Omega</m> algebraischer
+            Functionen von <m>x</m></em><!-- The "o" of "von" is broken in the print (it reads like "vcn"); read as "von". -->
+            vom Grade <m>n</m> und der Inbegriff aller derjenigen
+            Functionen aus <m>\Omega</m>, welche gleichzeitig ganze Functionen von <m>x</m> bezw.
+            von <m>\bar{x} = \frac{1}{x}</m> sind, das System <m>\mathfrak{o}</m> bezw. das System <m>\bar{\mathfrak{o}}</m>.
+        </p>
+
+        <p>
+            Ist nun <m>y</m> eine durchaus beliebige Function des Systems <m>\mathfrak{o}</m>, etwa
+            <md>
+                y = r_{11} + r_{12} \Theta + \cdots + r_{1n} \Theta^{n-1},
+            </md>
+            wo die <m>r_{ik}</m> rationale Functionen von <m>x</m> sind, so versteht man unter
+            dem Exponenten von <m>y</m> die kleinste ganze Zahl <m>r</m>, für welche <m>\bar{x}^r \cdot y</m>
+            in <m>\bar{\mathfrak{o}}</m> enthalten ist. Um diesen Exponenten allgemein zu bestimmen
+            stellen wir zunächst die Gleichung für <m>y</m> auf einem ganz bestimmten
+            rationalen Wege her, dadurch nämlich, dass wir noch die Ausdrücke
+            bilden
+            <md>
+                <mrow>y \Theta \amp = r_{21} + r_{22} \Theta + \cdots + r_{2n} \Theta^{n-1},</mrow>
+                <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                <mrow>y \Theta^{n-1} \amp = r_{n1} + r_{n2} \Theta + \cdots + r_{nn} \Theta^{n-1},</mrow>
+            </md>
+            <!-- page 74 (PDF 78) -->
+            in denen alle <m>r_{ik}</m> rationale Functionen von <m>x</m> sind, und hieraus die
+            Relation
+            <!-- The determinant prints a script theta (vartheta) for the Kronecker symbol; the lines below print delta. Kept as printed. -->
+            <md>
+                <mrow>|r_{ik} - \vartheta_{ik} y| = 0 \qquad \amp (i, k = 0, 1, 2, \ldots, n),</mrow>
+                <mrow>\amp \delta_{ik} = 0, \quad \text{wenn } i \neq k,</mrow>
+                <mrow>\amp \delta_{kk} = 1</mrow>
+            </md>
+            herleiten, welche entwickelt zu einer Gleichung von der Form
+            <!-- Original: (2) -->
+            <md xml:id="baur-1897-eq-2" number="yes">
+                F(y, x) = y^n + f_1(x) \, y^{n-1} + \cdots + f_n(x) = 0
+            </md>
+            führen muss, so zwar, dass die <m>f_1, f_2, \ldots, f_n</m> sich als lauter <em>ganze</em>
+            rationale Functionen von <m>x</m> herausstellen. Nehmen wir zunächst an,
+            diese Gleichung sei irreducibel und <m>r</m> die kleinste ganze Zahl von der
+            Beschaffenheit, dass die Grade von <m>f_1, f_2, \ldots, f_n</m> kleiner oder ebenso
+            gross sind wie bezüglich <m>r, 2r, \ldots, nr</m>, so geht die Gleichung <xref ref="baur-1897-eq-2"/>
+            durch die Substitution
+            <!-- Original: (3) -->
+            <!-- A speck before the second formula ("· ȳ") is a mark in the print, not a symbol. -->
+            <md xml:id="baur-1897-eq-3" number="yes">
+                \bar{x} = \frac{1}{x}, \quad \bar{y} = y \cdot \bar{x}^r
+            </md>
+            über in die andere
+            <!-- Original: (4) -->
+            <md xml:id="baur-1897-eq-4" number="yes">
+                \bar{y}^n + \bar{f}_1(\bar{x}) \cdot \bar{y}^{n-1} + \cdots + \bar{f}_n(\bar{x}) = 0,
+            </md>
+            wo jetzt
+            <!-- Original: (5) -->
+            <md xml:id="baur-1897-eq-5" number="yes">
+                \bar{f}_i(\bar{x}) = \bar{x}^{ir} f_i(x) \qquad (i = 1, 2, \ldots, n)
+            </md>
+            ganze rationale Functionen von <m>\bar{x}</m> sind. Hiernach gehört zwar <m>\bar{y}</m>,
+            nicht mehr aber <m>\frac{\bar{y}}{\bar{x}}</m><!-- A speck after the denominator is not a symbol. --> dem Systeme <m>\bar{\mathfrak{o}}</m> an <mdash/> es müssten nämlich sonst
+            die Functionen <m>\frac{\bar{f}_i(\bar{x})}{\bar{x}^i} = \bar{x}^{i(r-1)} f_i(x)</m> für <m>i = 1, 2, \ldots, n</m> ebenfalls
+            lauter ganze rationale Functionen von <m>\bar{x}</m> sein, was der Bedeutung von
+            <m>r</m> widerspricht <mdash/> wir haben mithin in <m>r</m> den verlangten Exponenten.
+        </p>
+
+        <p>
+            Ist aber etwa die Gleichung <xref ref="baur-1897-eq-2"/> reducibel, so braucht man nur
+            zu berücksichtigen, dass dann wegen der Irreducibilität von <xref ref="baur-1897-eq-1"/> die
+            linke Seite von <xref ref="baur-1897-eq-2"/> die Potenz einer irreducibelen Function sein muss,
+            und kommt dann durch eine einfache Ueberlegung zu dem Schlusse,
+            dass die vorhin gegebene Bestimmung des Exponenten auch in diesem
+            Falle, also überhaupt gültig ist.
+        </p>
+
+        <p>
+            Es mögen jetzt die ganzen Functionen <m>\omega_1, \omega_2, \ldots, \omega_n</m> mit bezügl.
+            den Exponenten <m>r_1, r_2, \ldots, r_n</m> eine Basis für <m>\mathfrak{o}</m> bilden. Da eine von
+            diesen Basisfunctionen stets gleich 1 genommen werden kann<!-- Original: footnote *) on page 74 --><fn>Siehe meine Note in den <pubtitle>Math. Ann.</pubtitle> Bd. 32, S. 153.</fn>, so
+            können und wollen wir voraussetzen, dass <m>\omega_1 = 1</m>, also <m>r_1 = 0</m> ist.
+            Im übrigen sollen dieselben so geordnet sein, dass
+            <!-- The signs are printed with a double bar under the angle; written \leq (conventions: plain form). -->
+            <md>
+                r_1 \leq r_2 \leq \cdots \leq r_n
+            </md>
+            ist. Jedenfalls gehören nun die Functionen
+            <!-- page 75 (PDF 79) -->
+            <!-- The first omega_1 of the first line is printed without a bar; kept as printed. -->
+            <md>
+                <mrow>\omega_1 \amp = \omega_1 \cdot \bar{x}^{r_1} = 1,</mrow>
+                <mrow>\overline{\omega}_2 \amp = \omega_2 \cdot \bar{x}^{r_2},</mrow>
+                <mrow>\amp \cdots\cdots</mrow>
+                <mrow>\overline{\omega}_n \amp = \omega_n \cdot \bar{x}^{r_n}</mrow>
+            </md>
+            dem Systeme <m>\bar{\mathfrak{o}}</m> an; sie sind ausserdem linear unabhängig, brauchen
+            aber trotzdem keine Basis für <m>\bar{\mathfrak{o}}</m> zu bilden. Ich behaupte jedoch:
+        </p>
+
+        <!-- Original: unnumbered theorem (italic statement, no heading), page 75 -->
+        <theorem xml:id="baur-1897-thm-normalbasis">
+            <statement>
+                <p>
+                    Falls dieses Functionensystem <m>\overline{\omega}_1, \overline{\omega}_2, \ldots, \overline{\omega}_n</m> eine Basis für <m>\bar{\mathfrak{o}}</m> ist,
+                    so ist es eine <em>Normalbasis</em> für <m>\bar{\mathfrak{o}}</m> und gleichzeitig <m>\omega_1, \omega_2, \ldots, \omega_n</m>
+                    eine <em>Normalbasis</em> für <m>\mathfrak{o}</m>, wobei nicht übersehen werden darf, dass
+                    für <m>\omega_1</m> der Werth 1 vorausgesetzt wurde.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Um dies einzusehen bezeichnen wir die aufzusuchende <em>Normalbasis</em>
+            für <m>\mathfrak{o}</m> durch <m>\lambda_1, \lambda_2, \ldots, \lambda_n</m> und nehmen an, es sei bereits bewiesen,
+            dass für <m>\lambda_1, \ldots, \lambda_s</m> die Functionen <m>\omega_1, \ldots, \omega_s</m> gesetzt werden dürfen.
+            Dann muss für <m>\lambda_{s+1}</m> unter denjenigen Functionen aus <m>\mathfrak{o}</m>, die nicht
+            einer Function der Schaar <m>(\omega_1, \ldots, \omega_s)</m>, d. h. wenn <m>c_1, \ldots, c_s</m> irgend
+            welche Constanten bedeuten, nicht einer Function von der Form
+            <m>c_1 \omega_1 + \cdots + c_s \omega_s \ \text{mod.}\ \mathfrak{o} x</m> congruent sind, eine von möglichst
+            kleinem Exponenten aufgesucht werden. Bezeichnen wir nun eine
+            beliebige Function in <m>\mathfrak{o}</m> durch <m>\lambda</m>, so kann man <m>\lambda</m> in der Form
+            <!-- Original: (6) -->
+            <md xml:id="baur-1897-eq-6" number="yes">
+                \lambda = u_1 \omega_1 + u_2 \omega_2 + \cdots + u_n \omega_n
+            </md>
+            darstellen, wo <m>u_1, u_2, \ldots, u_n</m> ganze rationale Functionen von <m>x</m> sind,
+            und es ist daher stets
+            <md>
+                \lambda \equiv c_1 \omega_1 + \cdots + c_s \omega_s + c_{s+1} \omega_{s+1} + \cdots + c_n \omega_n \ (\text{mod.}\ \mathfrak{o} x),
+            </md>
+            wo auch die Grössen <m>c_{s+1}, \ldots, c_n</m> Constanten sind, und daraus folgt,
+            dass für <m>\lambda_{s+1}</m> zunächst alle diejenigen Functionen <m>\lambda</m> zulässig sind, für
+            welche die Constanten
+            <!-- Original: (7) -->
+            <md xml:id="baur-1897-eq-7" number="yes">
+                c_{s+1}, \ldots, c_n
+            </md>
+            nicht alle verschwinden.
+        </p>
+
+        <p>
+            Es sei jetzt <m>\lambda</m> unter den Functionen, die die Bedingungen <xref ref="baur-1897-eq-6"/>
+            und <xref ref="baur-1897-eq-7"/> erfüllen, eine vom kleinsten Exponenten <m>\rho</m>, so muss zunächst
+            <m>\lambda \cdot \bar{x}^\rho</m> dem Systeme <m>\bar{\mathfrak{o}}</m> angehören und daher
+            <md>
+                \lambda \cdot \bar{x}^\rho = \sum \bar{u}_i \overline{\omega}_i \qquad (i = 1, 2, \ldots, n)
+            </md>
+            gesetzt werden können derart, dass die Grössen <m>\bar{u}_1, \bar{u}_2, \ldots, \bar{u}_n</m> ganze
+            rationale Functionen von <m>\bar{x}</m> sind. Andererseits aber ist
+            <md>
+                \lambda \cdot \bar{x}^\rho = \sum u_i \bar{x}^\rho \cdot \omega_i = \sum u_i x^{r_i - \rho} \cdot \overline{\omega}_i \qquad (i = 1, 2, \ldots, n)
+            </md>
+            und diese beiden Darstellungen müssen wegen der linearen Unabhängigkeit
+            der Functionen <m>\overline{\omega}_1, \overline{\omega}_2, \ldots, \overline{\omega}_\alpha</m><!-- The last subscript is printed as alpha (n expected); kept as printed. --> in ihren Coefficienten übereinstimmen,
+            d. h. es muss
+            <!-- page 76 (PDF 80) -->
+            <md>
+                <mrow>u_1 \amp x^{r_1 - \rho} = \bar{u}_1,</mrow>
+                <mrow>\amp \cdots\cdots\cdots</mrow>
+                <mrow>u_s \amp x^{r_s - \rho} = \bar{u}_s,</mrow>
+                <mrow>u_{s+1} \amp x^{r_{s+1} - \rho} = \bar{u}_{s+1},</mrow>
+                <mrow>\amp \cdots\cdots\cdots</mrow>
+                <mrow>u_n \amp x^{r_n - \rho} = \bar{u}_n</mrow>
+            </md>
+            sein. Diese Relationen könnten nun, wenn <m>\rho \lt r_{s+1}</m>, also auch
+            <m>\lt r_{s+2}, \ldots, r_n</m> wäre, sicher nur dann erfüllt sein, wenn die Grössen
+            <m>u_{s+1}, u_{s+2}, \ldots, u_n</m> sämmtlich verschwinden würden, was gegen die
+            Forderung <xref ref="baur-1897-eq-7"/> verstösst. Also muss jener kleinste Exponent <m>\rho</m> mindestens
+            den Werth <m>r_{s+1}</m> haben und thatsächlich hat er auch diesen Werth,
+            denn die unter <xref ref="baur-1897-eq-6"/> enthaltene Function <m>\omega_{s+1}</m> besitzt gerade den Exponenten
+            <m>r_{s+1}</m>, während für diese Function <m>c_{s+1} = 1</m> und demnach die
+            Bedingung <xref ref="baur-1897-eq-7"/> ebenfalls erfüllt ist. Es darf hiernach <m>\lambda_{s+1} = \omega_{s+1}</m>
+            genommen werden und da die eingangs gemachte Annahme für <m>s = 1</m>
+            zutrifft, so ist unser Satz bewiesen.
+        </p>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="baur-1897-sec-2">
+        <title/>
+
+        <p>
+            Dieser Satz liefert uns nun ohne Schwierigkeit den Zusammenhang
+            zwischen der Dedekind-Weber'schen Normalbasis und dem Hensel'schen
+            absoluten Fundamentalsysteme. Es muss nur zuerst noch die
+            Beziehung zwischen Exponent und Dimension einer ganzen Function
+            genau festgestellt werden. Um von <m>y</m> oder auch von <m>\bar{y}</m> zu der entsprechenden
+            homogenen algebraischen Function zu gelangen, haben
+            wir blos
+            <!-- Original: (8) -->
+            <md xml:id="baur-1897-eq-8" number="yes">
+                x = \frac{x_1}{x_2}, \qquad \eta = y x_2^r
+            </md>
+            oder, was dasselbe ist,
+            <!-- Original: (9) -->
+            <md xml:id="baur-1897-eq-9" number="yes">
+                \bar{x} = \frac{x_2}{x_1}, \qquad \eta = \bar{y} x_1^r
+            </md>
+            zu setzen, dann geht jede der Gleichungen <xref ref="baur-1897-eq-2"/> und <xref ref="baur-1897-eq-4"/> über in
+            <!-- Original: (10) -->
+            <md xml:id="baur-1897-eq-10" number="yes">
+                \eta^n + f_1(x_1, x_2) \, \eta^{n-1} + f_2(x_1, x_2) \, \eta^{n-2} + \cdots + f_n(x_1, x_2) = 0,
+            </md>
+            wo die Functionen
+            <!-- Original: (11) -->
+            <md xml:id="baur-1897-eq-11" number="yes">
+                f_i(x_1, x_2) = f_i(x) \cdot x_2^{ir} = \bar{f}_i(\bar{x}) \, x_1^{ir} \qquad (i = 1, 2, \ldots, n)
+            </md>
+            binäre Formen von <m>x_1</m> und <m>x_2</m> bezüglich von den Dimensionen <m>r, 2r, \ldots, nr</m>
+            sind. Weil in Folge dessen für ein beliebiges <m>t</m>
+            <!-- Original: (12) -->
+            <md xml:id="baur-1897-eq-12" number="yes">
+                \eta(t x_1, t x_2) = t^r \eta(x_1, x_2)
+            </md>
+            und weil ausserdem in der Gleichung <xref ref="baur-1897-eq-10"/> der Coefficient von <m>\eta^n</m>
+            gleich 1 ist, so wird <m>\eta</m> eine homogene ganze algebraische Function
+            <!-- page 77 (PDF 81) -->
+            oder kürzer eine algebraische Form der <m>r^{\text{ten}}</m> Dimension von <m>x_1</m> und <m>x_2</m>
+            genannt und wir sehen:
+        </p>
+
+        <!-- Original: unnumbered theorem (set upright, no heading; the text calls it "dieser Satz"), page 77 -->
+        <theorem xml:id="baur-1897-thm-exponent-dimension">
+            <statement>
+                <p>
+                    Ist <m>y</m> bezw. <m>\bar{y}</m> eine beliebige Function des Systems <m>\mathfrak{o}</m> bezw. des
+                    Systems <m>\bar{\mathfrak{o}}</m> vom Exponenten <m>r</m>, so wird <m>y</m> durch Multiplication mit <m>x_2^r</m>,
+                    <m>\bar{y}</m> durch Multiplication mit <m>x_1^r</m> in eine algebraische Form von <m>x_1</m> und
+                    <m>x_2</m> verwandelt, deren Dimension gleich dem Exponenten <m>r</m> jener ganzen
+                    Function ist.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die Umkehrung dieses Satzes ist so zu formuliren:
+        </p>
+
+        <!-- Original: unnumbered theorem (set upright, no heading; "Die Umkehrung dieses Satzes"), page 77 -->
+        <theorem xml:id="baur-1897-thm-converse">
+            <statement>
+                <p>
+                    Ist <m>\eta'</m> eine algebraische Form von der Dimension <m>r'</m>, die weder
+                    durch <m>x_1</m> noch durch <m>x_2</m> theilbar ist, so geht <m>\eta'</m> durch die Substitution
+                    <m>x_1 = x</m>, <m>x_2 = 1</m> in eine Function <m>y'</m> des Systems <m>\mathfrak{o}</m>, durch die Substitution
+                    <m>x_1 = 1</m>, <m>x_2 = \bar{x}</m> in eine Function <m>\bar{y}'</m> des Systems <m>\bar{\mathfrak{o}}</m> über
+                    derart, dass der Exponent von <m>y'</m> in Bezug auf <m>x</m> und der Exponent
+                    von <m>\bar{y}'</m> in Bezug auf <m>\bar{x}</m> einander gleich und zwar gleich der Dimension
+                    von <m>\eta'</m> sind.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Der Beweis ergiebt sich ohne Weiteres aus der Definition des
+            Exponenten.
+        </p>
+
+        <p>
+            Noch sei bemerkt, dass nach <xref ref="baur-1897-eq-8"/>, <xref ref="baur-1897-eq-9"/> und <xref ref="baur-1897-eq-12"/>
+            <!-- Original: (13), one label centred between the two lines; PreTeXt puts it on the first. -->
+            <md>
+                <mrow xml:id="baur-1897-eq-13" number="yes">\eta(x, 1) \amp = \frac{1}{x_2^r} \, \eta(x_1, x_2) = y,</mrow>
+                <mrow>\eta(1, \bar{x}) \amp = \frac{1}{x_1^r} \, \eta(x_1, x_2) = \bar{y}</mrow>
+            </md>
+            ist.
+        </p>
+
+        <p>
+            Während nun seither <m>y</m> eine durchaus beliebige Function des
+            Systems <m>\mathfrak{o}</m> war, wollen wir, um bei den folgenden Betrachtungen nicht
+            auf die Gleichung <xref ref="baur-1897-eq-1"/> zurückgehen zu müssen, von jetzt ab voraussetzen:
+        </p>
+
+        <p>
+            <em>Die ganze Function <m>y</m> sei</em>, was ja stets auf unendlich viele Weisen
+            geschehen kann, <em>so gewählt, dass die Gleichung</em> <xref ref="baur-1897-eq-2"/> <em>irreducibel ist.</em>
+        </p>
+
+        <p>
+            Dann <em>darf und soll die Gleichung</em> <xref ref="baur-1897-eq-2"/> <em>als die Grundgleichung des
+            Körpers <m>\Omega</m> angesehen werden</em>, während gleichzeitig die entsprechende
+            Gleichung <xref ref="baur-1897-eq-10"/> einen ganz bestimmten Bereich von Gattungen algebraischer
+            Formen definirt: Denjenigen Bereich <m>G(x_1, x_2, \eta)</m> nämlich,
+            welcher die Gesammtheit aller derjenigen rationalen Functionen von
+            <m>x_1</m>, <m>x_2</m> und <m>\eta</m> umfasst, die zugleich algebraische Formen von <m>x_1</m>
+            und <m>x_2</m> sind.
+        </p>
+
+        <p>
+            Es sei nun <m>\eta_1, \eta_2, \ldots, \eta_n</m> ein absolutes Fundamentalsystem für
+            den Bereich <m>G(x_1, x_2, \eta)</m> mit bezüglich den Dimensionen <m>e_1, e_2, \ldots, e_n</m>,
+            der Einfachheit halber wieder so geordnet, dass <m>e_1 \leq e_2 \leq \cdots \leq e_n</m>,
+            und <m>\omega</m> sei eine beliebige Function aus <m>\mathfrak{o}</m> mit dem Exponenten <m>\rho</m>. Es
+            ist dann gemäss dem obigen Satze <m>\omega x_2^\rho</m> eine algebraische Form von
+            der Dimension <m>\rho</m>, die wegen <xref ref="baur-1897-eq-8"/> dem Gattungsbereich <m>G(x_1, x_2, \eta)</m>
+            angehört, und daher die Darstellung möglich
+            <!-- page 78 (PDF 82) -->
+            <!-- Original: (14) -->
+            <md xml:id="baur-1897-eq-14" number="yes">
+                \omega x_2^\rho = u_1(x_1, x_2) \, \eta_1 + u_2(x_1, x_2) \, \eta_2 + \cdots + u_n(x_1, x_2) \, \eta_n,
+            </md>
+            worin <m>u_1, u_2, \ldots, u_n</m> binäre Formen von <m>x_1</m> und <m>x_2</m> sind, so beschaffen,
+            dass die Dimension aller Glieder dieser Gleichung gleich gross, also
+            gleich <m>\rho</m> ist (vgl. z. B. Hensel, <pubtitle>Acta. math.</pubtitle> Bd. 18), und dass mithin
+            <m>u_i(x_1, x_2)</m> die Dimension <m>\rho - e_i</m> besitzt. Wenn man daher
+            <!-- Both sides print u_i; kept as printed. -->
+            <md>
+                <mrow>\frac{1}{x_2^{\rho - e_i}} \, u_i(x_1, x_2) \amp = u_i,</mrow>
+                <mrow>\frac{1}{x_2^{e_i}} \, \eta_i(x_1, x_2) \amp = \eta_i(x, 1) = \omega_i</mrow>
+            </md>
+            setzt, so sind die <m>u_i</m> ganze rationale Functionen von <m>x</m>, die <m>\omega_i</m> Functionen
+            des Systems <m>\mathfrak{o}</m> und man erhält für die beliebige Function <m>\omega</m>
+            dieses Systems die Darstellung
+            <!-- Original: (15) -->
+            <md xml:id="baur-1897-eq-15" number="yes">
+                \omega = u_1 \omega_1 + u_2 \omega_2 + \cdots + u_n \omega_n.
+            </md>
+        </p>
+
+        <p>
+            Umgekehrt ist, wenn <m>u_1, u_2, \ldots, u_n</m> beliebige ganze rationale
+            Functionen von <m>x</m> bedeuten, stets die durch <xref ref="baur-1897-eq-15"/> gelieferte Function
+            <m>\omega</m> algebraisch ganz, es bilden also diese Functionen <m>\omega_1, \omega_2, \ldots, \omega_n</m>
+            eine Basis für <m>\mathfrak{o}</m>.
+        </p>
+
+        <p>
+            Ebenso folgt, dass man in den Functionen
+            <md>
+                \overline{\omega}_i = \eta_i(1, \bar{x}) = \frac{1}{x_1^{e_i}} \, \eta_i(x_1, x_2)
+            </md>
+            eine Basis für <m>\bar{\mathfrak{o}}</m> hat. Da ausserdem die Gleichung <xref ref="baur-1897-eq-14"/> auf die Function
+            <m>\omega = 1</m> mit dem Exponenten <m>\rho = 0</m> angewendet, zeigt, dass <m>\eta_1 = 1</m>,
+            also auch <m>\omega_1 = 1</m> sein muss, andererseits aber
+            <md>
+                \frac{\overline{\omega}_i}{\omega_i} = \left(\frac{x_2}{x_1}\right)^{e_i},
+            </md>
+            also
+            <md>
+                \overline{\omega}_i = \omega_i \cdot \bar{x}^{e_i}
+            </md>
+            ist, so sind gerade die Bedingungen für die Anwendung des Satzes
+            <xref ref="baur-1897-thm-normalbasis" text="custom">S. 75</xref> erfüllt und es folgt:
+        </p>
+
+        <!-- Original: unnumbered theorem (italic statement, no heading), page 78 -->
+        <theorem xml:id="baur-1897-thm-fundamentalsystem">
+            <statement>
+                <p>
+                    Die aus einem absoluten Fundamentalsystem <m>\eta_1, \eta_2, \ldots, \eta_n</m> des
+                    Bereiches <m>G(x_1, x_2, \eta)</m> durch die Substitutionen <m>x_1 = x</m>, <m>x_2 = 1</m> hervorgehenden
+                    ganzen algebraischen Functionen <m>\omega_1, \omega_2, \ldots, \omega_n</m> des entsprechenden
+                    Körpers <m>\Omega</m> bilden eine <em>Normalbasis</em> für <m>\mathfrak{o}</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Da <m>\eta_i</m> seiner Bedeutung nach weder durch <m>x_1</m> noch durch <m>x_2</m> theilbar
+            sein kann, so ist weiterhin nach <xref ref="baur-1897-thm-converse" text="custom">S. 77</xref> die Dimension von <m>\eta_i</m>
+            identisch mit dem Exponenten von <m>\omega_i</m> und daraus folgt, dass die durch
+            die Gleichung
+            <!-- Original: (16) -->
+            <md xml:id="baur-1897-eq-16" number="yes">
+                N = e_1 + e_2 + \cdots + e_n
+            </md>
+            definirte <em>Gesammtdimension</em> nicht blos bei einer linearen Transformation
+            der unabhängigen Veränderlichen, sondern <em>bei jeder rationalen
+            <!-- page 79 (PDF 83) -->
+            Transformation der Functionen des Körpers <m>\Omega</m> ebenso unverändert bleibt</em>,
+            wie die Summe der Exponenten einer Normalbasis<!-- Original: footnote *) on page 79 --><fn>Siehe Dedekind und Weber, l. c. § 24, 1.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: III. -->
+    <section xml:id="baur-1897-sec-3">
+        <title/>
+
+        <p>
+            Durch die Hensel'schen Untersuchungen sind wir hiernach jederzeit
+            im Stande, eine <em>Normalbasis</em> aufzustellen. Dann aber kann man
+            ohne Weiteres auch die Integranden <m>1^{\text{ter}}</m> Gattung in der Riemann'schen
+            Form angeben.<!-- Line end prints "Riemann-" / "schen"; joined with the apostrophe the entry prints in "Riemann'scher" (page 82). -->
+            Bilden nämlich jetzt die Functionen <m>\lambda_1, \lambda_2, \ldots, \lambda_n</m>
+            eine solche Normalbasis, so kann man doch jedenfalls auf rationalem
+            Wege die Functionen <m>1, y, \ldots, y^{n-1}</m> vermittelst dieser Normalbasis
+            ausdrücken und man erhält, da <m>\lambda_1</m> immer gleich 1 zu nehmen ist, die
+            Darstellung
+            <md>
+                <mrow>1 \amp = \lambda_1,</mrow>
+                <mrow>y \amp = a_{21} \lambda_1 + a_{22} \lambda_2 + \cdots + a_{2n} \lambda_n,</mrow>
+                <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                <mrow>y^{n-1} \amp = a_{n1} \lambda_1 + a_{n2} \lambda_2 + \cdots + a_{nn} \lambda_n,</mrow>
+            </md>
+            wo die Grössen <m>a_{ik}</m> lauter ganze rationale Functionen von <m>x</m> sein
+            müssen. Bezeichnet man dann die zu <m>\lambda_1, \lambda_2, \ldots, \lambda_n</m> complementäre
+            Basis durch <m>\mu_1, \mu_2, \ldots, \mu_n</m><!-- Original: footnote **) on page 79 --><fn>Vergl. für das folgende: Dedekind-Weber, l. c. § 10, 5 u. 8.</fn>, so hängt diese mit der zu <m>1, y, \ldots, y^{n-1}</m>
+            complementären Basis durch die transponirte Substitution zusammen.
+            Die letztere aber ist
+            <md>
+                \frac{Y_{n-1}}{F'(y)}, \quad \frac{Y_{n-2}}{F'(y)}, \quad \ldots, \quad \frac{Y_1}{F'(y)}, \quad \frac{Y_0}{F'(y)},
+            </md>
+            wenn
+            <md>
+                <mrow>Y_i \amp = y^i + f_1 y^{i-1} + \cdots + f_i \qquad (i = 1, 2, \ldots, n-1),</mrow>
+                <mrow>Y_0 \amp = 1, \qquad F'(y) = \frac{\partial F}{\partial y}</mrow>
+            </md>
+            gesetzt wird. Lässt man also die für die Integranden <m>1^{\text{ter}}</m> Gattung
+            gar nicht in Betracht kommende Function <m>\mu_1</m> gleich ganz weg, so
+            ergiebt sich:
+            <!-- Original: (17), one label level with the dotted row. -->
+            <md>
+                <mrow>\mu_2 \amp = \frac{a_{22} Y_{n-2} + a_{32} Y_{n-3} + \cdots + a_{n2} Y_0}{F'(y)},</mrow>
+                <mrow xml:id="baur-1897-eq-17" number="yes">\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                <mrow>\mu_n \amp = \frac{a_{2n} Y_{n-2} + a_{3n} Y_{n-3} + \cdots + a_{nn} Y_0}{F'(y)}</mrow>
+            </md>
+            und bezeichnet man dann noch den Exponenten von <m>\lambda_i</m> durch <m>r_i</m>, so
+            bilden die
+            <!-- The display stands to the right, between "die" and "Functionen". -->
+            <md>
+                p = (r_2 - 1) + \cdots + (r_n - 1)
+            </md>
+            Functionen
+            <!-- page 80 (PDF 84) -->
+            <md>
+                c_{ik} x^k \cdot \mu_i \qquad \begin{array}{l} i = 2, 3, \quad \ldots, n, \\ k = 0, 1, 2, \ldots, r_i - 2 \end{array}
+            </md>
+            ein vollständiges System von Integranden 1. Gattung, wobei die
+            Constante <m>c_{ik} = 0</m> zu setzen ist, falls sich für <m>k</m> ein negativer Werth
+            ergiebt, was indessen nur dann eintritt, wenn <m>r_i = 1</m> ist. Dies ist
+            die Form, die Riemann seinen Integranden 1. Gattung gab, sowohl
+            bezüglich des Nenners, als auch bezüglich des Zählers, insofern sich
+            <m>y</m> hier nicht über den Grad <m>n - 2</m> erhebt. Die Zähler von <m>\mu_2, \ldots, \mu_n</m>
+            bilden ein vollständiges System von Fundamental-<m>\varphi</m>-Functionen.
+        </p>
+    </section>
+
+    <!-- Original: IV. -->
+    <section xml:id="baur-1897-sec-4">
+        <title/>
+
+        <p>
+            Ich will zum Schlusse noch die Aufmerksamkeit auf einen sehr
+            einfachen speciellen Fall hinlenken, welcher an sich schon wegen
+            seines häufigen Vorkommens besondere Beachtung verdient, insbesondere
+            aber auch deshalb, weil bei ihm die unter <xref ref="baur-1897-sec-1" text="custom">I.</xref> und <xref ref="baur-1897-sec-3" text="custom">III.</xref> gegebenen Entwicklungen
+            durchaus hinreichen, um die hier sich aufdrängenden Fragen
+            vollständig zu beantworten, die Einführung der homogenen algebraischen
+            Functionen aber ganz entbehrt werden kann. Bei einer früheren Gelegenheit<!-- Original: footnote *) on page 80 --><fn>Siehe meine Note <q>Zur Theorie der algebraischen Functionen</q> im <pubtitle>Journal für die reine und angewandte Mathematik</pubtitle> Bd. 116, S. 168.</fn>
+            habe ich gezeigt, dass es zweckmässig ist, bei der Aufsuchung
+            einer Basis für <m>\mathfrak{o}</m> nicht von dem Functionensysteme <m>1, y, \ldots, y^{n-1}</m>
+            auszugehen, sondern von dem anderen Systeme ganzer algebraischer
+            Functionen
+            <md>
+                y_1 = 1, \qquad y_2 = \frac{y}{X_1}, \quad \ldots, \quad y_n = \frac{y^{n-1}}{X_{n-1}},
+            </md>
+            wobei <m>X_i</m> diejenige ganze rationale Function höchsten Grades von <m>x</m>
+            bedeutet, die eben noch in <m>y^i</m> aufgeht. Diese Functionen <m>X_i</m> sind
+            höchst einfach und auf rationalem Wege bestimmbar: es sind diejenigen
+            ganzen Functionen höchsten Grades von <m>x</m>, welche den
+            Congruenzen
+            <!-- Original: (18), one label level between the second and third rows; PreTeXt puts it on the second. -->
+            <!-- The footnote mark **) stands inside the first line of the display, after "(mod. X_i)"; PreTeXt allows no footnote in mathematics, so it is attached after the display. -->
+            <md>
+                <mrow>S(y^i) \amp \equiv 0 \ (\text{mod.}\ X_i),</mrow>
+                <mrow xml:id="baur-1897-eq-18" number="yes">S(y^{2i}) \amp \equiv 0 \ (\text{mod.}\ X_i^2),</mrow>
+                <mrow>\amp \cdots\cdots\cdots\cdots</mrow>
+                <mrow>S(y^{ni}) \amp \equiv 0 \ (\text{mod.}\ X_i^n)</mrow>
+            </md>
+            <!-- Original: footnote **) on page 80 --><fn><m>S(y^{\nu i})</m> bedeutet die <q>Spur</q> von <m>y^{\nu i}</m>.</fn>
+            genügen und es ist an der erwähnten Stelle bereits darauf hingewiesen,
+            dass diese Congruenzen unter Benutzung der Newton'schen Formeln
+            in jedem concreten Falle eine sehr einfache Gestalt annehmen.
+        </p>
+
+        <!-- page 81 (PDF 85) -->
+        <p>
+            Legt man in dem Systeme <m>\bar{\mathfrak{o}}</m> den ganzen rationalen Functionen
+            <m>\overline{X}_i</m> von <m>\bar{x}</m> in Bezug auf <m>\bar{y}^i</m> dieselbe Bedeutung bei, wie in <m>\mathfrak{o}</m> den Functionen
+            <m>X_i</m> in Bezug auf <m>y^i</m>, so sind diese Functionen in entsprechender
+            Weise aus den Congruenzen
+            <!-- Original: (19) -->
+            <md xml:id="baur-1897-eq-19" number="yes">
+                S(\bar{y}^{i\nu}) \equiv 0 \ (\text{mod.}\ \overline{X}_i^\nu) \qquad (\nu = 1, 2, \ldots, n)
+            </md>
+            zu bestimmen. Da nun <m>\bar{y}^i = y^i \cdot \bar{x}^{ir}</m>, so unterscheiden sich die linken
+            Seiten der Congruenzen <xref ref="baur-1897-eq-18"/> von denen der Congruenzen <xref ref="baur-1897-eq-19"/> blos
+            durch eine multiplicative Potenz von <m>\bar{x}</m> und daraus folgt, dass dasselbe
+            auch von <m>X_i</m> und <m>\overline{X}_i</m> gelten und dass daher etwa
+            <md>
+                \overline{X}_i = X_i \bar{x}^{\rho_i} \qquad (i = 1, 2, \ldots, n-1)
+            </md>
+            sein muss. Es gehören dann die Functionen
+            <md>
+                \bar{y}_1 = 1, \qquad \bar{y}_2 = \frac{\bar{y}}{\overline{X}_1}, \quad \ldots, \quad \bar{y}_n = \frac{\bar{y}^{n-1}}{\overline{X}_{n-1}}
+            </md>
+            sämmtlich dem System <m>\bar{\mathfrak{o}}</m> an und es ist
+            <md>
+                <mrow>\Delta(y_1, y_2, \ldots, y_n) \amp = \frac{1}{X_1^2 X_2^2 \ldots X_{n-1}^2} \, \Delta(1, y, \ldots, y^{n-1}),</mrow>
+                <mrow>\Delta(\bar{y}_1, \bar{y}_2, \ldots, \bar{y}_n) \amp = \frac{1}{\overline{X}_1^2 \overline{X}_2^2 \ldots \overline{X}_{n-1}^2} \, \Delta(1, \bar{y}, \ldots, \bar{y}^{n-1}),</mrow>
+            </md>
+            so dass im Allgemeinen die Discriminanten der Functionensysteme
+            <m>y_1, y_2, \ldots, y_n</m> bezw. <m>\bar{y}_1, \bar{y}_2, \ldots, \bar{y}_n</m> weniger mehrfache Factoren enthalten
+            wie die Discriminanten der Gleichungen <xref ref="baur-1897-eq-2"/> bezw. <xref ref="baur-1897-eq-4"/>. Der
+            erwähnte specielle Fall ist nun der, dass diese beiden Discriminanten
+            blos einfache Linearfactoren besitzen. Dann nämlich bilden die Functionen
+            <m>y_1, y_2, \ldots, y_n</m> sicher eine Basis für <m>\mathfrak{o}</m><!-- Original: footnote *) on page 81 --><fn>S. meine vorhin erwähnte Note S. 168.</fn>, <m>\bar{y}_1, \bar{y}_2, \ldots, \bar{y}_n</m> eine
+            solche für <m>\bar{\mathfrak{o}}</m>, ausserdem ist
+            <!-- The exponent is printed r(i-1) rho_i, with no sign between the two parts; kept as printed. -->
+            <md>
+                \bar{y}_i = y_i \bar{x}^{r(i-1) \rho_i},
+            </md>
+            und die Entwicklungen unter Nr. <xref ref="baur-1897-sec-1" text="custom">I</xref> führen zu dem Satze:
+        </p>
+
+        <!-- Original: unnumbered theorem (italic statement, no heading; "dem Satze"), page 81 -->
+        <theorem xml:id="baur-1897-thm-special-case">
+            <statement>
+                <p>
+                    Enthält weder <m>\Delta(y_1, y_2, \ldots, y_n)</m> noch <m>\Delta(\bar{y}_1, \bar{y}_2, \ldots, \bar{y}_n)</m> einen
+                    mehrfachen Linearfactor, so bilden die Functionen <m>y_1, y_2, \ldots, y_n</m>
+                    selbst eine Normalbasis für <m>\mathfrak{o}</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Der entsprechende Functionenkörper hat dann lauter einfache Verzweigungspunkte.
+            Die im Endlichen gelegenen werden durch die
+            Gleichung <m>\Delta(y_1, y_2, \ldots, y_n) = 0</m> geliefert, während im Unendlichen
+            blos dann eine Verzweigung und zwar wiederum eine einfache stattfindet,
+            wenn in <m>\Delta(\bar{y}_1, \bar{y}_2, \ldots, \bar{y}_n)</m> der Factor <m>\bar{x}</m> vorkommt.
+        </p>
+
+        <p>
+            Bezeichnet man die Exponenten der Normalbasis <m>y_1, y_2, \ldots, y_n</m>
+            auch jetzt bezügl. durch <m>r_1, r_2, \ldots, r_n</m> und beachtet, dass die früher
+            <!-- page 82 (PDF 86) -->
+            mit <m>a_{ik}</m> bezeichneten ganzen rationalen Functionen von <m>x</m> diesmal den
+            Werth 0 haben, sobald <m>i</m> von <m>k</m> verschieden ist, dass dagegen <m>a_{kk} = X_{k-1}</m>,
+            so sieht man sofort, dass im vorliegenden Falle die Functionen
+            <!-- Original: (20), one label level with the dotted row. -->
+            <md>
+                <mrow>X_1 \, Y_{n-2}, \amp \quad X_1 \, Y_{n-2} \cdot x, \amp \quad \ldots, \amp \quad X_1 \, Y_{n-2} \cdot x^{r_2 - 2},</mrow>
+                <mrow xml:id="baur-1897-eq-20" number="yes">\cdots\cdots\cdots \amp \quad \cdots\cdots\cdots \amp \quad \cdots \amp \quad \cdots\cdots\cdots</mrow>
+                <mrow>X_{n-2} Y_1, \amp \quad X_{n-2} Y_1 \cdot x, \amp \quad \ldots, \amp \quad X_{n-2} Y_1 \cdot x^{r_{n-1} - 2},</mrow>
+                <mrow>X_{n-1}, \amp \quad X_{n-1} \cdot x, \amp \quad \ldots, \amp \quad X_{n-1} \cdot x^{r_n - 2}</mrow>
+            </md>
+            ein vollständiges System Riemann'scher <m>\varphi</m>-Functionen bilden, während
+            das Geschlecht des entsprechenden Körpers durch die Gleichung
+            <md>
+                p = \frac{(n-1)(n-2) \cdot r}{2} - (\rho_1 + \rho_2 + \cdots + \rho_{n-1})
+            </md>
+            geliefert wird.
+        </p>
+
+        <p>
+            Darmstadt, August 1896.
+        </p>
+    </section>
 </chapter>
