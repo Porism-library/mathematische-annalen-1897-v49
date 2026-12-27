@@ -100,7 +100,7 @@
         </md>
         Führen wir mit Herrn Frobenius<fn>
             Frobenius, Ueber die cogredienten Transformationen der bilinearen Formen.
-            <pubtitle>Sitzungsberichte der Berliner Akademie</pubtitle>. 16.<!-- The page shows a heavy mark after "16" that may be a comma; read as the period of the date. -->
+            <pubtitle>Sitzungsberichte der Berliner Akademie</pubtitle>. 16,<!-- The page prints a comma after "16" (it has a tail), not the date's full stop. -->
             Januar 1896. § 1.
         </fn>
         auch gebrochene Potenzen linearer Substitutionen ein, so ist die mit
