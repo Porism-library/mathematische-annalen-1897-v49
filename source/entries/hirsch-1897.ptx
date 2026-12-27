@@ -1,8 +1,1115 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hirsch-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ueber eine charakteristische Eigenschaft der Differentialgleichungen der Variationsrechnung</title>
+    <!-- Byline as printed: "Von Arthur Hirsch in Zürich." -->
     <author>Arthur Hirsch</author>
-    <p>
-        Not yet transcribed (printed pages 49-72).
-    </p>
+
+    <!-- page 49 (PDF 53) -->
+    <!-- Original: § 1. -->
+    <section xml:id="hirsch-1897-s1">
+        <title/>
+
+        <p>
+            Die Differentialgleichungen, auf welche die Bestimmung der Maxima und Minima der einfachen Integrale führt, besitzen, wie aus den Untersuchungen von Jacobi<fn xml:id="hirsch-1897-fn-1"><q>De aequationum differentialium isoperimetricarum transformationibus earumque reductione ad aequationem differentialem partialem primi ordinis non linearem</q>, gesammelte Werke, Bd. V, und <pubtitle>Vorlesungen über Dynamik</pubtitle>, 19. Vorl.</fn> bekannt ist, die merkwürdige Eigenschaft, sich auf ein System von Differentialgleichungen erster Ordnung transformiren zu lassen, dessen Integration äquivalent ist mit der Auflösung einer nicht linearen partiellen Differentialgleichung erster Ordnung; man erhält die Integralgleichungen des Problems der Variationsrechnung, indem man ein vollständiges Integral der damit zusammenhängenden partiellen Differentialgleichung nach seinen Integrationsconstanten differentiirt und diese Differentialquotienten neuen willkürlichen Constanten gleichsetzt.
+        </p>
+
+        <p>
+            Diese interessante Besonderheit der genannten Differentialgleichungen dürfte die Frage gerechtfertigt erscheinen lassen, deren Erledigung den Gegenstand der folgenden Ausführungen bildet:
+        </p>
+
+        <p>
+            <em>Durch welche Eigenschaften ist eine Differentialgleichung</em>
+            <md>
+                F(x, y, y', y'', \ldots) = 0
+            </md>
+            <em>als Gleichung einer Aufgabe der Variationsrechnung charakterisirt?</em>
+        </p>
+
+        <p>
+            Die bekannten Deductionen der Variationsrechnung, die wir zunächst wiedergeben wollen, werden sogleich eine besondere Eigenschaft der in Rede stehenden Differentialgleichungen hervortreten lassen, welche sich weiterhin im wesentlichen als charakteristisch erweisen wird. <mdash/> Es sei <m>f(x, y, y', y'', \ldots, y^{(n)})</m> eine gegebene Function des Arguments <m>x</m>, einer unbekannten Function <m>y</m> von <m>x</m> und deren Derivirten
+            <!-- page 50 (PDF 54) -->
+            <m>y', y'', \ldots, y^{(n)}</m>; und es handle sich darum, <m>y</m> als Function von <m>x</m> derart zu bestimmen, dass das Integral
+            <md>
+                J = \int_{x_0}^{x_1} f(x, y, y', \ldots, y^{(n)})\, dx
+            </md>
+            ein Maximum oder Minimum wird, wobei <m>x_0</m> und <m>x_1</m> unveränderliche Grössen sind, für welche die Functionen <m>y, y', y'', \ldots, y^{(n-1)}</m> vorgeschriebene Werthe annehmen sollen. Nach den Principien der Variationsrechnung ist für den Eintritt eines Extremums nothwendig, dass die gesuchte Function 1) die erste Variation des Integrals <m>J</m>:
+            <md>
+                \delta J = \int_{x_0}^{x_1} \delta f \cdot dx = \int_{x_0}^{x_1} \sum_{k=0}^{n} \frac{\partial f}{\partial y^{(k)}}\, u^{(k)} \cdot dx
+            </md>
+            zu Null macht, und dass sie 2) der zweiten Variation
+            <md>
+                \delta^2 J = \int_{x_0}^{x_1} \delta^2 f \cdot dx = \int_{x_0}^{x_1} \sum_{i,k=0}^{n} \frac{\partial^2 f}{\partial y^{(i)} \partial y^{(k)}}\, u^{(i)} u^{(k)} \cdot dx
+            </md>
+            ein unveränderliches Vorzeichen giebt; <mdash/> dabei bedeutet <m>u</m> eine im übrigen willkürliche Function von <m>x</m>, die mit ihren <m>(n - 1)</m> ersten Derivirten an den Grenzen des Integrals verschwindet.
+        </p>
+
+        <p>
+            Bedienen wir uns zur Abkürzung der Schreibweise:
+            <md>
+                \Phi(x, y, y', \ldots) \sim \Psi(x, y, y', \ldots),
+            </md>
+            um auszudrücken, dass die Differenz der Functionen <m>\Phi</m> und <m>\Psi</m> bei unbestimmtem <m>y</m> sich durch einen exacten Differentialquotienten
+            <md>
+                \frac{dX}{dx}(x, y, y', \ldots)
+            </md>
+            darstellen lässt, so erhält man durch wiederholte partielle Umformung:
+            <md>
+                \delta f \equiv \sum_{k=0}^{n} f_k \cdot u^{(k)} \sim u \cdot F(x, y, y', \ldots, y^{(2n)}),
+            </md>
+            wobei <m>f_k</m> für <m>\frac{\partial f}{\partial y^{(k)}}</m> gesetzt ist, und <m>F</m> den Differentialausdruck
+            <md xml:id="hirsch-1897-eq-1" number="yes">
+                F(x, y, y', \ldots, y^{(2n)}) = V(f) \equiv \sum_{k=0}^{n} (-1)^k \frac{d^k}{dx^k} f_k
+            </md>
+            repräsentirt, welcher von der Ordnung <m>2n</m> oder einer geringeren, aber, wie man weiss, jedenfalls geraden<fn xml:id="hirsch-1897-fn-2">Vergl. Frobenius, <q>Ueber adjungirte lineare Differentialausdrücke</q>, <pubtitle>Crelle's Journal</pubtitle>, Bd. 85, p. 206.</fn> Ordnung ist. <mdash/> Mit Rücksicht auf das Verschwinden von <m>u, u', \ldots, u^{(n-1)}</m> an den Grenzen folgt dann:
+            <!-- page 51 (PDF 55) -->
+            <md>
+                \delta J = \int_{x_0}^{x_1} \delta f \cdot dx = \int_{x_0}^{x_1} u \cdot F \cdot dx,
+            </md>
+            woraus man weiter schliesst, dass die gesuchte Function <m>y</m>, um <m>\delta J</m> zu Null zu machen, der Differentialgleichung
+            <md xml:id="hirsch-1897-eq-2" number="yes">
+                F(x, y, y', \ldots, y^{(2n)}) = 0
+            </md>
+            genügen muss. <mdash/>
+        </p>
+
+        <p>
+            Da die Operationen <m>d</m> und <m>\delta</m> vertauschbar sind, so ergiebt sich aus
+            <md>
+                \delta f \sim u \cdot F
+            </md>
+            durch Anwendung des <m>\delta</m>-Processes:
+            <md>
+                \delta^2 f \sim u \cdot \delta F,
+            </md>
+            so dass man die zweite Variation des Integrals in die Gestalt setzen kann:
+            <md>
+                \delta^2 J = \int_{x_0}^{x_1} \delta^2 f \cdot dx = \int_{x_0}^{x_1} u \cdot \delta F \cdot dx.
+            </md>
+        </p>
+
+        <p>
+            Die weitere Transformation dieses Ausdrucks zum Zweck der Ermittelung seines Vorzeichens gründet nun Jacobi<fn xml:id="hirsch-1897-fn-3"><q>Zur Theorie der Variationsrechnung und der Differentialgleichungen</q>, ges. Werke, Bd. IV.</fn> auf den merkwürdigen Umstand, dass der in den Ableitungen von <m>u</m> lineare homogene Differentialausdruck:
+            <md>
+                \delta F = \sum F_k \cdot u^{(k)}
+            </md>
+            sich selbst adjungirt ist. <mdash/> Der zu dem linearen Differentialausdruck
+            <md xml:id="hirsch-1897-eq-3" number="yes">
+                P(u) \equiv \sum_{k=0}^{n} p_k(x)\, u^{(k)}
+            </md>
+            adjungirte ist bekanntlich:
+            <md xml:id="hirsch-1897-eq-4" number="yes">
+                P'(u) \equiv \sum_{k=0}^{n} (-1)^k \frac{d^k}{dx^k} \{p_k(x) \cdot u\},
+            </md>
+            und als solcher völlig durch die Eigenschaft charakterisirt<fn xml:id="hirsch-1897-fn-4">Cf. Frobenius, l. c. p. 188.</fn>, dass
+            <md xml:id="hirsch-1897-eq-5" number="yes">
+                v \cdot P(u) \sim u \cdot P'(v).
+            </md>
+            Dem Satze von Jacobi zufolge gilt also:
+            <md xml:id="hirsch-1897-eq-6" number="yes">
+                v \cdot \delta_u F \sim u \cdot \delta_v F,
+            </md>
+            wie sich folgendermassen erweisen lässt:
+        </p>
+
+        <p>
+            Nach Definition ist
+            <md>
+                \delta_u f \sim u \cdot F,
+            </md>
+            also
+            <md>
+                \delta_v(\delta_u f) \sim u \cdot \delta_v F,
+            </md>
+            <!-- page 52 (PDF 56) -->
+            desgleichen
+            <md>
+                \delta_u(\delta_v f) \sim v \cdot \delta_u F,
+            </md>
+            mithin, da
+            <md>
+                <mrow>\delta_v(\delta_u f) = \delta_u(\delta_v f),</mrow>
+                <mrow>u \cdot \delta_v F \sim v \cdot \delta_u F. \qquad \text{q. e. d.}</mrow>
+            </md>
+            <!-- The footnote mark is printed after "q. e. d." on the display's line; PreTeXt allows no footnote inside mathematics, so it follows the display. -->
+            <fn xml:id="hirsch-1897-fn-5">Cf. Frobenius, l. c. p. 205.</fn>
+        </p>
+
+        <p>
+            Inwiefern umgekehrt durch die hiermit gekennzeichnete Eigenschaft des Ausdrucks <m>F</m> seine formale Structur bedingt wird, geht aus dem folgenden Satze hervor, dessen Beweis uns in erster Linie beschäftigen wird:
+        </p>
+
+        <!-- Original: Satz I. -->
+        <theorem xml:id="hirsch-1897-thm-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    Wenn die Function <m>F(x, y, y', \ldots, y^{(2n)})</m> von der geraden Ordnung <m>2n</m> die Eigenschaft hat, dass der aus ihr abgeleitete lineare Differentialausdruck <m>\delta F = \displaystyle\sum_{k=0}^{2n} F_k \cdot u^{(k)}</m> zu sich selbst adjungirt ist, so lässt sich durch Quadraturen eine Function <m>f(x, y, y', \ldots, y^{(n)})</m> ermitteln, derart dass <m>F</m> mit Hülfe von <m>f</m> in der Form dargestellt werden kann:
+                    <!-- The denominator is printed "∂y^k", without the brackets of y^{(k)} used elsewhere. The final mark is printed as a raised dot, read as a full stop. -->
+                    <md>
+                        F = V(f) \equiv \sum_{k=0}^{n} (-1)^k \frac{d^k}{dx^k} \left(\frac{\partial f}{\partial y^k}\right).
+                    </md>
+                </p>
+                <p>
+                    Die Differentialgleichung <m>F = 0</m> ist mithin der Aufgabe der Variationsrechnung äquivalent, das Integral
+                    <md>
+                        J = \int_{x_0}^{x_1} f(x, y, y', \ldots, y^{(n)})\, dx
+                    </md>
+                    zu einem Extremum zu machen.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Eine unmittelbare Consequenz dieses Satzes ist der folgende:
+        </p>
+
+        <!-- Original: Satz II. -->
+        <theorem xml:id="hirsch-1897-thm-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    Wenn die Aufgabe, das Extremum des Integrals
+                    <md>
+                        \int_{x_0}^{x_1} \varphi(x, y, y', \ldots, y^{(m)})\, dx
+                    </md>
+                    zu suchen, auf eine Differentialgleichung führt, die insofern degenerirt, als ihre Ordnung <m>2n \lt 2m</m> ist, so lässt sich durch Quadraturen eine Function <m>f(x, y, y', \ldots, y^{(n)})</m> der Ordnung <m>n</m> ermitteln, derart dass die entsprechende Aufgabe für das Integral
+                    <md>
+                        \int_{x_0}^{x_1} f(x, y, y', \ldots, y^{(n)})\, dx
+                    </md>
+                    dieselbe Differentialgleichung liefert.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Es hat übrigens keine Schwierigkeit, diesen Satz auf directem Wege zu beweisen.
+        </p>
+
+        <!-- page 53 (PDF 57) -->
+        <p>
+            Während die bisher zu Grunde gelegte Function <m>F</m> nothwendig von gerader Ordnung ist, hat ein Ausdruck <m>F</m> von ungerader Ordnung, dem man eine analoge Eigenschaft auferlegt, einen wesentlich anderen Charakter. Es besteht nämlich, wie ergänzungsweise deducirt werden soll, der Satz:
+        </p>
+
+        <!-- Original: Satz III. -->
+        <theorem xml:id="hirsch-1897-thm-III">
+            <title>III</title>
+            <statement>
+                <p>
+                    Wenn die Function <m>F(x, y, y', \ldots, y^{(2n+1)})</m> von ungerader Ordnung die Eigenschaft hat, dass der aus ihr abgeleitete lineare Differentialausdruck <m>\delta F = \Sigma F_k \cdot u^{(k)}</m> seinem adjungirten entgegengesetzt gleich ist, so ist <m>F</m> nothwendig eine in <m>y</m> und dessen Ableitungen lineare Function.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Es liegt nahe, die angedeutete Fragestellung auf vielfache Integrale und partielle Differentialgleichungen zu übertragen. Sind <m>x_1, x_2, \ldots, x_n</m> <m>n</m> unabhängige Argumente, <m>y</m> eine unbekannte Function derselben, und wird
+            <md>
+                y_{\nu_1 \nu_2 \ldots \nu_n} = \frac{\partial^{\nu_1 + \nu_2 + \cdots + \nu_n} y}{\partial x_1^{\nu_1} \partial x_2^{\nu_2} \ldots \partial x_n^{\nu_n}}
+            </md>
+            gesetzt, so muss eine Function <m>y</m>, welche das <m>n</m>-fache Integral
+            <md>
+                \int\limits_{(n)} f(x_1 x_2 \ldots x_n,\ y, \ldots, y_{\nu_1 \nu_2 \ldots \nu_n} \ldots)\, dx_1\, dx_2 \ldots dx_n
+            </md>
+            zu einem Extremum macht, die partielle Differentialgleichung erfüllen:
+            <md xml:id="hirsch-1897-eq-7" number="yes">
+                F = V(f) \equiv \sum (-1)^{\nu_1 + \nu_2 + \cdots + \nu_n} \frac{d^{\nu_1 + \nu_2 + \cdots + \nu_n}}{dx_1^{\nu_1}\, dx_2^{\nu_2} \ldots dx_n^{\nu_n}} \left(\frac{\partial f}{\partial y_{\nu_1 \nu_2 \ldots \nu_n}}\right) = 0,
+            </md>
+            deren linke Seite durch die Relation bedingt wird:
+            <md xml:id="hirsch-1897-eq-8" number="yes">
+                \delta f \equiv \sum \frac{\partial f}{\partial y_{\nu_1 \nu_2 \ldots \nu_n}}\, u_{\nu_1 \nu_2 \ldots \nu_n} \sim u \cdot V(f),
+            </md>
+            wenn diese Schreibweise jetzt dahin verstanden wird, dass die Differenz beider Seiten sich durch ein Aggregat von <m>n</m> exacten, nach den einzelnen Argumenten <m>x_1, x_2, \ldots, x_n</m> genommenen Differentialquotienten darstellen lässt. Ganz wie oben ergiebt sich aus <xref ref="hirsch-1897-eq-8" text="custom">(8)</xref> die Beziehung
+            <!-- Original: (6), printed again with this number -->
+            <md xml:id="hirsch-1897-eq-6b">
+                v \cdot \delta_u F \sim u \cdot \delta_v F, \tag{6}
+            </md>
+            und da die Gleichung <xref ref="hirsch-1897-eq-5" text="custom">(5)</xref> auch für die Adjunction partieller linearer Differentialausdrücke charakteristisch<fn xml:id="hirsch-1897-fn-6">Cf. Frobenius, l. c. p. 207.</fn> ist, so ist daraus zu schliessen: <em>dem in</em> <xref ref="hirsch-1897-eq-7" text="custom">(7)</xref> <em>gegebenen Ausdruck</em> <m>F = V(f)</m> <em>kommt die Eigenschaft zu, dass der aus ihm abgeleitete lineare Differentialausdruck</em> <m>\delta F</m> <em>zu sich selbst adjungirt ist.</em>
+        </p>
+
+        <p>
+            So wahrscheinlich es nun ist, dass auch in diesem allgemeineren Falle der Rückschluss von der genannten Eigenschaft auf die in <xref ref="hirsch-1897-eq-7" text="custom">(7)</xref> gegebene Structur der Function <m>F</m> gestattet ist, so scheinen doch dem
+            <!-- page 54 (PDF 58) -->
+            Nachweise der Richtigkeit dieser Vermuthung grössere Schwierigkeiten entgegenzustehen. <mdash/> Wir werden uns daher auf die Untersuchung partieller Differentialausdrücke von der zweiten Ordnung mit zwei, resp. drei Argumenten beschränken, wobei sich in der That der Satz ergeben wird:
+        </p>
+
+        <!-- Original: Satz IV. -->
+        <theorem xml:id="hirsch-1897-thm-IV">
+            <title>IV</title>
+            <statement>
+                <p>
+                    Wenn ein solcher Ausdruck <m>F</m> die Eigenschaft hat, dass sein <m>\delta F</m> sich selbst adjungirt ist, so lässt sich durch Quadraturen eine Function <m>f</m> ermitteln, welche selbst von der zweiten Ordnung ist, vermöge deren <m>F</m> in der Form <m>V(f)</m> dargestellt werden kann. Die Differentialgleichung <m>F = 0</m> ist also dem Probleme der Variationsrechnung
+                    <md>
+                        \delta \int\limits_{(n)} f \cdot dx_1 \cdots dx_n = 0 \qquad n = 2, 3
+                    </md>
+                    äquivalent.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="hirsch-1897-s2">
+        <title/>
+
+        <p>
+            Wir beginnen mit der Aufstellung und Discussion der Bedingungen dafür, dass der lineare Differentialausdruck von der geraden Ordnung <m>2n</m>:
+            <!-- Original: (3), printed again with this number -->
+            <md xml:id="hirsch-1897-eq-3b">
+                P(u) = \sum_{k=0}^{2n} p_k(x)\, u^{(k)} \tag{3}
+            </md>
+            seinem adjungirten Ausdruck:
+            <!-- Original: (4), printed again with this number -->
+            <md xml:id="hirsch-1897-eq-4b">
+                P'(u) = \sum_{k=0}^{2n} (-1)^k \frac{d^k}{dx^k} (p_k \cdot u) \tag{4}
+            </md>
+            gleich wird. Entwickelt man <m>P'(u)</m> nach den Ableitungen von <m>u</m> und vergleicht mit <m>P(u)</m>, so ergeben sich die Relationen:
+            <md xml:id="hirsch-1897-eq-9" number="yes">
+                \sum_{k=0}^{\lambda} (-1)^k (2n-k)_{\lambda-k}\, p_{2n-k}^{(\lambda-k)} = p_{2n-\lambda}, \qquad (\lambda = 0, 1, 2, \ldots, 2n)
+            </md>
+            oder ausgeschrieben:
+            <!-- Original: (9), printed again with this number -->
+            <md>
+                <mrow xml:id="hirsch-1897-eq-9b">(2n)_\lambda\, p_{2n}^{(\lambda)} - (2n-1)_{\lambda-1}\, p_{2n-1}^{(\lambda-1)} + (2n-2)_{\lambda-2}\, p_{2n-2}^{(\lambda-2)} + \cdots \tag{9}</mrow>
+                <mrow>\qquad + (-1)^\lambda\, p_{2n-\lambda} = p_{2n-\lambda}.</mrow>
+            </md>
+            Unterscheidet man zwischen den ungeraden und den geraden Werthen des Index <m>\lambda</m>, so erhält man mit Benutzung des Kronecker'schen Zeichens
+            <!-- As printed: "δ_{μμ} 1, =" (for "δ_{μμ} = 1,"). -->
+            <md>
+                \delta_{\mu\nu} = 0, \quad \text{wenn} \quad \mu \neq \nu, \quad \delta_{\mu\mu}\ 1, =
+            </md>
+            die beiden Systeme von Bedingungsgleichungen:
+            <md xml:id="hirsch-1897-eq-9p">
+                \sum_{k=0}^{2\lambda-1} (-1)^k (2n-k)_{2\lambda-1-k}\, p_{2n-k}^{(2\lambda-1-k)} (1 + \delta_{k,2\lambda-1}) = 0; \qquad (\lambda = 1, 2, \ldots, n) \tag{9'}
+            </md>
+            <md xml:id="hirsch-1897-eq-9pp">
+                \frac{d}{dx} \left\{ \sum_{k=0}^{2\lambda-1} (-1)^k (2n-k)_{2\lambda-k}\, p_{2n-k}^{(2\lambda-1-k)} \right\} = 0. \qquad (\lambda = 1, 2, \ldots, n) \tag{9''}
+            </md>
+        </p>
+
+        <!-- page 55 (PDF 59) -->
+        <p>
+            Ohne dass es für unsern Zweck gerade erforderlich ist, soll doch der Nachweis erbracht werden, dass das System der Relationen <xref ref="hirsch-1897-eq-9pp" text="custom">(9'')</xref> bereits eine Consequenz der ihrerseits offenbar von einander unabhängigen Relationen <xref ref="hirsch-1897-eq-9p" text="custom">(9')</xref> ist, indem der zu differentiirende Klammerausdruck in <xref ref="hirsch-1897-eq-9pp" text="custom">(9'')</xref> auf Grund von <xref ref="hirsch-1897-eq-9p" text="custom">(9')</xref> von selbst verschwindet. <mdash/> Aus <xref ref="hirsch-1897-eq-9p" text="custom">(9')</xref> folgt durch <m>(2\nu - 2\lambda)</m>-malige Differentiation:
+            <md xml:id="hirsch-1897-eq-10" number="yes">
+                \sum_{k=0}^{2\lambda-1} (-1)^k (2n-k)_{2\lambda-1-k}\, p_{2n-k}^{(2\nu-1-k)} (1 + \delta_{k,2\lambda-1}) = 0; \quad (\lambda = 1, 2, \ldots, \nu)
+            </md>
+            und es lässt sich zeigen, dass die der <m>\nu</m>-ten Gleichung in <xref ref="hirsch-1897-eq-9pp" text="custom">(9'')</xref> correspondirende Gleichung:
+            <md>
+                \sum_{k=0}^{2\nu-1} (-1)^k (2n-k)_{2\nu-k}\, p_{2n-k}^{(2\nu-1-k)} = 0
+            </md>
+            eine lineare Combination der Gleichungen <xref ref="hirsch-1897-eq-10" text="custom">(10)</xref> darstellt. Zu dem Zweck ist zu beweisen, dass sämmtliche Determinanten <m>(\nu+1)</m>-ten Grades der Matrix
+            <md>
+                \left\{\begin{array}{l} (2n-k)_{1-k} (1 + \delta_{k,1}) \\ \vdots \\ (2n-k)_{2\lambda-1-k} (1 + \delta_{k,2\lambda-1}) \\ \vdots \\ (2n-k)_{2\nu-1-k} (1 + \delta_{k,2\nu-1}) \\ (2n-k)_{2\nu-k} \end{array}\right\} \quad \begin{array}{l} (\lambda = 1, 2, \ldots, \nu) \\ \bigl(k = 0, 1, 2, \ldots, (2\nu - 1)\bigr) \end{array}
+            </md>
+            identisch verschwinden. Multiplicirt man Horizontal- und Verticalreihen derselben mit geeigneten nicht verschwindenden Factoren, so ist gleiches von den Determinanten der Matrix
+            <md xml:id="hirsch-1897-eq-11" number="yes">
+                \left\{\begin{array}{l} (2-1)_k\ (1 + \delta_{k,1}) \\ \vdots \\ (2\lambda-1)_k (1 + \delta_{k,2\lambda-1}) \\ \vdots \\ (2\nu-1)_k (1 + \delta_{k,2\nu-1}) \\ (2\nu)_k \end{array}\right\} \quad \begin{array}{l} (\lambda = 1, 2, \ldots, \nu) \\ \bigl(k = 0, 1, 2, \ldots, (2\nu - 1)\bigr) \end{array}
+            </md>
+            zu zeigen. Dieses System componiren wir nun mit dem folgenden:
+            <md xml:id="hirsch-1897-eq-12" number="yes">
+                \left\{\begin{array}{l} (-u_0)^k \\ (-u_1)^k \\ \vdots \\ (-u_\nu)^k \end{array}\right\} \quad \bigl(k = 0, 1, 2, \ldots, (2\nu - 1)\bigr),
+            </md>
+            <!-- page 56 (PDF 60) -->
+            in welchem <m>u_0 u_1 \ldots u_\nu</m> unbestimmte Grössen sind, und erhalten das Schema:
+            <md xml:id="hirsch-1897-eq-13" number="yes">
+                \left\{\begin{array}{l} (1 - u_k) - u_k \\ (1 - u_k)^3 - u_k^3 \\ (1 - u_k)^5 - u_k^5 \\ \vdots \\ (1 - u_k)^{2\nu-1} - u_k^{2\nu-1} \\ (1 - u_k)^{2\nu} - u_k^{2\nu} \end{array}\right\}. \quad (k = 0, 1, 2, \ldots, \nu)
+            </md>
+            Fasst man die Determinante des letzteren als Function von <m>u_0</m> auf, so ist dieselbe in <m>u_0</m> rational und ganz und offenbar höchstens vom Grade <m>(2\nu - 1)</m>, verschwindet dabei aber für die <m>2\nu</m> Werthe
+            <md>
+                <mrow>u_0 \amp = u_1, \quad u_2, \quad u_3, \quad \ldots, \quad u_\nu,</mrow>
+                <mrow>u_0 \amp = 1 - u_1, \quad 1 - u_2, \quad 1 - u_3, \ldots, 1 - u_\nu,</mrow>
+            </md>
+            da für diese je zwei Colonnen der Determinante gleich oder entgegengesetzt gleich werden, und ist demnach identisch gleich Null. Bezeichnet man also die einander entsprechenden Determinanten <m>(\nu+1)</m>-ten Grades der componirten Systeme <xref ref="hirsch-1897-eq-11" text="custom">(11)</xref> und <xref ref="hirsch-1897-eq-12" text="custom">(12)</xref> mit <m>D_k</m> und <m>U_k</m>, so gilt nach dem erweiterten Multiplicationssatze der Determinanten:
+            <md xml:id="hirsch-1897-eq-14" number="yes">
+                \sum D_k \cdot U_k \equiv 0.
+            </md>
+            Sehen wir jetzt die unbestimmten Grössen <m>u_0, u_1, \ldots, u_\nu</m> als unendlich klein an, so zeigt eine einfache Ueberlegung, dass die Identität <xref ref="hirsch-1897-eq-14" text="custom">(14)</xref> das Verschwinden der einzelnen Determinanten <m>D_k</m> zur Folge hat, <mdash/> vorausgesetzt, dass nicht alle Subdeterminanten <m>\nu</m>-ten Grades aus den <m>\nu</m> ersten Colonnen des Systems <xref ref="hirsch-1897-eq-11" text="custom">(11)</xref> verschwinden. Dass in der That eine dieser Determinanten, nämlich
+            <md xml:id="hirsch-1897-eq-15" number="yes">
+                |(2\lambda - 1)_k \cdot (1 + \delta_{k,2\lambda-1})| \qquad \left(\begin{array}{l} \lambda = 1, 2, \ldots, \nu \\ k = 0, 1, \ldots, (\nu - 1) \end{array}\right)
+            </md>
+            von Null verschieden ist, wird sich später beiläufig ergeben.
+        </p>
+
+        <p>
+            <em>Die Relationen</em> <xref ref="hirsch-1897-eq-9p" text="custom">(9')</xref> <em>stellen also für sich die nothwendigen und hinreichenden Bedingungen dafür dar, dass</em> <m>P'(u) = P(u)</m> <em>ist.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="hirsch-1897-s3">
+        <title/>
+
+        <p>
+            Wir gehen nunmehr daran, den in Aussicht gestellten Satz <xref ref="hirsch-1897-thm-I" text="custom">I</xref> für den Fall <m>n = 1</m> zu beweisen. Soll die Function <m>F(x, y, y', y'')</m> so beschaffen sein, dass der lineare Differentialausdruck
+            <md>
+                \delta F = F_0 u + F_1 u' + F_2 u''
+            </md>
+            sich selbst adjungirt ist, so muss nach <xref ref="hirsch-1897-eq-9p" text="custom">(9')</xref> die Beziehung bestehen:
+            <!-- page 57 (PDF 61) -->
+            <md xml:id="hirsch-1897-eq-16" number="yes">
+                \frac{dF_2}{dx} - F_1 = 0,
+            </md>
+            welche zunächst zeigt, dass <m>F_2</m> <m>y''</m> selbst nicht mehr enthalten kann, dass mithin <m>F</m> die Form haben muss:
+            <md>
+                F = M(x, y, y') \cdot y'' + N(x, y, y').
+            </md>
+        </p>
+
+        <p>
+            Integrirt man die Function <m>M</m> in bezug auf <m>y'</m>, <mdash/> diese Grösse als frei veränderlich betrachtet, <mdash/> und setzt
+            <md>
+                \int M(x, y, y')\, dy' = P(x, y, y'),
+            </md>
+            so ist
+            <md>
+                \frac{dP}{dx} = M \cdot y'' + \frac{\partial P}{\partial y}\, y' + \frac{\partial P}{\partial x},
+            </md>
+            sodass sich <m>F</m> auf die Gestalt bringen lässt:
+            <md>
+                F = \frac{d}{dx} P(x, y, y') + Q(x, y, y'),
+            </md>
+            für welche <xref ref="hirsch-1897-eq-16" text="custom">(16)</xref> übergeht in:
+            <md>
+                \frac{d}{dx}\left(\frac{\partial P}{\partial y'}\right) - \frac{\partial}{\partial y'}\left(\frac{dP}{dx}\right) - \frac{\partial Q}{\partial y'} = 0,
+            </md>
+            oder, da
+            <md>
+                \frac{\partial}{\partial y'}\left(\frac{dP}{dx}\right) = \frac{d}{dx}\left(\frac{\partial P}{\partial y'}\right) + \frac{\partial P}{\partial y},
+            </md>
+            in
+            <md>
+                \frac{\partial P}{\partial y} + \frac{\partial Q}{\partial y'} = 0.
+            </md>
+            Folglich erhält man durch Quadratur eine Function <m>f(x, y, y')</m>, welche den Gleichungen genügt:
+            <md>
+                \frac{\partial f}{\partial y'} = -P, \qquad \frac{\partial f}{\partial y} = Q,
+            </md>
+            und mit deren Benutzung <m>F</m> die Structur annimmt:
+            <md>
+                F = \frac{\partial f}{\partial y} - \frac{d}{dx}\left(\frac{\partial f}{\partial y'}\right) = V(f). \qquad \text{q. e. d.}
+            </md>
+        </p>
+
+        <p>
+            Wir nehmen den Satz <xref ref="hirsch-1897-thm-I" text="custom">I.</xref> jetzt für die Ordnungszahlen <m>2, 4, 6, \ldots, (2n-2)</m> als richtig an, und werden im Folgenden zeigen, dass er unter dieser Voraussetzung auch für die Ordnung <m>2n</m> besteht, <mdash/> womit er allgemein bewiesen ist.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="hirsch-1897-s4">
+        <title/>
+
+        <p>
+            Wenn der aus der Function <m>F(x, y, y', \ldots, y^{(2n)})</m> abgeleitete lineare Differentialausdruck
+            <!-- The multiplication dot is printed blurred, like a colon. -->
+            <md>
+                \delta F = \sum_{k=0}^{2n} F_k \cdot u^{(k)}
+            </md>
+            <!-- page 58 (PDF 62) -->
+            sich selbst adjungirt sein soll, so müssen nach <xref ref="hirsch-1897-eq-9p" text="custom">(9')</xref> die Relationen erfüllt sein:
+            <md xml:id="hirsch-1897-eq-17" number="yes">
+                \sum_{k=0}^{2\lambda-1} (-1)^k (2n-k)_{2\lambda-1-k} (1 + \delta_{k,2\lambda-1}) \frac{d^{2\lambda-1-k}}{dx^{2\lambda-1-k}} F_{2n-k} = 0, \qquad (\lambda = 1, 2, \ldots, n)
+            </md>
+            deren erste:
+            <md xml:id="hirsch-1897-eq-17p">
+                n \frac{d}{dx} F_{2n} - F_{2n-1} = 0, \tag{17'}
+            </md>
+            zeigt, dass <m>F_{2n}</m> <m>y^{(2n)}</m> nicht enthält, dass also <m>F</m> in bezug auf die höchste Derivirte von <m>y</m> linear ist:
+            <md xml:id="hirsch-1897-eq-18" number="yes">
+                F = M(x, y, y', \ldots, y^{(2n-1)}) \cdot y^{(2n)} + N(x, y, y', \ldots, y^{(2n-1)}).
+            </md>
+        </p>
+
+        <p>
+            Mit <m>W</m> soll im Folgenden generell eine Function der ein jedesmal beigegebenen Argumente bezeichnet werden, auf deren nähere Bestimmung es nicht ankommt. Setzt man den Ausdruck <xref ref="hirsch-1897-eq-18" text="custom">(18)</xref> von <m>F</m> in <xref ref="hirsch-1897-eq-17p" text="custom">(17')</xref> ein, so folgt:
+            <md>
+                n \frac{dM}{dx} - M_{2n-1} \cdot y^{(2n)} - N_{2n-1} = 0,
+            </md>
+            oder:
+            <md>
+                (n - 1) \frac{\partial M}{\partial y^{(2n-1)}}\, y^{(2n)} + W(x, y, y', \ldots, y^{(2n-1)}) = 0,
+            </md>
+            woraus hervorgeht, dass
+            <md>
+                \frac{\partial M}{\partial y^{(2n-1)}} = 0,
+            </md>
+            also <m>M</m> von <m>y^{(2n-1)}</m> frei ist.
+        </p>
+
+        <p>
+            Wir nehmen jetzt als bewiesen an, dass die Function <m>M</m> die Argumente <m>y^{(2n-1)}, y^{(2n-2)}, \ldots, y^{(2n-\nu+1)}</m> nicht enthalten kann, und werden daraufhin zeigen, dass <m>M</m> auch von <m>y^{(2n-\nu)}</m> frei ist, wenn <m>\nu \lt n</m>. <mdash/> Auf Grund dieser Voraussetzung nämlich erhalten die <m>\nu</m> ersten Relationen des Systems <xref ref="hirsch-1897-eq-17" text="custom">(17)</xref> die Form:
+            <md>
+                <mrow>(2n)_{2\lambda-1} \frac{d^{2\lambda-1}}{dx^{2\lambda-1}} M + \sum_{k=1}^{\nu-1} (-1)^k (2n-k)_{2\lambda-1-k} (1 + \delta_{k,2\lambda-1}) \frac{d^{2\lambda-1-k}}{dx^{2\lambda-1-k}} N_{2n-k}</mrow>
+                <mrow>\qquad + (-1)^\nu (2n-\nu)_{2\lambda-1-\nu} (1 + \delta_{\nu,2\lambda-1})\, M_{2n-\nu} \cdot y^{(2n+2\lambda-1-\nu)}</mrow>
+                <mrow>\qquad + W(x, y, y', \ldots, y^{(2n+2\lambda-\nu-2)}) = 0,</mrow>
+                <mrow>\qquad\qquad\qquad (\lambda = 1, 2, \ldots, \nu)</mrow>
+            </md>
+            und ihre <m>(2\nu - 2\lambda)</m>-malige Differentiation ergiebt:
+            <md>
+                <mrow xml:id="hirsch-1897-eq-19" number="yes">M_{2n-\nu} \cdot y^{(2n+\nu-1)} \{(2n)_{2\lambda-1} + (-1)^\nu (2n-\nu)_{2\lambda-1-\nu} (1 + \delta_{\nu,2\lambda-1})\}</mrow>
+                <mrow>\qquad + \sum_{k=1}^{\nu-1} (-1)^k (2n-k)_{2\lambda-1-k} (1 + \delta_{k,2\lambda-1}) \frac{d^{2\nu-1-k}}{dx^{2\nu-1-k}} N_{2n-k}</mrow>
+                <mrow>\qquad + W(x, y, y', \ldots, y^{(2n+\nu-2)}) = 0. \qquad (\lambda = 1, 2, \ldots, \nu)</mrow>
+            </md>
+        </p>
+
+        <!-- page 59 (PDF 63) -->
+        <p>
+            Wir bilden die Determinante <m>\Delta</m> des Systems der Coefficienten der Gleichungen <xref ref="hirsch-1897-eq-19" text="custom">(19)</xref>:
+            <md>
+                <mrow xml:id="hirsch-1897-eq-20" number="yes">\Delta = \Bigl| \{(2n)_{2\lambda-1} + (-1)^\nu (2n-\nu)_{2\lambda-1-\nu} (1 + \delta_{\nu,2\lambda-1})\} \cdots</mrow>
+                <mrow>\qquad \cdots (2n-k)_{2\lambda-1-k} (1 + \delta_{k,2\lambda-1}) \cdots \Bigr|.</mrow>
+                <mrow>\qquad\qquad \left(\begin{array}{l} k = 1, 2, \ldots, (\nu - 1) \\ \lambda = 1, 2, \ldots, \nu \end{array}\right)</mrow>
+            </md>
+        </p>
+
+        <p>
+            Wenn sich nun zeigen lässt, dass <m>\Delta</m> von Null verschieden ist, so liefert die Elimination der <m>(\nu - 1)</m> Grössen <m>\dfrac{d^{2\nu-1-k} N_{2n-k}}{dx^{2\nu-1-k}}</m> aus den <m>\nu</m> Gleichungen <xref ref="hirsch-1897-eq-19" text="custom">(19)</xref> eine Relation von der Form:
+            <md>
+                M_{2n-\nu} \cdot y^{(2n+\nu-1)} + W(x, y, y', \ldots, y^{(2n+\nu-2)}) = 0,
+            </md>
+            aus der hervorgeht, dass auch
+            <md xml:id="hirsch-1897-eq-21" number="yes">
+                M_{2n-\nu} = 0,
+            </md>
+            also <m>M</m> von <m>y^{(2n-\nu)}</m> frei ist.
+        </p>
+
+        <p>
+            Wir untersuchen jetzt die Möglichkeit der Gleichung <m>\Delta = 0</m>. Dieselbe geht zunächst durch Multiplication der Zeilen und Colonnen mit nicht verschwindenden Factoren über in:
+            <md>
+                <mrow>\Bigl| \{(2n)_\nu\, \nu! + (-1)^\nu (2\lambda - 1)_\nu\, \nu!\, (1 + \delta_{\nu,2\lambda-1})\} \cdots</mrow>
+                <mrow>\qquad \cdots (2\lambda - 1)_k \cdot k!\, (1 + \delta_{k,2\lambda-1}) \cdots \Bigr| = 0,</mrow>
+                <mrow>\qquad\qquad \left(\begin{array}{l} k = 1, 2, \ldots, (\nu - 1) \\ \lambda = 1, 2, \ldots, \nu \end{array}\right)</mrow>
+            </md>
+            oder, wenn man die Determinante entsprechend den Aggregaten der ersten Colonne in zwei Determinanten zerlegt, in:
+            <md>
+                <mrow xml:id="hirsch-1897-eq-22" number="yes">(2n)_\nu\, \nu!\, |(2\lambda - 1)_{k-1}\, (k - 1)!\, (1 + \delta_{k-1,2\lambda-1})|</mrow>
+                <mrow>\qquad - |(2\lambda - 1)_k \quad k! \quad (1 + \delta_{k,2\lambda-1})| = 0.</mrow>
+                <mrow>\qquad\qquad (k, \lambda = 1, 2, \ldots, \nu)</mrow>
+            </md>
+            Es empfiehlt sich, diese Gleichung aus dem arithmetischen in das functionale Gebiet umzusetzen. Zu dem Zweck führen wir <m>\nu</m> Functionen
+            <md xml:id="hirsch-1897-eq-23" number="yes">
+                f_\lambda(x) = (1 + x)^{2\lambda-1} + x^{2\lambda-1} \qquad (\lambda = 1, 2, \ldots, \nu)
+            </md>
+            ein, und bemerken, dass
+            <md>
+                f_\lambda^{(k)}(0) = (2\lambda - 1)_k \cdot k!\, (1 + \delta_{k,2\lambda-1})
+            </md>
+            ist. Mit Benutzung derselben setzt sich die Gleichung <m>\Delta = 0</m> in die Forderung um, dass <m>x = 0</m> der Gleichung
+            <md xml:id="hirsch-1897-eq-24" number="yes">
+                (2n)_\nu \cdot \nu!\, |f_\lambda^{(k-1)}(x)| - |f_\lambda^{(k)}(x)| = 0 \qquad (k, \lambda = 1, 2, \ldots, \nu)
+            </md>
+            genügt. <mdash/> Das Mittel zur Berechnung der hier auftretenden Determinanten liefert uns folgende Bemerkung: die <m>\nu</m> Functionen <m>f_\lambda(x)</m> erfüllen eine homogene lineare Differentialgleichung <m>\nu</m>-ter Ordnung:
+            <!-- page 60 (PDF 64) -->
+            <md>
+                \begin{vmatrix} y \amp y' \amp y'' \amp \cdots \amp y^{(\nu)} \\ f_1 \amp f_1' \amp f_1'' \amp \cdots \amp f_1^{(\nu)} \\ f_2 \amp f_2' \amp f_2'' \amp \cdots \amp f_2^{(\nu)} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ f_\nu \amp f_\nu' \amp f_\nu'' \amp \cdots \amp f_\nu^{(\nu)} \end{vmatrix} = 0,
+            </md>
+            welche entwickelt lauten möge:
+            <md xml:id="hirsch-1897-eq-25" number="yes">
+                y^{(\nu)} + p_1(x)\, y^{(\nu-1)} + p_2(x)\, y^{(\nu-2)} + \cdots + p_{\nu-1}(x)\, y' + p_\nu(x)\, y = 0.
+            </md>
+            Darin stellt sich speciell der Coefficient von <m>y</m>: <m>p_\nu(x)</m> vermittelst der Integrale auf folgende Weise dar:
+            <md>
+                p_\nu(x) = (-1)^\nu\, |f_\lambda^{(k)}(x)| : |f_\lambda^{(k-1)}(x)|, \qquad (k, \lambda = 1, 2, \ldots, \nu)
+            </md>
+            so dass wir die Gleichung <m>\Delta = 0</m> jetzt einfach schreiben können:
+            <md xml:id="hirsch-1897-eq-26" number="yes">
+                p_\nu(0) = (-1)^\nu\, (2n)_\nu \cdot \nu!
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="hirsch-1897-s5">
+        <title/>
+
+        <p>
+            Es handelt sich nunmehr um die Aufstellung der linearen Differentialgleichung <xref ref="hirsch-1897-eq-25" text="custom">(25)</xref>, welcher die <m>\nu</m> Functionen
+            <!-- Original: (23), printed again with this number -->
+            <md xml:id="hirsch-1897-eq-23b">
+                f_\lambda(x) = (1 + x)^{2\lambda-1} + x^{2\lambda-1} \tag{23}
+            </md>
+            Genüge leisten. Setzen wir zunächst <m>x = z - \frac{1}{2}</m>, wodurch
+            <md>
+                f_\lambda(x) = \left(\tfrac{1}{2} + z\right)^{2\lambda-1} - \left(\tfrac{1}{2} - z\right)^{2\lambda-1} = \varphi_\lambda(z)
+            </md>
+            wird, so sind die Ausdrücke <m>\varphi_\lambda(z)</m> offenbar ungerade Functionen von <m>z</m>, also von der Form:
+            <md>
+                \varphi_\lambda(z) = z \cdot \psi_\lambda(z^2),
+            </md>
+            wobei <m>\psi_\lambda(u)</m> eine gewisse ganze rationale Function vom Grade <m>(\lambda - 1)</m> in <m>u</m> darstellt. Die lineare homogene Differentialgleichung <m>\nu</m>-ter Ordnung, welche diese <m>\nu</m> Functionen <m>\psi_\lambda(u)</m> erfüllen, ist demnach einfach:
+            <md xml:id="hirsch-1897-eq-27" number="yes">
+                \frac{d^\nu \eta}{du^\nu} = 0;
+            </md>
+            und diese ist jetzt durch die Relation <m>u = z^2</m> auf <m>z</m> zu transformiren. <mdash/> Der Differentialquotient <m>\dfrac{d^\lambda \eta}{du^\lambda}</m> stellt sich durch die Ableitungen von <m>\eta</m> nach <m>z</m> in der Form dar:
+            <md xml:id="hirsch-1897-eq-28" number="yes">
+                \frac{d^\lambda \eta}{du^\lambda} = \frac{1}{2^\lambda} \sum_{k=0}^{\lambda-1} (-1)^k A_{\lambda k}\, z^{-(\lambda+k)} \frac{d^{\lambda-k} \eta}{dz^{\lambda-k}},
+            </md>
+            worin die Grössen <m>A_{\lambda k}</m> gewisse numerische Werthe vertreten, die, wie man unmittelbar sieht, den Recursionsformeln genügen:
+            <!-- page 61 (PDF 65) -->
+            <md xml:id="hirsch-1897-eq-29" number="yes">
+                A_{\lambda+1,k} = A_{\lambda k} + (\lambda + k - 1)\, A_{\lambda,k-1}, \qquad \left(\begin{array}{l} k = 0, 1, \ldots, \lambda \\ \lambda = 1, 2, 3, \ldots \end{array}\right)
+            </md>
+            wobei
+            <md>
+                A_{\lambda 0} = 1, \qquad A_{\lambda\lambda} = 0
+            </md>
+            zu setzen ist. <mdash/> Man erhält aus <xref ref="hirsch-1897-eq-29" text="custom">(29)</xref> der Reihe nach für <m>k = 1, 2, 3</m>:
+            <md>
+                A_{\lambda 1} = \lambda_2; \quad A_{\lambda 2} = 3 \cdot (\lambda + 1)_4; \quad A_{\lambda 3} = 3 \cdot 5 \cdot (\lambda + 2)_6,
+            </md>
+            und verificirt leicht durch Schluss von <m>k</m> auf <m>(k + 1)</m>, dass
+            <md>
+                A_{\lambda k} = 1 \cdot 3 \cdot 5 \cdots (2k - 1) \cdot (\lambda + k - 1)_{2k} = \frac{(\lambda + k - 1)!}{2^k \cdot k!\, (\lambda - k - 1)!}
+            </md>
+            ist. Demnach geht die Gleichung <xref ref="hirsch-1897-eq-27" text="custom">(27)</xref> durch die Substitution <m>u = z^2</m> über in folgende:
+            <md xml:id="hirsch-1897-eq-30" number="yes">
+                \sum_{k=0}^{\nu-1} \frac{(-1)^k}{2^k \cdot k!} \frac{(\nu + k - 1)!}{(\nu - k - 1)!}\, z^{-k} \frac{d^{\nu-k} \eta}{dz^{\nu-k}} = 0,
+            </md>
+            in welche weiter <m>\eta = \frac{y}{z}</m> einzutragen ist. Man erhält dadurch die Differentialgleichung der Functionen <m>y = \varphi_\lambda(z)</m>:
+            <md xml:id="hirsch-1897-eq-31" number="yes">
+                \sum_{\lambda=0}^{\nu} \frac{(-1)^\lambda}{(\nu - \lambda)!}\, C_\lambda\, z^{-\lambda} \frac{d^{\nu-\lambda} y}{dz^{\nu-\lambda}} = 0,
+            </md>
+            worin
+            <md>
+                C_\lambda = \sum_{k=0}^{\lambda} \frac{(\nu + k - 1)!}{2^k \cdot k!} (\nu - k)
+            </md>
+            ist. Zerlegt man aber hier <m>(\nu - k)</m> in <m>(\nu + k) - 2k</m>, so wird
+            <md>
+                C_\lambda = \sum_{k=0}^{\lambda} \frac{(\nu + k)!}{2^k \cdot k!} - \sum_{k=1}^{\lambda} \frac{(\nu + k - 1)!}{2^{k-1} \cdot (k - 1)!} = \frac{(\nu + \lambda)!}{2^\lambda \cdot \lambda!},
+            </md>
+            also <xref ref="hirsch-1897-eq-31" text="custom">(31)</xref>:
+            <md>
+                \sum_{\lambda=0}^{\nu} (-1)^\lambda \nu_\lambda \frac{(\nu + \lambda)!}{2^\lambda \cdot \nu!}\, z^{-\lambda} \frac{d^{\nu-\lambda} y}{dz^{\nu-\lambda}} = 0.
+            </md>
+            Substituirt man darin endlich <m>z = \left(x + \frac{1}{2}\right)</m>, so ergiebt sich die Differentialgleichung der Functionen <m>f_\lambda(x)</m>:
+            <md xml:id="hirsch-1897-eq-32" number="yes">
+                \sum_{\lambda=0}^{\nu} (-1)^\lambda \nu_\lambda \frac{(\nu + \lambda)!}{\nu!}\, (2x + 1)^{-\lambda} \frac{d^{\nu-\lambda} y}{dx^{\nu-\lambda}} = 0,
+            </md>
+            oder:
+            <md xml:id="hirsch-1897-eq-32p">
+                y^{(\nu)} - \frac{\nu \cdot (\nu + 1)}{(2x + 1)}\, y^{(\nu-1)} + \cdots + (-1)^\nu \frac{(2\nu)!}{\nu!\, (2x + 1)^\nu}\, y = 0. \tag{32'}
+            </md>
+        </p>
+
+        <!-- page 62 (PDF 66) -->
+        <p>
+            Die Determinante der <m>\nu</m> Functionen <m>f_\lambda(x)</m> ist bekanntlich
+            <!-- The exponent is printed as one fraction, "ν . ν+1" over 2, without brackets. -->
+            <md>
+                |f_\lambda^{(k)}(x)| = c\, e^{-\int p_1(x)\, dx} = c(2x + 1)^{\frac{\nu \cdot \nu + 1}{2}}, \qquad \left(\begin{array}{l} k = 0, 1, \ldots, (\nu - 1) \\ \lambda = 1, 2, \ldots, \nu \end{array}\right),
+            </md>
+            wo <m>c</m> eine nicht verschwindende Constante bedeutet. Setzen wir darin <m>x = 0</m>, so sehen wir, dass der Ausdruck
+            <md>
+                |(2\lambda - 1)_k \cdot k!\, (1 + \delta_{k,2\lambda-1})| = c, \qquad \left(\begin{array}{l} k = 0, 1, \ldots, (\nu - 1) \\ \lambda = 1, 2, \ldots, \nu \end{array}\right)
+            </md>
+            und mit ihm die Determinante <xref ref="hirsch-1897-eq-15" text="custom">(15)</xref> von Null verschieden ist, wie oben in Aussicht gestellt war.
+        </p>
+
+        <p>
+            Ferner entnehmen wir aus <xref ref="hirsch-1897-eq-32p" text="custom">(32')</xref>:
+            <md>
+                p_\nu(x) = (-1)^\nu \frac{(2\nu)!}{\nu!} \frac{1}{(2x + 1)^\nu},
+            </md>
+            wodurch die Gleichung <xref ref="hirsch-1897-eq-26" text="custom">(26)</xref> übergeht in folgende:
+            <md xml:id="hirsch-1897-eq-33" number="yes">
+                (2n)_\nu = (2\nu)_\nu.
+            </md>
+            Da dieselbe aber für <m>\nu \lt n</m> nicht bestehen kann, so ist <m>\Delta \neq 0</m>, und damit für <m>\nu \lt n</m> Gleichung <xref ref="hirsch-1897-eq-21" text="custom">(21)</xref> bewiesen. Dagegen gilt sie nicht mehr für <m>\nu = n</m>, weil in diesem Falle <xref ref="hirsch-1897-eq-33" text="custom">(33)</xref> erfüllt, also <m>\Delta = 0</m> ist. <mdash/>
+        </p>
+
+        <p>
+            Wir haben so das Resultat gewonnen:
+        </p>
+
+        <!-- Original: unnumbered result in italic, set like a theorem -->
+        <proposition xml:id="hirsch-1897-prop-1">
+            <statement>
+                <p>
+                    Wenn die Function <m>F(x, y, y', \ldots, y^{(2n)})</m> so beschaffen ist, dass <m>\delta F</m> zu sich selbst adjungirt ist, so hat <m>F</m> die Form:
+                    <md xml:id="hirsch-1897-eq-34" number="yes">
+                        F = M(x, y, y', \ldots, y^{(n)}) \cdot y^{(2n)} + N(x, y, y', \ldots, y^{(2n-1)}).
+                    </md>
+                </p>
+            </statement>
+        </proposition>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="hirsch-1897-s6">
+        <title/>
+
+        <p>
+            Setzen wir jetzt
+            <md>
+                \int M(x, y, y', \ldots, y^{(n)})\, dy^{(n)} = P(x, y, y', \ldots, y^{(n)}),
+            </md>
+            so ist
+            <md>
+                \frac{\partial P}{\partial y^{(n)}} = M,
+            </md>
+            also
+            <md>
+                \frac{d^n P}{dx^n} = M \cdot y^{(2n)} + W(x, y, y', \ldots, y^{(2n-1)}),
+            </md>
+            mithin
+            <md>
+                F = \frac{d^n}{dx^n} P(x, y, y', \ldots, y^{(n)}) + Q(x, y, y', \ldots, y^{(2n-1)}).
+            </md>
+            Bezeichnen wir ferner:
+            <md>
+                \int P(x, y, y', \ldots, y^{(n)})\, dy^{(n)} \quad \text{mit} \quad (-1)^n \varphi(x, y, y', \ldots, y^{(n)}),
+            </md>
+            so dass
+            <md>
+                P = (-1)^n \frac{\partial \varphi}{\partial y^{(n)}},
+            </md>
+            <!-- page 63 (PDF 67) -->
+            so kann man offenbar <m>F</m> auf die Gestalt bringen:
+            <md xml:id="hirsch-1897-eq-35" number="yes">
+                F(x, y, y', \ldots, y^{(2n)}) = \Phi(x, y, y', \ldots, y^{(2n)}) + \Psi(x, y, y', \ldots, y^{(2n-1)}),
+            </md>
+            worin
+            <md xml:id="hirsch-1897-eq-36" number="yes">
+                \Phi = V(\varphi) \equiv \sum_{k=0}^{n} (-1)^k \frac{d^k}{dx^k} \left(\frac{\partial \varphi}{\partial y^{(k)}}\right)
+            </md>
+            zu setzen ist. <mdash/> Nun soll
+            <md>
+                \delta F = \delta \Phi + \delta \Psi
+            </md>
+            sich selbst adjungirt sein, und da der adjungirte Ausdruck eines Aggregats gleich der Summe der adjungirten Ausdrücke der einzelnen Summanden ist, und da weiter <m>\delta \Phi</m> der Structur von <m>\Phi</m> in <xref ref="hirsch-1897-eq-36" text="custom">(36)</xref> zufolge sich selbst adjungirt ist, so ergiebt sich, dass auch <m>\delta \Psi</m> seinem adjungirten Ausdruck gleich sein muss. Die Relation <xref ref="hirsch-1897-eq-17p" text="custom">(17')</xref>:
+            <md>
+                n \frac{d}{dx} \Psi_{2n} - \Psi_{2n-1} = 0,
+            </md>
+            der <m>\Psi</m> alsdann Genüge leistet, zeigt aber, da <m>\Psi</m> <m>y^{(2n)}</m> nicht enthält, dass <m>\Psi_{2n-1} = 0</m>, also <m>\Psi</m> auch von <m>y^{(2n-1)}</m> frei ist. Demnach trifft auf <m>\Psi(x, y, y', \ldots, y^{(2n-2)})</m> die Voraussetzung zu, die wir am Schluss des <xref ref="hirsch-1897-s3" text="custom">§ 3</xref> gemacht haben, und <m>\Psi</m> lässt sich auf die Gestalt bringen:
+            <md xml:id="hirsch-1897-eq-37" number="yes">
+                \Psi = V(\psi) \equiv \sum_{k=0}^{n-1} (-1)^k \frac{d^k}{dx^k} \left(\frac{\partial \psi}{\partial y^{(k)}}\right),
+            </md>
+            worin <m>\psi</m> von den Argumenten <m>x, y, y', \ldots, y^{(n-1)}</m> abhängt. Setzen wir jetzt
+            <md>
+                \varphi(x, y, y', \ldots, y^{(n)}) + \psi(x, y, y', \ldots, y^{(n-1)}) = f(x, y, y', \ldots, y^{(n)}),
+            </md>
+            so geht Gleichung <xref ref="hirsch-1897-eq-35" text="custom">(35)</xref> mit Rücksicht auf <xref ref="hirsch-1897-eq-36" text="custom">(36)</xref> und <xref ref="hirsch-1897-eq-37" text="custom">(37)</xref> über in:
+            <md xml:id="hirsch-1897-eq-38" number="yes">
+                F = V(f) \equiv \sum_{k=0}^{n} (-1)^k \frac{d^k}{dx^k} \left(\frac{\partial f}{\partial y^{(k)}}\right),
+            </md>
+            womit der Satz <xref ref="hirsch-1897-thm-I" text="custom">I</xref> bewiesen ist.
+        </p>
+
+        <p>
+            Die Function <m>f(x, y, y', \ldots, y^{(n)})</m> ist durch <m>F</m> nicht eindeutig bestimmt. Wenn eine Function <m>g(x, y, y', \ldots, y^{(n)})</m> ebenfalls eine Darstellung <m>F = V(g)</m> von <m>F</m> liefert, so genügt die Differenz
+            <md>
+                f - g = h(x, y, y', \ldots, y^{(n)})
+            </md>
+            der Differentialgleichung:
+            <md>
+                V(h) \equiv \sum_{k=0}^{n} (-1)^k \frac{d^k}{dx^k} \left(\frac{\partial h}{\partial y^{(k)}}\right) = 0,
+            </md>
+            welche bekanntlich die nothwendige und hinreichende Bedingung dafür ausdrückt, dass <m>h</m> einem exacten Differentialquotienten gleich ist. Man
+            <!-- page 64 (PDF 68) -->
+            erhält also alle Functionen <m>g</m>, welche zur Darstellung <xref ref="hirsch-1897-eq-38" text="custom">(38)</xref> von <m>F</m> dienen, durch die Relation:
+            <md>
+                g \sim f.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="hirsch-1897-s7">
+        <title/>
+
+        <p>
+            Wenn eine Differentialgleichung <m>(2n)</m>-ter Ordnung, die nach der höchsten Ableitung aufgelöst sei:
+            <md xml:id="hirsch-1897-eq-39" number="yes">
+                y^{(2n)} + \Phi(x, y, y', \ldots, y^{(2n-1)}) = 0,
+            </md>
+            einem Problem der Variationsrechnung angehört, so muss, wie aus der Bemerkung am Schluss des <xref ref="hirsch-1897-s5" text="custom">§ 5</xref> ersichtlich, eine Multiplicatorfunction <m>M(x, y, y', \ldots, y^{(n)})</m> von der Art existiren, dass das Product
+            <md>
+                F = M \cdot (y^{(2n)} + \Phi)
+            </md>
+            die Eigenschaft hat, <m>\delta F</m> seinem adjungirten Ausdruck gleich werden zu lassen.
+        </p>
+
+        <p>
+            Im Falle <m>n = 1</m> der Differentialgleichung <m>y'' + \Phi(x, y, y') = 0</m>, den wir zunächst behandeln, muss <m>M(x, y, y')</m> der Gleichung genügen:
+            <md>
+                \frac{dM}{dx} - \frac{\partial}{\partial y'} (M \cdot y'' + M \cdot \Phi) = 0,
+            </md>
+            oder:
+            <md xml:id="hirsch-1897-eq-40" number="yes">
+                \frac{\partial M}{\partial x} + \frac{\partial M}{\partial y}\, y' - \Phi \cdot \frac{\partial M}{\partial y'} - \frac{\partial \Phi}{\partial y'} \cdot M = 0;
+            </md>
+            und da diese Gleichung stets Integrale <m>M</m> besitzt und zugleich in unserm Falle die einzige Bedingung darstellt, so schliessen wir, dass principiell jede Differentialgleichung zweiter Ordnung einem Problem der Variationsrechnung äquivalent ist<fn xml:id="hirsch-1897-fn-7">Diese Bemerkung findet sich bereits bei Darboux, <q><pubtitle>Théorie générale des surfaces</pubtitle></q>, III. partie, p. 53 ff.</fn>, <mdash/> jedoch im allgemeinen nur a posteriori; d. h. um dies Problem zu formuliren, bedarf es im allgemeinen der Kenntniss der Integrale der vorgelegten Differentialgleichung selbst. Denn setzt man in <xref ref="hirsch-1897-eq-40" text="custom">(40)</xref>
+            <md>
+                \log M = N,
+            </md>
+            so erhält man für <m>N</m> die lineare, nicht homogene, partielle Differentialgleichung erster Ordnung:
+            <md>
+                \frac{\partial N}{\partial x} + \frac{\partial N}{\partial y}\, y' - \Phi \cdot \frac{\partial N}{\partial y'} - \frac{\partial \Phi}{\partial y'} = 0,
+            </md>
+            deren Lösung auf die Integration des Systems gewöhnlicher Differentialgleichungen hinauskommt:
+            <md>
+                dx : dy : dy' : dN = 1 : y' : -\Phi : \frac{\partial \Phi}{\partial y'},
+            </md>
+            oder:
+            <md>
+                <mrow xml:id="hirsch-1897-eq-a">y'' + \Phi(x, y, y') = 0, \tag{a}</mrow>
+                <mrow xml:id="hirsch-1897-eq-b">\frac{dN}{dx} = \frac{\partial \Phi}{\partial y'}(x, y, y'). \tag{b}</mrow>
+            </md>
+            Um also aus <xref ref="hirsch-1897-eq-b" text="custom">(b)</xref> <m>N</m> zu bestimmen, muss man im allgemeinen <xref ref="hirsch-1897-eq-a" text="custom">(a)</xref>
+            <!-- page 65 (PDF 69) -->
+            bereits integrirt haben. Nur in einem Falle ist die Ermittelung von <m>N</m> a priori, d. h. ohne vorherige Integration der Differentialgleichung <xref ref="hirsch-1897-eq-a" text="custom">(a)</xref> möglich, nämlich, <em>wenn</em> <m>\frac{\partial \Phi}{\partial y'}</m> <em>ein exacter Differentialquotient ist</em>, <em>wenn also</em> <m>\Phi_1 = \frac{\partial \Phi}{\partial y'}</m> <em>der Bedingung genügt:</em>
+            <md>
+                V(\Phi_1) \equiv \frac{\partial \Phi_1}{\partial y} - \frac{d}{dx}\left(\frac{\partial \Phi_1}{\partial y'}\right) = 0.
+            </md>
+            <em>Ist dieselbe erfüllt, so lässt sich die vorgelegte Differentialgleichung</em> <xref ref="hirsch-1897-eq-a" text="custom">(a)</xref> <em>a priori auf eine Aufgabe der Variationsrechnung reduciren.</em>
+        </p>
+
+        <p>
+            Im Falle <m>n \gt 1</m> führt die Bestimmung von <m>M</m> durch die Relation <xref ref="hirsch-1897-eq-17p" text="custom">(17')</xref> auf die Gleichung:
+            <md xml:id="hirsch-1897-eq-41" number="yes">
+                n \frac{dM}{dx} - M \frac{\partial \Phi}{\partial y^{(2n-1)}} = 0;
+            </md>
+            dieselbe zeigt, dass, wenn die Bestimmung von <m>M</m> möglich sein soll, <m>\Phi_{2n-1} = \frac{\partial \Phi}{\partial y^{(2n-1)}}</m> <em>ein exacter Differentialquotient sein, mithin der Bedingung genügen muss:</em>
+            <md xml:id="hirsch-1897-eq-42" number="yes">
+                V(\Phi_{2n-1}) \equiv \sum (-1)^k \frac{d^k}{dx^k} \left(\frac{\partial \Phi_{2n-1}}{\partial y^{(k)}}\right) = 0.
+            </md>
+            <em>Wenn letztere befriedigt wird, so bestimme man</em> <m>M</m> <em>aus</em> <xref ref="hirsch-1897-eq-41" text="custom">(41)</xref><em>; ist dann der lineare Differentialausdruck</em>
+            <md>
+                \delta F = \delta\{M \cdot (y^{(2n)} + \Phi)\}
+            </md>
+            <em>zu sich selbst adjungirt, so ist die Differentialgleichung</em> <xref ref="hirsch-1897-eq-39" text="custom">(39)</xref> <em>einem Problem der Variationsrechnung äquivalent.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="hirsch-1897-s8">
+        <title/>
+
+        <p>
+            Der Beweis des Satzes <xref ref="hirsch-1897-thm-III" text="custom">III</xref> lässt sich mit wenigen Strichen erbringen. Ist <m>F(x, y, y', \ldots, y^{(2n+1)})</m> eine Function von ungerader Ordnung, mit der Eigenschaft, dass der aus ihr abgeleitete Differentialausdruck
+            <md>
+                \delta_u F = \sum_{k=0}^{2n+1} F_k \cdot u^{(k)}
+            </md>
+            seinem adjungirten entgegengesetzt gleich ist, so wird dieser Umstand zufolge <xref ref="hirsch-1897-eq-5" text="custom">(5)</xref> durch die Relation ausgedrückt:
+            <md xml:id="hirsch-1897-eq-43" number="yes">
+                u \cdot \delta_v F + v \cdot \delta_u F \sim 0,
+            </md>
+            woraus speciell für <m>u = v</m> hervorgeht:
+            <md xml:id="hirsch-1897-eq-44" number="yes">
+                v \cdot \delta_v F \sim 0.
+            </md>
+            Wendet man auf <xref ref="hirsch-1897-eq-43" text="custom">(43)</xref> den <m>\delta_v</m>-Process, auf <xref ref="hirsch-1897-eq-44" text="custom">(44)</xref> den <m>\delta_u</m>-Process an, so folgt:
+            <!-- page 66 (PDF 70) -->
+            <md>
+                <mrow xml:id="hirsch-1897-eq-43p">u \cdot \delta_v^2 F + v \cdot \delta_v(\delta_u F) \sim 0, \tag{43'}</mrow>
+                <mrow xml:id="hirsch-1897-eq-44p">v \cdot \delta_u(\delta_v F) \sim 0, \tag{44'}</mrow>
+            </md>
+            mithin ist auch
+            <md>
+                u \cdot \delta_v^2 F \sim 0.
+            </md>
+            Dies ist aber bei der Willkür von <m>u</m> nicht anders möglich, als wenn
+            <md>
+                \delta_v^2 F \equiv \sum_{i,k=0}^{2n+1} F_{ik}\, v^{(i)} v^{(k)} \equiv 0.
+            </md>
+            Ersetzt man darin <m>v</m> durch <m>(u + v)</m>, so ergiebt sich weiter:
+            <md>
+                \sum_{i,k=0}^{2n+1} F_{ik}\, u^{(i)} \cdot v^{(k)} \equiv 0,
+            </md>
+            also
+            <md>
+                \sum_{k=0}^{2n+1} F_{ik}\, v^{(k)} \equiv 0 \qquad \bigl(i = 0, 1, \ldots (2n + 1)\bigr)
+            </md>
+            und schliesslich
+            <md>
+                F_{ik} = \frac{\partial^2 F}{\partial y^{(i)}\, \partial y^{(k)}} \equiv 0. \qquad \bigl(i, k = 0, 1, \ldots (2n + 1)\bigr).
+            </md>
+            Daraus geht hervor, dass <m>F</m> von den Argumenten <m>y, y', y'', \ldots y^{(2n+1)}</m> in linearer Weise abhängt. q. e. d.
+        </p>
+
+        <p>
+            <em>Satz und Beweis lassen sich unmittelbar auf partielle Differentialausdrücke</em> <m>F</m> <em>übertragen.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 9. -->
+    <section xml:id="hirsch-1897-s9">
+        <title/>
+
+        <p>
+            Wir wenden uns jetzt zur Untersuchung eines partiellen Differentialausdrucks <m>F(x, y, z, p, q, r, s, t)</m> der zweiten Ordnung mit zwei Argumenten <m>x, y</m>, in welchem <m>z</m> die von den letzteren abhängige Function, <m>p, q, r, s, t</m> ihre ersten und zweiten Differentialquotienten in der Euler'schen Bezeichnung bedeuten. Die Annahme, dass <m>\delta F</m> zu sich selbst adjungirt ist, drückt sich durch die Gleichung aus:
+            <!-- The first term is printed "F_z" (subscript doubtful between z and s) with no factor u, in both lines. -->
+            <md>
+                <mrow>\delta F \amp \equiv F_z + F_p \frac{\partial u}{\partial x} + F_q \frac{\partial u}{\partial y} + F_r \frac{\partial^2 u}{\partial x^2} + F_s \frac{\partial^2 u}{\partial x\, \partial y} + F_t \frac{\partial^2 u}{\partial y^2}</mrow>
+                <mrow>\amp = F_z - \frac{d}{dx} (F_p \cdot u) - \frac{d}{dy} (F_q \cdot u) + \frac{d^2}{dx^2} (F_r \cdot u) + \frac{d^2}{dx\, dy} (F_s \cdot u)</mrow>
+                <mrow>\amp \qquad + \frac{d^2}{dy^2} (F_t \cdot u),</mrow>
+            </md>
+            welche sich in die zwei Relationen zerlegt:
+            <md xml:id="hirsch-1897-eq-45" number="yes">
+                \left\{\begin{array}{l} 2 \dfrac{dF_r}{dx} + \dfrac{dF_s}{dy} = 2F_p, \\[1ex] \dfrac{dF_s}{dx} + 2 \dfrac{dF_t}{dy} = 2F_q, \end{array}\right.
+            </md>
+            <mdash/> dabei ist <m>F_x = \frac{\partial F}{\partial x}</m>, <m>F_{xy} = \frac{\partial^2 F}{\partial x\, \partial y}</m> u. s. w. gesetzt. <mdash/>
+        </p>
+
+        <!-- page 67 (PDF 71) -->
+        <p>
+            Was die Abhängigkeit der Function <m>F</m> von <m>r, s, t</m> anbetrifft, so liefert die Discussion der Bedingungen <xref ref="hirsch-1897-eq-45" text="custom">(45)</xref> folgende Differentialgleichungen:
+            <md xml:id="hirsch-1897-eq-46" number="yes">
+                F_{rr} = 0, \quad F_{tt} = 0, \quad F_{rs} = 0, \quad F_{st} = 0, \quad 2F_{rt} + F_{ss} = 0,
+            </md>
+            deren Integration für <m>F</m> die Darstellung giebt:
+            <md xml:id="hirsch-1897-eq-47" number="yes">
+                F = M \cdot (rt - s^2) + R \cdot r + 2S \cdot s + T \cdot t + N,
+            </md>
+            worin <m>M, N, R, S, T</m> Functionen von <m>x, y, z, p, q</m> sind.
+        </p>
+
+        <p>
+            Setzt man den Ausdruck von <m>F</m> aus <xref ref="hirsch-1897-eq-47" text="custom">(47)</xref> in <xref ref="hirsch-1897-eq-45" text="custom">(45)</xref> ein, so findet man für letztere die Relationen:
+            <md xml:id="hirsch-1897-eq-48" number="yes">
+                \left\{\begin{array}{ll} (\alpha) \amp M_x + M_z p + S_q - T_p = 0, \\ (\beta) \amp M_y + M_z q - R_q + S_p = 0, \\ (\gamma) \amp R_x + R_z p + S_y + S_z q - N_p = 0, \\ (\delta) \amp S_x + S_z p + T_y + T_z q - N_q = 0. \end{array}\right.
+            </md>
+            Sei nun <m>\varphi</m> eine Function von <m>x, y, z, p, q</m>, so erhält man für das Symbol <m>V(\varphi \cdot s)</m> folgenden Ausdruck:
+            <md>
+                <mrow xml:id="hirsch-1897-eq-49" number="yes">V(\varphi \cdot s) \amp \equiv \varphi_z \cdot s - \frac{d}{dx} (\varphi_p \cdot s) - \frac{d}{dy} (\varphi_q \cdot s) + \frac{d^2}{dx\, dy} (\varphi)</mrow>
+                <mrow>\amp = \varphi_{pq} (rt - s^2) + R' \cdot r + 2S' \cdot s + T' \cdot t + N',</mrow>
+            </md>
+            wobei <m>R', S', T', N'</m> Functionen von <m>x, y, z, p, q</m> sind, auf deren nähere Bestimmung es nicht ankommt. Bestimmt man also die Function <m>\varphi</m> so, dass
+            <md>
+                \varphi_{pq} = \frac{\partial^2 \varphi}{\partial p\, \partial q} = M,
+            </md>
+            so lässt sich dieselbe nach <xref ref="hirsch-1897-eq-47" text="custom">(47)</xref> und <xref ref="hirsch-1897-eq-49" text="custom">(49)</xref> zur Darstellung von <m>F</m> in der Form benutzen:
+            <md xml:id="hirsch-1897-eq-50" number="yes">
+                F = V(\varphi \cdot s) + R \cdot r + 2S \cdot s + T \cdot t + N.
+            </md>
+        </p>
+
+        <p>
+            Sei ferner <m>\psi</m> ebenfalls eine Function von <m>x, y, z, p, q</m>, so findet man:
+            <md xml:id="hirsch-1897-eq-51" number="yes">
+                V(\psi) = -\psi_{pp} r - 2\psi_{pq} s - \psi_{qq} t + N'';
+            </md>
+            bestimmt man demnach <m>\psi</m> durch die Gleichung:
+            <md>
+                \psi_{pp} = \frac{\partial^2 \psi}{\partial p^2} = -R,
+            </md>
+            so kann man zufolge <xref ref="hirsch-1897-eq-50" text="custom">(50)</xref> und <xref ref="hirsch-1897-eq-51" text="custom">(51)</xref> <m>F</m> in die Gestalt setzen:
+            <md xml:id="hirsch-1897-eq-52" number="yes">
+                F = V(\varphi \cdot s) + V(\psi) + 2S \cdot s + T \cdot t + N.
+            </md>
+            Da nun die Ausdrücke <m>\delta V(\varphi \cdot s)</m> und <m>\delta V(\psi)</m> ihrer Natur nach sich selbst adjungirt sind, so gilt das gleiche auch von dem Ausdruck
+            <md>
+                \delta\{2S \cdot s + T \cdot t + N\}.
+            </md>
+        </p>
+
+        <p>
+            Die Bedingungen, denen <m>S, T, N</m> demgemäss unterworfen sind, erhält man aus <xref ref="hirsch-1897-eq-48" text="custom">(48)</xref>, wenn man daselbst <m>M = 0</m>, <m>R = 0</m> setzt:
+            <!-- page 68 (PDF 72) -->
+            <md xml:id="hirsch-1897-eq-53" number="yes">
+                \left\{\begin{array}{ll} (\alpha) \amp S_q - T_p = 0, \\ (\beta) \amp S_p \phantom{{} - T_p} = 0, \\ (\gamma) \amp S_y + S_z q - N_p = 0, \\ (\delta) \amp S_x + S_z p + T_y + T_z q - N_q = 0; \end{array}\right.
+            </md>
+            aus <xref ref="hirsch-1897-eq-53" text="custom">(β)</xref> geht hervor, dass <m>S</m> nur von <m>x, y, z, q</m> abhängt. Ist nun <m>\chi</m> eine Function derselben Argumente, so wird
+            <md>
+                V(\chi \cdot p) = -2\chi_q \cdot s + T' \cdot t + N';
+            </md>
+            bestimmt man also <m>\chi</m> aus
+            <md>
+                \frac{\partial \chi}{\partial q} = -S,
+            </md>
+            so kann man <m>F</m> auf die Form bringen:
+            <md>
+                F = V(\varphi \cdot s) + V(\psi) + V(\chi \cdot p) + T \cdot t + N,
+            </md>
+            oder, wenn man <m>\chi \cdot p</m> mit <m>\psi</m> vereinigt, wodurch der Charakter von <m>\psi</m> nicht geändert wird:
+            <md xml:id="hirsch-1897-eq-54" number="yes">
+                F = V(\varphi \cdot s) + V(\psi) + T \cdot t + N,
+            </md>
+            wo <m>T</m> und <m>N</m> jetzt den Bedingungen genügen:
+            <md xml:id="hirsch-1897-eq-55" number="yes">
+                \left\{\begin{array}{ll} (\alpha) \amp T_p = 0, \\ (\gamma) \amp N_p = 0, \\ (\delta) \amp T_y + T_z q - N_q = 0. \end{array}\right.
+            </md>
+            <m>T</m> hängt zufolge <xref ref="hirsch-1897-eq-55" text="custom">(α)</xref> nur von <m>x, y, z, q</m> ab. Ist <m>\chi</m> wieder eine Function derselben Argumente, so gilt:
+            <md>
+                V(\chi) = -\chi_{qq} t + N';
+            </md>
+            indem man mithin <m>\chi</m> aus
+            <md>
+                \frac{\partial^2 \chi}{\partial q^2} = -T
+            </md>
+            bestimmt, <m>T \cdot t</m> in <xref ref="hirsch-1897-eq-54" text="custom">(54)</xref> durch <m>V(\chi)</m> ersetzt und <m>\chi</m> zu <m>\psi</m> zuschlägt, kann man <m>T = 0</m> annehmen, so dass für <m>N</m> die Bedingungen bleiben:
+            <md>
+                N_p = 0, \quad N_q = 0.
+            </md>
+            Construirt man also eine Function <m>\chi(x, y, z)</m> aus
+            <md>
+                \frac{\partial \chi}{\partial z} = N,
+            </md>
+            so ist <m>N = V(\chi)</m>; und indem man <m>\chi</m> wieder in <m>\psi</m> hineinzieht, erhält man folgendes Resultat:
+        </p>
+
+        <!-- Original: unnumbered result in italic, set like a theorem -->
+        <proposition xml:id="hirsch-1897-prop-2">
+            <statement>
+                <p>
+                    Wenn die Function <m>F(x, y, z, p, q, r, s, t)</m> so beschaffen ist, dass <m>\delta F</m> sich selbst adjungirt ist, so kann <m>F</m> durch Quadraturen auf die Form gebracht werden:
+                    <md>
+                        F = V(f),
+                    </md>
+                    worin
+                    <md>
+                        f(x, y, z, p, q, s) = \varphi(x, y, z, p, q) \cdot s + \psi(x, y, z, p, q),
+                    </md>
+                    und die Functionen <m>\varphi</m> und <m>\psi</m> keinen Beschränkungen unterworfen sind.
+                </p>
+            </statement>
+        </proposition>
+    </section>
+
+    <!-- page 69 (PDF 73) -->
+    <!-- Original: § 10. -->
+    <section xml:id="hirsch-1897-s10">
+        <title/>
+
+        <p>
+            Es liege ein partieller Differentialausdruck zweiter Ordnung
+            <md>
+                F\{x_1, x_2, \ldots x_n;\ y;\ y_1, y_2, \ldots y_n;\ y_{11}, y_{12}, \ldots y_{nn}\}
+            </md>
+            vor; in demselben bedeuten <m>x_1, x_2 \ldots x_n</m> die <m>n</m> Argumente, <m>y</m> die von ihnen abhängige Function, ferner ist gesetzt:
+            <md>
+                y_i = \frac{\partial y}{\partial x_i}, \quad y_{ik} = \frac{\partial^2 y}{\partial x_i\, \partial x_k}.
+            </md>
+            Soll <m>\delta F</m> sich selbst adjungirt sein, so gilt:
+            <md>
+                <mrow>\delta F \amp \equiv \frac{\partial F}{\partial y} \cdot u + \sum_{i=1}^{n} \frac{\partial F}{\partial y_i}\, u_i + \sum_{i \leq k} \frac{\partial F}{\partial y_{ik}}\, u_{ik}</mrow>
+                <mrow>\amp = \frac{\partial F}{\partial y} \cdot u - \sum_{i=1}^{n} \frac{d}{dx_i} \left(\frac{\partial F}{\partial y_i} \cdot u\right) + \sum_{i \leq k} \frac{d^2}{dx_i\, dx_k} \left(\frac{\partial F}{\partial y_{ik}} \cdot u\right).</mrow>
+            </md>
+            Hieraus gehen die Relationen hervor:
+            <md xml:id="hirsch-1897-eq-56" number="yes">
+                \sum_{i=1}^{n} \frac{d}{dx_i} \left(\frac{\partial F}{\partial y_{ik}}\right) (1 + \delta_{ik}) = 2 \frac{\partial F}{\partial y_k}, \qquad (k = 1, 2, \ldots n)
+            </md>
+            <md xml:id="hirsch-1897-eq-56p">
+                \sum_{i,k=1}^{n} \frac{d^2}{dx_i\, dx_k} \left(\frac{\partial F}{\partial y_{ik}}\right) \cdot (1 + \delta_{ik}) = 2 \sum_{k=1}^{n} \frac{d}{dx_k} \left(\frac{\partial F}{\partial y_k}\right), \tag{56'}
+            </md>
+            von denen indes <xref ref="hirsch-1897-eq-56p" text="custom">(56')</xref> eine unmittelbare Consequenz von <xref ref="hirsch-1897-eq-56" text="custom">(56)</xref> ist. Fasst man in dem entwickelten Ausdruck von <xref ref="hirsch-1897-eq-56" text="custom">(56)</xref> die Terme für sich zusammen, welche die dritten Ableitungen von <m>y</m> enthalten, so ergiebt sich:
+            <md>
+                \sum_{i=1}^{n} \sum_{\mu,\nu=1}^{n} \frac{\partial^2 F}{\partial y_{ik}\, \partial y_{\mu\nu}} (1 + \delta_{ik}) (1 + \delta_{\mu\nu})\, y_{\mu\nu i} = 0, \qquad (k = 1, 2, \ldots n)
+            </md>
+            also:
+            <md>
+                <mrow xml:id="hirsch-1897-eq-57" number="yes">\frac{\partial^2 F}{\partial y_{ik}\, \partial y_{\mu\nu}} (1 + \delta_{ik}) (1 + \delta_{\mu\nu}) + \frac{\partial^2 F}{\partial y_{i\mu}\, \partial y_{\nu k}} (1 + \delta_{i\mu}) (1 + \delta_{\nu k})</mrow>
+                <mrow>\qquad + \frac{\partial^2 F}{\partial y_{i\nu}\, \partial y_{k\mu}} (1 + \delta_{i\nu}) (1 + \delta_{k\mu}) = 0</mrow>
+            </md>
+            für
+            <md>
+                i \leq k \leq \mu \leq \nu = 1, 2, \ldots n.
+            </md>
+            Man überzeugt sich leicht, dass diesem System von Differentialgleichungen die Determinante
+            <md>
+                |y_{ik}| \qquad (i, k = 1, 2, \ldots n)
+            </md>
+            sowie ihre sämmtlichen Subdeterminanten jeder Ordnung genügen. <mdash/> Im Falle <m>n = 3</m>, auf den wir uns nun beschränken, lässt sich zugleich ohne Mühe zeigen, dass ein Aggregat dieser Grössen das allgemeine
+            <!-- page 70 (PDF 74) -->
+            Integral der Gleichungen <xref ref="hirsch-1897-eq-57" text="custom">(57)</xref> darstellt. Bei <m>n = 3</m> erhält demnach <m>F</m> die Form:
+            <md>
+                <mrow xml:id="hirsch-1897-eq-58" number="yes">F = A \begin{vmatrix} y_{11} \amp y_{12} \amp y_{13} \\ y_{21} \amp y_{22} \amp y_{23} \\ y_{31} \amp y_{32} \amp y_{33} \end{vmatrix}</mrow>
+                <mrow>\qquad + B_{11} (y_{22} y_{33} - y_{23}^2) + B_{22} (y_{33} y_{11} - y_{31}^2) + B_{33} (y_{11} y_{22} - y_{12}^2)</mrow>
+                <mrow>\qquad + 2B_{23} (y_{12} y_{13} - y_{11} y_{23}) + 2B_{31} (y_{23} y_{21} - y_{22} y_{31})</mrow>
+                <mrow>\qquad\qquad + 2B_{12} (y_{31} y_{32} - y_{33} y_{12})</mrow>
+                <mrow>\qquad + C_{11} y_{11} + C_{22} y_{22} + C_{33} y_{33} + 2C_{23} y_{23} + 2C_{31} y_{31} + 2C_{12} y_{12} + D,</mrow>
+            </md>
+            worin die Coefficienten <m>A, B_{11}, \ldots C_{11}, \ldots D</m> Functionen von <m>x_1, x_2, x_3, y, y_1, y_2, y_3</m> sind, welche noch gewissen Bedingungen genügen.
+        </p>
+
+        <p>
+            Wir wollen jetzt zeigen, dass man diesen Ausdruck <m>F</m> durch Subtraction geeignet construirter Grössen <m>V(f)</m> nach und nach zerstören kann. Nimmt man zunächst <m>f = M \cdot (y_{22} y_{33} - y_{23}^2)</m>, wo <m>M</m> von den zweiten Ableitungen unabhängig ist, so erhält man für <m>V(f)</m> einen Ausdruck von derselben Form wie <m>F</m> in <xref ref="hirsch-1897-eq-58" text="custom">(58)</xref>:
+            <md>
+                V\{M \cdot (y_{22} y_{33} - y_{23}^2)\} = -\frac{\partial^2 M}{\partial y_1^2} \begin{vmatrix} y_{11} \amp y_{12} \amp y_{13} \\ y_{21} \amp y_{22} \amp y_{23} \\ y_{31} \amp y_{32} \amp y_{33} \end{vmatrix} + \cdots.
+            </md>
+            Folglich kann das Anfangsglied von <m>F</m> zerstört werden, und <m>A</m> darf <m>= 0</m> angenommen werden. <mdash/> Weiter findet man:
+            <md>
+                <mrow>V\{R \cdot y_{22}\} \amp = -\frac{\partial^2 R}{\partial y_1^2} (y_{11} y_{22} - y_{12}^2) + B'_{11} (y_{22} y_{33} - y_{23}^2)</mrow>
+                <mrow>\amp \qquad + 2B'_{31} (y_{23} y_{21} - y_{22} y_{31}) + \Sigma C'_{ik} y_{ik} + D'.</mrow>
+            </md>
+            <!-- As printed: no sign before the first term on the right. -->
+            <md>
+                <mrow>V\{S \cdot y_{23}\} \amp = \phantom{-} \frac{\partial^2 S}{\partial y_1^2} (y_{12} y_{13} - y_{11} y_{23}) + B''_{11} (y_{22} y_{33} - y_{23}^2)</mrow>
+                <mrow>\amp \qquad + 2B''_{31} (y_{23} y_{21} - y_{22} y_{31}) + 2B''_{12} (y_{31} y_{32} - y_{33} y_{12})</mrow>
+                <mrow>\amp \qquad + \Sigma C''_{ik} y_{ik} + D'',</mrow>
+            </md>
+            <md>
+                <mrow>V\{T \cdot y_{33}\} \amp = -\frac{\partial^2 T}{\partial y_1^2} (y_{33} y_{11} - y_{31}^2) + B'''_{11} (y_{22} y_{33} - y_{23}^2)</mrow>
+                <mrow>\amp \qquad + 2B'''_{12} (y_{31} y_{32} - y_{33} y_{12}) + \Sigma C'''_{ik} y_{ik} + D'''.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Mit Benutzung dieser Ausdrücke lassen sich in <xref ref="hirsch-1897-eq-58" text="custom">(58)</xref> resp. die Coefficienten <m>B_{33}, B_{23}, B_{22}</m> auf Null reduciren. <mdash/> Setzt man den so vereinfachten Ausdruck von <m>F</m> aus <xref ref="hirsch-1897-eq-58" text="custom">(58)</xref> in die Gleichungen <xref ref="hirsch-1897-eq-56" text="custom">(56)</xref> ein, so ergeben sich für die Coefficienten <m>B_{11}, B_{12}, B_{13}</m> folgende Bedingungen:
+            <!-- page 71 (PDF 75) -->
+            <md xml:id="hirsch-1897-eq-59" number="yes">
+                \left\{\begin{array}{ll} (\alpha) \amp \dfrac{\partial B_{12}}{\partial y_1} = 0, \\[1ex] (\beta) \amp \dfrac{\partial B_{13}}{\partial y_1} = 0, \\[1ex] (\gamma) \amp \dfrac{\partial B_{11}}{\partial y_1} + \dfrac{\partial B_{12}}{\partial y_2} + \dfrac{\partial B_{13}}{\partial y_3} = 0; \end{array}\right.
+            </md>
+            <m>B_{12}</m> und <m>B_{13}</m> sind somit von <m>y_1</m> unabhängig.
+        </p>
+
+        <p>
+            Es seien nun <m>S'</m> und <m>T'</m> Functionen von <m>x_1, x_2, x_3, y, y_2, y_3</m>, also ebenfalls frei von <m>y_1</m>, so findet man:
+            <md>
+                <mrow>V(S' \cdot y_1 \cdot y_{23}) \amp = -\frac{\partial S'}{\partial y_2} (y_{23} y_{21} - y_{22} y_{31}) - \frac{\partial S'}{\partial y_3} (y_{31} y_{32} - y_{33} y_{12})</mrow>
+                <mrow>\amp \qquad + \frac{\partial^2 S'}{\partial y_2\, \partial y_3}\, y_1 \cdot (y_{22} y_{33} - y_{23}^2) + \cdots,</mrow>
+                <mrow>V(T' \cdot y_1 \cdot y_{33}) \amp = \phantom{-} 2 \frac{\partial T'}{\partial y_2} (y_{31} y_{32} - y_{33} y_{12}) - \frac{\partial^2 T'}{\partial y_2^2}\, y_1 \cdot (y_{22} y_{33} - y_{23}^2) + \cdots.</mrow>
+            </md>
+            Mit Hülfe dieser Ausdrücke kann man zuerst <m>B_{31}</m> und dann <m>B_{12}</m> in <xref ref="hirsch-1897-eq-58" text="custom">(58)</xref> zu Null machen, und <xref ref="hirsch-1897-eq-59" text="custom">(59γ)</xref> zeigt, dass der noch übrig bleibende Coefficient <m>B_{11}</m> <m>y_1</m> nicht mehr enthält. Nun ist weiter, wenn auch <m>T''</m> von <m>y_1</m> frei ist,
+            <md>
+                V(T'' \cdot y_{33}) = -\frac{\partial^2 T''}{\partial y_2^2} (y_{22} y_{33} - y_{23}^2) + \cdots,
+            </md>
+            womit man auch <m>B_{11}</m> auf Null reduciren kann. <mdash/>
+        </p>
+
+        <p>
+            Ferner ist
+            <md>
+                V(N) = -\frac{\partial^2 N}{\partial y_1^2}\, y_{11} + \cdots,
+            </md>
+            wodurch <m>C_{11}</m> zu Null gemacht wird. Der Ausdruck von <m>F</m> in <xref ref="hirsch-1897-eq-58" text="custom">(58)</xref> ist damit auf folgenden reducirt:
+            <md xml:id="hirsch-1897-eq-60" number="yes">
+                F = 2C_{12} y_{12} + 2C_{13} y_{13} + C_{22} y_{22} + 2C_{23} y_{23} + C_{33} y_{33} + D.
+            </md>
+            Durch Einsetzen desselben in <xref ref="hirsch-1897-eq-56" text="custom">(56)</xref> erhält man für die Coefficienten <m>C</m> die Relationen:
+            <md xml:id="hirsch-1897-eq-61" number="yes">
+                \left\{\begin{array}{ll} (\alpha) \amp \dfrac{\partial C_{12}}{\partial y_1} = 0, \quad \dfrac{\partial C_{13}}{\partial y_1} = 0, \\[1ex] (\beta) \amp \dfrac{\partial C_{23}}{\partial y_1} = \dfrac{\partial C_{31}}{\partial y_2} = \dfrac{\partial C_{12}}{\partial y_3}, \\[1ex] (\gamma) \amp \dfrac{\partial C_{22}}{\partial y_1} = \dfrac{\partial C_{12}}{\partial y_2}, \quad \dfrac{\partial C_{33}}{\partial y_1} = \dfrac{\partial C_{13}}{\partial y_3}, \\[1ex] (\delta) \amp \dfrac{\partial C_{22}}{\partial y_3} = \dfrac{\partial C_{23}}{\partial y_2}, \quad \dfrac{\partial C_{33}}{\partial y_2} = \dfrac{\partial C_{23}}{\partial y_3}. \end{array}\right.
+            </md>
+            Zufolge <xref ref="hirsch-1897-eq-61" text="custom">(α)</xref> und <xref ref="hirsch-1897-eq-61" text="custom">(β)</xref> kann man setzen:
+            <md>
+                C_{12} = -\frac{\partial N'(y_2, y_3)}{\partial y_2}, \quad C_{13} = -\frac{\partial N'(y_2, y_3)}{\partial y_3},
+            </md>
+            und da
+            <md>
+                V(N' \cdot y_1) = -2 \frac{\partial N'}{\partial y_2}\, y_{12} - 2 \frac{\partial N'}{\partial y_3}\, y_{13} + \cdots
+            </md>
+            <!-- page 72 (PDF 76) -->
+            ist, so können <m>C_{12}</m> und <m>C_{13}</m> zerstört werden, wodurch zugleich nach <xref ref="hirsch-1897-eq-61" text="custom">(β)</xref> und <xref ref="hirsch-1897-eq-61" text="custom">(γ)</xref> <m>C_{22}, C_{23}, C_{33}</m> von <m>y_1</m> frei werden. Da auf Grund von <xref ref="hirsch-1897-eq-56" text="custom">(56)</xref> das gleiche jetzt auch von <m>D</m> gilt, so tritt <m>y_1</m> in <m>F</m> überhaupt nicht mehr auf, <m>x_1</m> fungirt als Constante, und wir befinden uns im Falle von zwei Argumenten, der im <xref ref="hirsch-1897-s9" text="custom">§ 9</xref> erledigt ist. Wir haben damit das Resultat erlangt:
+        </p>
+
+        <!-- Original: unnumbered result in italic, set like a theorem -->
+        <proposition xml:id="hirsch-1897-prop-3">
+            <statement>
+                <p>
+                    Wenn der Ausdruck <m>F</m> in <xref ref="hirsch-1897-eq-58" text="custom">(58)</xref> so beschaffen ist, dass <m>\delta F</m> sich selbst adjungirt ist, so kann <m>F</m> durch Quadraturen auf die Form gebracht werden:
+                    <md>
+                        F = V(f),
+                    </md>
+                    worin
+                    <md>
+                        f = M \cdot (y_{22} y_{33} - y_{23}^2) + R \cdot y_{22} + 2S \cdot y_{23} + T \cdot y_{33} + N
+                    </md>
+                    ist, und die Coefficienten <m>M, N, R, S, T</m> willkürliche Functionen von <m>x_1, x_2, x_3; y, y_1, y_2, y_3</m> darstellen.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            Zürich, Mai 1896.
+        </p>
+    </section>
 </chapter>
