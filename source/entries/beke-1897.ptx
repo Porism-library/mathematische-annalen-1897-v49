@@ -1,8 +1,304 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="beke-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 573 (PDF 577) -->
     <title>Zur Gruppentheorie der homogenen linearen Differentialgleichungen</title>
+    <!-- Byline as printed: "Von Emanuel Beke in Budapest." -->
     <author>Emanuel Beke</author>
-    <p>
-        Not yet transcribed (printed pages 573-580).
-    </p>
+
+    <!-- Original: 1. (italic run-in title) -->
+    <section xml:id="beke-1897-sec-1">
+        <title>Formale und numerische Invarianz</title>
+        <p>
+            Wie in der Galois'schen Theorie der algebraischen Gleichungen, so ist auch in der Picard-Vessiot'schen Theorie der homogenen linearen Differentialgleichungen von besonderer Wichtigkeit, die formale Unveränderlichkeit der rationalen Functionen der Lösungen und die Unveränderlichkeit dieser Functionen als Functionen von <m>x</m>, <mdash/> welche der numerischen Invarianz entspricht <mdash/> genau auseinander zu halten<!-- Original: footnote *) on page 573 --><fn xml:id="beke-1897-fn-1">Auf diesen Punkt machte zuerst Herr F. Klein aufmerksam. Siehe Vorlesungsheft über <pubtitle>Höhere Geometrie</pubtitle> Bd. II, p. 299.</fn>. Wir wissen, dass diejenigen linearen Substitutionen, welche eine rationale Function <m>R</m> der Lösungen einer homogenen linearen Differentialgleichung (und deren Differentialquotienten) formal unverändert lassen, immer eine endliche continuirliche (complexe) Gruppe bilden. Nicht so diejenigen Substitutionen, welche eine rationale Function numerisch (also als Function von <m>x</m>) unverändert lassen. Es wird vielleicht nicht unnütz sein diese Behauptung an einem Beispiel zu beweisen.
+        </p>
+        <p>
+            Zu diesem Zweck nehmen wir die homogene lineare Differentialgleichung:
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-1" number="yes">x^4 y^{\mathrm{IV}} - 4x^3 y''' + 12x^2 y'' - 24xy' + 24y = 0</mrow>
+            </md>
+            deren Integrale aus dem Fundamentalsystem:
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-2" number="yes">y_1 = x,\ y_2 = x^2,\ y_3 = x^3,\ y_4 = x^4</mrow>
+            </md>
+            entstammen.
+        </p>
+        <p>
+            <!-- page 574 (PDF 578) -->
+            Betrachten wir jetzt die folgende rationale Function:
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-3" number="yes">R = y_1 y_4.</mrow>
+            </md>
+            Diese Function bleibt numerisch (als Function von <m>x</m>) invariant z. B. bei der folgenden Schaar von Substitutionen <m>(A)</m>:
+            <!-- Original: (4), one label for the four lines in a brace -->
+            <md>
+                <mrow xml:id="beke-1897-eq-4" number="yes">\left\{\begin{aligned} \bar{y}_1 \amp = y_2,\\ \bar{y}_2 \amp = a_1 y_1 + a_2 y_2 + a_3 y_3 + a_4 y_4,\\ \bar{y}_3 \amp = b_1 y_1 + b_2 y_2 + b_3 y_3 + b_4 y_4,\\ \bar{y}_4 \amp = y_3, \end{aligned}\right.</mrow>
+            </md>
+            wo die Grössen <m>a_i</m> und <m>b_i</m> ganz beliebig sind. Diese Schaar bildet keine Gruppe; denn <m>(A)^2</m> wäre die folgende Substitution:
+            <!-- The coefficients of the third line differ from those the composition of (4) with itself gives (a_1 b_2 + b_1 b_3, b_1 + a_2 b_2 + b_2 b_3, ...): kept as printed (PDF 578). -->
+            <md>
+                <mrow>\bar{\bar{y}}_1 \amp = \bar{y}_2 = a_1 y_1 + a_2 y_2 + a_3 y_3 + a_4 y_4,</mrow>
+                <mrow>\bar{\bar{y}}_2 \amp = (a_1 a_2 + a_3 b_1) y_1 + (a_1 + a_2^2 + a_3 b_2) y_2 + (a_2 a_3 + a_4 + a_3 b_3) y_3</mrow>
+                <mrow>\amp \qquad + (a_2 a_4 + a_3 b_4) y_4,</mrow>
+                <mrow>\bar{\bar{y}}_3 \amp = (b_1 b_2 + a_1 b_2) y_1 + (b_1 + b_2^2 + a_2 b_3) y_2 + (b_2 b_3 + b_4 + a_3 b_3) y_3</mrow>
+                <mrow>\amp \qquad + (b_2 b_4 + a_4 b_3) y_4,</mrow>
+                <mrow>\bar{\bar{y}}_4 \amp = \bar{y}_3 = b_1 y_1 + b_2 y_2 + b_3 y_3 + b_4 y_4</mrow>
+            </md>
+            und diese Substitution lässt die Function <m>R</m> nicht unverändert. <mdash/>
+        </p>
+        <p>
+            Es steht die Sache ganz anders, wenn wir uns nur auf Substitutionen beschränken, welche zur Rationalitätsgruppe der gegebenen linearen homogenen Differentialgleichungen gehören; dann bilden diejenigen Substitutionen, welche eine rationale Function numerisch invariant lassen, wirklich eine Gruppe. <mdash/>
+        </p>
+    </section>
+
+    <!-- Original: 2. (italic run-in title) -->
+    <section xml:id="beke-1897-sec-2">
+        <title>Die Bestimmung der Rationalitätsgruppe</title>
+        <p>
+            Zur Bestimmung der Rationalitätsgruppe der homogenen linearen Differentialgleichung führen zwei verschiedene Wege: der ursprüngliche <q>Picard'sche</q> und der <q>Vessiot'sche</q>. Der letztgenannte besteht darin, dass wir alle diejenigen Gruppen betrachten, welche rationale Functionen der Lösungen, welche in <m>x</m> rational sind, invariant lassen, und von diesen Gruppen diejenige, welche die minimale Zahl von Parametern hat, als Rationalitätsgruppe betrachten. Bei der Befolgung dieses Weges muss man sich nach unserer früheren Bemerkung ausdrücklich auf formale Invarianz beschränken, oder wie Herr Vessiot behauptet, die Lösungen als unbestimmte Functionen betrachten, da doch diejenigen Substitutionen, welche die in <m>x</m> rationalen Functionen unverändert lassen, im Allgemeinen gar keine Gruppe bilden. Der ursprüngliche <q>Picard'sche</q>
+            <!-- page 575 (PDF 579) -->
+            Weg zur Bildung der Rationalitätsgruppe besteht darin, dass wir eine irreducible algebraische Differentialgleichung für die <q>empfindliche Function</q><!-- Original: footnote *) on page 575 --><fn xml:id="beke-1897-fn-2">Dieser Ausdruck findet sich zuerst bei Herrn Schlesinger, <pubtitle>Handbuch</pubtitle> II, pag. 60.</fn> <m>V</m> aufstellen und diejenige Gruppe betrachten, welche die Lösungen dieser Gleichung in einander überführen. An diesem Weg lässt sich nach dem Vorgang, welchen Herr Kronecker in der Theorie der algebraischen Gleichungen befolgte<!-- Original: footnote **) on page 575 --><fn xml:id="beke-1897-fn-3"><pubtitle>Festschrift</pubtitle> pag. 33. <pubtitle>Journal f. Math.</pubtitle> 92. Vgl. Bolza: <pubtitle>Math. Annalen</pubtitle> Bd. 42, pag. 253.</fn>, dadurch eine kleine Modification anwenden, dass man, um die numerische Invarianz ganz bei Seite lassen zu können, auf die schon von Herrn Vessiot in anderer Verbindung betrachtete dualistische Gruppe übergeht. <mdash/>
+        </p>
+        <p>
+            Sei die betrachtete empfindliche Function:
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-5" number="yes">V = u_1 y_1 + u_2 y_2 + \cdots + u_n y_n</mrow>
+            </md>
+            und die irreducible algebraische Differentialgleichung, welcher <m>V</m> genügt, die Picard'sche Resolvente:
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-6" number="yes">F(V) = 0,</mrow>
+            </md>
+            dann ist die linke Seite dieser Gleichung eine Differentialfunction der Grössen:
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-7" number="yes">u_1,\ u_2,\ \ldots,\ u_n.</mrow>
+            </md>
+            Wir können dies auch so auffassen, dass wir aus den Coefficienten der Gleichung <xref ref="beke-1897-eq-6"/> die wir mit:
+            <md>
+                <mrow>\Phi_1,\ \Phi_2,\ \ldots,\ \Phi_k</mrow>
+            </md>
+            bezeichnen, durch Einführung unbestimmter Coefficienten die Function:
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-8" number="yes">h_1 \Phi_1 + h_2 \Phi_2 + \cdots + h_k \Phi_k = \Phi</mrow>
+            </md>
+            bilden, und <m>\Phi</m> als Differentialfunction der Grössen <xref ref="beke-1897-eq-7"/> betrachten.
+        </p>
+        <p>
+            Jetzt bestimmen wir diejenige homogene lineare Gruppe, welche die rationale Function <m>\Phi</m> als Differentialfunction der Grössen <xref ref="beke-1897-eq-7"/> formell invariant lässt. Sei diese Gruppe die folgende:
+            <!-- Original: (9), label level with the first line -->
+            <md>
+                <mrow xml:id="beke-1897-eq-9" number="yes">\bar{u}_i = A_{i1} u_1 + A_{i2} u_2 + \cdots + A_{in} u_n</mrow>
+                <mrow>i = 1, 2, \ldots, n</mrow>
+            </md>
+            wo die Coefficienten <m>A</m> algebraische Functionen einer bestimmten Zahl von Parametern bilden; dann bildet die dualistische Gruppe von <xref ref="beke-1897-eq-9"/> die gesuchte Rationalitätsgruppe.
+        </p>
+    </section>
+
+    <!-- page 576 (PDF 580) -->
+    <!-- Original: 3. (italic run-in title) -->
+    <section xml:id="beke-1897-sec-3">
+        <title>Rationale Function, welche zu einer gegebenen Gruppe gehört</title>
+        <p>
+            In dieser Theorie kommt es sehr oft vor, dass wir eine rationale Function der Fundamentallösungen zu bestimmen haben, welche zu einer vorgegebenen Gruppe gehört; d. h. welche bei den Substitutionen dieser Gruppe und <em>nur bei diesen</em> invariant bleibt.
+        </p>
+        <p>
+            Dazu dient ein Verfahren, welches aus der allgemeinen Lie'schen Theorie folgt, nämlich die Lösung eines vollständigen Systems partieller Differentialgleichungen, welche den erweiterten infinitesimalen Transformationen entsprechen. Wir wollen einen anderen, unserer Theorie näher liegenden Weg zur Bestimmung solcher Functionen einschlagen.
+        </p>
+        <p>
+            Sei zu diesem Zweck eine empfindliche Function:
+            <!-- Original: (5), printed a second time with the same label (first on page 575) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-5-repeat">V = u_1 y_1 + u_2 y_2 + \cdots + u_n y_n \tag{5}</mrow>
+            </md>
+            auf welche wir die gegebene algebraische Gruppe von <m>k</m> Parametern <m>\alpha_1 \alpha_2 \ldots \alpha_k</m>
+            <!-- Original: (10), label level with the first line. The last argument's subscript is a glyph like x (Latin x or kappa; the text says k parameters): written \varkappa after the conventions' rule for x/kappa, flagged in the notes (PDF 580). -->
+            <md>
+                <mrow xml:id="beke-1897-eq-10" number="yes">\bar{y}_i = \sum_{\varrho} A_{i\varrho}(\alpha_1, \alpha_2, \ldots \alpha_{\varkappa}) y_{\varrho}</mrow>
+                <mrow>i = 1, \ldots, n</mrow>
+            </md>
+            anwenden; wodurch wir aus <m>V</m> die <em>allgemeine</em> Function
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-11" number="yes">W = \sum \sum A_{i\varrho}(\alpha_1 \alpha_2 \ldots \alpha_k) u_i y_{\varrho}</mrow>
+            </md>
+            erhalten. <mdash/> Wenn wir aus <m>W, W', \ldots, W^{(k)}</m> die <m>k</m> Parameter eliminiren, erhalten wir für <m>W</m> eine algebraische Differentialgleichung:
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-12" number="yes">F(W) = 0</mrow>
+            </md>
+            welcher alle Functionen <xref ref="beke-1897-eq-11"/>, die von einander nur in den Parametern differiren, entsprechen. Umgekehrt kann man beweisen, dass eine jede Lösung dieser Differentialgleichung aus <m>W</m> durch besondere Wahl der Parameter entstammen kann. Nehmen wir an, dass <m>U</m> die Lösung dieser Gleichung wäre. Nehmen wir weiter an, dass im Punkte <m>x = a</m> die Anfangswerthe von <m>U</m>
+            <md>
+                <mrow>U_0,\ U_0',\ U_0'',\ \ldots,\ U_0^{(k-1)}</mrow>
+            </md>
+            wären; dann können wir im Allgemeinen die Werthe der <m>k</m> Parameter so bestimmen, dass in diesem Punkte die Anfangswerthe von <m>W</m> dieselben Werthe seien. Dann folgt aus der Gleichung <xref ref="beke-1897-eq-12"/>, welche für <m>W^{(k)}</m> eine algebraische Gleichung ist, dass die Werthe von <m>W^{(k)}</m> und <m>U^{(k)}</m> im Punkte <m>x = a</m> auch übereinstimmen. Weiter folgt auch durch Differentiation von <xref ref="beke-1897-eq-12"/> dass die sämmtlichen Ableitungen von <m>W</m> und <m>U</m> im Punkte <m>x = a</m> übereinstimmen, folglich sind die beiden Functionen identisch. Dadurch ist der verlangte Beweis geführt.
+        </p>
+        <p>
+            <!-- page 577 (PDF 581) -->
+            Wenn wir also die linke Seite der Gleichung <xref ref="beke-1897-eq-12"/> betrachten, oder wenn wir die Coefficienten dieser Gleichung
+            <md>
+                <mrow>\Phi_1, \Phi_2, \ldots, \Phi_r</mrow>
+            </md>
+            mit unbestimmten Coefficienten:
+            <md>
+                <mrow>h_1, h_2, \ldots, h_r</mrow>
+            </md>
+            addiren, dann erhalten wir in
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-13" number="yes">\Phi = h_1 \Phi_1 + h_2 \Phi_2 + \cdots + h_r \Phi_r</mrow>
+            </md>
+            eine Differentialfunction von <m>y_1,\ y_2,\ \ldots,\ y_n</m>, welche nur bei der vorgelegten Gruppe <xref ref="beke-1897-eq-10"/> invariant bleibt. <mdash/>
+        </p>
+    </section>
+
+    <!-- Original: 4. (italic run-in title) -->
+    <section xml:id="beke-1897-sec-4">
+        <title>Die Parameter der rationalen Functionen</title>
+        <p>
+            Wenn eine rationale Function der Lösungen der homogenen linearen Differentialgleichung formell bei einer linearen Gruppe mit <m>k</m> Parametern invariant bleibt, dann enthält die Function als Function der allgemeinsten Lösungen selbst <m>n^2 - k</m> unabhängige Parameter. Um den Beweis dieser Behauptung zu führen, müssen wir der Uebersicht halber zuerst die rationalen ganzen Functionen von
+            <md>
+                <mrow>y_1, y_2, \ldots, y_n,\ y_1', \ldots, y_n', \ldots, y_1^{(n-1)}, \ldots, y_n^{(n-1)}</mrow>
+            </md>
+            nach einem gewissen Princip ordnen. Ein Glied:
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-14" number="yes">{y_1^{(k_1)}}^{l_1}\ {y_2^{(k_2)}}^{l_2} \ldots {y_n^{(k_n)}}^{l_n}</mrow>
+            </md>
+            wo die Buchstaben <m>k</m> die Ordnung der Differentialquotienten, und die Buchstaben <m>l</m> Exponenten bedeuten, soll einem andern Glied
+            <md>
+                <mrow>{y_1^{(i_1)}}^{m_1}\ {y_2^{(i_2)}}^{m_2} \ldots {y_n^{(i_n)}}^{m_n}</mrow>
+            </md>
+            in der Anordnung vorangehen, wenn in der Reihe
+            <md>
+                <mrow>k_1, k_2, \ldots, k_n</mrow>
+            </md>
+            die erste, von
+            <!-- Original: the words "die erste, von" stand to the left of the next display, on its line -->
+            <md>
+                <mrow>i_1, i_2, \ldots, i_n</mrow>
+            </md>
+            verschiedene Zahl <m>k_\mu</m> grösser als <m>i_\mu</m> ist; und wenn die sämmtlichen Zahlen der zwei Reihen übereinstimmen, dann die erste, in der Reihe der Exponenten
+            <md>
+                <mrow>l_1, l_2, \ldots, l_n</mrow>
+            </md>
+            vorkommende, von
+            <!-- Original: the words "vorkommende, von" stand to the left of the next display, on its line -->
+            <md>
+                <mrow>m_1, m_2, \ldots, m_n</mrow>
+            </md>
+            resp. verschiedene Zahl <m>l_r</m> grösser als <m>m_r</m> ist.
+        </p>
+        <p>
+            Nach dieser Vereinbarung lässt sich eine rationale Function <m>R</m> in einer bestimmten Weise ordnen
+            <!-- page 578 (PDF 582) -->
+            <md>
+                <mrow>R = \frac{A_1 X_1 + A_2 X_2 + \cdots + A_{\varrho} X_{\varrho}}{Y_1 + A_{\varrho+1} Y_2 + \cdots + A_{\varrho+\sigma-1} Y_{\sigma}},</mrow>
+            </md>
+            wo die Symbole <m>X</m> und <m>Y</m> Ausdrücke von der Gestalt <xref ref="beke-1897-eq-14"/> bedeuten. Wenn wir jetzt die Gruppe von <m>R</m> bestimmen wollen, dann müssen wir statt <m>y_i</m> die allgemeinsten Lösungen
+            <md>
+                <mrow>\bar{y}_i = \sum a_{ik} y_k</mrow>
+            </md>
+            setzen. Dadurch erhalten wir
+            <!-- Original: (15). The coefficients A here and in (16) to (19) are upright sans-serif capitals, distinct from the italic A: \mathsf{A}; likewise \mathsf{B}. -->
+            <md>
+                <mrow xml:id="beke-1897-eq-15" number="yes">\overline{R} = \frac{\mathsf{A}_1 X_1 + \mathsf{A}_2 X_2 + \cdots + \mathsf{A}_{\varrho} X_{\varrho}}{Y_1 + \mathsf{A}_{\varrho+1} Y_2 + \cdots + \mathsf{A}_{\varrho+\sigma-1} Y_{\sigma}}</mrow>
+            </md>
+            wo die Coefficienten <m>\mathsf{A}</m> bestimmte ganze algebraische Functionen der <m>n^2</m> Grössen <m>a_{ik}</m> sind. Wenn die Gruppe von <m>R</m> <m>k</m>-gliedrig ist, dann lassen sich aus den <m>\varrho + \sigma - 1</m> Gleichungen
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-16" number="yes">\mathsf{A}_i - A_i = 0</mrow>
+            </md>
+            <m>n^2 - k</m> Coefficienten der linearen Substitution als algebraische Functionen der übrigen bestimmen oder anders ausgedrückt: Es lassen sich von diesen <m>\varrho + \sigma - 1</m> Gleichungen <m>n^2 - k</m> so auswählen, z. B.
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-17" number="yes">\mathsf{A}_1 - A_1 = 0, \ldots, \mathsf{A}_{n^2-k} - A_{n^2-k} = 0</mrow>
+            </md>
+            dass die linken Seiten einer jeden Gleichung in der Form:
+            <!-- Original: (18) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-18" number="yes">\mathsf{A}_i - A_i = \lambda_{1i}(\mathsf{A}_1 - A_1) + \cdots + \lambda_{n^2-k,i}(\mathsf{A}_{n^2-k} - A_{n^2-k})</mrow>
+            </md>
+            darstellbar ist, wo die Coefficienten <m>\lambda</m> im Allgemeinen von den <m>n^2</m> Coefficienten <m>a_{ik}</m> abhängen. <mdash/> Wenn wir also in die rechte Seite von <xref ref="beke-1897-eq-15"/> die Ausdrücke von <m>\mathsf{A}_i</m> aus <xref ref="beke-1897-eq-18"/> einsetzen, dann erhalten wir <m>\overline{R}</m> in einer Form, in welcher nur die <m>n^2 - k</m> Parameter:
+            <md>
+                <mrow>\mathsf{A}_1, \mathsf{A}_2, \ldots, \mathsf{A}_{n^2-k}</mrow>
+            </md>
+            vorkommen.
+        </p>
+        <p>
+            Daraus folgt, dass, wenn wir aus dem Ausdruck von
+            <md>
+                <mrow>\overline{R},\ \overline{R}',\ \ldots,\ \overline{R}^{(n^2-k)}</mrow>
+            </md>
+            diese <m>n^2 - k</m> Parameter eliminiren, wir eine leicht zu bildende algebraische Differentialgleichung <m>n^2 - k^{\text{ter}}</m> Ordnung für <m>\overline{R}</m> erhalten.
+        </p>
+        <p>
+            Es ist dann nach dem Vorgange des Herrn Vessiot<!-- Original: footnote *) on page 578 --><fn xml:id="beke-1897-fn-4">Vessiot: Thèse 1892, p. 24.</fn> nachweisbar, dass diese Gleichung invariant bleibt bei der allgemeinen homogenen linearen Gruppe, folglich die Functionen <m>y_1, y_2, \ldots, y_n, \ldots</m> gar nicht enthält.
+        </p>
+    </section>
+
+    <!-- page 579 (PDF 583) -->
+    <!-- Original: 5. (italic run-in title) -->
+    <section xml:id="beke-1897-sec-5">
+        <title>Dem Lagrange'schen entsprechender Satz</title>
+        <p>
+            Aus der Darstellung <xref ref="beke-1897-eq-15"/> lässt sich auch sehr einfach der Satz beweisen, welcher in dieser Theorie dem <q>Lagrange'schen</q> in der Theorie der algebraischen Gleichungen entspricht. Wenn nämlich <m>S</m> eine solche rationale Function der Fundamentallösungen bedeutet,
+            <!-- The subscript of B in the denominator is printed sigma (B_{\sigma+1}), where R has A_{\varrho+1}: kept as printed (PDF 583). -->
+            <md>
+                <mrow>S = \frac{B_1 X_1 + B_2 X_2 + \cdots}{Y_1 + B_{\sigma+1} Y_2 + \cdots},</mrow>
+            </md>
+            welcher dieselbe Gruppe entspricht, als der Function <m>R</m>, dann folgt, dass die, zur Bestimmung der Gruppe von <m>S</m> den Gleichungen <xref ref="beke-1897-eq-16"/> analoge Gleichungen
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="beke-1897-eq-19" number="yes">\mathsf{B}_i - B_i = 0</mrow>
+            </md>
+            auch aus den Gleichungen <xref ref="beke-1897-eq-17"/> folgen müssen, so dass also, ebenfalls, wie in <xref ref="beke-1897-eq-18"/> bei entsprechender Wahl der Indices
+            <md>
+                <mrow>\mathsf{B}_i - B_i = \mu_{1i}(\mathsf{A}_1 - A_1) + \mu_{2i}(\mathsf{A}_2 - A_2) + \cdots + \mu_{n^2-k,i}(\mathsf{A}_{n^2-k} - A_{n^2-k})</mrow>
+            </md>
+            ist. Wenn wir also in den Ausdruck von <m>\overline{S}</m> diese Ausdrücke der Coefficienten <m>\mathsf{B}_i</m> einsetzen, dann können wir aus
+            <!-- The second comma after \overline{R}' is printed doubled (", , . . ."): kept as printed (PDF 583). -->
+            <md>
+                <mrow>\overline{R},\ \overline{R}',\ ,\ldots,\ \overline{R}^{(n^2-k-1)},\ \overline{S}</mrow>
+            </md>
+            die Coefficienten <m>\mathsf{A}_1, \mathsf{A}_2, \ldots, \mathsf{A}_{n^2-k}</m> eliminiren; und da die letzte Gleichung in der Form
+            <md>
+                <mrow>\overline{S}(\mathsf{A}_1 \varphi_1 + \mathsf{A}_2 \varphi_2 + \cdots + \mathsf{A}_{n^2-k} \varphi_{n^2-k}) = \mathsf{A}_1 \psi_1 + \mathsf{A}_2 \psi_2 + \cdots + \mathsf{A}_{n^2-k} \psi_{n^2-k}</mrow>
+            </md>
+            darstellbar ist, wo die Functionen <m>\varphi</m> und <m>\psi</m> ganze rationale Differentialfunctionen von <m>y_1, y_2, \ldots</m> sind, so enthält die bei der Elimination entstammende Resultante <m>\overline{S}</m> in der ersten Ordnung, also
+            <md>
+                <mrow>\overline{S} = F(\overline{R},\ \overline{R}',\ \ldots,\ \overline{R}^{(n^2-k-1)})</mrow>
+            </md>
+            wo <m>F</m> eine rationale Function bedeutet. <mdash/>
+        </p>
+        <p>
+            Wenn die Gruppe von <m>S</m> nur eine Untergruppe von <m>R</m> ist, dann ist die algebraische Mannigfaltigkeit, welche die Gruppe von <m>S</m> definirt, als Theil in der algebraischen Mannigfaltigkeit enthalten, welche die Gruppe von <m>R</m> bestimmt. Dann dienen also zur Bestimmung der Gruppe von <m>S</m> ausser den Gleichungen <xref ref="beke-1897-eq-17"/> noch gewisse andere von der Form <xref ref="beke-1897-eq-19"/>, u. zw. wenn die Gruppe von <m>S</m> <m>k - l</m>-gliedrig ist; dann wird also diese Gruppe z. B. durch die Gleichungen
+            <md>
+                <mrow>\mathsf{A}_1 - A_1 = 0, \ldots, \mathsf{A}_{n^2-k} - A_{n^2-k} = 0;\quad \mathsf{B}_1 - B_1 = 0, \ldots, \mathsf{B}_l - B_l = 0</mrow>
+            </md>
+            bestimmt; woraus dann folgt, dass auch ausser <xref ref="beke-1897-eq-18"/> die Gleichungen bestehen müssen:
+            <!-- The coefficient letter is read as nu, in the run lambda, mu, nu of (18) and the display above; the conventions leave v/nu open (PDF 583). -->
+            <md>
+                <mrow>\mathsf{B}_i - B_i = \nu_{i1}(\mathsf{A}_1 - A_1) + \nu_{i2}(\mathsf{A}_2 - A_2) + \cdots + \nu_{i,n^2-k+l}(\mathsf{B}_l - B_l)</mrow>
+                <mrow>(i = l + 1, l + 2, \ldots)</mrow>
+            </md>
+            <!-- page 580 (PDF 584) -->
+            und wenn wir diese Ausdrücke von <m>\mathsf{B}_i</m> in <m>\overline{S}</m> einsetzen, dann wird also <m>\overline{S}</m> die <m>n^2 - k + l</m> Parameter:
+            <md>
+                <mrow>\mathsf{A}_1, \mathsf{A}_2, \ldots, \mathsf{A}_{n^2-k}, \mathsf{B}_1, \mathsf{B}_2, \ldots, \mathsf{B}_l</mrow>
+            </md>
+            enthalten, und diese Parameter können aus
+            <md>
+                <mrow>\overline{R},\ \overline{R}',\ \ldots,\ \overline{R}^{(n^2-k-1)},\ \overline{S},\ \overline{S}',\ \ldots,\ \overline{S}^{(l)}</mrow>
+            </md>
+            eliminirt werden, wodurch wir eine algebraische Gleichung zwischen diesen Grössen erhalten, in welcher <m>S^{(l)}</m> nur im ersten Grade vorkommt. Diese Resolvente ist, wie nach dem Vorgange des Herrn Vessiot zu beweisen ist, ebenfalls von den Lösungen <m>y_1, y_2, \ldots</m> der gegebenen linearen Differentialgleichung unabhängig, allein durch die Coefficienten der Gleichung ausdrückbar. <mdash/>
+        </p>
+        <p>
+            Budapest, im December 1896.
+        </p>
+    </section>
 </chapter>
