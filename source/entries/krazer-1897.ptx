@@ -1,8 +1,551 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="krazer-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 400 (PDF 404) -->
     <title>Ueber die Convergenz der Thetareihe</title>
+    <!-- Byline as printed: "Von A. Krazer in Strassburg i. E." (name in small capitals) -->
     <author>A. Krazer</author>
-    <p>
-        Not yet transcribed (printed pages 400-416).
-    </p>
+
+    <introduction>
+        <p>
+            In <xref ref="krazer-1897-section-einfach" text="custom">§ 1</xref> wird die Frage nach der Convergenz der einfach unendlichen Thetareihe beantwortet.
+            Die drei folgenden Artikel enthalten sodann eine Untersuchung über die Convergenz der <m>p</m>-fach unendlichen Thetareihe, welche Herr <em>Prym</em> und der Verf. im Jahre 1885 angestellt haben, und deren Hauptpunkte bereits früher vom Verf.<!-- Original: footnote *) --><fn><em>Krazer</em> und <em>Prym</em>, <pubtitle>Neue Grundlagen einer Theorie der allgemeinen Thetafunctionen</pubtitle>, herausg. von Krazer. Leipzig 1892, Teubner, pag. 3.</fn> mitgetheilt wurden.
+            Bei dieser hier vorliegenden Behandlung der Convergenzfrage wird die Frage nach den nothwendigen Bedingungen der Convergenz ebenso erschöpfend behandelt wie die nach den hinreichenden, und es tritt hiebei, schärfer als es sonst betont wird, zu Tage, dass, sobald man die Bedingung stellt, es solle das allgemeine Glied der Thetareihe gegen Null convergiren, wenn irgend welche der Summationsbuchstaben ihren absoluten Werthen nach über alle Grenzen wachsen, dieses Verlangen allein schon zu jener Eigenschaft der Thetareihe führt, welche nun ihrerseits die absolute Convergenz der Reihe für alle endlichen Werthe der Variablen nach sich zieht.
+            Die gegenwärtige Veröffentlichung der Untersuchung hat den Verf. veranlasst, die Untersuchungen Anderer über die Convergenz der Thetareihe einer Durchsicht zu unterwerfen.
+            Auf diese Weise ist der <xref ref="krazer-1897-section-andere-beweise" text="custom">§ 5</xref> entstanden, der eine möglichst kurze und übersichtliche Zuzammenstellung der dem Verf. bekannt gewordenen Convergenzbeweise enthält; bei einigen derselben war es möglich, den Beweisgang etwas zu vereinfachen oder die Fassung präciser zu gestalten.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="krazer-1897-section-einfach">
+        <title>Die Convergenz der einfach unendlichen Thetareihe</title>
+
+        <p>
+            Die Untersuchung über die Convergenz der einfach unendlichen Thetareihe:
+            <md>
+                \sum_{m=-\infty}^{+\infty} e^{am^2+2mw}
+            </md>
+            <!-- page 401 (PDF 405) -->
+            zerfällt in zwei Theile.
+            Im ersten Theile wird eine nothwendige Bedingung der Convergenz ermittelt; im zweiten Theile wird gezeigt, dass die gefundene nothwendige Convergenzbedingung auch hinreichend ist.
+        </p>
+
+        <p>
+            Soll eine Reihe:
+            <md>
+                \sum_{m=-\infty}^{+\infty} u_m
+            </md>
+            convergiren, und zwar in dem Sinne, dass sie aus zwei selbständigen convergenten Reihen:
+            <md>
+                \tfrac{1}{2}\, u_0 + u_1 + u_2 + \cdots + u_m + \cdots
+            </md>
+            und:
+            <md>
+                \tfrac{1}{2}\, u_0 + u_{-1} + u_{-2} + \cdots + u_{-m} + \cdots
+            </md>
+            besteht, so muss:
+            <md>
+                \lim_{m=\infty} u_{\pm m} = 0, \quad \text{also auch:} \quad \lim_{m=\infty} u_m u_{-m} = 0
+            </md>
+            sein.
+            Nun ist für die gegebene Thetareihe:
+            <md>
+                u_m u_{-m} = e^{2am^2},
+            </md>
+            und es ergibt sich daher als nothwendige Convergenzbedingung die, dass der reelle Theil <m>r</m> des Moduls <m>a = r + si</m> einen negativen Werth besitze.
+        </p>
+
+        <p>
+            Es soll jetzt weiter gezeigt werden, dass die gefundene Bedingung <m>r \lt 0</m>, ohne welche, wie wir gesehen haben, von Convergenz keine Rede sein kann, dazu hinreicht, dass die Thetareihe convergirt, und zwar für alle endlichen Werthe der Variable <m>w = u + vi</m> und absolut, d. h. so, dass auch ihre Modulreihe:
+            <md>
+                \sum_{m=-\infty}^{+\infty} e^{rm^2+2mu}
+            </md>
+            convergent ist.
+            Dieser Beweis ergibt sich aber sofort aus dem Satze:
+            <!-- Each quoted theorem encloses a display, which q cannot hold: lq/rq instead. -->
+            <lq/>Eine Reihe <m>a_0 + a_1 + a_2 + \cdots + a_m + \cdots</m> mit positiven Gliedern convergirt, wenn:
+            <md>
+                \lim_{m=\infty} \frac{a_{m+1}}{a_m} \lt 1
+            </md>
+            ist<rq/>; oder aus dem Satze:
+            <lq/>Eine Reihe <m>a_0 + a_1 + a_2 + \cdots + a_m + \cdots</m> mit positiven Gliedern convergirt, wenn:
+            <md>
+                \lim_{m=\infty} \sqrt[m]{a_m} \lt 1
+            </md>
+            ist<rq/>, wenn man beachtet, dass für die angeschriebene Modulreihe:
+            <md>
+                \frac{a_{\pm(m+1)}}{a_{\pm m}} = e^{r(2m+1)\pm 2u}, \qquad \sqrt[m]{a_{\pm m}} = e^{rm\pm 2u},
+            </md>
+            <!-- page 402 (PDF 406) -->
+            also sobald <m>r \lt 0</m>:
+            <md>
+                \lim_{m=\infty} \frac{a_{\pm(m+1)}}{a_{\pm m}} = 0, \qquad \lim_{m=\infty} \sqrt[m]{a_{\pm m}} = 0
+            </md>
+            ist.
+        </p>
+
+        <p>
+            Das Resultat der angestellten Untersuchung lautet also: <em>Die einfach unendliche Thetareihe:</em>
+            <md>
+                \vartheta(w) = \sum_{m=-\infty}^{+\infty} e^{am^2+2mw}
+            </md>
+            <em>convergirt, und zwar absolut und für jeden endlichen Werth der complexen Variable <m>w</m>, wenn der reelle Theil des Moduls <m>a = r + si</m> negativ ist.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="krazer-1897-section-notwendig">
+        <title>Die Convergenz der <m>p</m>-fach unendlichen Thetareihe. Ermittlung einer nothwendigen Convergenzbedingung</title>
+
+        <p>
+            Gegeben sei die <m>p</m>-fach unendliche Thetareihe:
+            <!-- Print defect: the page shows a_μ, a gap and a lone prime; the second μ of the subscript did not print. Read a_{μμ'} as in the next display. -->
+            <md>
+                \sum_{m_1,\cdots,m_p}^{-\infty,\cdots,+\infty} e^{\sum\limits_{\mu}\sum\limits_{\mu'} a_{\mu\mu'} m_\mu m_{\mu'} + 2\sum\limits_{\mu} m_\mu w_\mu}.
+            </md>
+        </p>
+
+        <p>
+            Eine nothwendige Bedingung für die Convergenz dieser Reihe ist die, dass das allgemeine Glied derselben gegen Null convergirt, wenn irgend welche der <m>p</m> ganzen Zahlen <m>m</m>, einerlei wie die übrigen gleichzeitig sich bewegen, ihren absoluten Werthen nach über alle Grenzen wachsen.
+            Setzt man daher im allgemeinen Gliede der Reihe an Stelle von <m>m_1, \ldots, m_p</m> das eine Mal Zahlen <m>m_1', \ldots, m_p'</m>, das andere Mal die Zahlen <m>-m_1', \ldots, -m_p'</m>, so muss, wenn die Reihe convergent sein soll, ein jeder der beiden dadurch entstehenden Ausdrücke und daher auch ihr Product:
+            <md>
+                e^{2\sum\limits_{\mu}\sum\limits_{\mu'} a_{\mu\mu'} m'_\mu m'_{\mu'}}
+            </md>
+            gegen Null convergiren, wenn irgend welche der <m>p</m> ganzen Zahlen <m>m'</m> ihren absoluten Werthen nach über alle Grenzen wachsen, und man erhält daraus, wenn man allgemein den reellen Theil des Moduls <m>a_{\mu\mu'}</m> mit <m>r_{\mu\mu'}</m> bezeichnet, als <em>nothwendige Bedingung für die Convergenz der Thetareihe die, dass der Werth des Ausdrucks:</em>
+            <md>
+                R(m_1|\cdots|m_p) = \sum_{\mu=1}^{p}\sum_{\mu'=1}^{p} r_{\mu\mu'} m_\mu m_{\mu'}
+            </md>
+            <em>gegen <m>-\infty</m> geht, wenn irgend welche der <m>p</m> ganzen Zahlen <m>m</m> ihren absoluten Werthen nach über alle Grenzen wachsen.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="krazer-1897-section-hinreichend">
+        <!-- page 403 (PDF 407) -->
+        <title>Nachweis, dass die gefundene nothwendige Convergenzbedingung auch hinreichend ist</title>
+
+        <p>
+            Es soll jetzt weiter gezeigt werden, dass die soeben gefundene Bedingung, ohne welche, wie wir gesehen haben, von Convergenz keine Rede sein kann, dazu hinreicht, dass die Thetareihe convergirt, und zwar für alle endlichen Werthe der Variablen <m>w_\mu = u_\mu + v_\mu i</m> und absolut, d. h. so, dass auch ihre Modulreihe:
+            <!-- Original: (M) -->
+            <md xml:id="krazer-1897-equation-modulreihe">
+                \sum_{m_1,\cdots,m_p}^{-\infty,\cdots,+\infty} e^{\sum\limits_{\mu}\sum\limits_{\mu'} r_{\mu\mu'} m_\mu m_{\mu'} + 2\sum\limits_{\mu} m_\mu u_\mu} \tag{M}
+            </md>
+            convergent ist.
+        </p>
+
+        <p>
+            Bei dieser Untersuchung treten gewisse Verbindungen der Grössen <m>r_{\mu\mu'}</m> auf, welche sich sämmtlich als Determinanten von der Form:
+            <md>
+                r^{(\nu)}_{\rho\sigma} = \begin{vmatrix}
+                r_{11} \amp r_{12} \amp \cdots \amp r_{1,\nu-1} \amp r_{1\sigma}\\
+                r_{21} \amp r_{22} \amp \cdots \amp r_{2,\nu-1} \amp r_{2\sigma}\\
+                \cdot \amp \cdot \amp \cdots \amp \cdot \amp \cdot\\
+                r_{\nu-1,1} \amp r_{\nu-1,2} \amp \cdots \amp r_{\nu-1,\nu-1} \amp r_{\nu-1,\sigma}\\
+                r_{\rho 1} \amp r_{\rho 2} \amp \cdots \amp r_{\rho,\nu-1} \amp r_{\rho\sigma}
+                \end{vmatrix}
+            </md>
+            darstellen lassen, wobei <m>\nu</m>, <m>\rho</m>, <m>\sigma</m> Zahlen aus der Reihe <m>1, 2, \ldots, p</m> bezeichnen, die auch theilweise oder alle einander gleich sein können.
+            Der Fall <m>\nu = 1</m> ist in der Weise aufzufassen, dass alsdann die Determinante <m>r^{(\nu)}_{\rho\sigma}</m> sich auf das einzige Element <m>r_{\rho\sigma}</m> reducirt, so dass also <m>r^{(1)}_{\rho\sigma}</m> mit <m>r_{\rho\sigma}</m> identisch ist.
+            In Folge der zwischen den Grössen <m>r</m> bestehenden Relationen <m>r_{\mu\mu'} = r_{\mu'\mu}\; (\mu, \mu' = 1, 2, \ldots, p)</m> ändert die Determinante <m>r^{(\nu)}_{\rho\sigma}</m> ihren Werth nicht, wenn man <m>\rho</m> und <m>\sigma</m> vertauscht; es ist daher stets <m>r^{(\nu)}_{\sigma\rho} = r^{(\nu)}_{\rho\sigma}</m>.
+            Beachtet man dann, dass in der Determinante <m>r^{(\nu+1)}_{\rho\sigma}\; (\nu \lt p)</m> die zu den Elementen <m>r_{\rho\sigma}</m>, <m>r_{\nu\nu}</m>, <m>r_{\nu\sigma}</m>, <m>r_{\rho\nu}</m> gehörigen Unterdeterminanten <m>\nu^{\text{ten}}</m> Grades, die mit <m>r'_{\rho\sigma}</m>, <m>r'_{\nu\nu}</m>, <m>r'_{\nu\sigma}</m>, <m>r'_{\rho\nu}</m> beziehlich bezeichnet werden sollen, mit den Determinanten <m>r^{(\nu)}_{\nu\nu}</m>, <m>r^{(\nu)}_{\rho\sigma}</m>, <m>-r^{(\nu)}_{\rho\nu}</m>, <m>-r^{(\nu)}_{\nu\sigma}</m> identisch sind, und bildet die Determinante:
+            <md>
+                \begin{vmatrix} r'_{\nu\nu} \amp r'_{\nu\sigma}\\ r'_{\rho\nu} \amp r'_{\rho\sigma} \end{vmatrix},
+            </md>
+            so erhält man auf Grund eines bekannten Satzes der Determinantentheorie, wenn man noch <m>r^{(\nu)}_{\rho\nu}</m> durch <m>r^{(\nu)}_{\nu\rho}</m> ersetzt, die im Folgenden wiederholt zur Anwendung kommende Relation:
+            <md>
+                r^{(\nu)}_{\nu\nu}\, r^{(\nu)}_{\rho\sigma} - r^{(\nu)}_{\nu\rho}\, r^{(\nu)}_{\nu\sigma} = r^{(\nu-1)}_{\nu-1,\nu-1}\, r^{(\nu+1)}_{\rho\sigma},
+            </md>
+            <!-- page 404 (PDF 408) -->
+            die für jedes <m>\nu</m> von 1 bis <m>p - 1</m> gilt, wenn man noch im Falle <m>\nu = 1</m> unter der dann auf der rechten Seite auftretenden Grösse <m>r^{(0)}_{00}</m> die Einheit versteht.
+            Diese Relation ist für die jetzt vorzunehmenden Zerlegungen der Form <m>R(m_1|\ldots|m_p)</m> stets im Auge zu behalten.
+        </p>
+
+        <p>
+            Man nehme nun an, dass die Form <m>R(m_1|\ldots|m_p)</m> die für die Convergenz der Thetareihe oben als nothwendig erkannte Bedingung erfülle, dass also ihr Werth immer gegen <m>-\infty</m> gehe, wenn irgend welche der <m>p</m> ganzen Zahlen <m>m</m> ihren absoluten Werthen nach über alle Grenzen wachsen, einerlei wie die übrigen gleichzeitig sich bewegen.
+            Dann muss speciell auch:
+            <md>
+                R(m_1|0|\ldots|0) = r_{11} m_1^2
+            </md>
+            gegen <m>-\infty</m> gehen, wenn <m>m_1</m> über alle Grenzen wächst.
+            Dies zieht aber für <m>r_{11} = r^{(1)}_{11}</m> die Bedingung <m>r^{(1)}_{11} \lt 0</m> nach sich, und man kann daher <m>R(m_1|\ldots|m_p)</m> zunächst in die Form:
+            <md>
+                <mrow>R(m_1|\ldots|m_p) \amp = r^{(1)}_{11}\Bigl(m_1 + \frac{r^{(1)}_{12}}{r^{(1)}_{11}}\, m_2 + \cdots + \frac{r^{(1)}_{1p}}{r^{(1)}_{11}}\, m_p\Bigr)^2</mrow>
+                <mrow>\amp \quad + \frac{1}{r^{(1)}_{11}} \sum_{\mu=2}^{p}\sum_{\mu'=2}^{p} r^{(2)}_{\mu\mu'}\, m_\mu m_{\mu'}</mrow>
+            </md>
+            bringen.
+            Weiter muss aber auch:
+            <md>
+                R(m_1|m_2|0|\ldots|0) = r^{(1)}_{11}\Bigl(m_1 + \frac{r^{(1)}_{12}}{r^{(1)}_{11}}\, m_2\Bigr)^2 + \frac{r^{(2)}_{22}}{r^{(1)}_{11}}\, m_2^2
+            </md>
+            gegen <m>-\infty</m> gehen, wenn man <m>m_2</m> unbegrenzt wachsen lässt und jedesmal zu dem betreffenden Werthe von <m>m_2</m> den Werth von <m>m_1</m> der Bedingung <m>0 \leq m_1 + \frac{r^{(1)}_{12}}{r^{(1)}_{11}}\, m_2 \lt 1</m> gemäss wählt.<!-- The sign printed here is ≦ (two bars below); written \leq. -->
+            Dies zieht für den Coefficienten von <m>m_2^2</m> auf der rechten Seite der letzten Gleichung die Bedingung <m>\frac{r^{(2)}_{22}}{r^{(1)}_{11}} \lt 0</m> nach sich, und man kann alsdann <m>R(m_1|\ldots|m_p)</m> in die Form:
+            <md>
+                <mrow>R(m_1|\cdots|m_p) \amp = r^{(1)}_{11}\Bigl(m_1 + \frac{r^{(1)}_{12}}{r^{(1)}_{11}}\, m_2 + \frac{r^{(1)}_{13}}{r^{(1)}_{11}}\, m_3 + \cdots + \frac{r^{(1)}_{1p}}{r^{(1)}_{11}}\, m_p\Bigr)^2</mrow>
+                <mrow>\amp \quad + \frac{r^{(2)}_{22}}{r^{(1)}_{11}}\Bigl(m_2 + \frac{r^{(2)}_{23}}{r^{(2)}_{22}}\, m_3 + \cdots + \frac{r^{(2)}_{2p}}{r^{(2)}_{22}}\, m_p\Bigr)^2</mrow>
+                <mrow>\amp \quad + \frac{1}{r^{(2)}_{22}} \sum_{\mu=3}^{p}\sum_{\mu'=3}^{p} r^{(3)}_{\mu\mu'}\, m_\mu m_{\mu'}</mrow>
+            </md>
+            bringen.
+            Weiter muss aber auch:
+            <!-- page 405 (PDF 409) -->
+            <md>
+                <mrow>R(m_1|m_2|m_3|0|\cdots|0) \amp = r^{(1)}_{11}\Bigl(m_1 + \frac{r^{(1)}_{12}}{r^{(1)}_{11}}\, m_2 + \frac{r^{(1)}_{13}}{r^{(1)}_{11}}\, m_3\Bigr)^2</mrow>
+                <mrow>\amp \quad + \frac{r^{(2)}_{22}}{r^{(1)}_{11}}\Bigl(m_2 + \frac{r^{(2)}_{23}}{r^{(2)}_{22}}\, m_3\Bigr)^2 + \frac{r^{(3)}_{33}}{r^{(2)}_{22}}\, m_3^2</mrow>
+            </md>
+            gegen <m>-\infty</m> gehen, wenn man <m>m_3</m> unbegrenzt wachsen lässt und jedesmal zu dem betreffenden Werthe von <m>m_3</m> zunächst den Werth von <m>m_2</m> der Bedingung <m>0 \leq m_2 + \frac{r^{(2)}_{23}}{r^{(2)}_{22}}\, m_3 \lt 1</m> und alsdann den Werth von <m>m_1</m> der Bedingung <m>0 \leq m_1 + \frac{r^{(1)}_{12}}{r^{(1)}_{11}}\, m_2 + \frac{r^{(1)}_{13}}{r^{(1)}_{11}}\, m_3 \lt 1</m> gemäss wählt,<!-- As printed: comma, then "Dies" with a capital. -->
+            Dies zieht aber für den Coefficienten von <m>m_3^2</m> auf der rechten Seite der letzten Gleichung die Bedingung <m>\frac{r^{(3)}_{33}}{r^{(2)}_{22}} \lt 0</m> nach sich.
+            Fährt man so fort, so ergibt sich schliesslich für <m>R(m_1|\ldots|m_p)</m>, immer unter der Voraussetzung, dass es die am Ende des vorigen Artikels angegebene zur Convergenz der Thetareihe nothwendige Bedingung erfüllt, die Darstellung<!-- Original: footnote *) --><fn>Vergl. <em>Jacobi</em>, <articletitle>Ueber eine elementare Transformation eines in Bezug auf jedes von zwei Variablen-Systemen linearen und homogenen Ausdrucks</articletitle>. <pubtitle>Gesammelte Werke</pubtitle>. Bd. 3, p. 583.</fn>:
+            <md>
+                <mrow>R(m_1|\cdots|m_p) \amp = r^{(1)}_{11}\Bigl(m_1 + \frac{r^{(1)}_{12}}{r^{(1)}_{11}}\, m_2 + \cdots + \frac{r^{(1)}_{1,p-1}}{r^{(1)}_{11}}\, m_{p-1} + \frac{r^{(1)}_{1p}}{r^{(1)}_{11}}\, m_p\Bigr)^2</mrow>
+                <mrow>\amp \quad + \frac{r^{(2)}_{22}}{r^{(1)}_{11}}\Bigl(m_2 + \cdots + \frac{r^{(2)}_{2,p-1}}{r^{(2)}_{22}}\, m_{p-1} + \frac{r^{(2)}_{2p}}{r^{(2)}_{22}}\, m_p\Bigr)^2</mrow>
+                <mrow>\amp \quad + \cdot\;\cdot\;\cdot\;\cdot\;\cdot\;\cdot\;\cdot\;\cdot\;\cdot\;\cdot\;\cdot\;\cdot\;\cdot\;\cdot</mrow>
+                <mrow>\amp \quad + \frac{r^{(p-1)}_{p-1,p-1}}{r^{(p-2)}_{p-2,p-2}}\Bigl(m_{p-1} + \frac{r^{(p-1)}_{p-1,p}}{r^{(p-1)}_{p-1,p-1}}\, m_p\Bigr)^2</mrow>
+                <mrow>\amp \quad + \frac{r^{(p)}_{pp}}{r^{(p-1)}_{p-1,p-1}}\, (m_p)^2,</mrow>
+            </md>
+            und man hat zugleich gesehen, dass die <m>p</m> auf der rechten Seite der letzten Gleichung vor den Klammern stehenden Coefficienten:
+            <md>
+                r^{(1)}_{11}, \quad \frac{r^{(2)}_{22}}{r^{(1)}_{11}}, \quad \ldots, \quad \frac{r^{(p-1)}_{p-1,p-1}}{r^{(p-2)}_{p-2,p-2}}, \quad \frac{r^{(p)}_{pp}}{r^{(p-1)}_{p-1,p-1}}
+            </md>
+            sämmtlich negative Werthe haben.
+        </p>
+
+        <p>
+            Ein jeder der <m>p</m> den einzelnen Zeilen entsprechenden Summanden, aus denen sich die rechte Seite der letzten Gleichung zusammensetzt, ist das Product zweier Factoren, von denen der erste eine negative Grösse,
+            <!-- page 406 (PDF 410) -->
+            der zweite das Quadrat einer reellen Grösse ist, und es kann daher keiner dieser Summanden jemals positiv werden, welche Werthe die ganzen Zahlen <m>m</m> auch annehmen mögen.
+            In Folge dessen kann der Werth von <m>R(m_1|\ldots|m_p)</m> niemals den Werth des in der <m>p^{\text{ten}}</m> Zeile stehenden Summanden überschreiten, und es besteht daher, wenn man noch zur Vereinfachung die Determinante <m>r^{(p)}_{pp}</m>, die mit der Determinante <m>\Sigma \pm r_{11} r_{22} \ldots r_{pp}</m> der quadratischen Form <m>R(m_1|\ldots|m_p)</m> identisch ist, mit <m>\Delta</m>, die Determinante <m>r^{(p-1)}_{p-1,p-1}</m>, insofern sie die zu dem Elemente <m>r_{pp}</m> gehörige Unterdeterminante <m>p - 1^{\text{ten}}</m> Grades der Determinante <m>\Delta</m> ist, mit <m>\rho_{pp}</m> bezeichnet, die Beziehung:
+            <!-- Here and below, the relation sign printed as "<" with a double bar above it (⋜) is written \leq. -->
+            <md>
+                R(m_1|\ldots|m_p) \leq \frac{\Delta}{\rho_{pp}}\, m_p^2, \qquad \frac{\Delta}{\rho_{pp}} \lt 0.
+            </md>
+        </p>
+
+        <p>
+            Nun besitzt aber bei der Form <m>R(m_1|\ldots|m_p)</m> keine der Zahlen <m>m</m> einen Vorzug vor den anderen, und es besteht daher, vorausgesetzt immer, dass <m>R(m_1|\ldots|m_p)</m> die angegebene Bedingung erfüllt, für jedes <m>\nu</m> von 1 bis <m>p</m> die Beziehung:
+            <md>
+                R(m_1|\ldots|m_p) \leq \frac{\Delta}{\rho_{\nu\nu}}\, m_\nu^2, \qquad \frac{\Delta}{\rho_{\nu\nu}} \lt 0,
+            </md>
+            wobei <m>\rho_{\nu\nu}</m> die zu dem Elemente <m>r_{\nu\nu}</m> gehörige Unterdeterminante <m>p - 1^{\text{ten}}</m> Grades der Determinante <m>\Delta = \Sigma \pm r_{11} r_{22} \ldots r_{pp}</m> bezeichnet.
+            Setzt man hierin an Stelle von <m>\nu</m> der Reihe nach die Zahlen <m>1, 2, \ldots, p</m> und addirt die <m>p</m> so entstandenen Relationen zu einander, so erhält man zunächst:
+            <md>
+                p\, R(m_1|\ldots|m_p) \leq \sum_{\nu=1}^{p} \frac{\Delta}{\rho_{\nu\nu}}\, m_\nu^2
+            </md>
+            und weiter, indem man linke und rechte Seite dieser letzten Relation durch <m>p</m> dividirt, gleichzeitig durch Abkürzung:
+            <md>
+                \frac{1}{p}\, \frac{\Delta}{\rho_{\nu\nu}} = -k_\nu \quad (\nu = 1, 2, \ldots, p)
+            </md>
+            und für <m>R(m_1|\ldots|m_p)</m> das setzt, was es bedeutet, die Beziehung:
+            <md>
+                \sum_{\mu=1}^{p}\sum_{\mu'=1}^{p} r_{\mu\mu'} m_\mu m_{\mu'} \leq -\sum_{\nu=1}^{p} k_\nu m_\nu^2,
+            </md>
+            wobei die <m>k</m> sämmtlich positive reelle Grössen bezeichnen.
+        </p>
+
+        <p>
+            Auf Grund der zuletzt gewonnenen Beziehung ergibt sich aber sofort die Convergenz der gegebenen Modulreihe <m>M</m>, indem man diese mit dem Producte der <m>p</m> einfach unendlichen, für jeden endlichen Werth der <m>u</m> convergenten Reihen:
+            <!-- page 407 (PDF 411) -->
+            <md>
+                \sum_{m_\nu=-\infty}^{+\infty} e^{-k_\nu m_\nu^2 + 2m_\nu u_\nu} \qquad (\nu = 1, 2, \ldots, p)
+            </md>
+            vergleicht.
+        </p>
+
+        <p>
+            Damit ist aber bewiesen, dass die im vorigen Artikel ermittelte nothwendige Convergenzbedingung in der That auch dazu hinreicht, dass die Thetareihe convergirt und zwar für alle Werthe der <m>w</m> und absolut, d. h. so, dass auch ihre Modulreihe convergent ist.<!-- A speck follows "w" on the page; not a stop. -->
+        </p>
+
+        <p>
+            Das Resultat der angestellten Untersuchung lautet also: <em>Die <m>p</m>-fach unendliche Thetareihe:</em>
+            <md>
+                \vartheta(w_1|\ldots|w_p) = \sum_{m_1,\cdots,m_p}^{-\infty,\cdots,+\infty} e^{\sum\limits_{\mu}\sum\limits_{\mu'} a_{\mu\mu'} m_\mu m_{\mu'} + 2\sum\limits_{\mu} m_\mu w_\mu}
+            </md>
+            <em>convergirt und zwar absolut und für alle endlichen Werthe der complexen Variablen <m>w_1, \ldots, w_p</m>, wenn der Werth des mit den reellen Theilen <m>r_{\mu\mu'}</m> der Moduln <m>a_{\mu\mu'}</m> gebildeten Ausdrucks:</em>
+            <md>
+                R(m_1|\ldots|m_p) = \sum_{\mu=1}^{p}\sum_{\mu'=1}^{p} r_{\mu\mu'} m_\mu m_{\mu'}
+            </md>
+            <em>gegen <m>-\infty</m> geht, wenn irgend welche der <m>p</m> ganzen Zahlen <m>m</m> ihren absoluten Werthen nach über alle Grenzen wachsen, einerlei, wie die übrigen sich gleichzeitig bewegen.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="krazer-1897-section-andere-formen">
+        <title>Andere Formen für die Convergenzbedingung</title>
+
+        <p>
+            Die für <m>R(m_1|\ldots|m_p)</m> gefundene, zur Convergenz der <m>p</m>-fach unendlichen Thetareihe nothwendige und hinreichende Bedingung kann durch ein System von Bedingungen, welche sich ausschliesslich auf die Coefficienten <m>r</m> der Form <m>R(m_1|\ldots|m_p)</m> beziehen, ersetzt werden.
+            Erfüllt nämlich die Form <m>R(m_1|\ldots|m_p)</m> die angegebene Bedingung, so bestehen immer, wie früher gezeigt wurde, die <m>p</m> Ungleichheiten:
+            <md>
+                r^{(1)}_{11} \lt 0, \quad \frac{r^{(2)}_{22}}{r^{(1)}_{11}} \lt 0, \quad \ldots, \quad \frac{r^{(p)}_{pp}}{r^{(p-1)}_{p-1,p-1}} \lt 0.
+            </md>
+        </p>
+
+        <p>
+            Es gilt aber auch das Umgekehrte.
+            Genügen nämlich die Coefficienten <m>r</m> irgend einer Form <m>R(m_1|\ldots|m_p)</m> diesen <m>p</m> Ungleichheiten, so lässt sich diese zunächst immer in der früher angegebenen Weise zerlegen.
+            Bei dieser Zerlegung ist aber die Determinante der <m>p</m> auf der rechten Seite vorkommenden, in Klammern eingeschlossenen homogenen linearen Functionen der Zahlen <m>m_1, \ldots, m_p</m> von Null verschieden (sie hat, wie unmittelbar zu sehen, den Werth Eins), und
+            <!-- page 408 (PDF 412) -->
+            es entsprechen daher endlichen Werthen dieser Functionen immer auch endliche Werthe der ganzen Zahlen <m>m</m>.
+            Wachsen daher irgend welche der <m>p</m> ganzen Zahlen <m>m</m>, einerlei wie die übrigen gleichzeitig sich bewegen, ihren absoluten Werthen nach über alle Grenzen, so muss wenigstens eine der genannten Functionen ihrem absoluten Werthe nach über alle Grenzen wachsen, und der Werth von <m>R(m_1|\cdots|m_p)</m> geht dann gegen <m>-\infty</m>, da die vor den Quadraten dieser Functionen stehenden Coefficienten sämmtlich negativ sind.
+            Jede Form <m>R(m_1|\cdots|m_p)</m>, deren Coefficienten <m>r</m> den <m>p</m> aufgestellten Ungleichheiten genügen, erfüllt daher immer auch die oben angegebene <em>zur Convergenz der <m>p</m>-fach unendlichen Thetareihe nothwendige und hinreichende Bedingung</em>, und es kann daher diese Bedingung <em>durch das System der <m>p</m> Bedingungen:</em>
+            <md>
+                r^{(1)}_{11} \lt 0, \ \frac{r^{(2)}_{22}}{r^{(1)}_{11}} \lt 0, \ldots, \ \frac{r^{(p)}_{pp}}{r^{(p-1)}_{p-1,p-1}} \lt 0,
+            </md>
+            oder was dasselbe, <em>durch das System der <m>p</m> Bedingungen:</em>
+            <md>
+                (-1)^\nu r^{(\nu)}_{\nu\nu} \gt 0 \qquad (\nu = 1, 2, \ldots, p)
+            </md>
+            <em>ersetzt werden.</em>
+        </p>
+
+        <p>
+            Der gefundenen Convergenzbedingung soll endlich noch eine andere Form gegeben werden.
+            Zu dem Ende betrachte man die mit Hülfe der Coefficienten <m>r</m> der Form <m>R(m_1|\ldots|m_p)</m> gebildete quadratische Form:
+            <md>
+                R(x_1|\cdots|x_p) = \sum_{\mu=1}^{p}\sum_{\mu'=1}^{p} r_{\mu\mu'} x_\mu x_{\mu'},
+            </md>
+            bei der die <m>x</m> unabhängige reelle Veränderliche bezeichnen sollen.
+            Diese Form lässt sich dann, wenn <m>R(m_1|\cdots|m_p)</m> die angegebene Bedingung erfüllt, oder, was dasselbe, wenn die Coefficienten <m>r</m> den <m>p</m> aufgestellten Ungleichheiten genügen, in derselben Weise zerlegen, wie vorher <m>R(m_1|\cdots|m_p)</m>; man braucht in der früheren die betreffende Zerlegung darstellenden Gleichung, die eine identische ist, und also gilt, was auch die Buchstaben <m>m</m> bedeuten, nur die Buchstaben <m>m</m> durch die Buchstaben <m>x</m> zu ersetzen.
+            Diese Zerlegung zeigt dann, dass die Form <m>R(x_1|\cdots|x_p)</m> eine negative quadratische Form ist, oder, was dasselbe sagt, stets einen negativen Werth hat, wenn nicht gleichzeitig <m>x_1 = 0</m>, <m>x_2 = 0, \ldots, x_p = 0</m> ist.
+            Da nämlich die <m>p</m> bei der Zerlegung auftretenden vor den Klammern stehenden Coefficienten sämmtlich negativ sind, so kann die Form einen positiven Werth überhaupt nicht, den Werth Null aber nur dann annehmen, wenn die <m>p</m> in den Klammern stehenden homogenen linearen Functionen der <m>x</m> gleichzeitig verschwinden.
+            Dies letztere aber ist, da die Determinante derselben, wie vorher erwähnt, vor Null verschieden ist, nur
+            <!-- page 409 (PDF 413) -->
+            dann möglich, wenn alle Grössen <m>x</m> gleichzeitig verschwinden.
+            Bezeichnet umgekehrt <m>R(x_1|\cdots|x_p)</m> eine negative quadratische Form, so kann man dieselbe in der nämlichen Weise zerlegen, wie es früher mit der Form <m>R(m_1|\cdots|m_p)</m> geschehen ist; man braucht dazu nur der Reihe nach die Formen <m>R(x_1|0|\cdots|0)</m>, <m>R(x_1|x_2|0|\cdots|0)</m>, <m>\cdots</m> zu betrachten und festzuhalten, dass eine jede dieser Formen, sobald nicht die sämmtlichen darin vorkommenden Grössen <m>x</m> Null sind, negativ sein muss.
+            Bei dieser Zerlegung ergeben sich dann für die vor den runden Klammern stehenden Coefficienten wieder die vorher aufgestellten Ungleichheiten, und es erfüllt daher die zu <m>R(x_1|\cdots|x_p)</m> gehörige Form <m>R(m_1|\cdots|m_p)</m> stets die vorher angegebene <em>zur Convergenz der <m>p</m>-fach unendlichen Thetareihe nothwendige und hinreichende Bedingung.</em>
+            Diese Bedingung kann daher auch <em>durch die Bedingung, dass <m>R(x_1|\cdots|x_p)</m> eine negative quadratische Form ist, ersetzt werden.</em>
+        </p>
+
+        <p>
+            Das Endresultat der ganzen bisherigen Untersuchung lässt sich nun endlich, wie folgt aussprechen: <em>Die <m>p</m>-fach unendliche Thetareihe:</em>
+            <md>
+                \vartheta(w_1|\cdots|w_p) = \sum_{m_1,\cdots,m_p}^{-\infty,\cdots,+\infty} e^{\sum\limits_{\mu}\sum\limits_{\mu'} a_{\mu\mu'} m_\mu m_{\mu'} + 2\sum\limits_{\mu} m_\mu w_\mu}
+            </md>
+            <em>convergirt, und zwar absolut und für alle endlichen Werthe der complexen Variablen <m>w_1, \ldots, w_p</m>, wenn die mit den reellen Theilen <m>r_{\mu\mu'}</m> der Moduln <m>a_{\mu\mu'}</m> gebildete quadratische Form:</em>
+            <md>
+                \sum_{\mu=1}^{p}\sum_{\mu'=1}^{p} r_{\mu\mu'} x_\mu x_{\mu'}
+            </md>
+            <em>eine negative Form ist. Diese Bedingung ist dann aber auch nur dann erfüllt, wenn die Coefficienten <m>r_{\mu\mu'}</m> den <m>p</m> Ungleichheiten:</em>
+            <md>
+                (-1)^\nu r^{(\nu)}_{\nu\nu} \gt 0 \qquad (\nu = 1, 2, \ldots, p)
+            </md>
+            <em>genügen.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="krazer-1897-section-andere-beweise">
+        <title>Andere Convergenzbeweise</title>
+
+        <introduction>
+            <p>
+                Der erste Theil der Convergenzuntersuchung, welcher den Nachweis enthält, dass das Negativsein der Form:
+                <md>
+                    R(x_1|\cdots|x_p) = \sum_{\mu=1}^{p}\sum_{\mu'=1}^{p} r_{\mu\mu'} x_\mu x_{\mu'}
+                </md>
+                eine zur Convergenz der Thetareihe in der Art nothwendige Bedingung ist, dass ohne ihr Erfülltsein das allgemeine Glied der Reihe nicht gegen Null convergirt, wenn irgend welche der Summationsbuchstaben ihren absoluten Werthen nach über alle Grenzen wachsen, ist wenig
+                <!-- page 410 (PDF 414) -->
+                bearbeitet worden.
+                Dem Verf. ist nur jener Beweis bekannt, welchen Herr <em>Weierstrass</em> hiefür in seinen Vorlesungen<!-- Original: footnote *) --><fn>Vorlesungen über die Theorie der hyperelliptischen Functionen. W. S. 81, 82.</fn> gegeben hat; derselbe lässt sich kurz so angeben.
+            </p>
+
+            <p>
+                Gäbe es reelle Grössen <m>x</m>, für welche <m>R(x_1|\cdots|x_p) \gt 0</m> wäre, so gäbe es auch rationale und daher auch ganze Zahlen, für welche dies stattfindet.
+                Wäre dann aber <m>R(m_1|\cdots|m_p) \gt 0</m>, so würde <m>R(km_1|\cdots|km_p)</m> mit <m>k</m> über alle Grenzen wachsen.
+                Zur Convergenz der Thetareihe ist also jedenfalls nothwendig, dass <m>R(x_1|\cdots|x_p)</m> für kein reelles Werthesystem der <m>x</m> positiv ist; dann sind aber nur zwei Fälle möglich, entweder ist die Form <m>R(x_1|\cdots|x_p)</m>, wie bewiesen werden soll, eine ordinäre negative Form, oder sie ist singulär, in der Weise, dass sie in Quadrate linearer Formen zerlegt, als Summe von <m>q</m>, <m>q \lt p</m>, negativen Quadraten erscheint.
+                Dass aber auch bei letzterer Annahme die Reihe nicht convergiren kann, zeigt der Hülfssatz<!-- Original: footnote **) --><fn>Zum Beweise dieses Hülfssatzes vergl. <em>Jacobi</em>, <articletitle>De functionibus duarum variabilium quadrupliciter periodicis, quibus theoria transcendentium Abelianarum innititur</articletitle>. <pubtitle>Ges. Werke</pubtitle> Bd. II, pag. 29; auch <em>Clebsch</em> und <em>Gordan</em>, <pubtitle>Theorie der Abel'schen Functionen</pubtitle>. Leipzig 1866, pag. 130.<!-- A speck after "quadrupliciter" on the page; not a character. --></fn>: Man kann zu <m>q</m>, <m>q \lt p</m>, linearen Formen von <m>p</m> Variablen <m>x</m> mit reellen Coefficienten die <m>x</m> als ganze Zahlen so bestimmen, dass jede dieser Formen dem absoluten Werthe nach kleiner wird als eine vorgegebene beliebig kleine Grösse, während mindestens eine der Zahlen <m>x</m> grösser ist als eine vorgegebene beliebig grosse positive ganze Zahl.
+            </p>
+
+            <p>
+                Der zweite Theil der Convergenzuntersuchung, welcher den Nachweis enthält, dass das Negativsein der Form <m>R(x_1|\cdots|x_p)</m> eine zur absoluten Convergenz der Thetareihe für alle endlichen <m>w</m> hinreichende Bedingung ist, hat dagegen vielfache Bearbeitung gefunden.
+                Die zahlreichen Beweise lassen sich in zwei Classen eintheilen; die Beweise der ersten Classe erbringen, ebenso wie der vom Verf. oben mitgetheilte, den gewünschten Nachweis dadurch, dass sie die Modulreihe <m>M</m> der <m>p</m>-fach unendlichen Thetareihe mit dem Producte von <m>p</m> einfach unendlichen Reihen vergleichen; die Beweise der zweiten Classe dagegen dadurch, dass sie die Modulreihe <m>M</m> durch gruppenweises Zusammenfassen ihrer Glieder mit einer einzigen einfach unendlichen Reihe vergleichen.
+            </p>
+        </introduction>
+
+        <!-- Original: unnumbered heading "Beweise der ersten Classe." (spaced type), PDF 414 -->
+        <subsection xml:id="krazer-1897-subsection-erste-classe">
+            <title>Beweise der ersten Classe</title>
+
+            <p>
+                Bei dem nur für <m>p = 2</m> angegebenen <em>Rosenhain</em>'schen Beweise<!-- Original: footnote ***), running from PDF 414 onto PDF 415 --><fn><em>Rosenhain</em>, <articletitle>Mémoire sur les fonctions de deux variables et à quatre périodes qui sont les inverses des intégrales ultra-elliptiques de la premièe classe</articletitle>. (<pubtitle>Mémoires présentés par divers savants à l'académie des sciences de l'institut national de France</pubtitle>. Sc. math. et phys. t. XI, pag. 387; oder die deutsche Ausgabe in <pubtitle>Ostwald's Klassikern der exacten Wissenschaften</pubtitle> Nr. 65, pag. 29); siehe auch: <em>Krause</em>, <pubtitle>die Transformation der hyperelliptischen Functionen erster Ordnung</pubtitle>. Leipzig 1886, pag. 1.</fn> wird die Convergenz der 2-fach unendlichen Reihe:
+                <!-- page 411 (PDF 415) -->
+                <md>
+                    \sum_{m_1, m_2}^{-\infty,\cdots,+\infty} e^{r_{11} m_1^2 + 2r_{12} m_1 m_2 + r_{22} m_2^2 + 2m_1 u_1 + 2m_2 u_2}
+                </md>
+                bewiesen, indem dieselbe auf Grund der aus den beiden Identitäten:
+                <md>
+                    <mrow>r_{11} m_1^2 + 2r_{12} m_1 m_2 + r_{22} m_2^2 \amp = \frac{(r_{11} m_1 + r_{12} m_2)^2}{r_{11}} + \frac{r_{11} r_{22} - r_{12}^2}{r_{11}}\, m_2^2</mrow>
+                    <mrow>\amp = \frac{(r_{12} m_1 + r_{22} m_2)^2}{r_{22}} + \frac{r_{11} r_{22} - r_{12}^2}{r_{22}}\, m_1^2</mrow>
+                </md>
+                unter den Bedingungen <m>r_{11} \lt 0</m>, <m>r_{11} r_{22} - r_{12}^2 \gt 0</m> folgenden Ungleichung:
+                <!-- A speck between "+" and "2r_{12}" on the page; not a character. -->
+                <md>
+                    r_{11} m_1^2 + 2r_{12} m_1 m_2 + r_{22} m_2^2 \leq \frac{r_{11} r_{22} - r_{12}^2}{2r_{22}}\, m_1^2 + \frac{r_{11} r_{22} - r_{12}^2}{2r_{11}}\, m_2^2
+                </md>
+                mit dem Producte der beiden unter den angegebenen Bedingungen convergenten Reihen:
+                <md>
+                    <mrow>\sum_{m_1=-\infty}^{+\infty} e^{\frac{r_{11} r_{22} - r_{12}^2}{2r_{22}}\, m_1^2 + 2m_1 u_1},</mrow>
+                    <mrow>\sum_{m_2=-\infty}^{+\infty} e^{\frac{r_{11} r_{22} - r_{12}^2}{2r_{11}}\, m_2^2 + 2m_2 u_2}</mrow>
+                </md>
+                verglichen wird.
+                Man sieht, dass der vom Verf. oben mitgetheilte Beweis die Verallgemeinerung des <em>Rosenhain</em>'schen ist, mit dem er für <m>p = 2</m> identisch wird.
+            </p>
+
+            <p>
+                Von Herrn <em>Weierstrass</em><!-- Original: footnote *) --><fn>Vorlesungen über die Theorie der hyperelliptischen Functionen. W. S. 81, 82; siehe auch: <em>Stahl</em>, <pubtitle>Theorie der Abel'schen Functionen</pubtitle>, Leipzig 1896, pag. 204.</fn> rührt der folgende Beweis her: Geht die Form <m>R(x_1|\cdots|x_p)</m> durch eine orthogonale Substitution in <m>-\sum\limits_{\nu} k_\nu y_\nu^2</m> über, und wird mit <m>k</m> die kleinste der <m>p</m> positiven Grössen <m>k_1, \ldots, k_p</m> bezeichnet, so ist für alle reellen Werthe der <m>x</m>:
+                <md>
+                    R(x_1|\cdots|x_p) \leq -k \sum_{\nu=1}^{p} y_\nu^2,
+                </md>
+                <!-- page 412 (PDF 416) -->
+                oder, da wegen der Orthogonalität der Substitution <m>\sum\limits_{\nu} y_\nu^2 = \sum\limits_{\nu} x_\nu^2</m> ist, auch:
+                <!-- Original: (k). A speck over x_p on the page. -->
+                <md xml:id="krazer-1897-equation-k">
+                    R(x_1|\cdots|x_p) \leq -k \sum_{\nu=1}^{p} x_\nu^2. \tag{k}
+                </md>
+                Auf Grund dieser Ungleichung ergiebt sich aber die Convergenz der Modulreihe <m>M</m> sofort, indem man diese mit dem Producte der <m>p</m> einfach unendlichen convergenten Reihen:
+                <md>
+                    \sum_{m_\nu=-\infty}^{+\infty} e^{-k m_\nu^2 + 2m_\nu u_\nu} \qquad (\nu = 1, 2, \ldots, p)
+                </md>
+                vergleicht.
+            </p>
+
+            <p>
+                Weniger einfach ist ein auf derselben Grundlage ruhender Beweis von Herrn Thomae<!-- Original: footnote *) --><fn><em>Thomae</em>, <pubtitle>Sammlung von Formeln, welche bei Anwendung der elliptischen und Rosenhain'schen Functionen gebraucht werden</pubtitle>. Halle 1876, pag. 22.<!-- "welche": the c is worn and looks like e on the page. --></fn>.
+            </p>
+
+            <p>
+                Herr <em>Christoffel</em><!-- Original: footnote **) --><fn><em>Christoffel</em>, <articletitle>Die Convergenz der Jacobi'schen <m>\vartheta</m>-Reihe mit den Moduln Riemann's</articletitle>. <pubtitle>Vierteljahrsschrift der naturf. Gesellschaft in Zürich</pubtitle>. Jahrg. XLI (1896), pag. 3.</fn> hat die Ungleichung <xref ref="krazer-1897-equation-k" text="custom">(k)</xref> auf folgende Weise abgeleitet: Man bezeichne mit <m>-k</m> den grössten Werth, den die Form <m>R(x_1|\cdots|x_p)</m> für alle jene Werthesysteme <m>x_1, \cdots, x_p</m> annimmt, für welche <m>\sum\limits_{\nu} x_\nu^2 = 1</m> ist.
+                Für ein beliebiges Werthesystem <m>x_1, \ldots, x_p</m>, für welches <m>\sum\limits_{\nu} x_\nu^2 = s^2</m> sei, ist dann <m>R(x_1|\cdots|x_p) \leq -ks^2</m>, woraus sofort, indem man <m>s^2</m> durch <m>\sum\limits_{\nu} x_\nu^2</m> ersetzt, die Ungleichung <xref ref="krazer-1897-equation-k" text="custom">(k)</xref> folgt.
+            </p>
+
+            <p>
+                Noch einfacher kann mau, wie Herr <em>Prym</em> in einer Vorlesung angegeben hat, zu der Ungleichung <xref ref="krazer-1897-equation-k" text="custom">(k)</xref> durch die Ueberlegung gelangen, dass die Form <m>R(x_1|\ldots|x_p)</m>, wenn sie eine negative ist (was stets und nur unter den <m>p</m> Bedingungen <m>(-1)^\nu r^{(\nu)}_{\nu\nu} \gt 0</m> der Fall ist), auch eine solche bleibt, wenn man allgemein <m>r_{\mu\mu'}</m> durch <m>r_{\mu\mu'} + \delta_{\mu\mu'} k</m> ersetzt, wo <m>\delta_{\mu\mu'} = \begin{array}{l} 1, \text{ wenn } \mu' = \mu,\\ 0, \text{ wenn } \mu' \gtrless \mu, \end{array}</m> ist und <m>k</m> eine hinreichend klein gewählte positive Grösse bezeichnet; es ist dann für alle reellen Werthe der <m>x</m>:
+                <md>
+                    \sum_{\mu=1}^{p}\sum_{\mu'=1}^{p} (r_{\mu\mu'} + \delta_{\mu\mu'} k)\, x_\mu x_{\mu'} \lt 0
+                </md>
+                oder:
+                <md>
+                    R(x_1|\cdots|x_p) \lt -k \sum_{\nu=1}^{p} x_\nu^2.
+                </md>
+            </p>
+
+            <p>
+                <!-- page 413 (PDF 417) -->
+                In die erste Classe gehört endlich der folgende von Hrn. v. <em>Dalwigk</em><!-- Original: footnote *) --><fn>v. <em>Dalwigk</em>, <articletitle>Beiträge zur Theorie der Thetafunctionen von <m>p</m> Variabeln</articletitle>. <pubtitle>Nova Acta der Ksl. Leop.-Carol. D. Akademie der Naturf.</pubtitle> Bd. 57, pag. 232.</fn> mitgetheilte Beweis: Da der Ausdruck:
+                <md>
+                    (m_1^2 + \Theta) \cdots (m_p^2 + \Theta)\, e^{\sum\limits_{\mu}\sum\limits_{\mu'} r_{\mu\mu'} m_\mu m_{\mu'} + 2\sum\limits_{\mu} m_\mu u_\mu},
+                </md>
+                bei dem <m>\Theta</m> ein echter Bruch sein mag, für kein endliches Werthesystem der <m>m</m> unendlich, und unter der Voraussetzung, dass die Form <m>R(x_1|\ldots|x_p)</m> eine negative ist, Null wird, wenn irgend welche der <m>m</m> ihrem absoluten Werthe nach über alle Grenzen wachsen, so hat er für alle möglichen Werthesysteme der <m>m</m> eine obere Grenze und es ist, wenn diese mit <m>g</m> bezeichnet wird, stets:
+                <md>
+                    e^{\sum\limits_{\mu}\sum\limits_{\mu'} r_{\mu\mu'} m_\mu m_{\mu'} + 2\sum\limits_{\mu} m_\mu u_\mu} \leq \frac{g}{(m_1^2 + \Theta) \cdots (m_p^2 + \Theta)}.
+                </md>
+                Auf Grund dieser Ungleichung ergiebt sich aber sofort die Convergenz der Modulreihe <m>M</m>, indem man diese mit dem Producte der <m>p</m> einfach unendlichen convergenten Reihen:
+                <md>
+                    \sum_{m_\nu=-\infty}^{+\infty} \frac{1}{m_\nu^2 + \Theta} \qquad (\nu = 1, 2, \ldots, p)
+                </md>
+                vergleicht.
+            </p>
+        </subsection>
+
+        <!-- Original: unnumbered heading "Beweise der zweiten Classe." (spaced type), PDF 417 -->
+        <subsection xml:id="krazer-1897-subsection-zweite-classe">
+            <title>Beweise der zweiten Classe</title>
+
+            <p>
+                Der <em>Riemann</em>'sche<!-- Original: footnote **) --><fn><em>Riemann</em>, <articletitle>Convergenz der <m>p</m>-fach unendlichen Theta-Reihe</articletitle>. <pubtitle>Ges. math. Werke</pubtitle>. Leipzig 1876, pag. 452.</fn> Beweis benützt einen Hülfssatz, der in der Fassung des Herrn <em>Hurwitz</em><!-- Original: footnote ***) --><fn><em>Hurwitz</em>, <articletitle>Ueber Riemann's Convergenzcriterium</articletitle>. <pubtitle>Math. Ann.</pubtitle> Bd. 44, pag. 83.</fn> folgendermassen lautet: <!-- The page prints no opening quotation mark here, only the closing one after "vergirt."; marked up as one quotation. --><q>Es sei <m>b</m> eine endliche Grösse, <m>x</m> eine Variable, die nur die Werthe, welche gleich oder grösser als <m>b</m> sind, annehmen soll. Sind nun <m>f(x)</m> und <m>g(x)</m> zwei Functionen, die beständig positiv sind, und von denen die erste mit wachsendem <m>x</m> abnimmt, die zweite (bis ins Unendliche) zunimmt, und ist die Anzahl der Glieder einer Reihe mit positiven Gliedern, die gleich oder grösser als <m>f(x)</m> sind, gleich oder kleiner als <m>g(x)</m>, so convergirt die Reihe, wenn das Integral <m>\int_b^\infty f(x)\, g'(x)\, dx</m> convergirt.</q>
+                Um die Convergenz der Modulreihe <m>M</m> auf Grund dieses Hülfssatzes zu beweisen, bringe man das allgemeine Glied derselben, indem man <m>p</m> reelle Grössen <m>t_\mu</m> durch die Gleichungen:
+                <!-- page 414 (PDF 418) -->
+                <md>
+                    u_\mu = \sum_{\mu'=1}^{p} r_{\mu\mu'} t_{\mu'} \qquad (\mu = 1, 2, \ldots, p)
+                </md>
+                bestimmt, in die Form:
+                <md>
+                    <mrow>\sum_{\mu}\sum_{\mu'} r_{\mu\mu'} m_\mu m_{\mu'} + 2\sum_{\mu} m_\mu u_\mu \amp = \sum_{\mu}\sum_{\mu'} r_{\mu\mu'} (m_\mu + t_\mu)(m_{\mu'} + t_{\mu'})</mrow>
+                    <mrow>\amp \quad - \sum_{\mu}\sum_{\mu'} r_{\mu\mu'} t_\mu t_{\mu'}</mrow>
+                </md>
+                und lege der Convergenzuntersuchung die von <m>M</m> nur um einen Factor verschiedene Reihe:
+                <!-- Original: (M') -->
+                <md xml:id="krazer-1897-equation-modulreihe-strich">
+                    \sum_{m_1,\cdots,m_p}^{-\infty,\cdots,+\infty} e^{\sum\limits_{\mu}\sum\limits_{\mu'} r_{\mu\mu'} (m_\mu + t_\mu)(m_{\mu'} + t_{\mu'})} \tag{M'}
+                </md>
+                zu Grunde.
+                Durch die Gleichung:
+                <!-- Original: (h) -->
+                <md xml:id="krazer-1897-equation-h">
+                    -\sum_{\mu}\sum_{\mu'} r_{\mu\mu'} x_\mu x_{\mu'} = h^2 \tag{h}
+                </md>
+                wird, wenn die <m>x</m> die rechtwinkligen Coordinaten eines Raumes von <m>p</m> Dimensionen sind, eine geschlossene, sich nirgends ins Unendliche erstreckende Mannigfaltigkeit von <m>p - 1</m> Dimensionen <m>M_h^{(p-1)}</m> definirt, durch welche der ganze Raum von <m>p</m> Dimensionen in zwei Theile getheilt wird, einen inneren, für dessen Punkte die linke Seite der Gleichung <m>\lt h^2</m> ist, und einen äusseren, für den dieselbe <m>\gt h^2</m> ist.
+                Das Volumen des Innenraumes wird durch das Integral:
+                <md>
+                    J_h = \int\!\!\int \cdots \int dx_1\, dx_2 \ldots dx_p
+                </md>
+                geliefert, wenn dessen Grenzen aus der Gleichung <xref ref="krazer-1897-equation-h" text="custom">(h)</xref> bestimmt werden.
+                Die Anzahl aller <q>Gitterpunkte</q> <m>x_1 = m_1 + t_1, \ldots, x_p = m_p + t_p</m> (wobei die <m>m</m> ganze Zahlen, die <m>t</m> die oben eingeführten Grössen bezeichnen), welche im Inneren oder auf der Begrenzung von <m>M_h</m> liegen, möge mit <m>Z_h</m> bezeichnet werden.
+                Dieselben sind die Eckpunkte einer Anzahl von Parallelotopen, von denen jedes den Inhalt 1 hat, und die ganz innerhalb von <m>M_h</m> liegen.
+                Für die Anzahl <m>Z_h'</m> dieser Parallelotope gilt dann, da jedes Parallelotop <m>2^p</m> Eckpunkte hat, den <m>Z_h'</m> im Inneren von <m>M_h</m> liegenden Parallelotopen aber ein Theil ihrer Eckpunkte gemeinsam ist, die Ungleichung:
+                <md>
+                    Z_h \lt 2^p Z_h'.
+                </md>
+                Nun stellt aber <m>Z_h'</m> zugleich den Gesammtinhalt dieser ganz innerhalb von <m>M_h</m> gelegenen Parallelotopen dar und ist daher <m>\lt J_h</m>; also ist a fortiori:
+                <md>
+                    Z_h \lt 2^p J_h,
+                </md>
+                <!-- page 415 (PDF 419) -->
+                und da, wie der obige Integralausdruck zeigt:
+                <md>
+                    J_h = h^p J_1
+                </md>
+                ist, so hat man endlich<!-- Original: footnote *) --><fn>Riemann benutzt statt der Ungleichung <xref ref="krazer-1897-equation-z" text="custom">(z)</xref> die weniger einfache Grenzbeziehung <m>\lim\limits_{h=\infty} (Z_h h^{-p}) = J_1</m>.</fn>:
+                <!-- Original: (z) -->
+                <md xml:id="krazer-1897-equation-z">
+                    Z_h \lt (2h)^p J_1. \tag{z}
+                </md>
+                Aus dieser Ungleichung ergiebt sich aber sofort die Convergenz der Reihe <m>M'</m> unter Anwendung des obigen Hülfssatzes, indem man:
+                <md>
+                    f(x) = e^{-x^2}, \qquad g(x) = (2x)^p J_1
+                </md>
+                setzt.
+            </p>
+
+            <p>
+                Nachdem die Ungleichung <xref ref="krazer-1897-equation-z" text="custom">(z)</xref> gewonnen ist, kann man die Convergenz der Reihe <m>M'</m> ohne Benutzung des Riemann'schen Hülfssatzes folgendermassen beweisen.
+                Man denke sich die Mannigfaltigkeiten <m>M_1, M_2, \ldots, M_n, \ldots</m> construirt und fasse die Glieder der Reihe <m>M'</m> gruppenweise zusammen, indem man in die <m>n^{\text{te}}</m> Gruppe jene Glieder aufnimmt, für welche die Gitterpunkte:
+                <md>
+                    x_1 = m_1 + t_1, \ldots, x_p = m_p + t_p
+                </md>
+                zwischen <m>M_{n-1}</m> und <m>M_n</m>, die Begrenzung des letzteren inbegriffen, liegen; es ist dann die Anzahl dieser Glieder <m>Z_n - Z_{n-1}</m> und der Betrag jedes einzelnen Gliedes <m>\lt e^{-(n-1)^2}</m>.
+                Da aber:
+                <md>
+                    Z_n - Z_{n-1} \lt Z_n \lt (2n)^p J_1
+                </md>
+                ist, so ergiebt sich sofort die Convergenz der Reihe <m>M'</m>, indem man diese mit der einfach unendlichen convergenten Reihe:
+                <md>
+                    \sum_{n=0}^{\infty} n^p e^{-(n-1)^2}
+                </md>
+                vergleicht<!-- Original: footnote **) --><fn>Dieser Gedanke ist von Herrn <em>Thomae</em> (<articletitle>Convergenz der Thetareihen</articletitle>. <pubtitle>Schlömilch Z.</pubtitle> Bd. 25, pag. 43) zu einem für den Fall <m>p = 2</m> mitgetheilten Convergenzbeweise verwendet worden.</fn>.
+            </p>
+
+            <p>
+                Von ähnlichen Gesichtspunkten geht endlich der folgende Beweis des Herrn v. <em>Dalwigk</em><!-- Original: footnote ***) --><fn>v. Dalwigk, <articletitle>Beiträge zur Theorie der Thetafunctionen von <m>p</m> Variabeln</articletitle>. <pubtitle>Nova Acta der Ksl. Leop.-Carol. D. Akademie der Naturf.</pubtitle> Bd. 57, pag. 232.</fn> aus.
+                Man construire die Parallelotope <m>P_1, P_2, \ldots, P_n, \ldots</m>, von denen allgemein <m>P_n</m><!-- The subscript is worn (it could be taken for r or ν); read as n, as in P_n just before and after. --> die <m>2^p</m> Eckpunkte:
+                <md>
+                    x_1 = \varepsilon_1 n, \ldots, x_p = \varepsilon_p n
+                </md>
+                besitzt, wo <m>\varepsilon_1 \ldots \varepsilon_p</m> die <m>2^p</m> Variationen der Elemente <m>+1</m>, <m>-1</m> zur <m>p^{\text{ten}}</m> Classe mit Wiederholung bezeichnen, und fasse die Glieder der Modulreihe <m>M</m> gruppenweise zusammen, indem man in die <m>n^{\text{te}}</m> Gruppe jene Glieder aufnimmt, für welche die Punkte <m>x_1 = m_1, \ldots, x_p = m_p</m> auf der Begrenzung von <m>P_n</m> liegen.
+                Die Anzahl dieser Glieder ist
+                <!-- page 416 (PDF 420) -->
+                dann jedenfalls <m>\lt (2n+1)^p</m>, da dies die Anzahl aller Gitterpunkte <m>x_1 = m_1, \ldots, x_p = m_p</m> sowohl auf der Begrenzung als auch im Inneren von <m>P_n</m> ist<!-- Original: footnote *) --><fn>Eine genauere Abzählung der auf der Begrenzung von <m>P_n</m> liegenden Gitterpunkte, wie sie Herr v. Dalwigk angiebt, ist unnöthig.</fn>.
+                Nun betrachte man die Werthe der Functionen <m>\sum\limits_{\mu}\sum\limits_{\mu'} r_{\mu\mu'} x_\mu x_{\mu'}</m> und <m>2\sum\limits_{\mu} x_\mu u_\mu</m> auf der ganzen Begrenzung von <m>P_1</m> und bezeichne die obere Grenze der ersteren mit <m>-k</m>, der letzteren mit <m>l</m>; dann ist für jedes Glied der <m>n^{\text{ten}}</m> Gruppe:
+                <md>
+                    \sum_{\mu}\sum_{\mu'} r_{\mu\mu'} m_\mu m_{\mu'} \leq -kn^2, \quad 2\sum_{\mu} m_\mu u_\mu \leq ln,
+                </md>
+                und es ergiebt sich auf Grund dieser Ungleichungen die Convergenz der Reihe <m>M</m>, indem man diese mit der einfach unendlichen convergenten Reihe:
+                <md>
+                    \sum_{n=0}^{\infty} (2n+1)^p e^{-kn^2 + ln}
+                </md>
+                vergleicht.
+            </p>
+
+            <p>
+                <em>Traunstein</em>, im September 1896.
+            </p>
+        </subsection>
+    </section>
 </chapter>
