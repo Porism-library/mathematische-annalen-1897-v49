@@ -1,0 +1,38 @@
+entry: weber-1897-2
+decisions:
+  - pdf_page: 548
+    where: "Whole entry, every \\nu (first in N = \\mu n + \\nu, Nr. 1)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Always paired with \\mu (N = \\mu n + \\nu, 0 \\leq \\nu \\leq n - 1, (\\mu, \\nu) index ranges), the Greek partner of \\mu; \\nu is the reading for this entry. The flag only follows the open rule in conventions.md, which a person may now settle book-wide."
+  - pdf_page: 549
+    where: "Nr. 2, last line: \"Functionen von x, z, p_g^h\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The 400-dpi photograph (zoom p549-pgh-target7) shows a superscript of x-height with no ascender. It has a hooked lead-in at the top left, an arch, and a right stem ending in a tail. That is the italic n of '1...n' in the first line of the page (p549-italic-n-close). It is not the closed-bowl a of '(a, b)' (p549-italic-a-close), and not the tall-ascender h of p_g^h six lines higher (p549-sup-h-close6). So the page prints p_g^n, a misprint for p_g^h, which the sense requires. It had been set right silently. It is now kept as printed, with a comment."
+  - pdf_page: 557
+    where: "Nr. 11, display (A''), first line, first \\psi term"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Even at 150 dpi the page clearly prints \\psi_1^t, beside the b of \\psi_2^b. This misprint had been set right as b. It is now kept as printed (\\psi_1^t), and the comment says b is meant."
+  - pdf_page: 564
+    where: "Nr. 19, displays (6), (7) and later \\varkappa in Nr. 19 and Nr. 28–37"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The index runs over 1, 2 … n − ν, the factors Λ_ϰ are counted by it, and its curled shape differs from the italic x of x_1 on the same page. ϰ is the reading for this entry. The flag only follows the open rule in conventions.md."
+  - pdf_page: 574
+    where: "Nr. 34, proof: \"vermöge der Relationen (3), pag. 6,\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The (3) is already an xref to display (3) of Nr. 6. That display is on printed page 548, the 6th page of the article (543 = 1), so 'pag. 6' is the article's own page count and points to the same place. A second link would repeat the first, so the printed words stay as plain text."
+summary: "Of the five findings, two are fixed. The misprints \\psi_1^t in (A'') and p_g^n at the end of Nr. 2 had been set right silently; both are now kept as printed, with comments. The full-size photograph of PDF 549 settled the second one. The \\nu, \\varkappa and 'pag. 6' flags are rejected because the context settles them. No question remains open."
