@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Leipzig, B. G. Teubner, 1897. -->
+<!-- Catalog record: books/mathematische-annalen-1897-v49.yml.  Scan: internet-archive sim_mathematische-annalen_1897_49. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1897-v49">
+        <title>Mathematische Annalen</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+
+        </frontmatter>
+
+        <!-- Original: Sulle irrazionalità da cui può farsi dipendere la risoluzione d'un' equazione algebrica f(xyz) = 0 con funzioni razionali di due parametri, printed pages 1-23 -->
+        <xi:include href="entries/enriques-1897.ptx"/>
+        <!-- Original: Die Plücker'schen Zahlen der Abweichungscurve, printed pages 24-38 -->
+        <xi:include href="entries/bouwman-1897.ptx"/>
+        <!-- Original: Anwendungen der Theorie des Zusammenhanges in Reihen auf die Theorie der Substitutionengruppen, printed pages 39-48 -->
+        <xi:include href="entries/hoyer-1897.ptx"/>
+        <!-- Original: Ueber eine charakteristische Eigenschaft der Differentialgleichungen der Variationsrechnung, printed pages 49-72 -->
+        <xi:include href="entries/hirsch-1897.ptx"/>
+        <!-- Original: Ueber den Zusammenhang zwischen der Dedekind-Weber'schen Normalbasis und dem Hensel'schen absoluten Fundamentalsystem, printed pages 73-82 -->
+        <xi:include href="entries/baur-1897.ptx"/>
+        <!-- Original: Ueber Zahlengruppen in algebraischen Körpern (Zweite Abhandlung), printed pages 83-100 -->
+        <xi:include href="entries/weber-1897.ptx"/>
+        <!-- Original: Ueber Tripelsysteme, printed pages 101-112 -->
+        <xi:include href="entries/heffter-1897.ptx"/>
+        <!-- Original: III. Ueber die Zahl der verschiedenen Werthe, die eine Function gegebener Buchstaben durch Vertauschung derselben erlangen kann, printed pages 113-132 -->
+        <xi:include href="entries/bochert-1897.ptx"/>
+        <!-- Original: II. Ueber die Classe der transitiven Substitutionengruppen, printed pages 133-144 -->
+        <xi:include href="entries/bochert-1897-2.ptx"/>
+        <!-- Original: Ueber die Integration der Hamilton'schen Differentialgleichung mittels Separation der Variabeln, printed pages 145-147 -->
+        <xi:include href="entries/staeckel-1897.ptx"/>
+        <!-- Original: Eine arithmetische Formel, printed pages 148 -->
+        <xi:include href="entries/netto-1897.ptx"/>
+        <!-- Original: Gauss, die beiden Bolyai und die nichteuklidische Geometrie, printed pages 149-206 -->
+        <xi:include href="entries/staeckel-1897-2.ptx"/>
+        <!-- Original: Beiträge zur Begründung der transfiniten Mengenlehre (Zweiter Artikel), printed pages 207-246 -->
+        <xi:include href="entries/cantor-1897.ptx"/>
+        <!-- Original: A Theory of Magnetic Action upon Light, printed pages 247-254 -->
+        <xi:include href="entries/basset-1897.ptx"/>
+        <!-- Original: Biegungen und conjugirte Systeme, printed pages 255-310 -->
+        <xi:include href="entries/staeckel-1897-3.ptx"/>
+        <!-- Original: Ueber das Gleichungssystem einer Kirchhoff'schen galvanischen Stromverzweigung, printed pages 311-324 -->
+        <xi:include href="entries/ahrens-1897.ptx"/>
+        <!-- Original: Mémoire sur le calcul fonctionnel distributif, printed pages 325-382 -->
+        <xi:include href="entries/pincherle-1897.ptx"/>
+        <!-- Original: Einige Sätze über die asymptotische Darstellung von Integralen linearer Differentialgleichungen, printed pages 383-399 -->
+        <xi:include href="entries/kneser-1897.ptx"/>
+        <!-- Original: Ueber die Convergenz der Thetareihe, printed pages 400-416 -->
+        <xi:include href="entries/krazer-1897.ptx"/>
+        <!-- Original: Ueber die Integration der partiellen Differentialgleichungen zweiter Ordnung, printed pages 417-447 -->
+        <xi:include href="entries/sonin-1897.ptx"/>
+        <!-- Original: II. Zur Theorie der linearen Substitutionen. II, printed pages 448-452 -->
+        <xi:include href="entries/loewy-1897.ptx"/>
+        <!-- Original: I. Verwendung asymptotischer Darstellungen zur Untersuchung der Integrale einer speciellen linearen Differentialgleichung. I, printed pages 453-472 -->
+        <xi:include href="entries/horn-1897.ptx"/>
+        <!-- Original: II. Verwendung asymptotischer Darstellungen zur Untersuchung der Integrale einer speciellen linearen Differentialgleichung. II, printed pages 473-496 -->
+        <xi:include href="entries/horn-1897-2.ptx"/>
+        <!-- Original: Das Apollonische Problem, printed pages 497-542 -->
+        <xi:include href="entries/study-1897.ptx"/>
+        <!-- Original: Theorie der Involutionssysteme partieller Differentialgleichungen erster Ordnung in beliebig vielen abhängigen und unabhängigen Variabeln (Erste Abhandlung), printed pages 543-572 -->
+        <xi:include href="entries/weber-1897-2.ptx"/>
+        <!-- Original: Zur Gruppentheorie der homogenen linearen Differentialgleichungen, printed pages 573-580 -->
+        <xi:include href="entries/beke-1897.ptx"/>
+        <!-- Original: Ueber die Einfachheit der alternirenden Gruppe, printed pages 581-582 -->
+        <xi:include href="entries/beke-1897-2.ptx"/>
+        <!-- Original: Beweis einer Formel des Herrn Sonine, printed pages 583-584 -->
+        <xi:include href="entries/gubler-1897.ptx"/>
+        <!-- Original: Neue Eigenschaften des Strahlencomplexes zweiten Grades, printed pages 585-595 -->
+        <xi:include href="entries/reye-1897.ptx"/>
+        <!-- Original: A construction by the ruler of a point covariant with five given points, printed pages 596-600 -->
+        <xi:include href="entries/morley-1897.ptx"/>
+
+    </book>
+</pretext>
