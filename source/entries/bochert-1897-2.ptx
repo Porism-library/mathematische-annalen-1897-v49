@@ -1,9 +1,456 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. Ueber die Classe der transitiven Substitutionengruppen -->
 <chapter xml:id="bochert-1897-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 133 (PDF 137) -->
     <title>Ueber die Classe der transitiven Substitutionengruppen</title>
+    <!-- Byline as printed: "Von Alfred Bochert in Breslau." Below it, after a short rule, the part number "II." (the first part is in Bd. 40). -->
     <author>Alfred Bochert</author>
+
+    <!-- Original: part number "II." centred above the text -->
     <p>
-        Not yet transcribed (printed pages 133-144).
+        Wie schon bemerkt, ist es auf dem im ersten Theile<!-- Original: footnote *) on page 133 --><fn xml:id="bochert-1897-2-fn-1">Bd. 40, S. 176 ff.<!-- XREF: Bochert, Ueber die Classe der transitiven Substitutionengruppen (I), Math. Annalen Bd. 40, not in this book --> Daselbst S. 181, Z. 15 u. 16 v. o. statt <q>nicht<ellipsis/></q> bis <q><ellipsis/> betragenden</q> l. <q>den Werth 3 der soeben <m>\gt 2</m> vorausgesetzten</q>; S. 193, Z. 7 v. o. statt <q>zu</q> l. <q><m>z u</m></q>.<!-- The footnote's second part begins a new line on the page ("Daselbst ..."); joined, since fn holds no p. --></fn> dieser Untersuchungen eingeschlagenen Wege möglich, für die Classe der mehr als ein- und der mehr als zweifach transitiven Gruppen, welche die alternirende ihres Grades nicht enthalten, noch erheblich<!-- A speck before "höhere" on the page (PDF 137); not a character. --> höhere untere Grenzen nachzuweisen, als die damals gegebenen (unter Classe einer Gruppe wieder die kleinstmögliche Buchstabenzahl einer von der identischen verschiedenen Substitution derselben verstanden).
+    </p>
+    <p>
+        Im Nachstehenden soll dies für den Fall der mehr als einfach transitiven Gruppen geschehen.
+    </p>
+    <p>
+        Von den früheren Grundlagen wird dabei zunächst der damals als Folgerung eines weitergehenden erhaltene Satz (1')<!-- XREF: Bochert, part I, Math. Annalen Bd. 40, Satz (1'), not in this book --> benützt:
+    </p>
+    <!-- Original: (1), italic statement with no heading -->
+    <theorem xml:id="bochert-1897-2-thm-1">
+        <statement>
+            <p>
+                Werden zwei Substitutionen nicht durch einander in sich selbst transformirt (sind sie nicht gegen einander vertauschbar), so finden sich unter den blossen Zusammensetzungen derselben mit sich selbst und einander (und also in jeder Gruppe, der beide angehören) von der identischen verschiedene (gerade) Substitutionen, die nicht mehr als dreimal soviel Buchstaben vertauschen, wie von den beiden gegebenen gemeinsam betroffen werden.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        (Eine solche Substitution wird eben z. B. durch <m>S_2^{-1} S_1 S_2 S_1^{-1}</m> dargestellt, wenn <m>S_1</m> und <m>S_2</m> die beiden gegebenen bezeichnen, und <m>S^{-1}</m> wie gewöhnlich die Umkehrung von <m>S</m> bedeutet. Denn die Substitution, die man erhält, wenn man von irgend zwei gegebenen die eine durch die andere transformirt, d. h. die letztere in den Buchstaben der ersteren vollzieht, ersetzt ja anders als die ursprüngliche von den durch diese
+        <!-- page 134 (PDF 138) -->
+        vertauschten Buchstaben höchstens diejenigen, die selbst oder deren ersetzende sich durch die Transformation ändern, und von den durch die ursprüngliche Substitution nicht vertauschten diejenigen, die dabei zu vertauschten werden; also höchstens alle von den gegebenen zwei Substitutionen gemeinsam betroffenen Buchstaben, alle, welche die zu transformirende Substitution durch solche gemeinsame ersetzt, und alle, die umgekehrt von der transformirenden an die Stelle von gemeinsam vertauschten gebracht werden; zusammen die dreifache Zahl der letzteren. Höchstens die Vertauschungen aller dieser Buchstaben heben sich folglich nicht auf, wenn man auf die transformirte Substitution (<m>S_2^{-1} S_1 S_2</m>) die Umkehrung der ursprünglichen (<m>S_1^{-1}</m>) folgen lässt; während die durch diese Aufeinanderfolge dargestellte Substitution (<m>S_2^{-1} S_1 S_2 S_1^{-1}</m>) offenbar durch blosse Zusammensetzung aus den gegebenen (<m>S_1</m> und <m>S_2</m>) hervorgeht, (von gerader Art) und mit der identischen nur dann einerlei ist, wenn transformirte und ursprüngliche Substitution einander gleich sind, letztere also in sich selbst transformirt ist.)
+    </p>
+    <p>
+        Ausserdem aber der damalige Satz 2<!-- XREF: Bochert, part I, Math. Annalen Bd. 40, Satz 2, not in this book -->, oder an seiner Stelle der allgemeinere und dabei einfachere:
+    </p>
+    <!-- Original: (2), italic statement with no heading -->
+    <theorem xml:id="bochert-1897-2-thm-2">
+        <statement>
+            <p>
+                Alles, was für beliebige Bedeutungen gegebener Buchstaben gilt, besteht auch mit jeder Vertauschung dieser Buchstaben unter einander.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Denn jede solche Vertauschung lässt sich ja auch als blosse Vertauschung der Bedeutungen auffassen.
+    </p>
+    <p>
+        Und in Verbindung mit diesem Satze, der trotz seiner Einfachheit überhaupt von grosser Anwendbarkeit für die Substitutionentheorie ist, die bekannten Umstände, dass
+    </p>
+    <!-- Original: (3), upright, in the run of the prose -->
+    <p xml:id="bochert-1897-2-p-3">
+        (3) nach dem Begriffe der Transitivität mittels der Substitutionen einer transitiven Gruppe jede den Transitivitätsgrad derselben nicht übersteigende Anzahl der Gruppenbuchstaben beliebig aus den letzteren ersetzbar ist,
+    </p>
+    <!-- Original: (4), upright, in the run of the prose -->
+    <p xml:id="bochert-1897-2-p-4">
+        und (4) jede Gruppe durch jede ihrer eigenen Substitutionen in sich selbst transformirt wird, d. h. sich bei keiner durch eine solche Substitution bewirkten Vertauschung ihrer Buchstaben ändert.
+    </p>
+    <p>
+        Letzteres folgt ja nicht nur aus der Möglichkeit, die durch Transformation einer Substitution mittels einer andern entstehende durch blosse Zusammensetzung aus den beiden gegebenen abzuleiten, sondern wegen <xref ref="bochert-1897-2-thm-2" text="custom">(2)</xref> auch daraus, dass es für jede Gruppe eine Function giebt, für die sie die Gesammtheit der den Functionswerth nicht ändernden Substitutionen darstellt.
+    </p>
+
+    <!-- Original: a short centred rule separates the preliminaries from what follows (PDF 138). -->
+    <p>
+        Es sei nun irgend eine mehr als einfach transitive Gruppe gegeben, und es bezeichne für dieselbe, wie früher, <m>u</m> die Classe (d. h. also die kleinste Buchstabenzahl, die eine von der identischen verschiedene<!-- page 135 (PDF 139) --> Substitution der Gruppe vertauscht) und <m>n</m> den Grad (die Zahl aller verschiedenen von der Gruppe betroffenen Buchstaben).
+    </p>
+    <p>
+        Aus dieser Gruppe denke man sich <mdash/> diesmal ohne weitere Einschränkung <mdash/> die Gesammtheit aller verschiedenen Substitutionen der Buchstabenzahl <m>u</m> und daraus wieder eine einzelne herausgegriffen. Solche Substitutionen sind hier immer vorhanden, da sich eben eine mehr als einfach transitive Gruppe, als mindestens zwei Buchstaben vertauschend (<m>n \gt 1</m>), nicht auf die identische Substitution beschränken kann. Ihre demnach von Null verschiedene Anzahl sei <m>z</m>.
+    </p>
+    <p>
+        Für jede von der herausgegriffenen nicht in sich selbst transformirte unter diesen <m>z</m> Substitutionen ist dann nach <xref ref="bochert-1897-2-thm-1" text="custom">(1)</xref>, wenn die Zahl aller verschiedenen von ihr und der herausgegriffenen gemeinsam betroffenen Buchstaben durch <m>m</m> angegeben wird, zufolge der Bedeutung von <m>u</m> offenbar <m>3m \geq u</m>, und also bei der Ganzzahligkeit von <m>m</m>
+        <!-- Original: (5) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-5">m \geq \left(\frac{1}{3}u\right), \tag{5}</mrow>
+        </md>
+        unter <m>\left(\frac{1}{3}u\right)</m> beliebig <m>\frac{1}{3}u</m> selbst oder die kleinste nicht weniger als <m>\frac{1}{3}u</m> betragende ganze Zahl verstanden.
+    </p>
+    <p>
+        Es bedeute nun <m>x</m> die grösste Zahl der Art, dass unter den betrachteten <m>z</m> Substitutionen <m>x</m> der Beziehung
+        <!-- Original: (6) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-6">\Sigma_x m \geq x\left(\frac{1}{3}u\right) \tag{6}</mrow>
+        </md>
+        genügen, in der <m>\Sigma_x m</m> die Summe der entsprechenden <m>x</m> Zahlen <m>m</m> darstellt, also die Gesammtzahl der in den fraglichen <m>x</m> Substitutionen vorkommenden einzelnen Vertauschungen solcher Buchstaben, die auch von der herausgegriffenen Substitution vertauscht werden.
+    </p>
+    <p>
+        Ist dann <m>x</m> noch <m>\lt z</m>, so muss schon für irgend <m>x + 1</m> der <m>z</m> Substitutionen
+        <md>
+            <mrow>\Sigma_{x+1} m \lt (x + 1)\left(\frac{1}{3}u\right)</mrow>
+        </md>
+        sein, wenn <m>\Sigma_{x+1} m</m> entsprechend die Summe der bezüglichen <m>x + 1</m> Zahlen <m>m</m> bezeichnet; und um so mehr folglich
+        <md>
+            <mrow>\Sigma_x m \lt (x + 1)\left(\frac{1}{3}u\right),</mrow>
+        </md>
+        oder
+        <!-- Original: (7); the closing point is set at mid-height on the page -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-7">x\left(\frac{1}{3}u\right) \gt \Sigma_x m - \left(\frac{1}{3}u\right). \tag{7}</mrow>
+        </md>
+    </p>
+    <p>
+        Sollen aber <m>x</m> die Bedingung <xref ref="bochert-1897-2-eq-6" text="custom">(6)</xref> erfüllende Substitutionen unter den betrachteten <m>z</m> auch nur in keiner grösseren Anzahl derselben Eigenschaft aus den <m>z</m> sämmtlich enthalten sein, so muss zu ihnen jede solche dieser <m>z</m> Substitutionen gehören, die schon einzeln der Bedingung <xref ref="bochert-1897-2-eq-5" text="custom">(5)</xref> genügt, d. h. also mindestens <m>\left(\frac{1}{3}u\right)</m> Buchstaben mit der
+        <!-- page 136 (PDF 140) -->
+        herausgegriffenen gemeinsam betrifft. Denn eine solche Substitution würde ja sonst mit den <m>x</m> zusammen eine Anzahl von <m>x + 1</m> unter einander verschiedenen aus den <m>z</m> bilden, für welche die durch Addition aus <xref ref="bochert-1897-2-eq-5" text="custom">(5)</xref> und <xref ref="bochert-1897-2-eq-6" text="custom">(6)</xref> folgende Beziehung
+        <md>
+            <mrow>\Sigma_{x+1} m \geq (x + 1)\left(\frac{1}{3}u\right)</mrow>
+        </md>
+        bestände, im Widerspruche mit der Voraussetzung.
+    </p>
+    <p>
+        Der Bedingung <xref ref="bochert-1897-2-eq-5" text="custom">(5)</xref> entspricht nun vor Allem die herausgegriffene Substitution selbst, die sich ja unter den betrachteten <m>z</m>, als der Gesammtheit der in der Gruppe vorhandenen ihrer Buchstabenzahl, ebenfalls findet, und für die <m>m</m> eben geradezu <m>= u</m> ist.
+    </p>
+    <p>
+        Ferner aber, wie gesagt, nach <xref ref="bochert-1897-2-thm-1" text="custom">(1)</xref> jede solche der <m>z</m> Substitutionen, die von der herausgegriffenen nicht in sich selbst transformirt wird. Und von dieser Eigenschaft ist sicher jede, die auch nur einen von der herausgegriffenen vertauschten Buchstaben durch einen von derselben nicht betroffenen ersetzt. Denn von solchen zwei Buchstaben wird ja der erstere durch die in Rede stehende Transformation geändert, der andere, ihn ersetzende, dagegen nicht; so dass der letztere von der transformirten Substitution nicht mehr an die Stelle desselben Buchstaben gebracht wird, auf dessen Platz er durch die ursprüngliche kommt.
+    </p>
+    <p>
+        Zu der durch <m>\Sigma_x m</m> dargestellten Anzahl aller von den fraglichen <m>x</m> Substitutionen bewirkten Vertauschungen von einzelnen Buchstaben der herausgegriffenen zählt mithin, als nothwendig diesen Substitutionen angehörend, jede überhaupt in den betrachteten <m>z</m> vorkommende Ersetzung eines solchen Buchstaben durch einen von der herausgegriffenen nicht vertauschten. Die Gesammtzahl dieser Ersetzungen ist leicht zu bestimmen. Denn da von den <m>z</m> Substitutionen, als solchen der Buchstabenzahl <m>u</m>, zusammen genau <m>zu</m> Vertauschungen einzelner Buchstaben ausgeführt werden, so muss darunter jede der möglichen <m>n(n - 1)</m> verschiedenen Ersetzungen eines der <m>n</m> Gruppenbuchstaben durch einen andern derselben genau <m>\frac{zu}{n(n - 1)}</m> mal auftreten, weil ja nach <xref ref="bochert-1897-2-thm-2" text="custom">(2)</xref>, <xref ref="bochert-1897-2-p-3" text="custom">(3)</xref> und <xref ref="bochert-1897-2-p-4" text="custom">(4)</xref> bei der mehr als einfachen Transitivität der Gruppe gleichoft, und folglich der offenbar auf <m>u(n - u)</m> Arten mögliche Fall, dass insbesondere einer der <m>u</m> von der herausgegriffenen Substitution vertauschten Buchstaben durch einen der übrigen <m>n - u</m>, von ihr nicht betroffenen Gruppenbuchstaben ersetzt wird, insgesammt <!-- The following formula begins a line of the page, flush left, and is followed by "mal." on the same line: part of the sentence, not a display (PDF 140). --><m>\frac{zu}{n(n - 1)} \cdot u(n - u) = z\frac{u^2(n - u)}{n(n - 1)}</m> mal.
+    </p>
+    <p>
+        Indem man hierzu die <m>u</m> Ersetzungen je eines Buchstaben der herausgegriffenen Substitution durch einen andern solchen fügt, welche diese, wie gesagt, ebenfalls zu den fraglichen <m>x</m> gehörige Substitution selbst bewirkt, hat man somit schliesslich für die Zahl <m>\Sigma_x m</m> aller
+        <!-- page 137 (PDF 141) -->
+        durch die <m>x</m> ausgeführten Vertauschungen von einzelnen solchen Buchstaben die untere Grenze
+        <md>
+            <mrow>\Sigma_x m \geq z\frac{u^2(n - u)}{n(n - 1)} + u.</mrow>
+        </md>
+        Verbindet man dies mit der vorher unter der Voraussetzung <m>x \lt z</m> erhaltenen Beziehung <xref ref="bochert-1897-2-eq-7" text="custom">(7)</xref>, so ergiebt sich unter derselben Voraussetzung, und wenn also <m>x</m> die grösste der Bedingung <xref ref="bochert-1897-2-eq-6" text="custom">(6)</xref> genügende Zahl ist,
+        <md>
+            <mrow>x\left(\frac{1}{3}u\right) \gt z\frac{u^2(n - u)}{n(n - 1)} + u - \left(\frac{1}{3}u\right),</mrow>
+        </md>
+        mithin, da den Bedeutungen von <m>u</m> und <m>\left(\frac{1}{3}u\right)</m> zufolge <m>u \gt \left(\frac{1}{3}u\right) \gt 0</m> ist, erst recht
+        <!-- Original: (8) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-8">x \gt z\frac{u^2(n - u)}{\left(\frac{1}{3}u\right) n(n - 1)}. \tag{8}</mrow>
+        </md>
+    </p>
+    <p>
+        Zwischen <m>x</m> und <m>\Sigma_x m</m> wird aber hier für jede beliebige Anzahl <m>x</m> unter den betrachteten <m>z</m> Substitutionen auch eine Abhängigkeit durch die Art gegeben, wie sich in Folge der mehr als einfachen Transitivität der Gruppe die mit der herausgegriffenen Substitution gemeinsam betroffenen Buchstaben auf die Gesammtheit der <m>z</m> Substitutionen vertheilen müssen.
+    </p>
+    <p>
+        Nach <xref ref="bochert-1897-2-thm-2" text="custom">(2)</xref>, <xref ref="bochert-1897-2-p-3" text="custom">(3)</xref> und <xref ref="bochert-1897-2-p-4" text="custom">(4)</xref> muss nämlich offenbar in dieser Gesammtheit, wie in jeder durch die Gruppe eindeutig bestimmten, nicht nur die Vertauschung jedes einzelnen der Gruppenbuchstaben gleichoft auftreten, sondern auch die jedes Paares derselben durch eine und dieselbe Substitution. Von jeder der fraglichen <m>z</m> Substitutionen werden aber <m>u</m> Buchstaben vertauscht, und aus diesen lassen sich bei nicht gleichgültiger Aufeinanderfolge <m>u(u - 1)</m> verschiedene Paare bilden. Das giebt in allen <m>z</m> zusammen <m>zu</m> Einzel- und <m>zu(u - 1)</m> Paar-Vertauschungen.<!-- "Paar-" ends a line and "Vertauschungen" begins the next with a capital: kept as a hyphenated compound (PDF 141). --> Wenn also, wie hier, gleichviele, so kommen davon auf jeden einzelnen der <m>n</m> Gruppenbuchstaben <m>\frac{zu}{n}</m> und auf jede der <m>n(n - 1)</m> aus denselben möglichen verschiedenen Reihenfolgen von je zweien <m>\frac{zu(u - 1)}{n(n - 1)}</m>. Und folglich ist die Gesammtzahl dieser Vertauschungen für alle <m>u</m> einzelnen Buchstaben der herausgegriffenen Substitution <m>\frac{zu}{n} \cdot u = z\frac{u^2}{n}</m> und für alle <m>u(u - 1)</m> aus denselben zu bildenden verschiedenen Aufeinanderfolgen von je zweien
+        <!-- The closing point is set at mid-height on the page -->
+        <md>
+            <mrow>\frac{zu(u - 1)}{n(n - 1)} \cdot u(u - 1) = z\frac{u^2(u - 1)^2}{n(n - 1)}.</mrow>
+        </md>
+    </p>
+    <p>
+        Die erste dieser zwei Zahlen wird nun andererseits durch <m>\Sigma_z m</m> dargestellt, wenn, ähnlich wie <m>\Sigma_x m</m> für gewisse <m>x</m> der betrachteten Substitutionen, <m>\Sigma_z m</m> für alle <m>z</m> die Summe der Zahlen <m>m</m> bedeutet, welche angeben, wie viele vertauschte Buchstaben jede einzelne dieser Substitutionen mit der herausgegriffenen gemein hat; und also die
+        <!-- page 138 (PDF 142) -->
+        zweite entsprechend durch <m>\Sigma_z\bigl(m(m - 1)\bigr)</m>, da eben die Anzahl der möglichen verschiedenen Reihenfolgen von je zweien bei <m>m</m> Buchstaben <m>m(m - 1)</m> beträgt. Man hat somit
+        <!-- Original: (9) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-9">\Sigma_z m = z\frac{u^2}{n}, \quad \text{und} \quad \Sigma_z\bigl(m(m - 1)\bigr) = z\frac{u^2(u - 1)^2}{n(n - 1)}. \tag{9}</mrow>
+        </md>
+    </p>
+    <p>
+        Und da
+        <md>
+            <mrow>\Sigma_z\bigl(m(m - 1)\bigr) = \Sigma_z m^2 - \Sigma_z m</mrow>
+        </md>
+        ist, also
+        <md>
+            <mrow>\Sigma_z m^2 = \Sigma_z\bigl(m(m - 1)\bigr) + \Sigma_z m,</mrow>
+        </md>
+        wenn wieder in entsprechender Weise unter <m>\Sigma_z m^2</m> die über alle betrachteten <m>z</m> Substitutionen erstreckte Summe der Quadrate der Zahlen <m>m</m> verstanden wird, so ist mit <m>\Sigma_z m</m> und <m>\Sigma_z\bigl(m(m - 1)\bigr)</m> zugleich diese Quadratsumme <m>\Sigma_z m^2</m> gegeben.
+    </p>
+    <p>
+        Die Summe <m>\Sigma_k y^2</m> der Quadrate irgend welcher reellen Zahlen <m>y_1, y_2, \ldots, y_k</m> steht aber zur Summe <m>\Sigma_k y</m> der letzteren selbst in der Beziehung
+        <!-- Original: (10) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-10">\Sigma_k y^2 \geq \frac{1}{k}(\Sigma_k y)^2; \tag{10}</mrow>
+        </md>
+        d. h. sie ist keinesfalls kleiner als das durch die Anzahl <m>k</m> der Zahlen getheilte Quadrat dieser Summe. Oder, wie dies in anderer bekannter Form ausgesprochen werden kann, da ja
+        <md>
+            <mrow>\frac{1}{k}(\Sigma_k y)^2 = k\left(\frac{1}{k}\Sigma_k y\right)^2</mrow>
+        </md>
+        ist: der kleinste Werth, den die Summe der Quadrate reeller Zahlen durch Aenderung der letzteren bei gleichbleibender Summe und Anzahl derselben erlangen kann, tritt ein, wenn diese Zahlen alle einander gleich werden, also jede gleich der durch die Anzahl getheilten Summe derselben, dem arithmetischen Mittel aus ihnen.
+    </p>
+    <p>
+        Es ergiebt sich dies ja z. B., wenn man <m>y</m> in <m>\Sigma_k y^2</m> durch
+        <md>
+            <mrow>y - \frac{1}{k}\Sigma_k y + \frac{1}{k}\Sigma_k y</mrow>
+        </md>
+        ersetzt und nach den Differenzen <m>y - \frac{1}{k}\Sigma_k y</m> entwickelt. Man erhält dadurch, da
+        <md>
+            <mrow>\amp \Sigma_k\left(2\left(y - \frac{1}{k}\Sigma_k y\right)\frac{1}{k}\Sigma_k y\right)</mrow>
+            <mrow>\amp \quad = \frac{2}{k}\Sigma_k y \cdot \Sigma_k\left(y - \frac{1}{k}\Sigma_k y\right) = \frac{2}{k}\Sigma_k y \cdot (\Sigma_k y - \Sigma_k y) = 0,</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\Sigma_k\left(\frac{1}{k}\Sigma_k y\right)^2 = k\left(\frac{1}{k}\Sigma_k y\right)^2 = \frac{1}{k}(\Sigma_k y)^2</mrow>
+        </md>
+        ist, die Gleichheit
+        <md>
+            <mrow>\Sigma_k y^2 = \Sigma_k\left(y - \frac{1}{k}\Sigma_k y + \frac{1}{k}\Sigma_k y\right)^2 = \Sigma_k\left(y - \frac{1}{k}\Sigma_k y\right)^2 + \frac{1}{k}(\Sigma_k y)^2,</mrow>
+        </md>
+        <!-- page 139 (PDF 143) -->
+        die zugleich zeigt, um wie viel die Quadratsumme reeller Veränderlicher von ihrem bei gegebener Summe und Anzahl derselben kleinstmöglichen Werthe abweicht, nämlich um die Quadratsumme der Unterschiede dieser Veränderlichen von ihrem arithmetischen<!-- A speck over the a of "arithmetischen" makes it look like "ä" (PDF 143); read as "arithmetischen", as on PDF 142. --> Mittel.
+    </p>
+    <p>
+        Demnach ist hier für irgend eine von Null verschiedene Anzahl <m>x</m> der <m>z</m> Zahlen <m>m</m> (die also angeben, wie viele Buchstaben jede der <m>z</m> in der Gruppe insgesammt vorhandenen verschiedenen Substitutionen der kleinsten vertauschten Buchstabenzahl <m>u</m> mit einer aus ihnen herausgegriffenen gemeinsam betrifft)
+        <md>
+            <mrow>\Sigma_x m^2 \geq \frac{1}{x}(\Sigma_x m)^2,</mrow>
+        </md>
+        wenn durch <m>\Sigma_x m</m> wieder die einfache Summe, durch <m>\Sigma_x m^2</m> die Quadratsumme dieser <m>x</m> dargestellt wird, wie dies für alle <m>z</m> entsprechend durch <m>\Sigma_z m</m> und <m>\Sigma_z m^2</m> geschieht. Und für die übrigen <m>z - x</m>, die ja dann zur einfachen Summe <m>\Sigma_z m - \Sigma_x m</m> und zur Quadratsumme <m>\Sigma_z m^2 - \Sigma_x m^2</m> haben,
+        <md>
+            <mrow>\Sigma_z m^2 - \Sigma_x m^2 \geq \frac{1}{z - x}(\Sigma_z m - \Sigma_x m)^2,</mrow>
+        </md>
+        wenn <m>x</m> zugleich <m>\lt z</m> ist.
+    </p>
+    <p>
+        Das giebt zusammen unter den Bedingungen <m>0 \lt x \lt z</m>:
+        <md>
+            <mrow>\Sigma_z m^2 \geq \frac{1}{x}(\Sigma_x m)^2 + \frac{1}{z - x}(\Sigma_z m - \Sigma_x m)^2,</mrow>
+        </md>
+        und bei Erweiterung mit dem nicht negativen Nennerproducte <m>x(z - x)</m>:
+        <md>
+            <mrow>x(z - x)\Sigma_z m^2 \geq (z - x)(\Sigma_x m)^2 + x(\Sigma_z m - \Sigma_x m)^2,</mrow>
+        </md>
+        welche letztere Beziehung offenbar auch noch in den Fällen <m>x = 0</m> und <m>= z</m> gilt, da ja <m>\Sigma_x m = 0</m>, wenn <m>x = 0</m>.
+    </p>
+    <p>
+        Und daraus ergiebt sich der Reihe nach weiter, durch Entwicklung nach <m>\Sigma_x m</m>, beiderseitige Division mit der positiven Zahl <m>z</m> und Ergänzung der <m>\Sigma_x m</m> enthaltenden Glieder zum vollen Quadrat:
+        <md>
+            <mrow>x(z - x)\Sigma_z m^2 \amp \geq z(\Sigma_x m)^2 - 2x\Sigma_x m\, \Sigma_z m + x(\Sigma_z m)^2,</mrow>
+            <mrow>x\left(1 - \frac{x}{z}\right)\Sigma_z m^2 \amp \geq (\Sigma_x m)^2 - 2\frac{x}{z}\Sigma_x m\, \Sigma_z m + \left(\frac{x}{z}\right)^2(\Sigma_z m)^2</mrow>
+            <mrow>\amp \qquad - \left(\frac{x}{z}\right)^2(\Sigma_z m)^2 + \frac{x}{z}(\Sigma_z m)^2,</mrow>
+            <mrow>x\left(1 - \frac{x}{z}\right)\Sigma_z m^2 \amp \geq \left(\Sigma_x m - \frac{x}{z}\Sigma_z m\right)^2 + \frac{x}{z}\left(1 - \frac{x}{z}\right)(\Sigma_z m)^2;</mrow>
+        </md>
+        also endlich, indem <m>\frac{x}{z}\left(1 - \frac{x}{z}\right)(\Sigma_z m)^2</m> auf die andere Seite geschafft und dort der Factor <m>x\left(1 - \frac{x}{z}\right)</m> ausgesondert wird:
+        <!-- The closing point is set at mid-height on the page -->
+        <md>
+            <mrow>x\left(1 - \frac{x}{z}\right)\left(\Sigma_z m^2 - \frac{1}{z}(\Sigma_z m)^2\right) \geq \left(\Sigma_x m - \frac{x}{z}\Sigma_z m\right)^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Soll nun insbesondere <m>x</m> der Bedingung <xref ref="bochert-1897-2-eq-6" text="custom">(6)</xref> genügen, so darf die damit gegebene untere Grenze <m>x\left(\frac{1}{3}u\right)</m> für <m>\Sigma_x m</m> in der eben erhaltenen<!-- page 140 (PDF 144) --> Beziehung sicher eingesetzt werden, wenn <m>x\left(\frac{1}{3}u\right)</m> noch <m>\geq \frac{x}{z}\Sigma_z m</m> ist; da ja <m>\left(\Sigma_x m - \frac{x}{z}\Sigma_z m\right)^2</m> mit abnehmendem Werthe von <m>\Sigma_x m</m> ebenfalls abnimmt, solange <m>\Sigma_x m</m> nicht <m>\lt \frac{x}{z}\Sigma_z m</m> wird. Und da <m>x</m> nicht negativ, so ist <m>x\left(\frac{1}{3}u\right) \geq \frac{x}{z}\Sigma_z m</m>, wenn
+        <!-- Original: (11) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-11">\left(\frac{1}{3}u\right) \geq \frac{1}{z}\Sigma_z m. \tag{11}</mrow>
+        </md>
+    </p>
+    <p>
+        Unter dieser letzteren Voraussetzung erhält man somit durch die gemachte besondere Annahme <xref ref="bochert-1897-2-eq-6" text="custom">(6)</xref> über <m>x</m>:
+        <md>
+            <mrow>x\left(1 - \frac{x}{z}\right)\left(\Sigma_z m^2 - \frac{1}{z}(\Sigma_z m)^2\right) \geq \left(x\left(\frac{1}{3}u\right) - \frac{x}{z}\Sigma_z m\right)^2,</mrow>
+        </md>
+        und folglich auch:
+        <!-- Original: (12); after the semicolon the page shows a small raised dot, probably a stray mark (PDF 144) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-12">\left(1 - \frac{x}{z}\right)\left(\Sigma_z m^2 - \frac{1}{z}(\Sigma_z m)^2\right) \geq x\left(\left(\frac{1}{3}u\right) - \frac{1}{z}\Sigma_z m\right)^2; \tag{12}</mrow>
+        </md>
+        wie sich ja für <m>x \gt 0</m> durch Kürzung mit <m>x</m> ergiebt und in dem belanglosen Falle <m>x = 0</m> daraus, dass nach <xref ref="bochert-1897-2-eq-10" text="custom">(10)</xref> immer
+        <md>
+            <mrow>\Sigma_z m^2 - \frac{1}{z}(\Sigma_z m)^2 \geq 0</mrow>
+        </md>
+        sein muss.
+    </p>
+    <p>
+        Dabei kann also <m>x</m> noch jede der Beziehung <xref ref="bochert-1897-2-eq-6" text="custom">(6)</xref>:
+        <md>
+            <mrow>\Sigma_x m \geq x\left(\frac{1}{3}u\right)</mrow>
+        </md>
+        entsprechende Zahl bedeuten und ebenso, da ja in <xref ref="bochert-1897-2-eq-12" text="custom">(12)</xref> mit abnehmendem Werthe von <m>x</m> die linke Seite grösser, die rechte kleiner wird, auch jede untere Grenze einer solchen Zahl, je höher, desto vortheilhafter.
+    </p>
+    <p>
+        Für die grösste derartige Zahl besteht aber, wie vorher gezeigt <xref ref="bochert-1897-2-eq-8" text="custom">(8)</xref>, die untere Grenze
+        <md>
+            <mrow>x \gt z\frac{u^2(n - u)}{\left(\frac{1}{3}u\right) n(n - 1)},</mrow>
+        </md>
+        sobald diese grösste Zahl noch <m>\lt z</m> ist. Und das ist ja der Fall, wenn
+        <!-- Original: (13); the closing point is set at mid-height on the page -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-13">\Sigma_z m \lt z\left(\frac{1}{3}u\right). \tag{13}</mrow>
+        </md>
+        Zugleich wird mit dieser letzteren Annahme bei dem positiven Werthe von <m>z</m> die Bedingung <xref ref="bochert-1897-2-eq-11" text="custom">(11)</xref> für <xref ref="bochert-1897-2-eq-12" text="custom">(12)</xref> erfüllt. Man darf dann also in <xref ref="bochert-1897-2-eq-12" text="custom">(12)</xref> jene untere Grenze <xref ref="bochert-1897-2-eq-8" text="custom">(8)</xref> für <m>x</m> einführen. Thut man dies und ersetzt zugleich <m>\Sigma_z m</m> und <m>\Sigma_z m^2</m> durch ihre Ausdrücke in <m>z</m>, <m>n</m> und <m>u</m> nach <xref ref="bochert-1897-2-eq-9" text="custom">(9)</xref>:
+        <md>
+            <mrow>\Sigma_z m = z\frac{u^2}{n},</mrow>
+        </md>
+        und
+        <!-- The subscript of the second Sigma is faint on the page (a blurred mark); read as z, as in the same expression in (9) and above (PDF 144). -->
+        <md>
+            <mrow>\Sigma_z m^2 = \Sigma_z\bigl(m(m - 1)\bigr) + \Sigma_z m = z\frac{u^2(u - 1)^2}{n(n - 1)} + z\frac{u^2}{n}</mrow>
+        </md>
+        <!-- page 141 (PDF 145) -->
+        <!-- The parenthesis "(wodurch ... wird)" is set with tall brackets around the three lines of the display, the text continuing after it. -->
+        <!-- First line: "+ z u^2/n^2" is as printed (the computation gives z u^2/n); kept (PDF 145). -->
+        <md>
+            <mrow>\Biggl(\text{wodurch}\quad \Sigma_z m^2 - \frac{1}{z}(\Sigma_z m)^2 \amp = z\frac{u^2(u - 1)^2}{n(n - 1)} + z\frac{u^2}{n^2} - z\frac{u^4}{n^2}</mrow>
+            <mrow>\amp = z\frac{u^2}{n^2(n - 1)}\bigl(n(u - 1)^2 + n(n - 1) - (n - 1)u^2\bigr)</mrow>
+            <mrow>\amp = z\frac{u^2(n - u)^2}{n^2(n - 1)} \quad \text{wird}\Biggr),</mrow>
+        </md>
+        so ergiebt sich, mit der aus <xref ref="bochert-1897-2-eq-13" text="custom">(13)</xref> hervorgehenden Bedingung
+        <!-- Original: (14) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-14">z\frac{u^2}{n} \lt z\left(\frac{1}{3}u\right), \quad \text{oder} \quad u^2 \lt \left(\frac{1}{3}u\right)n, \tag{14}</mrow>
+        </md>
+        zunächst:
+        <md>
+            <mrow>\left(1 - \frac{u^2(n - u)}{\left(\frac{1}{3}u\right) n(n - 1)}\right) z\frac{u^2(n - u)^2}{n^2(n - 1)} \gt z\frac{u^2(n - u)}{\left(\frac{1}{3}u\right) n(n - 1)}\left(\left(\frac{1}{3}u\right) - \frac{u^2}{n}\right)^2,</mrow>
+        </md>
+        und daraus durch Kürzung mit <m>zu^2(n - u)</m> und Erweiterung mit <m>\left(\frac{1}{3}u\right) n^3(n - 1)</m> (um rechts allein <m>\left(\left(\frac{1}{3}u\right)n - u^2\right)^2</m> zu haben):
+        <!-- Original: (15); the closing point is set at mid-height on the page -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-15">\left(\left(\frac{1}{3}u\right)n - \frac{u^2(n - u)}{n - 1}\right)(n - u) \gt \left(\left(\frac{1}{3}u\right)n - u^2\right)^2. \tag{15}</mrow>
+        </md>
+        Denn es sind ja sowohl <m>z</m>, <m>n</m> und <m>n - 1</m> <m>\gt 0</m>, als nach <xref ref="bochert-1897-2-eq-14" text="custom">(14)</xref> und dem Begriffe <m>\left(\frac{1}{3}u\right)</m> (s. unter <xref ref="bochert-1897-2-eq-5" text="custom">(5)</xref>) auch <m>\left(\frac{1}{3}u\right)</m> und <m>n - u</m>.
+    </p>
+    <p>
+        Es handelt sich jetzt nur noch um die Auflösung nach <m>u</m>.
+    </p>
+    <p>
+        In <xref ref="bochert-1897-2-eq-15" text="custom">(15)</xref> würde, wie ersichtlich, auch die linke Seite durch <m>\left(\left(\frac{1}{3}u\right)n - u^2\right)</m> theilbar werden, wenn darin für <m>n - u</m> das wegen <m>u \gt 1</m> grössere <m>n - 1</m> gesetzt werden dürfte. Diese Seite ist aber (mit <m>\frac{u^2}{n - 1}</m> erweitert)
+        <md>
+            <mrow>= \frac{n - 1}{u^2} \cdot \frac{u^2(n - u)}{n - 1}\left(\left(\frac{1}{3}u\right)n - \frac{u^2(n - u)}{n - 1}\right),</mrow>
+        </md>
+        also von der Gestalt <m>qy(a - y)</m>, unter <m>q</m>, <m>a</m> und <m>y</m> positive Zahlen verstanden. Und letzterer Ausdruck wird ja, weil
+        <md>
+            <mrow>= q\left(\frac{1}{4}a^2 - \left(\frac{1}{2}a - y\right)^2\right),</mrow>
+        </md>
+        mit grösser werdendem <m>y</m> bei unveränderten Werthen von <m>q</m> und <m>a</m> ebenfalls grösser, so lange <m>y \leq \frac{1}{2}a</m> bleibt. Es ist demnach hier, da <m>\frac{u^2(n - u)}{n - 1} \lt u^2</m>, auch sicher
+        <!-- As printed: the two expressions stand side by side with a space and no sign between them (PDF 145). -->
+        <md>
+            <mrow>\frac{n - 1}{u^2} \cdot \frac{u^2(n - u)}{n - 1}\left(\left(\frac{1}{3}u\right)n - \frac{u^2(n - u)}{n - 1}\right) \quad \left(\left(\frac{1}{3}u\right)n - \frac{u^2(n - u)}{n - 1}\right)(n - u)</mrow>
+        </md>
+        d. h.
+        <md>
+            <mrow>\lt \left(\left(\frac{1}{3}u\right)n - u^2\right)(n - 1),</mrow>
+        </md>
+        <!-- page 142 (PDF 146) -->
+        wenn
+        <!-- Original: (16) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-16">u^2 \leq \frac{1}{2}\left(\frac{1}{3}u\right)n. \tag{16}</mrow>
+        </md>
+        Und da auch die Gültigkeitsbedingung <xref ref="bochert-1897-2-eq-14" text="custom">(14)</xref> von <xref ref="bochert-1897-2-eq-15" text="custom">(15)</xref> mit dieser Annahme erfüllt wird, so ist also unter derselben nach <xref ref="bochert-1897-2-eq-15" text="custom">(15)</xref> um so mehr
+        <md>
+            <mrow>\left(\left(\frac{1}{3}u\right)n - u^2\right)^2 \lt \left(\left(\frac{1}{3}u\right)n - u^2\right)(n - 1).</mrow>
+        </md>
+    </p>
+    <p>
+        Das giebt dann durch Kürzung mit dem sowohl nach Voraussetzung als nach der Beziehung selbst positiven Ausdruck <m>\left(\frac{1}{3}u\right)n - u^2</m>:
+        <md>
+            <mrow>\left(\frac{1}{3}u\right)n - u^2 \lt n - 1,</mrow>
+        </md>
+        woraus wegen der gemachten Annahme <xref ref="bochert-1897-2-eq-16" text="custom">(16)</xref> weiter:
+        <md>
+            <mrow>\frac{1}{2}\left(\frac{1}{3}u\right)n \lt n - 1</mrow>
+        </md>
+        folgt, also auch:
+        <md>
+            <mrow>\left(\frac{1}{3}u\right) \lt 2,</mrow>
+        </md>
+        und da <m>\left(\frac{1}{3}u\right)</m> die kleinste nicht weniger als <m>\frac{1}{3}u</m> betragende ganze Zahl bedeuten kann (s. unter <xref ref="bochert-1897-2-eq-5" text="custom">(5)</xref>):
+        <!-- The relation is printed as "=" set above "<" (equal or less); written \leq (PDF 146). -->
+        <md>
+            <mrow>\frac{1}{3}u \text{ selbst } \leq 1.</mrow>
+        </md>
+    </p>
+    <p>
+        Als Folge der Annahme <xref ref="bochert-1897-2-eq-16" text="custom">(16)</xref> erhält man somit schliesslich <m>u \leq 3</m><!-- Printed as "=" above "<"; written \leq (PDF 146). -->, d. h., nach dem Begriffe von <m>u</m>, es muss dann die Gruppe von der identischen verschiedene Substitutionen von nicht mehr als drei Buchstaben enthalten. Dann enthält sie aber bekanntlich die ganze alternirende ihres Grades (vgl. Thl. I, Bd. 40, S. 182 unter (I)<!-- XREF: Bochert, part I, Math. Annalen Bd. 40, page 182, (I), not in this book -->).
+    </p>
+    <p>
+        Soll dies daher nicht der Fall sein, sondern <m>u \gt 3</m>, so darf die Annahme <xref ref="bochert-1897-2-eq-16" text="custom">(16)</xref> nicht zutreffen, und es muss dann also
+        <md>
+            <mrow>u^2 \gt \frac{1}{2}\left(\frac{1}{3}u\right)n</mrow>
+        </md>
+        sein. Das besagt aber, da eben unter <m>\left(\frac{1}{3}u\right)</m> beliebig <m>\frac{1}{3}u</m> selbst oder die kleinste nicht unter <m>\frac{1}{3}u</m> liegende ganze Zahl verstanden werden darf, und die letztere unter der Voraussetzung <m>u \gt 3</m> keinesfalls <m>\lt 2</m> ist, dass unter dieser Voraussetzung <m>u^2</m> sowohl <m>\gt \frac{1}{6}un</m> als <m>\gt n</m> ist, <m>u</m> selbst also sowohl <m>\gt \frac{1}{6}n</m> als <m>\gt \sqrt{n}</m>.
+    </p>
+    <p>
+        Und so hat man zunächst das Ergebniss:
+    </p>
+    <!-- Original: (17), set upright in the run of the prose, like (3) and (4); not marked up as a theorem (see notes) -->
+    <p xml:id="bochert-1897-2-p-17">
+        (17) Die Classe jeder mehr als einfach transitiven Gruppe von <m>n</m> Buchstaben, welche die alternirende ihres Grades nicht enthält, ist nicht nur <m>\gt 3</m>, sondern auch <m>\gt \sqrt{n}</m> und <m>\gt \frac{1}{6}n</m>.
+    </p>
+    <p>
+        <!-- page 143 (PDF 147) -->
+        Lässt man jetzt weiter in der Beziehung <xref ref="bochert-1897-2-eq-15" text="custom">(15)</xref> und ihrer Voraussetzung <xref ref="bochert-1897-2-eq-14" text="custom">(14)</xref> <m>\left(\frac{1}{3}u\right)</m> einfach <m>\frac{1}{3}u</m> selbst bedeuten, so wird aus <xref ref="bochert-1897-2-eq-14" text="custom">(14)</xref> bei beiderseitiger Division mit dem positiven Factor <m>u</m>:
+        <!-- Original: (18) -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-18">u \lt \frac{1}{3}n, \tag{18}</mrow>
+        </md>
+        und aus <xref ref="bochert-1897-2-eq-15" text="custom">(15)</xref> bei solcher mit <m>u^2</m>:
+        <!-- Original: (19); the closing point is set at mid-height on the page -->
+        <md>
+            <mrow xml:id="bochert-1897-2-eq-19">\left(\frac{1}{3}n - \frac{u(n - u)}{n - 1}\right)\frac{n - u}{u} \gt \left(\frac{1}{3}n - u\right)^2. \tag{19}</mrow>
+        </md>
+        In letzterer Ungleichung wird aber die linke Seite mit kleiner werdendem Werthe von <m>u</m> bei gleichbleibendem von <m>n</m> sicher grösser, so lange
+        <md>
+            <mrow>0 \lt u \leq \frac{1}{2}n</mrow>
+        </md>
+        ist; da ja <m>u(n - u) \left(= \frac{1}{4}n^2 - \left(\frac{1}{2}n - u\right)^2\right)</m> für <m>u \leq \frac{1}{2}n</m> mit <m>u</m> zugleich abnimmt. Unter der Voraussetzung <xref ref="bochert-1897-2-eq-18" text="custom">(18)</xref> folglich, unter der die Ungleichung <xref ref="bochert-1897-2-eq-19" text="custom">(19)</xref> gilt, und nach der ja <m>u</m> sogar <m>\lt \frac{1}{3}n</m> bleiben soll, besteht dieselbe auch, wenn darin links für <m>u</m> irgend eine dieser Voraussetzung genügende positive untere Grenze eingesetzt wird.
+    </p>
+    <p>
+        Geschieht dies nun mit der eben <xref ref="bochert-1897-2-p-17" text="custom">(17)</xref> gefundenen <m>\frac{1}{6}n</m>, die ja von der erforderlichen Art ist, so ergiebt sich:
+        <md>
+            <mrow>\left(\frac{1}{3}n - u\right)^2 \lt 5\left(\frac{1}{3}n - \frac{5}{36}\frac{n^2}{n - 1}\right) = \frac{5}{36}n\left(12 - 5\frac{n}{n - 1}\right) \lt \frac{35}{36}n \lt n,</mrow>
+        </md>
+        mithin insbesondere:
+        <md>
+            <mrow>\frac{1}{3}n - u \lt \sqrt{n}</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>u \gt \frac{1}{3}n - \sqrt{n};</mrow>
+        </md>
+        und dies gilt also zunächst unter der Bedingung:
+        <!-- The first relation is printed as "=" set above "<" (equal or less); written \leq (PDF 147). -->
+        <md>
+            <mrow>\frac{1}{6}n \leq u \lt \frac{1}{3}n.</mrow>
+        </md>
+    </p>
+    <p>
+        Als augenscheinlich unter <m>\frac{1}{3}n</m> liegend und daher für <m>u \geq \frac{1}{3}n</m> selbstverständlich, bedarf aber die so erhaltene untere Grenze für <m>u</m> der Beschränkung <m>u \lt \frac{1}{3}n</m> nicht und besteht somit schon, wenn nur <m>u \geq \frac{1}{6}n</m> ist.
+    </p>
+    <p>
+        Zufolge des vorigen Ergebnisses <xref ref="bochert-1897-2-p-17" text="custom">(17)</xref> und der Bedeutung der Classe <m>u</m> als kleinstmöglicher Buchstabenzahl einer von der identischen verschiedenen Substitution der Gruppe hat man demnach sofort den Satz:
+    </p>
+    <!-- Original: unnumbered "Satz", italic, with no heading -->
+    <theorem xml:id="bochert-1897-2-thm-final">
+        <statement>
+            <p>
+                Enthält eine mehr als einfach transitive Gruppe von <m>n</m> Buchstaben die alternirende ihres Grades nicht, so vertauscht jede von der
+                <!-- page 144 (PDF 148) -->
+                identischen verschiedene Substitution in ihr nicht nur mehr als 3, sondern auch mehr als <m>\sqrt{n}</m> und als <m>\frac{1}{3}n - \sqrt{n}</m> Buchstaben.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        (<m>u \gt \frac{1}{6}n</m> ist als blosse, durch Addition zu erhaltende Folge von <m>u \gt \sqrt{n}</m> und <m>u \gt \frac{1}{3}n - \sqrt{n}</m> hierin nicht mehr erwähnt.)
+    </p>
+    <p>
+        Die zuletzt erlangte Grenze <m>u \gt \frac{1}{3}n - \sqrt{n}</m> könnte noch wieder in derselben Weise zu weiterer Annäherung benützt werden, wie dies zu ihrer Ableitung soeben mit <m>u \gt \frac{1}{6}n</m> geschehen ist; indem sie also ihrerseits in die linke Seite von <xref ref="bochert-1897-2-eq-19" text="custom">(19)</xref> eingeführt würde. Indessen erscheint die auf diese Weise, und auch durch Wiederholung des Verfahrens, noch zu erzielende Erhöhung (bis auf annähernd <m>\frac{1}{3}n - \frac{1}{3}\sqrt{2n}</m>) zu unbedeutend und der entstehende Ausdruck auch zu wenig einfach, um weiter darauf einzugehen.
+    </p>
+    <p>
+        (Statt von dem Ergebnisse <m>u \gt \frac{1}{6}n</m>, wenn <m>\gt 3</m>, kann man übrigens auch von dem im ersten Theile der Arbeit (Bd. 40, S. 182, Satz I<!-- XREF: Bochert, part I, Math. Annalen Bd. 40, page 182, Satz I, not in this book -->) für sich auf einfachere Weise nachgewiesenen ausgehen, dass <m>u</m>, wenn <m>\gt 3</m>, auch <m>\geq \frac{1}{4}n</m> ist, mit Ausnahme höchstens des Falles <m>n = 25</m>, in dem dann aber immer noch <m>u</m> mindestens <m>\left[\frac{1}{4}n\right] = 6</m> beträgt. Durch Einsetzung von <m>\frac{1}{4}n</m> für <m>u</m> auf der linken Seite von <xref ref="bochert-1897-2-eq-19" text="custom">(19)</xref> erhält man:
+        <md>
+            <mrow>\left(\frac{1}{3}n - u\right)^2 \lt 3\left(\frac{1}{3}n - \frac{3}{16}\frac{n^2}{n - 1}\right) = n\left(1 - \frac{9}{16}\frac{n}{n - 1}\right) \lt \frac{7}{16}n,</mrow>
+        </md>
+        mithin
+        <!-- The radical's bar covers only 7/16 on the page; read as covering 7/16 n, which the inequality above requires (PDF 148). -->
+        <md>
+            <mrow>\frac{1}{3}n - u \lt \sqrt{\frac{7}{16}n} \lt \frac{2}{3}\sqrt{n}</mrow>
+        </md>
+        und
+        <md>
+            <mrow>u \gt \frac{1}{3}n - \frac{2}{3}\sqrt{n}.</mrow>
+        </md>
+        Und da <m>\frac{1}{3}n - \frac{2}{3}\sqrt{n}</m> für <m>n = 25</m> noch <m>\lt 6</m> ist, so hat man überhaupt:
+        <md>
+            <mrow>u \gt \frac{1}{3}n - \frac{2}{3}\sqrt{n}, \quad \text{wenn } \gt 3,</mrow>
+        </md>
+        also eine etwas höhere Grenze als <m>\frac{1}{3}n - \sqrt{n}</m> von ähnlich einfacher Gestalt.)
+    </p>
+    <p>
+        Breslau, im August 1896.
     </p>
 </chapter>
