@@ -1,8 +1,539 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="heffter-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- The article is in German: xml:lang sets PreTeXt's own words (Satz, Abschnitt) in German. -->
+<chapter xml:id="heffter-1897" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 101 (PDF 105) -->
     <title>Ueber Tripelsysteme</title>
+    <!-- Byline as printed: "Von Lothar Heffter in Giessen." -->
     <author>Lothar Heffter</author>
-    <p>
-        Not yet transcribed (printed pages 101-112).
-    </p>
+
+    <introduction>
+        <!-- Letter-spaced names (Steiner, Noether, Netto, Moore, De Vries) are typography: plain text. -->
+        <p>
+            Das Problem der Tripelsysteme wurde <mdash/> wie bisher nicht bemerkt worden zu sein scheint <mdash/> zuerst von Jakob Steiner aufgestellt, der im Jahr 1862 die <q>combinatorische Aufgabe</q> notirte: <q>Welche Zahl <m>n</m> von Elementen hat die Eigenschaft, dass sich die Elemente so zu dreien ordnen lassen, dass je zwei in einer, aber nur in einer Verbindung vorkommen? Wie viel wesentlich verschiedene Anordnungen, d. h. solche, die nicht durch eine blosse Permutation der Elemente aus einander hervorgehen, giebt es bei jeder Zahl? u. s. w.</q><!-- Original: footnote *) --><fn xml:id="heffter-1897-fn-steiner"><pubtitle>Ges. Werke</pubtitle> Bd. II, S. 436.</fn> Diese Anordnung von <m>n</m> Elementen nennt man aber heutzutage ein <em>Tripelsystem</em>.
+        </p>
+        <p>
+            Eingehend mit Tripelsystemen und ihrer Anwendung in der Algebra haben sich sodann die Herrn Noether<!-- Original: footnote **) --><fn xml:id="heffter-1897-fn-noether"><pubtitle>Math. Ann.</pubtitle> Bd. 15, (1879) S. 89 ff.</fn>, Netto<!-- Original: footnote ***) --><fn xml:id="heffter-1897-fn-netto"><!-- "S, 220ff.": the page prints a comma after S. --><q>Die Substitutionentheorie und ihre Anwendungen in der Algebra</q>. Leipzig, 1882, S, 220 ff. <mdash/> <pubtitle>Math. Ann.</pubtitle> Bd. 42, (1892) S. 143 ff. Im Folgenden wird immer auf diese letztere Publication Bezug genommen.</fn>, Moore<!-- Original: footnote †) --><fn xml:id="heffter-1897-fn-moore"><pubtitle>Math. Ann.</pubtitle> Bd. 43, (1893) S. 271 ff.</fn> und De Vries<!-- Original: footnote ††) --><fn xml:id="heffter-1897-fn-devries"><!-- "S, 222ff.": the page prints a comma after S. --><pubtitle>Rend. del Circolo Mat. di Palermo</pubtitle> vol. 8, (1894). S, 222 ff.</fn> beschäftigt, die letzteren drei namentlich auch mit der Frage der Herstellbarkeit und mit der wirklichen Herstellung von Tripelsystemen bei den einzelnen Zahlen <m>n</m>. Man fand bald, dass Tripelsysteme nur möglich sind bei den Zahlen der Form <m>n = 6m + 1</m> und <m>n = 6m + 3</m> und dass die Anzahl der Tripel eines Systems <mdash/> wenn ein solches existirt <mdash/> <m>\frac{n(n-1)}{6}</m> ist. Herr Netto hat abgesehen von einigen zurückführenden Sätzen gezeigt, wie bei den Primzahlen der Form <m>6m + 1</m> eine cyklische Anordnung der Tripel möglich ist; ebenso, wenn <m>n = 6m + 3</m> das 3-fache einer Primzahl der Form <m>6k + 5</m> ist. Allein es blieb die Frage noch offen, ob bei <em>jeder</em> Zahl <m>6m + 1</m> und <m>6m + 3</m> Tripelsysteme existiren. Diese Frage hat dann Herr Moore
+            <!-- page 102 (PDF 106) -->
+            in bejahendem Sinne entschieden; freilich in so complicirter Weise, dass eine weitere Vereinfachung erwünscht scheint.
+        </p>
+        <p>
+            Nun habe ich schon in einer früheren Arbeit <articletitle>Ueber das Problem der Nachbargebiete</articletitle><!-- Original: footnote *) --><fn xml:id="heffter-1897-fn-nachbargebiete"><!-- "Math. Ann,": the page prints a comma after Ann. --><pubtitle>Math. Ann</pubtitle>, Bd. 38, (1891) S. 477 ff. S. besonders die Anm. S. 496.</fn> beiläufig erwähnt, dass dieses Problem in seiner arithmetischen Einkleidung jenem Steiner'schen Problem der Tripelsysteme verwandt ist. Als <em>Nachbarpunkte</em> bezeichne ich nämlich <m>n</m> Punkte auf einer Oberfläche von hinlänglich grosser Geschlechtszahl, deren jeder mit allen <m>n - 1</m> übrigen durch Linien auf der Fläche derart verbunden ist, dass die <m>\frac{n(n-1)}{2}</m> Verbindungslinien einander nicht schneiden. In gewissen Fällen zerlegen diese Verbindungslinien die Oberfläche in <m>\frac{n(n-1)}{3}</m> Dreiecke. Setzt man nun an die <m>n</m> Punkte z. B. die <m>n</m> Zahlen <m>0, 1, 2, \ldots, n - 1</m> und gelingt es, von den <m>\frac{n(n-1)}{3}</m> Dreiecken derart die Hälfte zu schraffiren, dass längs jeder Linie ein schraffirtes und ein nicht schraffirtes Dreieck aneinander grenzen, so ist ohne Weiteres zu übersehen, dass sowohl die <m>\frac{n(n-1)}{6}</m> weissen, als die <m>\frac{n(n-1)}{6}</m> schraffirten Dreiecke ein Tripelsystem bilden.
+        </p>
+        <p>
+            Die Ergebnisse meiner schon citirten Arbeit sollen daher im folgenden für den Bau von Tripelsystemen nutzbar gemacht werden. Dies führt dazu, das Problem der cyklischen Anordnung solcher Systeme im Falle <m>6m + 1</m> und <m>6m + 3</m> je auf ein anderes einfacheres arithmetisches Problem zu reduciren. Diese werden <mdash/> abgesehen von den schon durch Herrn Netto erledigten Fällen <mdash/> gelöst für die Fälle <m>n = 12k + 7</m>, wenn <m>4k + 3</m> eine Primzahl mit der primitiven Wurzel 2 ist, <m>n = 6m + 3</m>, wenn <m>6m + 3</m> das 3-fache einer <em>beliebigen</em> Primzahl ist, und ausserdem für alle übrigen Zahlen <m>6m + 1</m> und <m>6m + 3</m> unter 100. Mit der allgemeinen Lösung der beiden Probleme würde die erschöpfende Natur der Resultate von Herrn Moore mit der Eleganz derer von Herrn Netto verbunden sein.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="heffter-1897-section-1">
+        <title>Bedingung für die cyklische Anordnung der Tripel im Falle <m>n = 6m + 1</m></title>
+        <p>
+            Im Falle <m>n = 6m + 1</m> seien <m>0, 1, 2, \ldots, 6m</m> die <m>6m + 1</m> Elemente, aus denen ein Tripelsystem gebildet werden soll. Unter einer <em>cyklischen Anordnung des Tripelsystems</em> wollen wir eine solche verstehen, bei der aus <m>\frac{n-1}{6} = m</m> Tripeln alle übrigen durch cyklische Verschiebung
+            <!-- page 103 (PDF 107) -->
+            <!-- "0, 1, 2, . . ,, 6m": the page prints two dots and two commas. -->
+            der Zahlen <m>0, 1, 2, \ldots, 6m</m> in der natürlichen Folge hervorgehen; z. B. für <m>n = 7</m> entstehen so aus <m>(0\ 1\ 3)</m> die 7 Tripel des Systems
+            <md>
+                \begin{array}{ccccccc}
+                0 \amp 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \\
+                1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \amp 0 \\
+                3 \amp 4 \amp 5 \amp 6 \amp 0 \amp 1 \amp 2
+                \end{array}
+            </md>
+        </p>
+        <p>
+            Sei nun
+            <md>
+                \begin{array}{llllllllll}
+                a_1, \amp b_1, \amp c_1; \amp a_2, \amp b_2, \amp c_2 \amp ;\ldots; \amp a_m, \amp b_m, \amp c_m; \\
+                a_1+1, \amp b_1+1, \amp c_1+1; \amp a_2+1, \amp b_2+1, \amp c_2+1 \amp ;\ldots; \amp a_m+1, \amp b_m+1, \amp c_m+1; \\
+                \amp \vdots \amp \amp \amp \vdots \amp \amp \vdots \amp \amp \vdots \amp \\
+                a_1+n-1, \amp b_1+n-1, \amp c_1+n-1; \amp a_2+n-1, \amp b_2+n-1, \amp c_2+n-1; \amp \ldots; \amp a_m+n-1, \amp b_m+n-1, \amp c_m+n-1,
+                \end{array}
+            </md>
+            wobei alle Zahlen natürlich mod. <m>(n = 6m + 1)</m> zu nehmen sind, ein solches cyklisches Tripelsystem, so sind für jede der <m>m</m> Colonnen die 3 Differenzen zwischen den 3 Zahlen bei irgendwie festgelegter Folge stets dieselben, z. B. für die erste Colonne stets
+            <md>
+                b_1 - a_1,\quad c_1 - b_1,\quad a_1 - c_1.
+            </md>
+            Macht man die negativen dieser Differenzen durch Hinzufügung von <m>6m + 1</m> positiv, so ist die Summe der drei Zahlen stets <m>\equiv 0 \ \text{mod.}\ 6m + 1</m>. Ausserdem kann weder dieselbe Differenz ein zweites Mal auftreten, noch auch ihre Ergänzung zu <m>6m + 1</m>, <mdash/> wofür wir kurz <em>Supplementzahl</em> sagen wollen, <mdash/> da sonst gewisse Zahlenpaare in den Tripeln nicht nur einmal, sondern zwei Mal vorkämen. Umgekehrt erhält man augenscheinlich ein cyklisches Tripelsystem, sobald die <m>3m</m> Differenzen den angegebenen Bedingungen gemäss ausgewählt sind. Da nun alle möglichen Differenzen zwischen den Zahlen <m>0, 1, 2, \ldots, 6m</m> durch die Zahlen <m>1, 2, \ldots, 6m</m> gegeben sind, so ist die cyklische Anordnung eines Tripelsystems von <m>6m + 1</m> Elementen mit der Lösung des folgenden Problems äquivalent, das wir als <em>Differenzenproblem</em> I. bezeichnen:
+        </p>
+        <!-- Original: I. (the problems are set in italic, with their label at the head and no heading word) -->
+        <problem xml:id="heffter-1897-problem-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    <!-- "1, 2, . . . . 6m": the page prints four dots and no comma before 6m. -->
+                    <em>Aus den Zahlen</em> <m>1, 2, \ldots\ 6m</m> <em>sind</em> <m>m</m> <em>Gruppen von je dreien zu bilden, sodass</em>
+                    <ol marker="1)">
+                        <li><em>die Summe der drei stets</em> <m>\equiv 0 \ \text{mod.}\ 6m + 1</m> <em>ist,</em></li>
+                        <li><em>alle</em> <m>3m</m> <em>Zahlen von einander verschieden sind,</em></li>
+                        <li><em>nicht zwei der</em> <m>3m</m> <em>Zahlen sich zu</em> <m>6m + 1</m> <em>ergänzen.</em></li>
+                    </ol>
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Ersetzt man alle Differenzen, die <m>\gt 3m</m> sind, durch ihre Supplementzahlen, so nimmt das Differenzenproblem die folgende Gestalt an:
+        </p>
+        <!-- Original: Ia. -->
+        <problem xml:id="heffter-1897-problem-Ia">
+            <title>Ia</title>
+            <statement>
+                <p>
+                    <em>Die Zahlen</em> <m>1, 2, \ldots, 3m</m> <em>sind so in</em> <m>m</m> <em>Gruppen von je dreien zu ordnen, dass bei jeder der Gruppen entweder die Summe der drei Zahlen</em> <m>= 6m + 1</m> <em>oder aber die eine der Zahlen gleich der Summe der beiden andern ist</em><!-- Original: footnote *) --><fn xml:id="heffter-1897-fn-umgekehrt">Will man umgekehrt eine Differenzenanordnung <xref ref="heffter-1897-problem-Ia" text="custom">Ia</xref> zur Herstellung des Tripelsystems benutzen, so ist zu bemerken, dass entweder die Zahlen, welche <!-- the footnote continues at the foot of PDF 108 --> gleich der Summe der zwei andern sind, erst durch ihre Supplemente zu ersetzen sind, oder aber diese Differenzen rückwärts genommen werden müssen.</fn>.
+                </p>
+            </statement>
+        </problem>
+        <!-- page 104 (PDF 108) -->
+        <p>
+            Für den Fall, dass <m>6m + 1</m> eine Primzahl (mit der primitiven Wurzel <m>g</m>) ist, hat Herr Netto (a. a. O. § 4)<!-- XREF: Netto, Math. Ann. Bd. 42 (1892), § 4, not in this book --> dieses Problem implicite gelöst durch die Anordnung der Differenzen
+            <!-- Original: (1) -->
+            <!-- The last term is printed g^{2m-1}, without the minus sign of the pattern (compare (14)). -->
+            <md xml:id="heffter-1897-eq-1" number="yes">
+                g^0, g^m - g^0, -g^m;\ g^1, g^{m+1} - g^1, -g^{m+1};\ \ldots;\ g^{m-1}, g^{2m-1} - g^{m-1}, g^{2m-1}.
+            </md>
+            Eine zweite Lösung wäre
+            <!-- Original: (2); printed on two lines, the break after "; . ." -->
+            <md xml:id="heffter-1897-eq-2" number="yes">
+                g^m, g^{2m} - g^m, -g^{2m};\ g^{m+1}, g^{2m+1} - g^{m+1}, -g^{2m+1};\ \ldots;\ g^{2m-1}, g^{3m-1} - g^{2m-1}, -g^{3m-1}
+            </md>
+            Dass beide äquivalent, d. h. nicht wesentlich verschieden sind, ergiebt sich daraus, dass die Tripel, die nach <xref ref="heffter-1897-eq-2" text="custom">(2)</xref> gebildet werden, aus den nach <xref ref="heffter-1897-eq-1" text="custom">(1)</xref> gebildeten durch Multiplication mit <m>g^m</m> hervorgehen.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="heffter-1897-section-2">
+        <title>Aus Nachbarconfigurationen ablesbare cyklische Tripelsysteme für <m>n = 6m + 1</m></title>
+        <p>
+            Für eine weitere Classe von Zahlen der Form <m>6m + 1</m> wird das Problem <xref ref="heffter-1897-problem-I" text="custom">I</xref> durch die in meiner citirten Arbeit gegebenen Configurationen gelöst. Die S. 499 (a. a. O.) gegebene Gruppirung (G) der Zahlen <m>1, 2, \ldots, 6m</m> zu je dreien<!-- Original: footnote *) --><fn xml:id="heffter-1897-fn-schreibweise">Die jetzige Schreibweise dieser Tabelle unterscheidet sich von der damaligen nur durch eine Vertauschung von Zeilen und Colonnen.</fn>
+            <!-- Original: (G) -->
+            <md xml:id="heffter-1897-eq-G">
+                \left\{\begin{array}{llll}
+                1, \amp 3 \amp ,\ldots,2m-3,2m-1; \amp 2m+1,2m+3,\ldots,4m-3,4m-1; \\
+                2, \amp 4 \amp ,\ldots,2m-2,2m\ ; \amp 4m+1,4m+3,\ldots,6m-3,6m-1; \\
+                6m-2, \amp 6m-6 \amp ,\ldots,2m+6,2m+2; \amp 6m\ ,6m-4,\ldots,2m+8,2m+4;
+                \end{array}\right. \tag{G}
+            </md>
+            besitzt nämlich bereits stets die Eigenschaften 1) und 2) des Differenzenproblems. Es kommt nur darauf an, ob sich die <m>6m</m> Colonnen so in zweimal <m>3m</m> sondern lassen, dass auch Eigenschaft 3) für jede dieser beiden Colonnengruppen besteht.
+        </p>
+        <p>
+            Wenn nun <m>m</m> eine ungerade Zahl ist; also <m>n = 6m + 1</m> zugleich die Form <m>12k + 7</m> hat und ausserdem <m>4k + 3</m> eine Primzahl mit der primitiven Wurzel 2 ist, <mdash/> dieser Fall spielte gerade bei meiner früheren Untersuchung eine ausgezeichnete Rolle <mdash/> so kann man die Zahlen der mittelsten Zeile von <xref ref="heffter-1897-eq-G" text="custom">(G)</xref> als die mod. <m>4k + 3 = 2m + 1</m> genommenen Potenzen von 2 ansehen, wobei den ungeraden Potenzresten noch <m>8k + 4 = 4m</m> addirt ist. Die Colonnen der linken Hälfte von <xref ref="heffter-1897-eq-G" text="custom">(G)</xref> haben dann sämmtlich die Gestalt
+            <!-- Original: (3) -->
+            <md xml:id="heffter-1897-eq-3" number="yes">
+                (2^\alpha) - 1,\quad (2^\alpha),\quad n - 2(2^\alpha) + 1,
+            </md>
+            die der rechten Hälfte aber
+            <!-- Original: (4) -->
+            <md xml:id="heffter-1897-eq-4" number="yes">
+                (2^\beta) + 4k + 2,\quad (2^\beta) + 8k + 4,\quad n - 2(2^\beta) + 1,
+            </md>
+            <!-- page 105 (PDF 109) -->
+            wo die Potenzreste von <m>2^\alpha</m> mod. <m>4k + 3</m> sämmtlich gerade, die von <m>2^\beta</m> sämmtlich ungerade sein sollen, <m>(2^\alpha)</m> und <m>(2^\beta)</m> diese Potenzreste bedeuten und <m>\alpha</m> und <m>\beta</m> zusammen die Werthe <m>0, 1, 2, \ldots, 4k + 1</m> annehmen. Beschränkt man nun <m>\alpha</m> und <m>\beta</m> entweder auf die geraden oder auf die ungeraden der Zahlen <m>0, 1, 2, \ldots, 4k + 1</m>, so ist leicht zu zeigen, dass unter den <m>3m</m> Zahlen, die man dabei aus <xref ref="heffter-1897-eq-G" text="custom">(G)</xref> jedesmal beibehält, nicht zwei Supplementzahlen vorkommen. Da in <xref ref="heffter-1897-eq-G" text="custom">(G)</xref> die Supplementzahlen der ersten Zeile in der dritten Zeile stehen, jedoch nie in derselben Colonne, und diejenigen der Zahlen in der linken Hälfte der zweiten Zeile in der rechten Hälfte derselben Zeile, so hat man nur zu zeigen, dass keine der 5 Gleichungen bestehen kann, in denen <m>n = 12k + 7</m> und <m>\alpha</m> und <m>\alpha'</m>, sowie <m>\beta</m> und <m>\beta'</m> von einander verschieden sind,
+            <!-- Original: (5) to (9) -->
+            <md>
+                <mrow xml:id="heffter-1897-eq-5" number="yes">(2^\alpha) + (2^\beta) + 8k + 4 = n,</mrow>
+                <mrow xml:id="heffter-1897-eq-6" number="yes">(2^\alpha) - 1 + n - 2(2^{\alpha'}) + 1 = n,</mrow>
+                <mrow xml:id="heffter-1897-eq-7" number="yes">(2^\alpha) - 1 + n - 2(2^\beta) + 1 = n,</mrow>
+                <mrow xml:id="heffter-1897-eq-8" number="yes">(2^\beta) + 4k + 2 + n - 2(2^\alpha) + 1 = n,</mrow>
+                <mrow xml:id="heffter-1897-eq-9" number="yes">(2^\beta) + 4k + 2 + n - 2(2^{\beta'}) + 1 = n.</mrow>
+            </md>
+        </p>
+        <p>
+            Dies folgt aber sehr einfach aus der Annahme, dass 2 primitive Wurzel von <m>4k + 3</m> und <m>\alpha, \alpha', \beta, \beta'</m> entweder sämmtlich gerade oder sämmtlich ungerade sind.
+        </p>
+        <p>
+            <!-- The italic clauses state the result of the section inside a sentence of prose: kept as emphasis, not as a theorem. -->
+            Somit ist gezeigt, <em>dass man aus der Anordnung</em> <xref ref="heffter-1897-eq-G" text="custom">(G)</xref> <em>falls</em> <m>m = 2k + 1</m> <em>und</em> <m>4k + 3</m> <em>eine Primzahl mit der primitiven Wurzel</em> 2 <em>ist, unmittelbar zwei Lösungen des Problems</em> <xref ref="heffter-1897-problem-I" text="custom">I</xref>. <em>ablesen kann</em>, <mdash/> oder in geometrischer Einkleidung <mdash/> <em>dass die in der Einleitung besprochene Schraffirung der Nachbarconfiguration in diesem Falle möglich ist.</em>
+        </p>
+        <p>
+            Z. B. <m>n = 55</m>, <m>k = 4</m>, <m>4k + 3 = 19</m>; 2 ist primitive Wurzel von 19. Die Anordnung <xref ref="heffter-1897-eq-G" text="custom">(G)</xref> lautet
+            <md>
+                \begin{array}{rrrrrrrrr@{\qquad}rrrrrrrrr}
+                1 \amp 3 \amp 5 \amp 7 \amp 9 \amp 11 \amp 13 \amp 15 \amp 17 \amp 19 \amp 21 \amp 23 \amp 25 \amp 27 \amp 29 \amp 31 \amp 33 \amp 35, \\
+                2 \amp 4 \amp 6 \amp 8 \amp 10 \amp 12 \amp 14 \amp 16 \amp 18 \amp 37 \amp 39 \amp 41 \amp 43 \amp 45 \amp 47 \amp 49 \amp 51 \amp 53, \\
+                52 \amp 48 \amp 44 \amp 40 \amp 36 \amp 32 \amp 28 \amp 24 \amp 20 \amp 54 \amp 50 \amp 46 \amp 42 \amp 38 \amp 34 \amp 30 \amp 26 \amp 22.
+                \end{array}
+            </md>
+            Die Reste der ungeraden Potenzen von 2 mod. 19 sind
+            <md>
+                2,\ 8,\ 13,\ 14,\ 18,\ 15,\ 3,\ 12,\ 10,
+            </md>
+            <!-- "ungeraden": the page shows a speck over the n, which the OCR read as "urigeraden". -->
+            und, wenn man die ungeraden unter ihnen um <m>8k + 4 = 36</m> vermehrt,
+            <!-- A speck after the 8 on the page; read as the comma of the list. -->
+            <md>
+                2,\ 8,\ 49,\ 14,\ 18,\ 51,\ 39,\ 12,\ 10.
+            </md>
+            Folglich bilden sowohl diejenigen 9 Colonnen aus <xref ref="heffter-1897-eq-G" text="custom">(G)</xref>, welche diese Zahlen in der Mittelstelle haben, als auch die 9 übrigen je eine Lösung von <xref ref="heffter-1897-problem-I" text="custom">I</xref>; d. h. wir haben die Lösungen
+            <!-- page 106 (PDF 110) -->
+            <!-- Original: (10) -->
+            <md xml:id="heffter-1897-eq-10" number="yes">
+                \left\{\begin{array}{rrrrrrrrr}
+                1 \amp 7 \amp 31 \amp 13 \amp 17 \amp 33 \amp 21 \amp 11 \amp 9 \\
+                2 \amp 8 \amp 49 \amp 14 \amp 18 \amp 51 \amp 39 \amp 12 \amp 10 \\
+                52 \amp 40 \amp 30 \amp 28 \amp 20 \amp 26 \amp 50 \amp 32 \amp 36
+                \end{array}\right.
+            </md>
+            und
+            <!-- Original: (11) -->
+            <md xml:id="heffter-1897-eq-11" number="yes">
+                \left\{\begin{array}{rrrrrrrrr}
+                3 \amp 5 \amp 15 \amp 19 \amp 23 \amp 25 \amp 27 \amp 29 \amp 35 \\
+                4 \amp 6 \amp 16 \amp 37 \amp 41 \amp 43 \amp 45 \amp 47 \amp 53 \\
+                48 \amp 44 \amp 24 \amp 54 \amp 46 \amp 42 \amp 38 \amp 34 \amp 22.
+                \end{array}\right.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="heffter-1897-section-3">
+        <title>Weitere Lösungen des Differenzenproblems I</title>
+        <p>
+            Das Problem <xref ref="heffter-1897-problem-I" text="custom">I</xref> ist jedoch auch in solchen Fällen lösbar, wo <m>6m + 1</m> weder eine Primzahl ist noch der im vorigen Paragraphen zu Grunde gelegten Bedingung genügt. Dies soll durch seine Lösung <mdash/> und zwar in der leichter zu übersehenden Form <xref ref="heffter-1897-problem-Ia" text="custom">Ia</xref> <mdash/> für alle Zahlen unter 100 gezeigt werden, die weder der einen noch der andern Bedingung genügen, nämlich für die Zahlen 25, 49, 85, 91.
+        </p>
+        <p>
+            Für <m>n = 25</m> sind z. B. zwei Lösungen <mdash/> es giebt deren eine ganze Anzahl <mdash/>
+            <md>
+                \begin{array}{rrrr@{\qquad}|@{\qquad}rrrr}
+                1 \amp 2 \amp 6 \amp 5 \amp 11 \amp 7 \amp 9 \amp 5 \\
+                3 \amp 8 \amp 7 \amp 9 \amp 10 \amp 12 \amp 8 \amp 3 \\
+                4 \amp 10 \amp 12 \amp 11 \amp 4 \amp 6 \amp 1 \amp 2
+                \end{array}
+            </md>
+            <md>
+                <mrow>n = 49</mrow>
+                <mrow>
+                \begin{array}{rrrr@{\qquad}rrrr}
+                23 \amp 19 \amp 15 \amp 11 \amp 21 \amp 16 \amp 9 \amp 6 \\
+                18 \amp 20 \amp 22 \amp 24 \amp 17 \amp 13 \amp 7 \amp 5 \\
+                8 \amp 10 \amp 12 \amp 14 \amp 4 \amp 3 \amp 2 \amp 1
+                \end{array}
+                </mrow>
+            </md>
+            <md>
+                <mrow>n = 85</mrow>
+                <mrow>
+                \begin{array}{rrrrrrr@{\qquad}rrrrrrr}
+                41 \amp 37 \amp 33 \amp 29 \amp 25 \amp 21 \amp 17 \amp 39 \amp 31 \amp 27 \amp 23 \amp 15 \amp 12 \amp 7 \\
+                30 \amp 32 \amp 34 \amp 36 \amp 38 \amp 40 \amp 42 \amp 35 \amp 28 \amp 19 \amp 13 \amp 9 \amp 11 \amp 5 \\
+                14 \amp 16 \amp 18 \amp 20 \amp 22 \amp 24 \amp 26 \amp 4 \amp 3 \amp 8 \amp 10 \amp 6 \amp 1 \amp 2
+                \end{array}
+                </mrow>
+            </md>
+            <!-- A speck after the 27 in the first row is not a mark of the table. -->
+            <md>
+                <mrow>n = 91</mrow>
+                <mrow>
+                \begin{array}{rrrrrrr@{\qquad}rrrrrrrr}
+                45 \amp 41 \amp 37 \amp 33 \amp 29 \amp 25 \amp 21 \amp 43 \amp 35 \amp 31 \amp 27 \amp 23 \amp 17 \amp 13 \amp 10 \\
+                32 \amp 34 \amp 36 \amp 38 \amp 40 \amp 42 \amp 44 \amp 39 \amp 30 \amp 28 \amp 19 \amp 12 \amp 15 \amp 7 \amp 9 \\
+                14 \amp 16 \amp 18 \amp 20 \amp 22 \amp 24 \amp 26 \amp 4 \amp 5 \amp 3 \amp 8 \amp 11 \amp 2 \amp 6 \amp 1
+                \end{array}
+                </mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 107 (PDF 111) -->
+    <!-- Original: § 4. -->
+    <section xml:id="heffter-1897-section-4">
+        <title>Bedingung für cyklische Anordnung der Tripel im Falle <m>n = 6m + 3</m></title>
+        <p>
+            Wenn <m>n = 6m + 3</m>, ist
+            <md>
+                \frac{n(n-1)}{6} = \frac{(6m+3)(6m+2)}{6} = (2m+1)(3m+1)
+            </md>
+            nicht durch <m>6m + 3</m> theilbar; eine cyklische Anordnung der Tripel aus den Elementen <m>0, 1, 2, \ldots, 6m + 2</m> genau wie im Falle <m>6m + 1</m> ist daher hier nicht möglich. Man kann aber zunächst alle <m>6m + 3</m> Zahlenpaare mit der Differenz <m>2m + 1</m> zu <m>2m + 1</m> Tripeln vereinigen, indem man einfach von
+            <!-- Original: (12); no comma after 2m + 1 on the page. -->
+            <md xml:id="heffter-1897-eq-12" number="yes">
+                0,\quad 2m + 1\quad 4m + 2
+            </md>
+            etwa ausgeht und daraus durch cyklische Verschiebung der Zahlen <m>0, 1, 2, \ldots, 6m + 2</m> <m>2m</m> andere Tripel ableitet. Bei der <m>(2m + 1)^{\text{ten}}</m> Schiebung würde nämlich das Ausgangstripel <xref ref="heffter-1897-eq-12" text="custom">(12)</xref> wieder erscheinen.
+        </p>
+        <p>
+            In Bezug auf die <m>6m</m> übrigen Differenzen ist dann auf Grund genau derselben Ueberlegungen wie in <xref ref="heffter-1897-section-1" text="custom">§ 1</xref> das <em>Differenzenproblem</em> II zu lösen:
+        </p>
+        <!-- Original: II. -->
+        <problem xml:id="heffter-1897-problem-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    <!-- The page prints "2m+2,,..,4m+1, 4m+3,.. ..,6m+2". -->
+                    <em>Aus den Zahlen</em> <m>0, 1, 2, \ldots, 2m, 2m+2, \ldots, 4m+1, 4m+3, \ldots, 6m+2</m> <em>sind</em> <m>m</m> <em>Gruppen von je dreien zu bilden, sodass</em>
+                    <ol marker="1)">
+                        <li><em>die Summe der drei stets</em> <m>\equiv 0 \ \text{mod.}\ 6m + 3</m> <em>ist,</em></li>
+                        <li><em>alle</em> <m>3m</m> <em>Zahlen von einander verschieden sind,</em></li>
+                        <li><em>nicht zwei der</em> <m>3m</m> <em>Zahlen sich zu</em> <m>6m + 3</m> <em>ergänzen.</em></li>
+                    </ol>
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Ersetzt man wieder alle Zahlen, die <m>\gt 3m + 1</m> sind, durch ihre Supplementzahlen in Bezug auf <m>6m + 3</m>, so erhält man die einfachere Fassung desselben Problems:
+        </p>
+        <!-- Original: IIa. -->
+        <problem xml:id="heffter-1897-problem-IIa">
+            <title>IIa</title>
+            <statement>
+                <p>
+                    <em>Die Zahlen</em> <m>1, 2, \ldots, 2m, 2m+2, \ldots, 3m + 1</m> <em>sind so in</em> <m>m</m> <em>Gruppen von je dreien zu ordnen, dass bei jeder Gruppe entweder die Summe der drei Zahlen</em> <m>= 6m + 3</m> <em>oder aber die eine der Zahlen gleich der Summe der beiden andern ist.</em>
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Dieses Problem ist wiederum von Herrn Netto (a. a. O. § 5)<!-- XREF: Netto, Math. Ann. Bd. 42 (1892), § 5, not in this book --> für den Fall
+            <!-- Original: (13) -->
+            <md xml:id="heffter-1897-eq-13" number="yes">
+                n = 6m + 3 = 3(6k + 5),
+            </md>
+            wo <m>6k + 5</m> eine Primzahl ist, durch die Anordnung<!-- Original: footnote *) --><fn xml:id="heffter-1897-fn-vergleichung">Für die Vergleichung mit den Formeln von Herrn Netto bemerke ich, dass der Buchstabe <m>m</m> in § 5<!-- XREF: Netto, Math. Ann. Bd. 42 (1892), § 5, not in this book --> dort mit unserm <m>k</m> zu identificiren ist, sodass also <m>3m + 2</m> in den Netto'schen Formeln bei uns durch <m>m</m> zu ersetzen ist.</fn>
+            <!-- Original: (14) -->
+            <md xml:id="heffter-1897-eq-14" number="yes">
+                g^0, g^m - g^0, -g^m;\ g^1, g^{m+1} - g^1, -g^{m+1};\ \ldots;\ g^{m-1}, g^{2m-1} - g^{m-1}, -g^{2m-1},
+            </md>
+            wo <m>g</m> eine primitive Wurzel von <m>2m + 1 = 6k + 5</m> ist und der Bedingung
+            <!-- Original: (15) -->
+            <md xml:id="heffter-1897-eq-15" number="yes">
+                g^m \equiv 1 \ \text{mod.}\ 3
+            </md>
+            <!-- page 108 (PDF 112) -->
+            genügt, die Potenzen von <m>g</m> aber mod. <m>3(2m + 1)</m> genommen sind. Die Multiplication der Zahlen in <xref ref="heffter-1897-eq-14" text="custom">(14)</xref> mit <m>g^m</m> würde abgesehen von der Umkehrung aller Vorzeichen dieselbe Anordnung wieder erzeugen, also auch kein neues Tripelsystem liefern.
+        </p>
+        <p>
+            Im folgenden Paragraphen soll jedoch nun gezeigt werden, dass das Differenzenproblem <xref ref="heffter-1897-problem-II" text="custom">II</xref> durch die Anordnung <xref ref="heffter-1897-eq-14" text="custom">(14)</xref> thatsächlich für das 3-fache jeder <em>beliebigen</em> Primzahl gelöst ist, sobald nur die Bedingung <xref ref="heffter-1897-eq-15" text="custom">(15)</xref> für <m>g</m> noch durch eine etwas weitere ersetzt wird.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="heffter-1897-section-5">
+        <title>Lösung des Differenzenproblems II für <m>6m + 3</m>, falls <m>2m + 1</m> eine beliebige Primzahl</title>
+        <p>
+            Es sei <m>2m + 1</m> eine <em>beliebige</em> Primzahl und <m>g</m> eine zugehörige primitive Wurzel, die der Bedingung
+            <!-- Original: (16) -->
+            <md xml:id="heffter-1897-eq-16" number="yes">
+                g \equiv 1 \ \text{mod.}\ 3
+            </md>
+            genügt. Eine solche existirt stets, <em>ausser wenn</em> <m>2m + 1 = 3</m>, <em>also</em> <m>6m + 3 = 9</m> <em>ist.</em> Denn, wenn eine beliebige primitive Wurzel <m>g'</m> von <m>2m + 1</m> jene Eigenschaft nicht hat, so ist dies bei
+            <md>
+                g' + 2m + 1 \qquad \text{oder} \qquad g' + 4m + 2
+            </md>
+            sicher der Fall, sobald nicht <m>2m + 1 = 3</m> ist.
+        </p>
+        <!-- An unheaded statement set in italic: marked up as a theorem. The argument that follows has no "Beweis" heading and stays plain paragraphs. -->
+        <theorem xml:id="heffter-1897-theorem-17">
+            <statement>
+                <p>
+                    Ist <m>g</m> so bestimmt, so stellt die im vorigen Paragraphen aus den Entwicklungen von Herrn Netto entnommene Anordnung
+                    <!-- Original: (17) -->
+                    <md xml:id="heffter-1897-eq-17" number="yes">
+                        \left\{\begin{array}{cccc}
+                        g^0 \amp g^1 \amp \ldots \amp g^{m-1} \\
+                        -g^m \amp -g^{m+1} \amp \ldots \amp -g^{2m-1} \\
+                        g^m - g^0 \amp g^{m+1} - g^1 \amp \ldots \amp g^{2m-1} - g^{m-1}
+                        \end{array}\right. \qquad (\text{mod.}\ 6m + 3)
+                    </md>
+                    für jede Form der Primzahl <m>2m + 1</m>, d. h. sowohl für
+                    <md>
+                        \text{a)}\quad 2m + 1 = 6k + 1.
+                    </md>
+                    als auch
+                    <md>
+                        \text{b)}\quad 2m + 1 = 6k + 5
+                    </md>
+                    eine Lösung des Differenzenproblems <xref ref="heffter-1897-problem-II" text="custom">II</xref> dar.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Da mit der Bedingung <xref ref="heffter-1897-eq-16" text="custom">(16)</xref> zugleich auch die Bedingung <xref ref="heffter-1897-eq-15" text="custom">(15)</xref> von <m>g</m> erfüllt wird, so könnten wir uns beim Beweis auf den Fall a) beschränken und für b) auf die Ableitung von Herrn Netto berufen. Wir ziehen es aber vor, nochmals den ganzen Beweis zu liefern, um deutlicher hervortreten zu lassen, wie sich die Fälle a) und b) scheiden.
+        </p>
+        <p>
+            Zunächst ist evident, dass die Summe der drei übereinander stehenden Zahlen in <xref ref="heffter-1897-eq-17" text="custom">(17)</xref> stets <m>\equiv 0 \ \text{mod.}\ 6m + 3</m> ist. Dass die Zahlen der zwei ersten Zeilen in <xref ref="heffter-1897-eq-17" text="custom">(17)</xref> sämmtlich verschieden und nicht zwei von ihnen Supplementzahlen sind, ergiebt sich folgendermassen. Die Zahlen der zwei ersten Zeilen sind nicht durch 3 theilbar, da <m>g</m> nicht durch 3
+            <!-- page 109 (PDF 113) -->
+            theilbar, der Modul aber <m>3(2m + 1)</m> ist. Da ferner <m>g</m> primitive Wurzel von <m>2m + 1</m> ist und <xref ref="heffter-1897-eq-16" text="custom">(16)</xref> besteht, so sind auch die Potenzreste von
+            <md>
+                g^0, g^1, \ldots, g^{2m-1} \ \text{mod.}\ 3(2m + 1)
+            </md>
+            sämmtlich verschieden. Es ist daher nur noch zu zeigen, dass nicht zwei dieser Potenzreste Supplementzahlen mod. <m>6m + 3</m> sein können.
+        </p>
+        <p>
+            Wenn nun irgend zwei dieser Potenzen Supplementzahlen wären, so müsste auch eine Potenz, etwa <m>g^\alpha</m> mit <m>g^0 = 1</m> Supplementzahl sein, d. h. es wäre
+            <!-- Original: (18) -->
+            <md xml:id="heffter-1897-eq-18" number="yes">
+                g^\alpha \equiv -1 \ \text{mod.}\ 3(2m + 1).
+            </md>
+            Dies erforderte aber die zwei Congruenzen
+            <!-- Original: (19), (20) -->
+            <md>
+                <mrow xml:id="heffter-1897-eq-19" number="yes">g^\alpha \equiv -1 \ \text{mod.}\ (2m + 1),</mrow>
+                <mrow xml:id="heffter-1897-eq-20" number="yes">g^\alpha \equiv -1 \ \text{mod.}\ 3,</mrow>
+            </md>
+            von denen die letzte nach <xref ref="heffter-1897-eq-16" text="custom">(16)</xref> ausgeschlossen ist.
+        </p>
+        <p>
+            Die Zahlen der ersten beiden Zeilen von <xref ref="heffter-1897-eq-17" text="custom">(17)</xref> sind also sämmtlich nicht durch 3 theilbar, sämmtlich verschieden und nicht zwei von ihnen sind Supplementzahlen.
+        </p>
+        <p>
+            Da die Zahlen der dritten Zeile von <xref ref="heffter-1897-eq-17" text="custom">(17)</xref> aus denen der ersten bezw. nur durch Multiplication mit <m>g^m - g^0</m> entstehen, ist schon bewiesen, dass auch sie sämmtlich verschieden sind und nicht zwei von ihnen sich zu <m>6m + 3</m> ergänzen. Der ganze Beweis ist vollständig, sobald noch gezeigt ist, dass die Zahlen der dritten Zeile sämmtlich durch 3 theilbar sind.
+        </p>
+        <p>
+            Es ist
+            <md>
+                g^m + g^0 \equiv 0 \ \text{mod.}\ 2m + 1;
+            </md>
+            dagegen ist die Congruenz
+            <md>
+                g^m + g^0 \equiv 0 \ \text{mod.}\ 6m + 3
+            </md>
+            durch die vorangehende Betrachtung ausgeschlossen, da <m>g^m</m> und <m>g^0</m> nicht Supplementzahlen sind. Also ist entweder
+            <md>
+                \alpha)\quad g^m + g^0 \equiv 2m + 1 \ \text{mod.}\ 6m + 3
+            </md>
+            oder
+            <md>
+                \beta)\quad g^m + g^0 \equiv 4m + 2 \ \text{mod.}\ 6m + 3.
+            </md>
+            Wenn nun Fall a) vorliegt, d. h. wenn <m>m = 3k</m> ist, so würde nach <m>\alpha)</m> <m>g^m</m> durch 3 theilbar sein, was schon ausgeschlossen ist; also muss im Falle a) die Congruenz <m>\beta)</m> gelten, woraus dann folgt
+            <md>
+                g^m - g^0 \equiv 4m \equiv 12k \ \text{mod.}\ 6m + 3,
+            </md>
+            sodass alle Zahlen der dritten Zeile in <xref ref="heffter-1897-eq-17" text="custom">(17)</xref> durch 3 theilbar sind.
+        </p>
+        <p>
+            Wenn aber b) vorliegt, d. h. <m>m = 3k + 2</m> ist, so würde nach <m>\beta)</m> <m>g^m</m> durch 3 theilbar sein; also muss jetzt <m>\alpha)</m> gelten, woraus in Verbindung mit b) wieder folgt, dass <m>g^m - g^0</m> durch 3 theilbar ist.
+        </p>
+        <!-- page 110 (PDF 114) -->
+        <p>
+            Als Beispiele mögen dienen <m>6m + 3 = 15, 21</m>.
+        </p>
+        <p>
+            <m>6m + 3 = 15 = 3 \,.\, 5</m>; <m>g = 10</m>; die Lösung des Differenzenproblems nach der Anordnung <xref ref="heffter-1897-eq-17" text="custom">(17)</xref> lautet:
+            <md>
+                \begin{array}{r@{\qquad}rr}
+                5 \amp 1 \amp 7 \\
+                5 \amp 11 \amp 2 \\
+                5 \amp 3 \amp 6.
+                \end{array}
+            </md>
+        </p>
+        <p>
+            <m>n = 21 = 3 \,.\, 7</m>; <m>g = 10</m>; die Lösung nach <xref ref="heffter-1897-eq-17" text="custom">(17)</xref> lautet
+            <md>
+                \begin{array}{r@{\qquad}rrr}
+                7 \amp 1 \amp 10 \amp 16 \\
+                7 \amp 8 \amp 17 \amp 2 \\
+                7 \amp 12 \amp 15 \amp 3.
+                \end{array}
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="heffter-1897-section-6">
+        <title>Der Ausnahmefall <m>6m + 3 = 9</m></title>
+        <p>
+            Die einzige Ausnahme von der Lösung des Differenzenproblems <xref ref="heffter-1897-problem-II" text="custom">II</xref> nach der Methode des vorigen Paragraphen bildet der Fall <m>n = 9</m>, d. h. der erste überhaupt auftretende Fall, wenn von dem trivialen <m>n = 3</m> abgesehen wird. Dass bei <m>6m + 3 = 9</m> aber überhaupt keine Lösung von <xref ref="heffter-1897-problem-II" text="custom">II</xref> <em>existirt</em>, sieht man sofort aus der Form <xref ref="heffter-1897-problem-IIa" text="custom">IIa</xref> des Differenzenproblems. Die Zahlen 1, 2, 4 haben eben weder die Summe 9, noch ist die grösste von ihnen gleich der Summe der beiden andern.
+        </p>
+        <p>
+            Als Ersatz kann hier die Differenzenanordnung gelten:
+            <!-- Original: (21) -->
+            <md xml:id="heffter-1897-eq-21" number="yes">
+                \begin{array}{r@{\qquad}rrr}
+                3 \amp 1 \amp 2 \amp 4 \\
+                3 \amp 1 \amp 2 \amp 4 \\
+                3 \amp 2 \amp 4 \amp 1.
+                \end{array}
+            </md>
+            Bei Bildung der Tripel mit den Differenzen <m>a, a, 2a</m> müssen dann aus einem Tripel die übrigen immer durch die cyklische Substitution
+            <md>
+                (0\ 1\ 2\ 3\ 4\ 5\ 6\ 7\ 8)^3
+            </md>
+            hergeleitet werden. Man erhält so das Tripelsystem
+            <md>
+                \begin{array}{c|c|c@{\qquad}c|c|c@{\qquad}c|c|c@{\qquad}c|c|c}
+                0 \amp 1 \amp 2 \amp 0 \amp 3 \amp 6 \amp 2 \amp 5 \amp 8 \amp 6 \amp 0 \amp 3 \\
+                3 \amp 4 \amp 5 \amp 1 \amp 4 \amp 7 \amp 4 \amp 7 \amp 1 \amp 1 \amp 4 \amp 7 \\
+                6 \amp 7 \amp 8 \amp 2 \amp 5 \amp 8 \amp 6 \amp 0 \amp 3 \amp 5 \amp 8 \amp 2.
+                \end{array}
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="heffter-1897-section-7">
+        <title>Weitere Lösungen des Differenzenproblems für <m>6m + 3</m></title>
+        <p>
+            Auch das Differenzenproblem <xref ref="heffter-1897-problem-II" text="custom">II</xref> ist in seiner Lösbarkeit nicht auf die bisher behandelten Fälle beschränkt. Es sei zum Schluss gestattet, für alle Zahlen <m>6m + 3</m> unter 100, wo <m>2m + 1</m> keine
+            <!-- page 111 (PDF 115) -->
+            Primzahl ist, eine Lösung anzugeben, was wiederum in der leichter zu übersehenden Form <xref ref="heffter-1897-problem-IIa" text="custom">IIa</xref> geschehen soll.
+            <md>
+                <mrow>6m + 3 = 27</mrow>
+                <mrow>
+                \begin{array}{r@{\qquad}rrrr}
+                9 \amp 13 \amp 12 \amp 8 \amp 6 \\
+                9 \amp 11 \amp 10 \amp 7 \amp 4 \\
+                9 \amp 3 \amp 5 \amp 1 \amp 2;
+                \end{array}
+                </mrow>
+            </md>
+            <md>
+                <mrow>6m + 3 = 45</mrow>
+                <mrow>
+                \begin{array}{r@{\qquad}rrrrrrr}
+                15 \amp 21 \amp 20 \amp 19 \amp 22 \amp 13 \amp 12 \amp 4 \\
+                15 \amp 18 \amp 17 \amp 16 \amp 14 \amp 11 \amp 7 \amp 3 \\
+                15 \amp 6 \amp 8 \amp 10 \amp 9 \amp 2 \amp 5 \amp 1;
+                \end{array}
+                </mrow>
+            </md>
+            <md>
+                <mrow>6m + 3 = 63</mrow>
+                <mrow>
+                \begin{array}{r@{\qquad}rrrrr@{\qquad}rrrrr}
+                21 \amp 31 \amp 30 \amp 29 \amp 28 \amp 27 \amp 20 \amp 18 \amp 17 \amp 16 \amp 9 \\
+                21 \amp 26 \amp 25 \amp 24 \amp 23 \amp 22 \amp 19 \amp 15 \amp 13 \amp 11 \amp 7 \\
+                21 \amp 6 \amp 8 \amp 10 \amp 12 \amp 14 \amp 1 \amp 3 \amp 4 \amp 5 \amp 2;
+                \end{array}
+                </mrow>
+            </md>
+            <md>
+                <mrow>6m + 3 = 75</mrow>
+                <mrow>
+                \begin{array}{r@{\qquad}rrrrrr@{\qquad}rrrrrr}
+                25 \amp 37 \amp 36 \amp 35 \amp 34 \amp 33 \amp 32 \amp 24 \amp 22 \amp 21 \amp 19 \amp 16 \amp 12 \\
+                25 \amp 31 \amp 30 \amp 29 \amp 28 \amp 27 \amp 26 \amp 23 \amp 20 \amp 18 \amp 14 \amp 10 \amp 8 \\
+                25 \amp 7 \amp 9 \amp 11 \amp 13 \amp 15 \amp 17 \amp 1 \amp 2 \amp 3 \amp 5 \amp 6 \amp 4;
+                \end{array}
+                </mrow>
+            </md>
+            <!-- A speck after the 19 in the last row is not a mark of the table. -->
+            <md>
+                <mrow>6m + 3 = 81</mrow>
+                <mrow>
+                \begin{array}{r@{\qquad}rrrrrr@{\qquad}r@{\qquad}rrrrrr}
+                27 \amp 39 \amp 38 \amp 37 \amp 36 \amp 35 \amp 34 \amp 40 \amp 26 \amp 24 \amp 21 \amp 20 \amp 12 \amp 10 \\
+                27 \amp 33 \amp 32 \amp 31 \amp 30 \amp 29 \amp 28 \amp 23 \amp 25 \amp 22 \amp 16 \amp 14 \amp 8 \amp 7 \\
+                27 \amp 9 \amp 11 \amp 13 \amp 15 \amp 17 \amp 19 \amp 18 \amp 1 \amp 2 \amp 5 \amp 6 \amp 4 \amp 3;
+                \end{array}
+                </mrow>
+            </md>
+            <md>
+                <mrow>6m + 3 = 99</mrow>
+                <mrow>
+                \begin{array}{r@{\qquad}rrrrrrrr@{\qquad}rrrrrrrr}
+                33 \amp 49 \amp 48 \amp 47 \amp 46 \amp 45 \amp 44 \amp 43 \amp 42 \amp 32 \amp 31 \amp 30 \amp 29 \amp 24 \amp 22 \amp 20 \amp 12 \\
+                33 \amp 41 \amp 40 \amp 39 \amp 38 \amp 37 \amp 36 \amp 35 \amp 34 \amp 25 \amp 26 \amp 27 \amp 28 \amp 14 \amp 16 \amp 18 \amp 8 \\
+                33 \amp 9 \amp 11 \amp 13 \amp 15 \amp 17 \amp 19 \amp 21 \amp 23 \amp 7 \amp 5 \amp 3 \amp 1 \amp 10 \amp 6 \amp 2 \amp 4.
+                \end{array}
+                </mrow>
+            </md>
+        </p>
+        <!-- A short rule on the page separates the tables from the closing paragraph. -->
+        <p>
+            Der noch ausstehende Beweis für die allgemeine Lösbarkeit der Differenzenprobleme <xref ref="heffter-1897-problem-I" text="custom">I</xref> und <xref ref="heffter-1897-problem-II" text="custom">II</xref> und die Angabe einer oder mehrerer allgemein gültiger Lösungsmethoden würde die Frage der Construction der Tripelsysteme erheblich fördern. Es würde das Tripelsystem ausser bei <m>n = 9</m> stets so gebaut werden können, dass die Tripel<!-- page 112 (PDF 116) -->gruppe die der cyklischen Substitutionen enthält. Erwägt man aber, dass bei den Primzahlen <m>6m + 1</m> noch von der Netto'schen <em>verschiedene</em> Lösungen des Problems <xref ref="heffter-1897-problem-I" text="custom">I</xref> möglich sind, z. B. bei 31 nach <xref ref="heffter-1897-section-2" text="custom">§ 2</xref>, ferner, dass bei 7 eine, bei 13 ebenfalls nur eine, bei 19 vier, bei 25 schon erheblich mehr verschiedene Lösungen existiren und dass Aehnliches bei den Zahlen <m>6m + 3</m> gilt, so scheint es in der That, dass nicht nur die Probleme <xref ref="heffter-1897-problem-I" text="custom">I</xref> und <xref ref="heffter-1897-problem-II" text="custom">II</xref> stets lösbar sind (ausser bei <m>n = 9</m>), sondern dass auch die Anzahl der Lösungen im Allgemeinen mit der Zahl selbst wächst.
+        </p>
+        <p>
+            Giessen, 17. October 1896.
+        </p>
+    </section>
 </chapter>

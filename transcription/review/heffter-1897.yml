@@ -1,0 +1,38 @@
+entry: heffter-1897
+decisions:
+  - pdf_page: 105
+    where: "Footnote ***) (Netto), book title"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints the title upright in „…“; pubtitle dropped the quotation marks. Now set as q."
+  - pdf_page: 105
+    where: "Footnote ††) (De Vries)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"S, 222ff.\" with a comma after S. Now kept as printed, with a comment, the same way as the Netto footnote."
+  - pdf_page: 106
+    where: "Footnote *) (Nachbargebiete), \"S. besonders die Anm. S. 496\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "This cites Heffter's paper in Math. Ann. Bd. 38, which is another volume and not an entry of this book. There is no target for an xref or an XREF comment."
+  - pdf_page: 108
+    where: "§ 2, opening paragraph, \"S. 499 (a. a. O.)\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Like the last one, this page reference is to Math. Ann. Bd. 38, outside this book, so nothing can be linked."
+  - pdf_page: 106
+    where: "\"schon citirten Arbeit\" (also PDF 108)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed: the page clearly prints \"citirten\", the period spelling. \"eitirten\" is the OCR misreading."
+summary: "I fixed two minor footnote errors on PDF 105: the quotation marks around Netto's book title were missing, and the misprinted comma in \"S, 222ff.\" had been silently corrected. I rejected two requests for links to Bd. 38, which is outside this book, and the \"citirten\" flag, since that word is printed as transcribed."
