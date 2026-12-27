@@ -1,0 +1,38 @@
+entry: sonin-1897
+decisions:
+  - pdf_page: 421
+    where: "byline, translator line 'aus dem Russischen übersetzt*) von Friedrich Engel'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "conventions.md (Byline): the author element holds the author's name only, with the printed byline in a comment above it, which is there. Engel is the translator, not an author, and his line carries the translator's footnote, which an author element could not hold."
+  - pdf_page: 428
+    where: "§ 6, end of display (19)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints '= 0*),': the ')' belongs to the footnote mark *), so the display should end with just the comma. Removed '\\text{)}', kept the comma, and reworded the comment about the footnote mark to match. [§ 6a.]**) on the same page was already handled this way."
+  - pdf_page: 438
+    where: "§ 17, μ' = λ'·ν, μ_, = λ_,·ν and display (α)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "zoomed: the letter is set in the same heavy Greek face as the μ and λ next to it, and it completes the series λ, μ, ν of multipliers, so it reads as ν. Settles the v / ν flag for this entry; the transcription's ν stands."
+  - pdf_page: 447
+    where: "§ 23, μ_1 = ν_1 λ', … and the system Rν_1 = ∂F/∂z^n, …"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the same Greek ν as in § 17 (zoomed; it is the same face as the μ and λ beside it, not the Latin italics used for R, S, T and n), now carrying subscripts. ν_i is right."
+  - pdf_page: 448
+    where: "§ 23, display DF = ν_1 D(…) + … + ν_{n-1} D(…)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the same ν_i as the system on the page before, from which this line comes. ν is right."
+summary: "One real error, fixed: the ')' of the footnote mark *) had been kept as punctuation at the end of display (19). The translator byline finding is settled by the conventions. The v / ν glyph in §§ 17 and 23 reads as Greek ν, both from its face and from the λ, μ, ν multipliers around it, so the transcription stands."

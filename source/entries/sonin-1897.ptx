@@ -1,8 +1,1322 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="sonin-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 417 (PDF 421) -->
+    <!-- The page numbers of the Russian original, printed in the outer margin of the translation (the translator's footnote below says so), are kept as comments "Russian original p. N" where they stand. -->
+    <!-- Russian original p. 285 (printed at the end of the first line of the title) -->
     <title>Ueber die Integration der partiellen Differentialgleichungen zweiter Ordnung</title>
+    <!-- Byline as printed: "von N. J. Sonin aus dem Russischen übersetzt*) von Friedrich Engel." (names in small capitals); the translator's line is kept as the first paragraph of the introduction, carrying its footnote. -->
     <author>N. J. Sonin</author>
-    <p>
-        Not yet transcribed (printed pages 417-447).
-    </p>
+
+    <!-- Notation: the author writes x-derivatives with accents above (z', z''), y-derivatives with a comma-like lower stroke (z_, z_,,): written z_{\prime}, z_{\prime\prime}. -->
+    <introduction>
+        <p>
+            Aus dem Russischen übersetzt<!-- Original: footnote *) --><fn xml:id="sonin-1897-fn-uebersetzung">Das Original ist im August 1874 im 3. Hefte des VII. Bandes der mathematischen Sammlung (Sbornik) der Moskauer mathematischen Gesellschaft erschienen, unter dem Titel: <q>Ob integrirowánii urawnjénij s tschástnymi proiswódnymi wtorówa porjadka</q> und ist vom Verfasser am 28/16. Sept. 1874 vor der physikomathematischen Facultät der Universität Moskau als Doctordissertation öffentlich verteidigt worden. Da die Arbeit bisher gänzlich unbeachtet geblieben ist, so schien eine Uebersetzung angezeigt. Die vorliegende ist mit Genehmigung des Verfassers ausgeführt und giebt das Original getreu wieder, abgesehen von einigen unwesentlichen Aenderungen, die der Verfasser selbst in der Einleitung, ferner am Schlusse von <xref ref="sonin-1897-section-4" text="custom">§ 4</xref> und endlich in <xref ref="sonin-1897-section-18" text="custom">§ 18</xref>, bei Gleichung <xref ref="sonin-1897-eq-48" text="custom">(48)</xref> und <xref ref="sonin-1897-eq-49" text="custom">(49)</xref> angebracht hat. Einige vom Verfasser neu hinzugefügte Anmerkungen sind als solche durch die Worte: <q>Zusatz d. Verf.</q> gekennzeichnet. Am Rande der Uebersetzung sind die Seitenzahlen des Originals beigefügt.</fn> von Friedrich Engel.
+        </p>
+        <p>
+            Allgemeine Untersuchungen über die Integration der partiellen Differentialgleichungen zweiter Ordnung sind keineswegs zahlreich. Einige Bemerkungen <em>Lagranges</em> in der schönen Abhandlung: <q>Sur les intégrales particulières des équations différentielles</q> (Oeuvres, Bd. IV), eine grosse Abhandlung <em>Ampères</em> im 17. Hefte des Journal de l'École Polytechnique, 1815, die <em>Imschenetzkij</em> in seiner Doktordissertation meisterhaft wiedergegeben hat, eine Abhandlung von <em>Darboux</em> im Journal de l'École Normale 1870, endlich die viel versprechende Mittheilung <em>Lévys</em> in den Comptes Rendus von 1872, Bd. LXXV, das ist die ganze Literatur über die Frage.
+        </p>
+        <p>
+            <em>Lagrange</em> giebt keine Integrationsmethode und seine Bemerkungen beschränken sich auf die Angabe, wieviele willkürliche Constanten in vollständigen Integralen enthalten sind und auf welche Weise diese Integrale in allgemeine verwandelt werden können.
+        </p>
+        <!-- page 418 (PDF 422) -->
+        <p>
+            <em>Ampère</em> gründet seine Integrationsmethode auf die Einführung neuer unabhängiger Veränderlicher.
+        </p>
+        <p>
+            <em>Darboux</em> entwickelt den Gedanken <em>Ampères</em> weiter und macht einige Andeutungen über eine neue Integrationsmethode, die der <em>Jacobischen</em> Methode zur Integration der partiellen Differentialgleichungen erster Ordnung entspricht.
+        </p>
+        <p>
+            Was <em>Lévy</em> angeht, so ist in seiner Mittheilung weder der Weg angegeben, den er einschlägt, noch sind es die Gleichungen, zu denen er gelangt.
+        </p>
+        <!-- Russian original p. 286 -->
+        <p>
+            Die Bemerkungen <em>Lagranges</em>, die vor genau hundert Jahren gemacht und seitdem mehrmals wiederholt worden sind, haben bis jetzt nicht die geringste Weiterentwickelung erfahren.
+        </p>
+        <p>
+            <em>Ampères</em> Gesichtspunkt ist künstlich.
+        </p>
+        <p>
+            <em>Darboux</em> begründet seine Methode von demselben Gesichtspunkte aus. Zwar giebt er nachher einige Andeutungen über die Bildung der partiellen Differentialgleichungen erster Ordnung, denen die Integrale der gegebenen partiellen Differentialgleichung zweiter Ordnung genügen müssen, jedoch werden diese Gleichungen nach seinem Verfahren vom zweiten Grade, während sie in Wirklichkeit leicht als Gleichungen ersten Grades gedeutet und in dieser Gestalt hingeschrieben und untersucht werden können.
+        </p>
+        <p>
+            Um dieses Ziel zu erreichen, genügt es, von dem Gesichtspunkte auszugehen, der der vorliegenden Arbeit zu Grunde gelegt ist.
+        </p>
+        <p>
+            Dieser neue Gesichtspunkt ist in dem Masse natürlich, dass man sich wundern kann, dass er bis jetzt noch Niemandes Aufmerksamkeit auf sich gezogen hat. Durch seine Hülfe werden die Betrachtungen <em>Lagranges</em> und die Ergebnisse <em>Ampères</em> und <em>Darbouxs</em> unter einander verknüpft.
+        </p>
+        <p>
+            Indem man bei der Theorie der partiellen Differentialgleichungen erster Ordnung von einem ähnlichen Gesichtspunkte ausgeht, kann man die Integrationsmethoden von <em>Jacobi</em> und <em>Cauchy</em> mit einander verknüpfen.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="sonin-1897-section-1">
+        <title/>
+        <p>
+            Wir beschränken uns auf die Untersuchung der Gleichungen mit zwei unabhängigen Veränderlichen <m>x</m> und <m>y</m>. Die unbekannte Function dieser Veränderlichen nennen wir <m>z</m> und ihre <m>i</m>-mal nach <m>x</m> und <m>k</m>-mal
+            <!-- Russian original p. 287 -->
+            nach <m>y</m> genommene partielle Ableitung bezeichnen wir mit <m>z_k^i</m>, so dass wird<!-- Original: footnote *) --><fn xml:id="sonin-1897-fn-jacobi">Im Original werden die partiellen Ableitungen noch mit <m>d</m> geschrieben; in der Uebersetzung wenden wir überall die <em>Jacobische</em> Schreibweise mit <m>\partial</m> an, zu der mittlerweile auch der Verfasser übergegangen ist. Anm. d. Uebersetzers.</fn>:
+            <!-- page 419 (PDF 423) -->
+            <md>
+                <mrow>z' = \frac{\partial z}{\partial x}, \quad z_{\prime} = \frac{\partial z}{\partial y}, \quad z'' = \frac{\partial^2 z}{\partial x^2}, \quad z'_{\prime} = \frac{\partial^2 z}{\partial x \partial y}, \quad z_{\prime\prime} = \frac{\partial^2 z}{\partial y^2},</mrow>
+                <mrow>\ldots, \quad z_k^i = \frac{\partial^{i+k} z}{\partial x^i\, \partial y^k}.</mrow>
+            </md>
+            Bei dieser Bezeichnung wird die partielle Differentialgleichung zweiter Ordnung (die wir betrachten wollen) in allgemeinster Gestalt so lauten:
+            <!-- Original: (1) -->
+            <md xml:id="sonin-1897-eq-1" number="yes">
+                f(x, y, z, z', z_{\prime}, z'', z'_{\prime}, z_{\prime\prime}) = 0.
+            </md>
+        </p>
+        <p>
+            Wir wollen noch die folgende Bezeichnung verabreden: Wenn wir irgend eine Function mit partiellen Ableitungen <m>n^{\text{ter}}</m> Ordnung:
+            <md>
+                \varphi(x, y, z, z', z_{\prime}, \ldots, z^n, z_{\prime}^{n-1}, z_{\prime\prime}^{n-2}, \ldots, z'_{n-1}, z_n)
+            </md>
+            <m>i</m>-mal nach <m>x</m> und <m>k</m>-mal nach <m>y</m> differentiiren sollen, so wollen wir den Inbegriff der Glieder des Ergebnisses, die die höchsten Ableitungen von <m>z</m>, also die Ableitungen <m>(n + i + k)^{\text{ter}}</m> Ordnung nicht enthalten, mit <m>\varphi_k^i</m> bezeichnen, so dass das Ergebniss der betrachteten Operation, wenn wir sie auf die Function <m>\varphi</m> ausführen, so lautet:
+            <md>
+                \varphi_k^i + \frac{\partial \varphi}{\partial z^n} z_k^{n+i} + \frac{\partial \varphi}{\partial z_{\prime}^{n-1}} z_{k+1}^{n+i-1} + \frac{\partial \varphi}{\partial z_{\prime\prime}^{n-2}} z_{k+2}^{n+i-2} + \cdots + \frac{\partial \varphi}{\partial z_n} z_{k+n}^i.
+            </md>
+        </p>
+        <p>
+            Nunmehr schreiten wir zur Integration der Gleichung <xref ref="sonin-1897-eq-1" text="custom">(1)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="sonin-1897-section-2">
+        <title/>
+        <p>
+            Das Endziel bei der Integration der Gleichung <xref ref="sonin-1897-eq-1" text="custom">(1)</xref> besteht darin, <m>z</m> als Function von <m>x</m> und <m>y</m> zu bestimmen. Wäre dieses Ziel erreicht, so könnten wir aus dem bekannten Ausdrucke für <m>z</m> die Werthe der ersten und zweiten Ableitungen von <m>z</m> finden, die die Gleichungen:
+            <!-- Original: (2) -->
+            <md xml:id="sonin-1897-eq-2" number="yes">
+                dz = z'dx + z_{\prime}dy, \quad dz' = z''dx + z'_{\prime}dy, \quad dz_{\prime} = z'_{\prime}dx + z_{\prime\prime}dy
+            </md>
+            identisch erfüllten. Wenn wir umgekehrt für <m>z''</m>, <m>z'_{\prime}</m>, <m>z_{\prime\prime}</m> als Functionen von <m>x</m>, <m>y</m>, <m>z</m>, <m>z'</m>, <m>z_{\prime}</m> solche Ausdrücke finden können, die die Gleichung <xref ref="sonin-1897-eq-1" text="custom">(1)</xref> identisch erfüllen und das System <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> vollständig zu integriren erlauben, so werden wir aus drei Integralen dieses Systems durch Wegschaffung von <m>z'</m> und <m>z_{\prime}</m> für <m>z</m> als Function von <m>x</m> und <m>y</m> einen
+            <!-- Russian original p. 288 -->
+            Ausdruck finden, der die Gleichung <xref ref="sonin-1897-eq-1" text="custom">(1)</xref> befriedigt.
+        </p>
+        <p>
+            Man kann daher sagen: <em>Die Gleichung</em> <xref ref="sonin-1897-eq-1" text="custom">(1)</xref> <em>integriren heisst, das System der Gleichungen</em> <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> <em>vollständig integriren und zwar muss man in diesem die Coefficienten</em> <m>z''</m>, <m>z'_{\prime}</m>, <m>z_{\prime\prime}</m> <em>als solche Functionen von</em> <m>x, y, z, z', z_{\prime}</m> <em>betrachten, die der Gleichung</em> <m>f = 0</m> <em>und den Integrabilitätsbedingungen des Systems identisch genügen.</em>
+        </p>
+        <p>
+            Die Integrabilitätsbedingungen bestehen augenscheinlich darin, dass in jeder Gleichung die vollständige Ableitung des Coefficienten von <m>dx</m> genommen nach <m>y</m> gleich sein muss der vollständigen
+            <!-- page 420 (PDF 424) -->
+            Ableitung des Coefficienten von <m>dy</m> genommen nach <m>x</m>. Diese Bedingungen kommen für die Gleichungen <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> auf die beiden hinaus:
+            <!-- Original: (3) -->
+            <md xml:id="sonin-1897-eq-3" number="yes">
+                \left\{\begin{aligned}
+                \amp \frac{\partial z''}{\partial y} + z_{\prime} \frac{\partial z''}{\partial z} + z'_{\prime} \frac{\partial z''}{\partial z'} + z_{\prime\prime} \frac{\partial z''}{\partial z_{\prime}} = \frac{\partial z'_{\prime}}{\partial x} + z' \frac{\partial z'_{\prime}}{\partial z} + z'' \frac{\partial z'_{\prime}}{\partial z'} + z'_{\prime} \frac{\partial z'_{\prime}}{\partial z_{\prime}},\\
+                \amp \frac{\partial z'_{\prime}}{\partial y} + z_{\prime} \frac{\partial z'_{\prime}}{\partial z} + z'_{\prime} \frac{\partial z'_{\prime}}{\partial z'} + z_{\prime\prime} \frac{\partial z'_{\prime}}{\partial z_{\prime}} = \frac{\partial z_{\prime\prime}}{\partial x} + z' \frac{\partial z_{\prime\prime}}{\partial z} + z'' \frac{\partial z_{\prime\prime}}{\partial z'} + z'_{\prime} \frac{\partial z_{\prime\prime}}{\partial z_{\prime}}.
+                \end{aligned}\right.
+            </md>
+        </p>
+        <p>
+            Anstatt die Werthe der drei Functionen <m>z''</m>, <m>z'_{\prime}</m> und <m>z_{\prime\prime}</m> aus den drei Gleichungen <xref ref="sonin-1897-eq-1" text="custom">(1)</xref> und <xref ref="sonin-1897-eq-3" text="custom">(3)</xref> zu bestimmen und dann das System <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> zu integriren, werden wir uns unmittelbar mit dem Studium der Integrale dieses Systems beschäftigen, die wir <em>Integrale erster Ordnung der Gleichung</em>: <m>f = 0</m> nennen werden.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="sonin-1897-section-3">
+        <title/>
+        <p>
+            Es sei <m>\varphi(x, y, z, z', z_{\prime}) = a</m> eines dieser Integrale erster Ordnung. Das Differential <m>d\varphi</m> muss augenscheinlich vermöge der Gleichungen <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> identisch verschwinden, was die beiden Bedingungen:
+            <!-- Original: (4) -->
+            <md xml:id="sonin-1897-eq-4" number="yes">
+                \varphi' + z'' \frac{\partial \varphi}{\partial z'} + z'_{\prime} \frac{\partial \varphi}{\partial z_{\prime}} = 0, \quad \varphi_{\prime} + z'_{\prime} \frac{\partial \varphi}{\partial z'} + z_{\prime\prime} \frac{\partial \varphi}{\partial z_{\prime}} = 0
+            </md>
+            liefert, die nothwendig und hinreichend sind, damit die Gleichung: <m>\varphi = a</m> ein Integral des Systems <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> sei.
+        </p>
+        <p>
+            Je nach der Beschaffenheit der Functionen <m>f</m> und <m>\varphi</m> können die Gleichungen <xref ref="sonin-1897-eq-1" text="custom">(1)</xref> und <xref ref="sonin-1897-eq-4" text="custom">(4)</xref> entweder ausreichend sein, um <m>z''</m>, <m>z'_{\prime}</m>, <m>z_{\prime\prime}</m> als Functionen von <m>x, y, z, z', z_{\prime}</m> zu bestimmen, oder nicht ausreichend.
+            <!-- Russian original p. 289 -->
+            Dementsprechend werden wir die Integrale erster Ordnung der Gleichung: <m>f = 0</m> in zwei Classen eintheilen und <em>werden als Integrale erster Ordnung und erster Classe der Gleichung</em>: <m>f = 0</m> <em>solche Gleichungen</em> <m>\varphi = a</m> <em>bezeichnen, von denen jede in Verbindung mit</em>: <m>f = 0</m> <em>unzureichend ist, um die zweiten Ableitungen von</em> <m>z</m> <em>zu bestimmen.</em>
+        </p>
+        <p>
+            Sehen wir zu, welche Gleichungen: <m>f = 0</m> Integrale erster Classe besitzen und wie diese letzteren bestimmt werden.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="sonin-1897-section-4">
+        <title/>
+        <p>
+            Indem wir der Kürze wegen:
+            <!-- Original: (5) -->
+            <md xml:id="sonin-1897-eq-5" number="yes">
+                \alpha = -\varphi' : \frac{\partial \varphi}{\partial z'}, \quad \beta = -\varphi_{\prime} : \frac{\partial \varphi}{\partial z_{\prime}}, \quad \omega = \frac{\partial \varphi}{\partial z_{\prime}} : \frac{\partial \varphi}{\partial z'}
+            </md>
+            setzen, erhalten wir aus den Gleichungen <xref ref="sonin-1897-eq-4" text="custom">(4)</xref>:
+            <!-- Original: (6) -->
+            <md xml:id="sonin-1897-eq-6" number="yes">
+                z'' = \alpha - \omega \cdot z'_{\prime}, \quad z_{\prime\prime} = \beta - \frac{z'_{\prime}}{\omega}.
+            </md>
+            Folglich muss für Integrale erster Classe die Gleichung:
+            <!-- page 421 (PDF 425) -->
+            <!-- Original: (7) -->
+            <md xml:id="sonin-1897-eq-7" number="yes">
+                f\Bigl(x, y, z, z', z_{\prime}, \alpha - \omega \cdot z'_{\prime}, z'_{\prime}, \beta - \frac{z'_{\prime}}{\omega}\Bigr) = 0
+            </md>
+            identisch sein, unabhängig von dem Werthe von <m>z'_{\prime}</m>.
+        </p>
+        <p>
+            Denken wir uns die linke Seite der Identität <xref ref="sonin-1897-eq-7" text="custom">(7)</xref> nach steigenden Potenzen von <m>z'_{\prime}</m> entwickelt, so zerfällt diese in die folgende Reihe von Identitäten:
+            <!-- Original: (8) -->
+            <md xml:id="sonin-1897-eq-8" number="yes">
+                f(x, y, z, z', z_{\prime}, \alpha, 0, \beta) = 0,
+            </md>
+            <!-- In the original one right brace encloses (9) and (10) together, and "für: ..." stands after it, for both; PreTeXt cannot carry a brace across two numbered lines, so the brace and "für" are set with (10). -->
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="sonin-1897-eq-9" number="yes">\omega \frac{\partial f}{\partial z''} - \frac{\partial f}{\partial z'_{\prime}} + \frac{1}{\omega} \frac{\partial f}{\partial z_{\prime\prime}} = 0</mrow>
+                <!-- Original: (10) -->
+                <mrow xml:id="sonin-1897-eq-10" number="yes">\left.\left\{\begin{array}{l}
+                \Bigl(\omega \frac{\partial}{\partial z''} - \frac{\partial}{\partial z'_{\prime}} + \frac{1}{\omega} \frac{\partial}{\partial z_{\prime\prime}}\Bigr)^2 f = 0\\
+                \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\\
+                \Bigl(\omega \frac{\partial}{\partial z''} - \frac{\partial}{\partial z'_{\prime}} + \frac{1}{\omega} \frac{\partial}{\partial z_{\prime\prime}}\Bigr)^n f = 0\\
+                \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot
+                \end{array}\right.\right\} \text{ für: } z'' = \alpha,\ z'_{\prime} = 0,\ z_{\prime\prime} = \beta,</mrow>
+            </md>
+            die umgekehrt die Identität <xref ref="sonin-1897-eq-7" text="custom">(7)</xref> nach sich ziehen und diese mithin vollständig ersetzen.
+        </p>
+        <p>
+            Damit daher die Gleichung: <m>\varphi = a</m> ein Integral erster Classe der
+            <!-- Russian original p. 290 -->
+            Gleichung: <m>f = 0</m> sei, müssen die Grössen <m>\alpha</m>, <m>\beta</m>, <m>\omega</m>, die aus den Ableitungen von <m>\varphi</m> gebildet sind, den Gleichungen <xref ref="sonin-1897-eq-8" text="custom">(8)</xref>, <xref ref="sonin-1897-eq-9" text="custom">(9)</xref> und <xref ref="sonin-1897-eq-10" text="custom">(10)</xref> genügen.
+        </p>
+        <p>
+            Die Gleichung <xref ref="sonin-1897-eq-8" text="custom">(8)</xref> wird im Allgemeinen nicht von <m>\alpha</m> und <m>\beta</m> frei sein; wäre es anders, so müsste sie selbst ein particuläres Integral erster Ordnung ohne willkürliche Constante sein. Lassen wir diesen letzteren Fall ausser Acht, so bleiben, wenn Integrale erster Ordnung und erster Classe vorhanden sein sollen, nur die folgenden beiden Annahmen möglich: 1) Alle Gleichungen des Systems <xref ref="sonin-1897-eq-9" text="custom">(9)</xref>, <xref ref="sonin-1897-eq-10" text="custom">(10)</xref> werden befriedigt, wenn man zwei unter ihnen herausgreift und mit der Gleichung <xref ref="sonin-1897-eq-8" text="custom">(8)</xref> verbindet. 2) Alle Gleichungen des Systems <xref ref="sonin-1897-eq-9" text="custom">(9)</xref>, <xref ref="sonin-1897-eq-10" text="custom">(10)</xref> sind algebraische Folgen einer unter ihnen und der Gleichung <xref ref="sonin-1897-eq-8" text="custom">(8)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="sonin-1897-section-5">
+        <title/>
+        <p>
+            Im ersten Falle erhalten wir für <m>\alpha</m>, <m>\beta</m>, <m>\omega</m> ein System oder einige Systeme vollständig bestimmter Werthe, von denen alle Gleichungen <xref ref="sonin-1897-eq-10" text="custom">(10)</xref> und die Identität <xref ref="sonin-1897-eq-7" text="custom">(7)</xref> erfüllt werden. Ausserdem bekommen wir, indem wir die gefundenen Werthe von <m>\alpha</m>, <m>\beta</m>, <m>\omega</m> in die Gleichungen <xref ref="sonin-1897-eq-5" text="custom">(5)</xref> einsetzen, zur Bestimmung der Function <m>\varphi</m> drei lineare Gleichungen:
+            <!-- Original: (11) -->
+            <md xml:id="sonin-1897-eq-11" number="yes">
+                \left\{\begin{array}{c}
+                \dfrac{\partial \varphi}{\partial x} + z' \dfrac{\partial \varphi}{\partial z} + \alpha \dfrac{\partial \varphi}{\partial z'} = 0, \quad \dfrac{\partial \varphi}{\partial y} + z_{\prime} \dfrac{\partial \varphi}{\partial z} + \beta \dfrac{\partial \varphi}{\partial z_{\prime}} = 0\\
+                \dfrac{\partial \varphi}{\partial z_{\prime}} - \omega \dfrac{\partial \varphi}{\partial z'} = 0.
+                \end{array}\right.
+            </md>
+            <!-- page 422 (PDF 426) -->
+            Wenn wir die folgenden Operationssymbole einführen:
+            <md>
+                <mrow>\frac{\partial}{\partial x} + z' \frac{\partial}{\partial z} + \alpha \frac{\partial}{\partial z'} = A, \quad \frac{\partial}{\partial y} + z_{\prime} \frac{\partial}{\partial z} + \beta \frac{\partial}{\partial z_{\prime}} = B,</mrow>
+                <mrow>\frac{\partial}{\partial z_{\prime}} - \omega \frac{\partial}{\partial z'} = \Omega,</mrow>
+            </md>
+            so verwandeln sich die Gleichungen <xref ref="sonin-1897-eq-11" text="custom">(11)</xref> in:
+            <md>
+                A(\varphi) = 0, \quad B(\varphi) = 0, \quad \Omega(\varphi) = 0,
+            </md>
+            und zu deren Integration müssen wir, wie bekannt, das neue System von Gleichungen:
+            <md>
+                <mrow>A\bigl(B(\varphi)\bigr) - B\bigl(A(\varphi)\bigr) = 0, \quad B\bigl(\Omega(\varphi)\bigr) - \Omega\bigl(B(\varphi)\bigr) = 0,</mrow>
+                <mrow>\Omega\bigl(A(\varphi)\bigr) - A\bigl(\Omega(\varphi)\bigr) = 0</mrow>
+            </md>
+            bilden und zu jenen hinzufügen, ein System, das in entwickelter Form lautet:
+            <!-- Russian original p. 291 -->
+            <!-- Original: (12) -->
+            <md xml:id="sonin-1897-eq-12" number="yes">
+                \left\{\begin{array}{c}
+                A(\beta) \dfrac{\partial \varphi}{\partial z_{\prime}} - B(\alpha) \dfrac{\partial \varphi}{\partial z'} = 0, \quad \dfrac{\partial \varphi}{\partial z} + B(\omega) \dfrac{\partial \varphi}{\partial z'} - \Omega(\beta) \dfrac{\partial \varphi}{\partial z_{\prime}} = 0\\
+                -\omega \dfrac{\partial \varphi}{\partial z} + \{\Omega(\alpha) + A(\omega)\} \dfrac{\partial \varphi}{\partial z'} = 0.
+                \end{array}\right.
+            </md>
+        </p>
+        <p>
+            Die Verbindung der Gleichungen <xref ref="sonin-1897-eq-11" text="custom">(11)</xref> und <xref ref="sonin-1897-eq-12" text="custom">(12)</xref> führt zu den zwei Bedingungen:
+            <!-- Original: (13) -->
+            <md xml:id="sonin-1897-eq-13" number="yes">
+                B(\alpha) = \omega \cdot A(\beta), \quad \omega^2 \cdot \Omega(\beta) - \omega \cdot B(\omega) - \Omega(\alpha) - A(\omega) = 0
+            </md>
+            und ausserdem zu den vier Gleichungen:
+            <!-- Third line: a speck before the "+" on the page, not transcribed. -->
+            <md>
+                <mrow>\amp \frac{\partial \varphi}{\partial x} + \{\alpha + z' \cdot \omega \cdot \Omega(\beta) - z' \cdot B(\omega)\} \frac{\partial \varphi}{\partial z'} = 0,</mrow>
+                <mrow>\amp \frac{\partial \varphi}{\partial y} + \{\beta \cdot \omega + z_{\prime} \cdot \omega \cdot \Omega(\beta) - z_{\prime} \cdot B(\omega)\} \frac{\partial \varphi}{\partial z'} = 0,</mrow>
+                <mrow>\amp \frac{\partial \varphi}{\partial z} \qquad\qquad\quad + \{B(\omega) - \omega \cdot \Omega(\beta)\} \frac{\partial \varphi}{\partial z'} = 0,</mrow>
+                <mrow>\amp \frac{\partial \varphi}{\partial z_{\prime}} \qquad\qquad\qquad\qquad\qquad\quad - \omega \frac{\partial \varphi}{\partial z'} = 0,</mrow>
+            </md>
+            die zeigen, dass die Gleichung: <m>\varphi = a</m> das Integral der Differentialgleichung:
+            <!-- Original: (14) -->
+            <md xml:id="sonin-1897-eq-14" number="yes">
+                \left\{\begin{aligned}
+                \amp dz' + \omega \cdot dz_{\prime} + \{\omega \cdot \Omega(\beta) - B(\omega)\} dz -\\
+                \amp - \{\beta\omega + z_{\prime} \cdot \omega \cdot \Omega(\beta) - z_{\prime} \cdot B(\omega)\} dy -\\
+                \amp - \{\alpha + z' \cdot \omega \cdot \Omega(\beta) - z' \cdot B(\omega)\} dx = 0
+                \end{aligned}\right.
+            </md>
+            ist, und wenn diese letztere den Integrabilitätsbedingungen genügt, so kann das Integral erster Classe: <m>\varphi = a</m> gefunden werden und wird <em>eine</em> willkürliche Constante enthalten.
+        </p>
+        <!-- page 423 (PDF 427) -->
+        <p>
+            Ohne bei der Entwickelung der erwähnten Integrabilitätsbedingungen, die zu den Bedingungen <xref ref="sonin-1897-eq-13" text="custom">(13)</xref> hinzukommen, zu verweilen, werden wir zur Untersuchung des zweiten in <xref ref="sonin-1897-section-4" text="custom">§ 4</xref> angegebenen Falles übergehen.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="sonin-1897-section-6">
+        <title/>
+        <p>
+            Indem wir annehmen, dass die gegebene Gleichung <xref ref="sonin-1897-eq-1" text="custom">(1)</xref> in Bezug auf die zweiten Ableitungen von <m>z</m> nicht linear ist, bestimmen wir die Werthe von <m>\alpha</m> und <m>\beta</m> aus den Gleichungen <xref ref="sonin-1897-eq-8" text="custom">(8)</xref> und <xref ref="sonin-1897-eq-9" text="custom">(9)</xref> als Functionen
+            <!-- Russian original p. 292 -->
+            von <m>x, y, z, z', z_{\prime}, \omega</m> und es sei:
+            <!-- Original: (15) -->
+            <md xml:id="sonin-1897-eq-15" number="yes">
+                \alpha = \Theta(\omega), \quad \beta = \Psi(\omega),
+            </md>
+            so dass sich die Gleichungen <xref ref="sonin-1897-eq-6" text="custom">(6)</xref> in:
+            <!-- Original: (16) -->
+            <md xml:id="sonin-1897-eq-16" number="yes">
+                z'' = \Theta(\omega) - \omega \cdot z'_{\prime}, \quad z_{\prime\prime} = \Psi(\omega) - \frac{z'_{\prime}}{\omega}
+            </md>
+            verwandeln. (Die Functionen <m>\Theta</m> und <m>\Psi</m> enthalten im Allgemeinen die sechs Grössen <m>x, y, z, z', z_{\prime}, \omega</m>, wir fassen aber besonders die letzte ins Auge, die sie <em>nothwendig</em><!-- Original: footnote *) --><fn xml:id="sonin-1897-fn-ampere-ausnahme">Ausgenommen ist nur ein besonderer Fall der <em>Ampèreschen</em> Gleichung. nämlich (<xref ref="sonin-1897-section-14" text="custom">§ 14</xref>): <m>Hz'' + Lz_{\prime\prime} + HL + z''z_{\prime\prime} - z'^2_{\prime} = 0</m>. Zusatz des Verf.<!-- The page shows a comma-like mark after "Verf"; read as the full stop. --></fn> enthalten. Mit den Zeichen <m>\Theta'(\omega)</m> und <m>\Psi'(\omega)</m> werden wir die nach <m>\omega</m> genommenen partiellen Ableitungen der Functionen <m>\Theta</m> und <m>\Psi</m> bezeichnen.)
+        </p>
+        <p>
+            Nach der Voraussetzung werden durch die Werthe <xref ref="sonin-1897-eq-15" text="custom">(15)</xref> alle Gleichungen <xref ref="sonin-1897-eq-10" text="custom">(10)</xref> erfüllt und die Grösse <m>\omega</m> bleibt vollständig unbestimmt. Das bedeutet, dass in dem betrachteten Falle die Gleichung:
+            <!-- Original: (17) -->
+            <md xml:id="sonin-1897-eq-17" number="yes">
+                f\Bigl(x, y, z, z', z_{\prime}, \Theta(\omega) - \omega \cdot z'_{\prime}, z'_{\prime}, \Psi(\omega) - \frac{z'_{\prime}}{\omega}\Bigr) = 0
+            </md>
+            identisch sein muss, unabhängig von <m>\omega</m> und <m>z'_{\prime}</m>. Hieraus ziehen wir zwei wichtige Schlüsse:
+        </p>
+        <p>
+            <em>Erstens.</em> Indem wir in der Gleichung: <m>f = 0</m> nur die beiden Veränderlichen <m>z''</m> und <m>z_{\prime\prime}</m> ins Auge fassen und beachten, dass die Gleichung vermöge <xref ref="sonin-1897-eq-17" text="custom">(17)</xref> identisch erfüllt wird (unabhängig von <m>\omega</m>), sobald wir in ihr an Stelle jener Veränderlichen die Werthe <xref ref="sonin-1897-eq-16" text="custom">(16)</xref> einsetzen, schliessen wir, dass <em>die Gleichung:</em> <m>f = 0</m> <em>durch Wegschaffung von</em> <m>\omega</m> <em>aus den Gleichungen</em> <xref ref="sonin-1897-eq-16" text="custom">(16)</xref> <em>erhalten wird.</em>
+        </p>
+        <p>
+            <em>Zweitens.</em> Indem wir die Identität <xref ref="sonin-1897-eq-17" text="custom">(17)</xref> zwei Mal nach <m>z'_{\prime}</m> differentiiren und aus den Ergebnissen die Functionen <m>\Theta(\omega)</m> und <m>\Psi(\omega)</m> mit Hülfe der Gleichungen <xref ref="sonin-1897-eq-16" text="custom">(16)</xref> wegschaffen, finden wir zwei Gleichungen:
+            <!-- Original: (18) -->
+            <md xml:id="sonin-1897-eq-18" number="yes">
+                \omega \frac{\partial f}{\partial z''} - \frac{\partial f}{\partial z'_{\prime}} + \frac{1}{\omega} \frac{\partial f}{\partial z_{\prime\prime}} = 0,
+            </md>
+            <!-- page 424 (PDF 428) -->
+            <!-- Original: (19) -->
+            <md xml:id="sonin-1897-eq-19" number="yes">
+                \left\{\begin{aligned}
+                \amp \omega^2 \frac{\partial^2 f}{\partial z''^2} - 2\omega \frac{\partial^2 f}{\partial z'' \partial z'_{\prime}} + 2 \frac{\partial^2 f}{\partial z'' \partial z_{\prime\prime}} +\\
+                \amp + \frac{\partial^2 f}{\partial z'^2_{\prime}} - \frac{2}{\omega} \frac{\partial^2 f}{\partial z'_{\prime} \partial z_{\prime\prime}} + \frac{1}{\omega^2} \frac{\partial^2 f}{\partial z_{\prime\prime}^2} = 0,
+                \end{aligned}\right.
+            </md>
+            <!-- The footnote mark *) is printed inside (19), after "= 0" and before the comma that closes the display; PreTeXt allows no footnote in a display, so the note hangs on the first word after it. -->
+            <!-- Russian original p. 293 -->
+            <!-- Original: footnote *) --><fn xml:id="sonin-1897-fn-zusatz-18-19">Wenn wir auf Grund von <xref ref="sonin-1897-eq-16" text="custom">(16)</xref> die Grösse <m>z''</m> als Function von <m>z'_{\prime}</m> und <m>z_{\prime\prime}</m> betrachten, so verwandeln sich die Gleichungen <xref ref="sonin-1897-eq-18" text="custom">(18)</xref> und <xref ref="sonin-1897-eq-19" text="custom">(19)</xref> in die folgenden: <!-- The two formulas are displayed lines in the footnote; a footnote holds no display, so they are inline here. --><m>\omega + \frac{\partial z''}{\partial z'_{\prime}} - \frac{1}{\omega} \frac{\partial z''}{\partial z_{\prime\prime}} = 0</m>, <m>\omega \frac{\partial^2 z''}{\partial z'^2_{\prime}} - 2 \frac{\partial^2 z''}{\partial z'_{\prime} \partial z_{\prime\prime}} + \frac{1}{\omega} \frac{\partial^2 z''}{\partial z_{\prime\prime}^2} = 0</m>. Zusatz des Verf.</fn><em>und indem wir</em> <m>\omega</m> <em>aus diesen Gleichungen wegschaffen, erhalten wir eine partielle Differentialgleichung zweiter Ordnung, der die Function</em> <m>f</m> <em>genügt, wie auch die Functionen</em> <m>\Theta</m> <em>und</em> <m>\Psi</m> <em>beschaffen sein mögen.</em>
+        </p>
+        <p>
+            In Wirklichkeit drücken diese beiden Schlüsse ganz dieselbe, für die Function <m>f</m> charakteristische Eigenschaft aus.
+        </p>
+
+        <!-- Original: [§ 6a.]**) : a paragraph added by the author for the translation, set in square brackets; kept inside § 6 so that the printed numbers of §§ 7 ff. stay the section numbers. The footnote on the heading hangs on its first word. -->
+        <paragraphs xml:id="sonin-1897-section-6a">
+            <title>[§ 6a.]</title>
+            <p>
+                [Es<!-- Original: footnote **) --><fn xml:id="sonin-1897-fn-6a">Vom Verfasser neu hinzugefügt.</fn> ist auch möglich, dass das System <xref ref="sonin-1897-eq-9" text="custom">(9)</xref>, <xref ref="sonin-1897-eq-10" text="custom">(10)</xref> durch die Gleichung <xref ref="sonin-1897-eq-8" text="custom">(8)</xref> und durch einen bestimmten Werth: <m>\omega = \sigma(x, y, z, z', z_{\prime})</m> befriedigt wird, und es ist leicht zu erkennen, wann dieser Fall eintritt. Wenn man den Werth: <m>\omega = \sigma</m> in die Gleichung <xref ref="sonin-1897-eq-7" text="custom">(7)</xref> einsetzt, so muss die Gleichung:
+                <md>
+                    f\Bigl(x, y, z, z', z_{\prime}, \alpha - \sigma z'_{\prime}, z'_{\prime}, \beta - \frac{z'_{\prime}}{\sigma}\Bigr) = 0
+                </md>
+                schon vermöge der Gleichung <xref ref="sonin-1897-eq-8" text="custom">(8)</xref> allein bestehen, woraus sich schliessen lässt, dass ihre linke Seite mit dem Ausdrucke:
+                <md>
+                    f(x, y, z, z', z_{\prime}, \alpha, 0, \beta) = \Phi(x, y, z, z', z_{\prime}, \alpha, \beta)
+                </md>
+                identisch wird. Demzufolge ist in diesem Falle:
+                <md>
+                    f(x, y, z, z', z_{\prime}, z'', z'_{\prime}, z_{\prime\prime}) \equiv \Phi\Bigl(x, y, z, z', z_{\prime}, z'' + \sigma z'_{\prime}, z_{\prime\prime} + \frac{z'_{\prime}}{\sigma}\Bigr).
+                </md>
+                In der That, wenn man in der Gleichung:
+                <md>
+                    \Phi\Bigl(x, y, z, z', z_{\prime}, z'' + \sigma z'_{\prime}, z_{\prime\prime} + \frac{z'_{\prime}}{\sigma}\Bigr) = 0
+                </md>
+                die Substitution:
+                <md>
+                    z'' = \alpha - \omega z'_{\prime}, \quad z_{\prime\prime} = \beta - \frac{z'_{\prime}}{\omega}
+                </md>
+                macht, so erhält man die Gleichung:
+                <md>
+                    \Phi\Bigl(x, y, z, z', z_{\prime}, \alpha - (\omega - \sigma) z'_{\prime}, \beta + \frac{\omega - \sigma}{\omega\sigma} z'_{\prime}\Bigr) = 0,
+                </md>
+                die durch die Annahme:
+                <!-- page 425 (PDF 429) -->
+                <md>
+                    \omega = \sigma, \quad \Phi(x, y, z, z', z_{\prime}, \alpha, \beta) = 0
+                </md>
+                für jeden Werth von <m>z'_{\prime}</m> identisch befriedigt wird.
+            </p>
+            <p>
+                Von der Function <m>f(x, y, z, z', z_{\prime}, z'', z'_{\prime}, z_{\prime\prime})</m> wird in diesem Falle die Differentialgleichung erster Ordnung:
+                <md>
+                    \sigma \frac{\partial f}{\partial z''} - \frac{\partial f}{\partial z'_{\prime}} + \frac{1}{\sigma} \frac{\partial f}{\partial z_{\prime\prime}} = 0
+                </md>
+                identisch erfüllt.]
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="sonin-1897-section-7">
+        <title/>
+        <p>
+            Nehmen wir an, dass die gegebene Gleichung <xref ref="sonin-1897-eq-1" text="custom">(1)</xref> den Bedingungen des <xref ref="sonin-1897-section-6" text="custom">§ 6</xref> genügt und sehen wir zu, ob es immer ein Integral erster Classe: <m>\varphi = a</m> giebt und wie dieses bestimmt wird.
+        </p>
+        <p>
+            Indem wir mit Hülfe der gegebenen Gleichung die Gleichungen <xref ref="sonin-1897-eq-8" text="custom">(8)</xref> und <xref ref="sonin-1897-eq-9" text="custom">(9)</xref> bilden und diese nach <m>\alpha</m> und <m>\beta</m> auflösen, finden wir die Functionen <m>\Theta</m> und <m>\Psi</m>. Nunmehr ergeben die Gleichungen <xref ref="sonin-1897-eq-5" text="custom">(5)</xref>:
+            <!-- Original: (20) -->
+            <md xml:id="sonin-1897-eq-20" number="yes">
+                \left\{\begin{aligned}
+                \amp \frac{\partial \varphi}{\partial x} + z' \frac{\partial \varphi}{\partial z} + \Theta\Bigl(\frac{\partial \varphi}{\partial z_{\prime}} : \frac{\partial \varphi}{\partial z'}\Bigr) \cdot \frac{\partial \varphi}{\partial z'} = 0,\\
+                \amp \frac{\partial \varphi}{\partial y} + z_{\prime} \frac{\partial \varphi}{\partial z} + \Psi\Bigl(\frac{\partial \varphi}{\partial z_{\prime}} : \frac{\partial \varphi}{\partial z'}\Bigr) \cdot \frac{\partial \varphi}{\partial z_{\prime}} = 0
+                \end{aligned}\right.
+            </md>
+            und unsre Frage kommt auf die Untersuchung dieser beiden simultanen Gleichungen hinaus. Nach einem bekannten Verfahren<!-- Original: footnote *) --><fn xml:id="sonin-1897-fn-poisson">Man denke sich für <m>x, y, z, z', z_{\prime}</m> der Reihe nach geschrieben: <m>x_1, x_2, \ldots x_5</m> und für den Differentialquotienten von <m>\varphi</m> nach <m>x_i</m> geschrieben <m>p_i</m>; dann erscheinen die Gleichungen <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> in der Form: <!-- The two formulas are displayed lines in the footnote; a footnote holds no display, so they are inline here. --><m>U(x_1, \ldots x_5, p_1, \ldots p_5) = 0, \quad V(x_1, \ldots x_5, p_1, \ldots p_5) = 0</m> und das <q>bekannte Verfahren</q> besteht in der Bildung und Nullsetzung des <em>Poisson-Jacobischen</em> Klammerausdruckes: <!-- The page sets the summation index i small beside the sign, between its limits 1 and 5. --><m>(UV) = \sum_{1}^{5}{}^{i} \Bigl(\frac{\partial U}{\partial p_i} \frac{\partial V}{\partial x_i} - \frac{\partial U}{\partial x_i} \frac{\partial V}{\partial p_i}\Bigr)</m>. Anm. d. Uebers.</fn> bilden wir aus diesen beiden Gleichungen die neue Gleichung:
+            <!-- Original: (21) -->
+            <!-- A speck after the closing comma on the page, not transcribed. -->
+            <md xml:id="sonin-1897-eq-21" number="yes">
+                \left\{\begin{aligned}
+                \amp \frac{\partial \varphi}{\partial z} \{\Theta'(\omega) + \omega^2 \Psi'(\omega)\} = \frac{\partial \varphi}{\partial z'} \Bigl\{\frac{\partial \Theta}{\partial y} + z_{\prime} \frac{\partial \Theta}{\partial z} +\\
+                \amp + \bigl(\Psi(\omega) + \omega \Psi'(\omega)\bigr) \frac{\partial \Theta}{\partial z_{\prime}} - \omega^2 \Psi'(\omega) \cdot \frac{\partial \Theta}{\partial z'} - \omega \frac{\partial \Psi}{\partial x} -\\
+                \amp - \omega z' \frac{\partial \Psi}{\partial z} - \omega \bigl(\Theta(\omega) - \omega \Theta'(\omega)\bigr) \frac{\partial \Psi}{\partial z'} - \omega \Theta'(\omega) \frac{\partial \Psi}{\partial z_{\prime}}\Bigr\},
+                \end{aligned}\right.
+            </md>
+            wo der Kürze halber die Bezeichnung: <m>\omega = \frac{\partial \varphi}{\partial z_{\prime}} : \frac{\partial \varphi}{\partial z'}</m> beibehalten ist.
+        </p>
+        <p>
+            Sind die Functionen <m>\Theta</m> und <m>\Psi</m> so beschaffen, dass:
+            <!-- Original: (22) -->
+            <md xml:id="sonin-1897-eq-22" number="yes">
+                \Theta'(\omega) + \omega^2 \Psi'(\omega) = 0,
+            </md>
+            <!-- page 426 (PDF 430) -->
+            <!-- Original: (23) -->
+            <!-- Last line: a stray vertical stroke before the last denominator on the page, not transcribed. -->
+            <md xml:id="sonin-1897-eq-23" number="yes">
+                \left\{\begin{aligned}
+                \amp \frac{\partial \Theta}{\partial y} + z_{\prime} \frac{\partial \Theta}{\partial z} + \bigl(\Psi(\omega) + \omega \Psi'(\omega)\bigr) \frac{\partial \Theta}{\partial z_{\prime}} -\\
+                \amp - \omega^2 \Psi'(\omega) \frac{\partial \Theta}{\partial z'} - \omega \frac{\partial \Psi}{\partial x} - \omega z' \frac{\partial \Psi}{\partial z} -\\
+                \amp - \omega \bigl(\Theta(\omega) - \omega \Theta'(\omega)\bigr) \frac{\partial \Psi}{\partial z'} - \omega \Theta'(\omega) \frac{\partial \Psi}{\partial z_{\prime}} = 0
+                \end{aligned}\right.
+            </md>
+            <!-- Russian original p. 294 -->
+            ist, so ist die Gleichung <xref ref="sonin-1897-eq-21" text="custom">(21)</xref> eine Identität und zur Bestimmung der Function <m>\varphi</m> bleiben nur die beiden Gleichungen <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> übrig.
+        </p>
+        <p>
+            Wenn wir die Gleichungen <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> durch <m>\frac{\partial \varphi}{\partial z'}</m> dividiren und nunmehr <m>z'</m> als eine Function von <m>x, y, z, z_{\prime}</m> betrachten, die durch die Gleichung: <m>\varphi = a</m> bestimmt ist, so verwandeln sich diese Gleichungen <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> in:
+            <!-- Original: (24) -->
+            <md xml:id="sonin-1897-eq-24" number="yes">
+                \left\{\begin{aligned}
+                \amp \frac{\partial z'}{\partial x} + z' \frac{\partial z'}{\partial z} - \Theta\Bigl(-\frac{\partial z'}{\partial z_{\prime}}\Bigr) = 0,\\
+                \amp \frac{\partial z'}{\partial y} + z_{\prime} \frac{\partial z'}{\partial z} + \frac{\partial z'}{\partial z_{\prime}} \Psi\Bigl(-\frac{\partial z'}{\partial z_{\prime}}\Bigr) = 0
+                \end{aligned}\right.
+            </md>
+            und zu deren Integration muss man bekanntlich noch zwei Gleichungen mit zwei willkürlichen Constanten <m>b</m> und <m>c</m> aufsuchen:
+            <md>
+                <mrow>F\Bigl(x, y, z, z', z_{\prime}, \frac{\partial z'}{\partial x}, \frac{\partial z'}{\partial y}, \frac{\partial z'}{\partial z}, \frac{\partial z'}{\partial z_{\prime}}\Bigr) = b,</mrow>
+                <mrow>\Phi\Bigl(x, y, z, z', z_{\prime}, \frac{\partial z'}{\partial x}, \frac{\partial z'}{\partial y}, \frac{\partial z'}{\partial z}, \frac{\partial z'}{\partial z_{\prime}}\Bigr) = c,</mrow>
+            </md>
+            die zusammen mit <xref ref="sonin-1897-eq-24" text="custom">(24)</xref> solche Werthe der partiellen Ableitungen von <m>z'</m> liefern, die den Integrabilitätsbedingungen genügen. Das Integral der Gleichung:
+            <md>
+                dz' - \frac{\partial z'}{\partial x} dx - \frac{\partial z'}{\partial y} dy - \frac{\partial z'}{\partial z} dz - \frac{\partial z'}{\partial z_{\prime}} dz_{\prime} = 0
+            </md>
+            wird gerade: <m>\varphi = a</m> sein.
+        </p>
+        <p>
+            Wie wir sehen, <em>hat die Gleichung:</em> <m>f = 0</m> <em>in dem Falle, dass die Functionen</em> <m>\Theta</m> <em>und</em> <m>\Psi</m> <em>den Bedingungen</em> <xref ref="sonin-1897-eq-22" text="custom">(22)</xref> <em>und</em> <xref ref="sonin-1897-eq-23" text="custom">(23)</xref> <em>genügen, ein Integral erster Classe mit drei willkürlichen Constanten.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="sonin-1897-section-8">
+        <title/>
+        <p>
+            Wenn die Functionen <m>\Theta</m> und <m>\Psi</m> nur eine von den Bedingungen <xref ref="sonin-1897-eq-22" text="custom">(22)</xref> und <xref ref="sonin-1897-eq-23" text="custom">(23)</xref> erfüllen, so kommt zu den Gleichungen <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> eine neue Gleichung hinzu.
+        </p>
+        <p>
+            Wenn wir zulassen, dass nur die eine Bedingung <xref ref="sonin-1897-eq-22" text="custom">(22)</xref> identisch erfüllt wird, so verwandelt sich die Gleichung <xref ref="sonin-1897-eq-21" text="custom">(21)</xref> in <xref ref="sonin-1897-eq-23" text="custom">(23)</xref> und liefert
+            <!-- Russian original p. 295 -->
+            einen bestimmten Werth für <m>\omega</m>; wir erhalten den in <xref ref="sonin-1897-section-5" text="custom">§ 5</xref> betrachteten Fall.
+        </p>
+        <p>
+            Wenn wir annehmen, dass nur die eine Bedingung <xref ref="sonin-1897-eq-23" text="custom">(23)</xref> identisch erfüllt wird, so verwandelt sich die Gleichung <xref ref="sonin-1897-eq-21" text="custom">(21)</xref> entweder in <xref ref="sonin-1897-eq-22" text="custom">(22)</xref>
+            <!-- page 427 (PDF 431) -->
+            und liefert einen bestimmten Werth von <m>\omega</m> <mdash/> der Fall des <xref ref="sonin-1897-section-5" text="custom">§ 5</xref> <mdash/> oder sie ergiebt: <m>\frac{\partial \varphi}{\partial z} = 0</m>. In diesem letzteren Falle muss man annehmen, dass die Functionen <m>\Theta</m> und <m>\Psi</m> und folglich auch die gegebene Gleichung: <m>f = 0</m> von <m>z</m> frei sind, und das Integral: <m>\varphi = a</m> enthält zwei willkürliche Constanten.
+        </p>
+    </section>
+
+    <!-- Original: § 9. -->
+    <section xml:id="sonin-1897-section-9">
+        <title/>
+        <p>
+            Wenn endlich gar keine von den Bedingungen <xref ref="sonin-1897-eq-22" text="custom">(22)</xref> und <xref ref="sonin-1897-eq-23" text="custom">(23)</xref> erfüllt ist, so müssen wir zu den Gleichungen <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> die Gleichung <xref ref="sonin-1897-eq-21" text="custom">(21)</xref> hinzufügen, die wir uns auf die Gestalt:
+            <!-- Original: (25) -->
+            <md xml:id="sonin-1897-eq-25" number="yes">
+                \frac{\partial \varphi}{\partial z} - \sigma(\omega) \frac{\partial \varphi}{\partial z'} = 0
+            </md>
+            gebracht denken wollen.
+        </p>
+        <p>
+            Indem wir diese Gleichung mit jeder der Gleichungen <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> combiniren<!-- Original: footnote *) --><fn xml:id="sonin-1897-fn-combiniren">Nämlich in der Weise, die in der <xref ref="sonin-1897-fn-poisson" text="custom">Anm.</xref> zu <xref ref="sonin-1897-section-7" text="custom">§ 7</xref> auseinandergesetzt ist. Anm. d. Uebers.</fn>, um neue Beziehungen abzuleiten, denen die Function <m>\varphi</m> genügt, gelangen wir zu den beiden Gleichungen <m>\bigl(</m>wo <m>\sigma'(\omega) = \frac{\partial \sigma}{\partial \omega}\bigr)</m>:
+            <!-- Original: (26) -->
+            <md xml:id="sonin-1897-eq-26" number="yes">
+                \left\{\begin{aligned}
+                \bigl(\sigma(\omega) - \omega \sigma'(\omega)\bigr) \frac{\partial \varphi}{\partial z} = \Bigl\{\amp \frac{\partial \sigma}{\partial x} + z' \frac{\partial \sigma}{\partial z} + \bigl(\Theta(\omega) - \omega \Theta'(\omega)\bigr) \frac{\partial \sigma}{\partial z'} +\\
+                \amp + \Theta'(\omega) \frac{\partial \sigma}{\partial z_{\prime}} + \frac{\partial \Theta}{\partial z} -\\
+                \amp - \bigl(\sigma(\omega) - \omega \sigma'(\omega)\bigr) \frac{\partial \Theta}{\partial z'} - \sigma'(\omega) \frac{\partial \Theta}{\partial z_{\prime}}\Bigr\} \frac{\partial \varphi}{\partial z'},
+                \end{aligned}\right.
+            </md>
+            <!-- Original: (27) -->
+            <md xml:id="sonin-1897-eq-27" number="yes">
+                \left\{\begin{aligned}
+                \sigma'(\omega) \cdot \frac{\partial \varphi}{\partial z} = \Bigl\{\amp \frac{\partial \sigma}{\partial y} + z_{\prime} \frac{\partial \sigma}{\partial z} - \omega^2 \Psi'(\omega) \frac{\partial \sigma}{\partial z'} + \bigl(\Psi(\omega) + \omega \Psi'(\omega)\bigr) \frac{\partial \sigma}{\partial z_{\prime}} +\\
+                \amp + \omega \frac{\partial \Psi}{\partial z} - \omega \bigl(\sigma(\omega) - \omega \sigma'(\omega)\bigr) \frac{\partial \Psi}{\partial z'} -\\
+                \amp - \omega \sigma'(\omega) \frac{\partial \Psi}{\partial z_{\prime}}\Bigr\} \frac{\partial \varphi}{\partial z'},
+                \end{aligned}\right.
+            </md>
+            durch deren Vergleichung mit der Gleichung <xref ref="sonin-1897-eq-25" text="custom">(25)</xref> wir erhalten:
+            <!-- Original: (28) -->
+            <md xml:id="sonin-1897-eq-28" number="yes">
+                \left\{\begin{aligned}
+                \amp \frac{\partial \sigma}{\partial x} + z' \frac{\partial \sigma}{\partial z} + \bigl(\Theta(\omega) - \omega \Theta'(\omega)\bigr) \frac{\partial \sigma}{\partial z'} + \Theta'(\omega) \frac{\partial \sigma}{\partial z_{\prime}} +\\
+                \amp \qquad + \frac{\partial \Theta}{\partial z} - \bigl(\sigma(\omega) - \omega \sigma'(\omega)\bigr) \frac{\partial \Theta}{\partial z'} - \sigma'(\omega) \frac{\partial \Theta}{\partial z_{\prime}} =\\
+                \amp \qquad = \sigma(\omega) \cdot \{\sigma(\omega) - \omega \sigma'(\omega)\},
+                \end{aligned}\right.
+            </md>
+            <!-- Russian original p. 296 -->
+            <!-- Original: (29) -->
+            <md xml:id="sonin-1897-eq-29" number="yes">
+                \left\{\begin{aligned}
+                \amp \frac{\partial \sigma}{\partial y} + z_{\prime} \frac{\partial \sigma}{\partial z} - \omega^2 \Psi'(\omega) \frac{\partial \sigma}{\partial z'} + \bigl(\Psi(\omega) + \omega \Psi'(\omega)\bigr) \frac{\partial \sigma}{\partial z_{\prime}} +\\
+                \amp \qquad + \omega \frac{\partial \Psi}{\partial z} - \omega \bigl(\sigma(\omega) - \omega \sigma'(\omega)\bigr) \frac{\partial \Psi}{\partial z'} - \omega \sigma'(\omega) \frac{\partial \Psi}{\partial z_{\prime}} =\\
+                \amp \qquad = \sigma(\omega) \sigma'(\omega).
+                \end{aligned}\right.
+            </md>
+            <!-- page 428 (PDF 432) -->
+            Wenn eine von diesen Gleichungen nicht identisch ist, aber doch einen bestimmten Werth für <m>\omega</m> liefert, so haben wir den Fall von <xref ref="sonin-1897-section-5" text="custom">§ 5</xref>; <em>wenn dagegen beide Gleichungen</em> <xref ref="sonin-1897-eq-28" text="custom">(28)</xref> <em>und</em> <xref ref="sonin-1897-eq-29" text="custom">(29)</xref> <em>identisch erfüllt sind, so erhalten wir durch Integration der Gleichungen</em> <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> <em>und</em> <xref ref="sonin-1897-eq-25" text="custom">(25)</xref> <em>ein Integral erster Classe:</em> <m>\varphi = a</m> <em>der Gleichung:</em> <m>f = 0</m>, <em>mit zwei willkürlichen Constanten.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 10. -->
+    <section xml:id="sonin-1897-section-10">
+        <title/>
+        <p>
+            Wir haben die Aufsuchung der Integrale erster Classe und Ordnung der gegebenen Gleichung: <m>f = 0</m> auf die Integration eines Systems von zwei simultanen partiellen Differentialgleichungen erster Ordnung zurückgeführt. Es ist daher klar, dass, wenn die Gleichung: <m>f = 0</m> ein Integral erster Classe mit zwei oder drei willkürlichen Constanten zulässt, wir aus diesem Integrale durch Variation der willkürlichen Constanten ein Integral erster Classe mit einer willkürlichen Function erhalten. Indem wir unter:
+            <md>
+                Z(x, y, z, z', z_{\prime}, a, b) = 0
+            </md>
+            ein zwei willkürliche Constanten enthaltendes Integral erster Classe der Gleichung: <m>f = 0</m> verstehen und <m>b</m> gleich einer willkürlichen Function <m>\varphi(a)</m> setzen, erhalten wir ein Integral erster Classe der Gleichung: <m>f = 0</m> mit einer willkürlichen Function, sobald wir <m>a</m> aus den Gleichungen:
+            <md>
+                Z\bigl(x, y, z, z', z_{\prime}, a, \varphi(a)\bigr) = 0, \quad \frac{\partial Z}{\partial a} + \frac{\partial Z}{\partial \varphi(a)} \varphi'(a) = 0
+            </md>
+            wegschaffen (vgl. <em>Lagrange</em>, a. a. O. S. 101).
+        </p>
+        <p>
+            Auf ähnliche Weise erhalten wir aus einem Integrale erster Classe mit drei willkürlichen Constanten:
+            <md>
+                F(x, y, z, z', z_{\prime}, a, b, c) = 0,
+            </md>
+            <!-- Russian original p. 297 -->
+            indem wir <m>c</m> gleich einer willkürlichen Function <m>\varphi(a, b)</m> setzen, ein Integral erster Classe mit einer willkürlichen Function, sobald wir <m>a</m> und <m>b</m> aus den Gleichungen:
+            <md>
+                F(x, y, z, z', z_{\prime}, a, b, \varphi) = 0, \quad \frac{\partial F}{\partial a} + \frac{\partial F}{\partial \varphi} \frac{\partial \varphi}{\partial a} = 0, \quad \frac{\partial F}{\partial b} + \frac{\partial F}{\partial \varphi} \frac{\partial \varphi}{\partial b} = 0
+            </md>
+            wegschaffen.
+        </p>
+        <p>
+            [Als Beispiel betrachte man die Gleichung;
+            <md>
+                x^2 z'' + 2xy z'_{\prime} + y^2 z_{\prime\prime} = 0
+            </md>
+            und setze:
+            <md>
+                a = \frac{y}{x}, \quad b = \frac{xz' + yz_{\prime}}{x},
+            </md>
+            dann ergiebt die Gleichung:
+            <md>
+                z - xz' - yz_{\prime} = \varphi(a, b)
+            </md>
+            durch Differentiation nach <m>x</m> und <m>y</m>:
+            <!-- page 429 (PDF 433) -->
+            <md>
+                <mrow>- xz'' - yz'_{\prime} \amp = -\frac{\partial \varphi}{\partial a} \frac{y}{x^2} + \frac{\partial \varphi}{\partial b}\Bigl(z'' + \frac{y}{x} z'_{\prime} - \frac{y}{x^2} z_{\prime}\Bigr),</mrow>
+                <mrow>- xz'_{\prime} - yz_{\prime\prime} \amp = \phantom{-}\frac{\partial \varphi}{\partial a} \frac{1}{x} + \frac{\partial \varphi}{\partial b}\Bigl(z'_{\prime} + \frac{y}{x} z_{\prime\prime} + \frac{1}{x} z_{\prime}\Bigr),</mrow>
+            </md>
+            woraus man durch Wegschaffung von <m>\frac{\partial \varphi}{\partial a}</m> die Gleichung:
+            <md>
+                \Bigl(1 + \frac{1}{x} \frac{\partial \varphi}{\partial b}\Bigr) (x^2 z'' + 2xy z'_{\prime} + y^2 z_{\prime\prime}) = 0
+            </md>
+            erhält. Zusatz d. Verf.]
+        </p>
+        <p>
+            Aber hier zeigt sich eine Schwierigkeit, die darin besteht, dass die willkürliche Function von zwei Argumenten abhängt, während man bei der Integration von Gleichungen mit <em>zwei</em> unabhängigen Veränderlichen im Integrale nur willkürliche Functionen erwarten kann, die von <em>einem</em> Argumente abhängen. Diese Schwierigkeit ist augenscheinlich identisch mit der, die <em>Lagrange</em> bei der Integration der partiellen Differentialgleichungen erster Ordnung angetroffen hat und die von <em>Charpit</em> beseitigt worden ist (vgl. <em>Imschenetzkij</em>, <pubtitle>Sur l'intégration des équations du premier ordre</pubtitle>, trad. par Hoüel, p. 41). Wir werden unsre Schwierigkeit auf ähnliche Weise beseitigen: bevor wir das Integral mit den drei willkürlichen Constanten verallgemeinern, werden wir einer der Constanten einen besonderen Werth geben und sodann von dem Integrale mit zwei willkürlichen Constanten zu einem Integrale mit einer willkürlichen Function übergehen.
+        </p>
+    </section>
+
+    <!-- Original: § 11. -->
+    <section xml:id="sonin-1897-section-11">
+        <title/>
+        <p>
+            Was wir Integral erster Classe und Ordnung mit zwei willkürlichen Constanten nennen, nennt <em>Lagrange</em> ein vollständiges Integral erster Ordnung. In der That, wenn die Gleichung:
+            <!-- Original: (30) -->
+            <md xml:id="sonin-1897-eq-30" number="yes">
+                \varphi(x, y, z, z', z_{\prime}, b) = a
+            </md>
+            ein Integral erster Classe der gegebenen Gleichung: <m>f = 0</m> ist, so erhalten wir, indem wir sie nach <m>x</m> und <m>y</m> differentiiren, die Gleichungen <xref ref="sonin-1897-eq-4" text="custom">(4)</xref> und wissen, dass die aus diesen letzteren bestimmten Werthe von <m>z''</m> und <m>z_{\prime\prime}</m>, die die willkürliche Constante <m>b</m> enthalten, der Gleichung: <m>f = 0</m> identisch genügen, unabhängig von <m>b</m>; das aber bedeutet, dass die Gleichung: <m>f = 0</m> aus <xref ref="sonin-1897-eq-4" text="custom">(4)</xref> durch Wegschaffung von <m>b</m> erhalten wird. Wollten wir daher im Allgemeinen durch:
+            <!-- Russian original p. 298 -->
+            <md>
+                F(x, y, z, z', z_{\prime}, a, b) = 0
+            </md>
+            ein Integral erster Classe mit zwei willkürlichen Constanten darstellen, so würden wir, indem wir dieses nach <m>x</m> und <m>y</m> differentiirten, zwei Gleichungen erhalten, und das Ergebniss der Wegschaffung der willkürlichen Constanten <m>a</m> und <m>b</m> aus den drei Gleichungen wäre die
+            <!-- page 430 (PDF 434) -->
+            Gleichung: <m>f = 0</m>. Folglich ist: <m>F = 0</m> ein vollständiges Integral der Gleichung: <m>f = 0</m>.
+        </p>
+        <p>
+            Hieraus folgt, dass, was wir Integral erster Classe mit einer willkürlichen Function genannt haben, ein <em>Lagrange</em>sches allgemeines Integral erster Ordnung ist.
+        </p>
+        <p>
+            Es zeigt sich auf diese Weise, dass die Untersuchungen der vorhergehenden Paragraphen die Untersuchung der Fälle in sich schliessen, wann eine partielle Differentialgleichung zweiter Ordnung ein vollständiges und ein allgemeines Integral erster Ordnung zulässt, und dass sie ein nothwendiges Glied in der Theorie der Gleichungen von dieser Kategorie bilden.
+        </p>
+    </section>
+
+    <!-- Original: § 12. -->
+    <section xml:id="sonin-1897-section-12">
+        <title/>
+        <p>
+            Es sei:
+            <md>
+                \varphi(x, y, z, z', z_{\prime}, b, c) = a
+            </md>
+            ein Integral erster Classe mit drei willkürlichen Constanten. Indem wir dieses nach <m>x</m> und <m>y</m> differentiiren, erhalten wir die zwei Gleichungen <xref ref="sonin-1897-eq-4" text="custom">(4)</xref> und da die hieraus bestimmten Werthe von <m>z''</m> und <m>z_{\prime\prime}</m> der Gleichung: <m>f = 0</m> identisch genügen, unabhängig von den Werthen der willkürlichen Constanten <m>b</m> und <m>c</m>, so folgt, dass die Gleichung: <m>f = 0</m> aus <xref ref="sonin-1897-eq-4" text="custom">(4)</xref> durch Wegschaffung einer dieser willkürlichen Constanten erhalten wird, wobei von selbst zugleich auch die andre wegfällt.
+        </p>
+        <p>
+            Allgemein, wenn:
+            <md>
+                F(x, y, z, z', z_{\prime}, a, b, c) = 0
+            </md>
+            ein Integral erster Classe der Gleichung: <m>f = 0</m> ist, mit drei willkürlichen Constanten, so erhalten wir, indem wir es nach <m>x</m> und <m>y</m> differentiiren, insgesammt <em>drei</em> Gleichungen, aus denen sich die <em>drei</em> willkürlichen Constanten <m>a, b, c</m> wegschaffen lassen und das Ergebniss der Elimination wird die Gleichung: <m>f = 0</m> sein.
+        </p>
+        <!-- Russian original p. 299 -->
+        <p>
+            Einer solchen Elimination dreier willkürlicher Constanten aus drei Gleichungen gedenkt <em>Lagrange</em> (a. a. O. S. 104), indem er sich auf die Bemerkung beschränkt, dass sie nur in besonderen Fällen stattfinden könne.
+        </p>
+        <p>
+            Die vorhergehenden Untersuchungen zeigen, dass sie stattfindet, wenn die Gleichung: <m>f = 0</m> aus den Gleichungen <xref ref="sonin-1897-eq-16" text="custom">(16)</xref> durch Wegschaffung von <m>\omega</m> entsteht, wobei die Functionen <m>\Theta</m> und <m>\Psi</m> den Gleichungen <xref ref="sonin-1897-eq-22" text="custom">(22)</xref> und <xref ref="sonin-1897-eq-23" text="custom">(23)</xref> genügen.
+        </p>
+    </section>
+
+    <!-- Original: § 13. -->
+    <section xml:id="sonin-1897-section-13">
+        <title/>
+        <p>
+            Wenn die Gleichung: <m>f = 0</m> ein Integral erster Classe zulässt und dieses Integral gefunden ist, so besteht die fernere Lösung der Aufgabe einfach in der Integration der partiellen Differentialgleichung erster Ordnung, die durch dieses Integral dargestellt wird.
+        </p>
+        <!-- page 431 (PDF 435) -->
+        <p>
+            In der That, wenn wir unter:
+            <md>
+                \Phi(x, y, z, z', z_{\prime}) = A
+            </md>
+            ein anderes Integral des Systems <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> verstehen, so erhalten wir aus diesem ähnlich wie bei <xref ref="sonin-1897-eq-4" text="custom">(4)</xref>:
+            <!-- Original: (31) -->
+            <md xml:id="sonin-1897-eq-31" number="yes">
+                \Phi' + z'' \frac{\partial \Phi}{\partial z'} + z'_{\prime} \frac{\partial \Phi}{\partial z_{\prime}} = 0, \quad \Phi_{\prime} + z'_{\prime} \frac{\partial \Phi}{\partial z'} + z_{\prime\prime} \frac{\partial \Phi}{\partial z_{\prime}} = 0,
+            </md>
+            und die Verbindung der Gleichungen <xref ref="sonin-1897-eq-4" text="custom">(4)</xref> und <xref ref="sonin-1897-eq-31" text="custom">(31)</xref> liefert vollständig bestimmte Werthe der zweiten Ableitungen <m>z''</m>, <m>z'_{\prime}</m>, <m>z_{\prime\prime}</m> und ausserdem, durch Wegschaffung dieser Ableitungen die Bedingungsgleichung, der die Function <m>\Phi</m> genügen muss:
+            <md>
+                \Phi' \cdot \frac{\partial \varphi}{\partial z'} - \varphi' \cdot \frac{\partial \Phi}{\partial z'} + \Phi_{\prime} \cdot \frac{\partial \varphi}{\partial z_{\prime}} - \varphi_{\prime} \cdot \frac{\partial \Phi}{\partial z_{\prime}} = 0,
+            </md>
+            die wir auch erhalten würden, wenn wir unmittelbar zur Integration der Gleichung: <m>\varphi = a</m> übergingen.
+        </p>
+        <p>
+            Auf diese Weise kann man von dem allgemeinen Integrale erster Ordnung zu einem endlichen allgemeinen Integrale mit zwei willkürlichen Functionen übergehen und von einem Integrale erster Classe mit drei willkürlichen Constanten zu einem endlichen Integrale mit fünf willkürlichen Constanten, das <em>Lagrange</em> vollständig nennt.
+            <!-- Russian original p. 300 -->
+            Das auf diesem Wege gefundene endliche vollständige Integral kann augenscheinlich in ein allgemeines mit zwei willkürlichen Functionen verwandelt werden.
+        </p>
+    </section>
+
+    <!-- Original: § 14. -->
+    <section xml:id="sonin-1897-section-14">
+        <title/>
+        <p>
+            Indem wir den Functionen <m>\Theta</m> und <m>\Psi</m> besondere Werthe ertheilten, konnten wir verschiedene Classen solcher partieller Differentialgleichungen zweiter Ordnung finden, die ein allgemeines Integral mit zwei willkürlichen Functionen oder ein vollständiges Integral zulassen. Wir beabsichtigen jedoch nicht, uns in der gegenwärtigen Abhandlung auf derartige Untersuchungen einzulassen und werden uns darauf beschränken, auf den Zusammenhang unsrer Untersuchung mit den Untersuchungen hinzuweisen, denen die <em>Ampère</em>sche Gleichung:
+            <md>
+                f = Hz'' + 2Kz'_{\prime} + Lz_{\prime\prime} + M + N(z''z_{\prime\prime} - z'^2_{\prime}) = 0
+            </md>
+            unterworfen worden ist.
+        </p>
+        <p>
+            Für diese und, wie man sich leicht überzeugt, nur für diese Form der Function <m>f</m> verwandelt sich die Gleichung <xref ref="sonin-1897-eq-19" text="custom">(19)</xref> in eine Identität, unabhängig von <m>\omega</m>; folglich kann man zur Bestimmung der Functionen <m>\Theta</m> und <m>\Psi</m> schreiten. Indem wir die Bezeichnung:
+            <md>
+                G = K^2 + MN - HL
+            </md>
+            einführen, finden wir aus den Gleichungen <xref ref="sonin-1897-eq-8" text="custom">(8)</xref> und <xref ref="sonin-1897-eq-9" text="custom">(9)</xref> ohne Schwierigkeit:
+            <!-- page 432 (PDF 436) -->
+            <!-- Original: (32) -->
+            <md xml:id="sonin-1897-eq-32" number="yes">
+                \left\{\begin{aligned}
+                \amp \Theta(\omega) = -\frac{L}{N} + \frac{K \pm \sqrt{G}}{N} \omega,\\
+                \amp \Psi(\omega) = -\frac{H}{N} + \frac{K \mp \sqrt{G}}{N} \cdot \frac{1}{\omega}
+                \end{aligned}\right.
+            </md>
+            und, wenn wir diese Werthe in die Gleichungen <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> einsetzen, so gelangen wir gerade zu den Gleichungen, die <em>Bour</em>, <em>Boole</em> und <em>Imschenetzkij</em> betrachtet haben. Wir wollen erwähnen, dass die Gleichungen <xref ref="sonin-1897-eq-20" text="custom">(20)</xref> nur in dem Falle linear sind, wenn die Functionen <m>\Theta</m> und <m>\Psi</m> die Gestalt <xref ref="sonin-1897-eq-32" text="custom">(32)</xref> besitzen, wenn also die zu integrirende Gleichung: <m>f = 0</m> eine <em>Ampère</em>sche ist.
+        </p>
+    </section>
+
+    <!-- Original: § 15. -->
+    <section xml:id="sonin-1897-section-15">
+        <title/>
+        <p>
+            Gehen wir über zur Untersuchung der Integrale erster Ordnung und zweiter Classe.
+        </p>
+        <!-- Russian original p. 301 -->
+        <p>
+            Aus der unmittelbaren Betrachtung des Integrales: <m>\varphi = a</m> selbst können wir hier nichts ableiten, sondern wir müssen uns zu den Differentialgleichungen <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> wenden.
+        </p>
+        <p>
+            Zuweilen ist es ziemlich leicht, besondere Werthe der zweiten Ableitungen: <m>z''</m>, <m>z'_{\prime}</m>, <m>z_{\prime\prime}</m> zu bemerken, die den Gleichungen <xref ref="sonin-1897-eq-3" text="custom">(3)</xref> und <m>f = 0</m> genügen. Es ist aber klar, dass Erfolge dieser Art vollständig zufällig sind und keiner allgemeinen Untersuchung unterliegen.
+        </p>
+        <p>
+            Um diese letztere auszuführen, werden wir uns nicht unmittelbar an die Gleichungen <xref ref="sonin-1897-eq-3" text="custom">(3)</xref> wenden, sondern die Frage nach der Bestimmung der zweiten Ableitungen: <m>z''</m>, <m>z'_{\prime}</m>, <m>z_{\prime\prime}</m> etwas anders aussprechen.
+        </p>
+        <p>
+            Es seien:
+            <!-- Original: (33) -->
+            <md xml:id="sonin-1897-eq-33" number="yes">
+                \left\{\begin{aligned}
+                \amp F_1(x, y, z, z', z_{\prime}, z'', z'_{\prime}, z_{\prime\prime}) = a_1,\\
+                \amp F_2(x, y, z, z', z_{\prime}, z'', z'_{\prime}, z_{\prime\prime}) = a_2
+                \end{aligned}\right.
+            </md>
+            zwei Gleichungen, die zusammen mit: <m>f = 0</m> solche Werthe der zweiten Ableitungen von <m>z</m> liefern, die den Integrabilitätsbedingungen des Systems <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> genügen, und die Integrale dieses Systems seien:
+            <!-- Original: (34) -->
+            <md xml:id="sonin-1897-eq-34" number="yes">
+                F_3(x, y, z, z', z_{\prime}, z'', z'_{\prime}, z_{\prime\prime}) = a_3, \quad F_4 = a_4, \quad F_5 = a_5.
+            </md>
+        </p>
+        <p>
+            Wenn wir die Gleichungen <xref ref="sonin-1897-eq-33" text="custom">(33)</xref>, <xref ref="sonin-1897-eq-34" text="custom">(34)</xref> und: <m>f = 0</m> differentiiren und die Differentiale der sechs abhängigen Veränderlichen bestimmen, so muss das Ergebniss augenscheinlich mit den sechs Gleichungen:
+            <!-- Original: (35) -->
+            <md xml:id="sonin-1897-eq-35" number="yes">
+                \left\{\begin{array}{lll}
+                dz = z' dx + z_{\prime} dy, \amp dz' = z'' dx + z'_{\prime} dy, \amp dz_{\prime} = z'_{\prime} dx + z_{\prime\prime} dy,\\
+                dz'' = z''' dx + z''_{\prime} dy, \amp dz'_{\prime} = z''_{\prime} dx + z'_{\prime\prime} dy, \amp dz_{\prime\prime} = z'_{\prime\prime} dx + z_{\prime\prime\prime} dy
+                \end{array}\right.
+            </md>
+            identisch sein.
+        </p>
+        <p>
+            Wir können daher sagen, dass die Gleichungen <xref ref="sonin-1897-eq-33" text="custom">(33)</xref>, <xref ref="sonin-1897-eq-34" text="custom">(34)</xref> und: <m>f = 0</m> Integrale des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> sind, in dem die dritten Ableitungen von <m>z</m> als Functionen aller übrigen Veränderlichen betrachtet werden.
+        </p>
+        <!-- page 433 (PDF 437) -->
+        <p>
+            Damit die Gleichung: <m>f = 0</m> ein particuläres Integral des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> sei, muss das Differential <m>df</m> augenscheinlich vermöge der Gleichungen <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> identisch verschwinden. Das liefert die zwei Bedingungen:
+            <!-- Russian original p. 302 -->
+            <!-- Original: (36) -->
+            <md xml:id="sonin-1897-eq-36" number="yes">
+                \left\{\begin{aligned}
+                \amp f' + \frac{\partial f}{\partial z''} z''' + \frac{\partial f}{\partial z'_{\prime}} z''_{\prime} + \frac{\partial f}{\partial z_{\prime\prime}} z'_{\prime\prime} = 0,\\
+                \amp f_{\prime} + \frac{\partial f}{\partial z''} z''_{\prime} + \frac{\partial f}{\partial z'_{\prime}} z'_{\prime\prime} + \frac{\partial f}{\partial z_{\prime\prime}} z_{\prime\prime\prime} = 0
+                \end{aligned}\right.
+            </md>
+            und wir hätten die dritten Ableitungen von <m>z</m> so zu bestimmen, dass sie den Gleichungen <xref ref="sonin-1897-eq-36" text="custom">(36)</xref> und den Integrabilitätsbedingungen des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> genügen.
+        </p>
+        <p>
+            Statt dessen werden wir wie in <xref ref="sonin-1897-section-2" text="custom">§ 2</xref> unmittelbar die Integrale des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> betrachten, die wir als <em>Integrale zweiter Ordnung</em> der gegebenen Gleichung: <m>f = 0</m> bezeichnen werden.
+        </p>
+        <p>
+            Auf diese Weise führt uns die Aufsuchung der Integrale erster Ordnung und zweiter Classe ganz naturgemäss zur Aufsuchung der Integrale zweiter Ordnung.
+        </p>
+    </section>
+
+    <!-- Original: § 16. -->
+    <section xml:id="sonin-1897-section-16">
+        <title/>
+        <p>
+            Es sei:
+            <md>
+                F(x, y, z, z', z_{\prime}, z'', z'_{\prime}, z_{\prime\prime}) = a
+            </md>
+            ein Integral zweiter Ordnung der Gleichung: <m>f = 0</m>.
+        </p>
+        <p>
+            Aehnlich den Gleichungen <xref ref="sonin-1897-eq-36" text="custom">(36)</xref> werden wir haben:
+            <!-- Original: (37) -->
+            <md xml:id="sonin-1897-eq-37" number="yes">
+                \left\{\begin{aligned}
+                \amp F' + \frac{\partial F}{\partial z''} z''' + \frac{\partial F}{\partial z'_{\prime}} z''_{\prime} + \frac{\partial F}{\partial z_{\prime\prime}} z'_{\prime\prime} = 0,\\
+                \amp F_{\prime} + \frac{\partial F}{\partial z''} z''_{\prime} + \frac{\partial F}{\partial z'_{\prime}} z'_{\prime\prime} + \frac{\partial F}{\partial z_{\prime\prime}} z_{\prime\prime\prime} = 0.
+                \end{aligned}\right.
+            </md>
+            Je nach der Beschaffenheit der Functionen <m>f</m> und <m>F</m> sind die vier Gleichungen <xref ref="sonin-1897-eq-36" text="custom">(36)</xref> und <xref ref="sonin-1897-eq-37" text="custom">(37)</xref> entweder hinreichend zur Bestimmung der vier linear in ihnen auftretenden Ableitungen dritter Ordnung von <m>z</m> oder sie sind es nicht. <em>Jenachdem werden wir daher die Gleichung:</em> <m>F = a</m> <em>als ein Integral zweiter Ordnung der Gleichung:</em> <m>f = 0</m> <em>von der zweiten oder der ersten Classe bezeichnen.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 17. -->
+    <!-- Russian original p. 303 (beside the heading) -->
+    <section xml:id="sonin-1897-section-17">
+        <title/>
+        <p>
+            Betrachten wir die Integrale zweiter Ordnung und erster Classe.
+        </p>
+        <p>
+            Wir wollen ein für alle Male verabreden, dass wir die Ableitungen der gegebenen Function <m>f</m> folgendermassen bezeichnen:
+            <md>
+                \frac{\partial f}{\partial z''} = R, \quad \frac{\partial f}{\partial z'_{\prime}} = S, \quad \frac{\partial f}{\partial z_{\prime\prime}} = T,
+            </md>
+            so dass die Gleichungen <xref ref="sonin-1897-eq-36" text="custom">(36)</xref> lauten:
+            <!-- Original: (38) -->
+            <md xml:id="sonin-1897-eq-38" number="yes">
+                f' + Rz''' + Sz''_{\prime} + Tz'_{\prime\prime} = 0, \quad f_{\prime} + Rz''_{\prime} + Sz'_{\prime\prime} + Tz_{\prime\prime\prime} = 0.
+            </md>
+        </p>
+        <!-- page 434 (PDF 438) -->
+        <p>
+            Wenn: <m>F = a</m> ein Integral erster Classe ist, so genügt die Verbindung der Gleichungen <xref ref="sonin-1897-eq-37" text="custom">(37)</xref> und <xref ref="sonin-1897-eq-38" text="custom">(38)</xref> nicht, um die dritten Ableitungen von <m>z</m> zu bestimmen, so dass eine von diesen Gleichungen eine algebraische Folge der drei übrigen ist. Demnach können wir vier solche, von den dritten Ableitungen von <m>z</m> unabhängige Multiplicatoren <m>\lambda'</m>, <m>\lambda_{\prime}</m>, <m>\mu'</m>, <m>\mu_{\prime}</m> finden, dass wir, wenn wir die Gleichungen <xref ref="sonin-1897-eq-37" text="custom">(37)</xref> und <xref ref="sonin-1897-eq-38" text="custom">(38)</xref> damit multipliciren und addiren, auf der linken Seite Null bekommen. Diese für die Integrale erster Classe charakteristische Bedingung zerfällt in die fünf verschiedenen Bedingungen:
+            <!-- Original: (39) -->
+            <md xml:id="sonin-1897-eq-39" number="yes">
+                \lambda' F' + \lambda_{\prime} F_{\prime} + \mu' f' + \mu_{\prime} f_{\prime} = 0,
+            </md>
+            <!-- Original: (40) -->
+            <md xml:id="sonin-1897-eq-40" number="yes">
+                \left\{\begin{aligned}
+                \amp \lambda' \frac{\partial F}{\partial z''} + \mu' R = 0,\\
+                \amp \lambda' \frac{\partial F}{\partial z'_{\prime}} + \lambda_{\prime} \frac{\partial F}{\partial z''} + \mu' S + \mu_{\prime} R = 0,\\
+                \amp \lambda' \frac{\partial F}{\partial z_{\prime\prime}} + \lambda_{\prime} \frac{\partial F}{\partial z'_{\prime}} + \mu' T + \mu_{\prime} S = 0,\\
+                \amp \lambda_{\prime} \frac{\partial F}{\partial z_{\prime\prime}} + \mu_{\prime} T = 0.
+                \end{aligned}\right.
+            </md>
+            Indem wir die Gleichungen <xref ref="sonin-1897-eq-40" text="custom">(40)</xref> der Reihe nach mit <m>\lambda_{\prime}^3</m>, <m>-\lambda_{\prime}^2 \lambda'</m>, <m>\lambda_{\prime} \lambda'^2</m>, <m>-\lambda'^3</m> multipliciren und addiren, schaffen wir die Function <m>F</m> weg und erhalten:
+            <!-- Original: (41) -->
+            <md xml:id="sonin-1897-eq-41" number="yes">
+                (R\lambda_{\prime}^2 - S\lambda_{\prime}\lambda' + T\lambda'^2)(\mu'\lambda_{\prime} - \mu_{\prime}\lambda') = 0.
+            </md>
+            Auf ähnliche Weise finden wir, indem wir die Gleichungen <xref ref="sonin-1897-eq-40" text="custom">(40)</xref> der Reihe nach mit: <m>-\mu_{\prime}^3</m>, <m>\mu_{\prime}^2 \mu'</m>, <m>-\mu_{\prime} \mu'^2</m>, <m>\mu'^3</m> multipliciren und addiren:
+            <!-- Original: (42) -->
+            <md xml:id="sonin-1897-eq-42" number="yes">
+                \Bigl(\frac{\partial F}{\partial z''} \mu_{\prime}^2 - \frac{\partial F}{\partial z'_{\prime}} \mu_{\prime}\mu' + \frac{\partial F}{\partial z_{\prime\prime}} \mu'^2\Bigr)(\mu'\lambda_{\prime} - \mu_{\prime}\lambda') = 0.
+            </md>
+            <!-- Russian original p. 304 -->
+            Die beiden Gleichungen <xref ref="sonin-1897-eq-41" text="custom">(41)</xref> und <xref ref="sonin-1897-eq-42" text="custom">(42)</xref> ersetzen zusammen zwei beliebige der Gleichungen <xref ref="sonin-1897-eq-40" text="custom">(40)</xref>. Sie werden beide erfüllt, wenn wir:
+            <md>
+                \mu'\lambda_{\prime} - \mu_{\prime}\lambda' = 0
+            </md>
+            annehmen, aber diese Annahme ist unzulässig, denn aus ihr erhalten wir:
+            <!-- nu: the heavy v-shaped letter with a curved right stroke, in company with lambda and mu; conventions.md leaves v / nu unsettled (flagged in the notes). -->
+            <md>
+                \mu' = \lambda' \cdot \nu, \quad \mu_{\prime} = \lambda_{\prime} \cdot \nu,
+            </md>
+            demnach ergeben die Gleichungen <xref ref="sonin-1897-eq-40" text="custom">(40)</xref>:
+            <!-- Original: (α) -->
+            <md xml:id="sonin-1897-eq-alpha">
+                \frac{\partial F}{\partial z''} = -\nu R, \quad \frac{\partial F}{\partial z'_{\prime}} = -\nu S, \quad \frac{\partial F}{\partial z_{\prime\prime}} = -\nu T; \tag{$\alpha$}
+            </md>
+            diese drei Gleichungen aber zeigen, dass die zweiten Ableitungen von <m>z</m> in die Function <m>F</m> nur in der Verbindung <m>f</m> eingehen, sodass für:
+            <!-- page 435 (PDF 439) -->
+            <m>f = 0</m> die Gleichung: <m>F = a</m> gar kein Integral zweiter Ordnung ist. In Folge dessen verwandeln sich die Gleichungen <xref ref="sonin-1897-eq-41" text="custom">(41)</xref> und <xref ref="sonin-1897-eq-42" text="custom">(42)</xref> in:
+            <!-- Original: (43) -->
+            <md xml:id="sonin-1897-eq-43" number="yes">
+                R\lambda_{\prime}^2 - S\lambda_{\prime}\lambda' + T\lambda'^2 = 0, \quad \frac{\partial F}{\partial z''} \mu_{\prime}^2 - \frac{\partial F}{\partial z'_{\prime}} \mu_{\prime}\mu' + \frac{\partial F}{\partial z_{\prime\prime}} \mu'^2 = 0,
+            </md>
+            und zu diesen Gleichungen müssen wir noch zwei von den Gleichungen <xref ref="sonin-1897-eq-40" text="custom">(40)</xref> und die Gleichung <xref ref="sonin-1897-eq-39" text="custom">(39)</xref> hinzufügen.
+        </p>
+        <p>
+            Wählen wir unter den Gleichungen <xref ref="sonin-1897-eq-40" text="custom">(40)</xref> die beiden einfachsten aus, nämlich die erste und die letzte. Diese gestatten zwei unter den Multiplicatoren mit Hülfe der beiden andern auszudrücken; wir wollen jedoch diese Ausdrücke nicht benutzen, sondern alle vier Multiplicatoren mit Hülfe zweier unbestimmter Grössen <m>\lambda</m> und <m>\mu</m> ausdrücken, sodass die Gleichungen <xref ref="sonin-1897-eq-40" text="custom">(40)</xref> identisch erfüllt werden; wir werden nämlich setzen:
+            <md>
+                \lambda' = -R \cdot \lambda, \quad \mu' = \frac{\partial F}{\partial z''} \lambda, \quad \lambda_{\prime} = -T\mu, \quad \mu_{\prime} = \frac{\partial F}{\partial z_{\prime\prime}} \mu.
+            </md>
+            Durch Einsetzung dieser Werthe verwandeln sich die drei Gleichungen <xref ref="sonin-1897-eq-39" text="custom">(39)</xref> und <xref ref="sonin-1897-eq-43" text="custom">(43)</xref>, die noch geblieben sind, in die folgenden:
+            <md>
+                <!-- Original: (44) -->
+                <mrow xml:id="sonin-1897-eq-44" number="yes">\lambda f' \frac{\partial F}{\partial z''} + \mu f_{\prime} \frac{\partial F}{\partial z_{\prime\prime}} - \lambda RF' - \mu TF_{\prime} = 0,</mrow>
+                <!-- Original: (45) -->
+                <mrow xml:id="sonin-1897-eq-45" number="yes">\frac{\partial F}{\partial z''} \lambda^2 - \frac{\partial F}{\partial z'_{\prime}} \lambda\mu + \frac{\partial F}{\partial z_{\prime\prime}} \mu^2 = 0,</mrow>
+                <!-- Russian original p. 305 -->
+                <!-- Original: (46) -->
+                <mrow xml:id="sonin-1897-eq-46" number="yes">R\lambda^2 - S\lambda\mu + T\mu^2 = 0,</mrow>
+            </md>
+            die in Bezug auf die Functionen <m>f</m> und <m>F</m> symmetrisch sind, wie vorauszusehen war, und homogen in Bezug auf <m>\lambda</m> und <m>\mu</m>.
+        </p>
+        <p>
+            Diese drei Gleichungen müssen für: <m>f = 0</m>, <m>F = a</m> erfüllt sein. Unter ihnen liefert die Gleichung <xref ref="sonin-1897-eq-46" text="custom">(46)</xref> vollständig bestimmte Werthe des Verhältnisses <m>\lambda : \mu</m>, sodann verwandeln sich die Gleichungen <xref ref="sonin-1897-eq-44" text="custom">(44)</xref> und <xref ref="sonin-1897-eq-45" text="custom">(45)</xref> in vollständig bestimmte lineare partielle Differentialgleichungen erster Ordnung für die Function <m>F</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 18. -->
+    <section xml:id="sonin-1897-section-18">
+        <title/>
+        <p>
+            Die Gleichung <xref ref="sonin-1897-eq-46" text="custom">(46)</xref> liefert, allgemein zu reden, zwei verschiedene Werthe des Verhältnisses <m>\frac{\lambda}{\mu}</m>. Nennen wir diese: <m>\frac{\lambda_1}{\mu_1}</m> und: <m>\frac{\lambda_2}{\mu_2}</m>. Durch Einsetzung der gefundenen Werthe von <m>\lambda</m> und <m>\mu</m> in die Gleichungen <xref ref="sonin-1897-eq-44" text="custom">(44)</xref> und <xref ref="sonin-1897-eq-45" text="custom">(45)</xref> erhalten wir zwei Systeme von Gleichungen, von denen das eine <m>\lambda_1</m> und <m>\mu_1</m> entspricht, das andere <m>\lambda_2</m> und <m>\mu_2</m>. Wir müssen jedes System besonders untersuchen.
+        </p>
+        <p>
+            Wir wollen bemerken, dass die beiden Gleichungen <xref ref="sonin-1897-eq-44" text="custom">(44)</xref> und <xref ref="sonin-1897-eq-45" text="custom">(45)</xref> für <m>F = f</m> identisch befriedigt werden. Ausser diesem particulären
+            <!-- page 436 (PDF 440) -->
+            Integrale kann die Gleichung <xref ref="sonin-1897-eq-45" text="custom">(45)</xref> nur noch <em>ein einziges</em> particuläres Integral mit den zweiten Ableitungen von <m>z</m> besitzen, das zugleich ein Integral des Systems:
+            <!-- Original: (47) -->
+            <md xml:id="sonin-1897-eq-47" number="yes">
+                \frac{dz''}{\lambda^2} = \frac{dz'_{\prime}}{-\lambda\mu} = \frac{dz_{\prime\prime}}{\mu^2}
+            </md>
+            sein wird. Nennen wir dieses Integral <m>u</m>, so müssen wir setzen:
+            <!-- Original: (48) -->
+            <md xml:id="sonin-1897-eq-48" number="yes">
+                F = F(u, f, x, y, z, z', z_{\prime})
+            </md>
+            und können dann die Gleichung: <m>F = a</m> durch die folgende:
+            <!-- Original: (49) -->
+            <md xml:id="sonin-1897-eq-49" number="yes">
+                u = \varphi(x, y, z, z', z_{\prime}, a)
+            </md>
+            ersetzen, die nunmehr das gesuchte Integral zweiter Ordnung und erster Classe sein wird.
+        </p>
+    </section>
+
+    <!-- Original: § 19. -->
+    <section xml:id="sonin-1897-section-19">
+        <title/>
+        <p>
+            Indem wir den Werth von <m>F</m> in die Gleichung <xref ref="sonin-1897-eq-44" text="custom">(44)</xref> einsetzen, erhalten wir:
+            <!-- Russian original p. 306 -->
+            <!-- Original: (50) -->
+            <md xml:id="sonin-1897-eq-50" number="yes">
+                \left\{\begin{aligned}
+                \amp \lambda f' \frac{\partial u}{\partial z''} + \mu f_{\prime} \frac{\partial u}{\partial z_{\prime\prime}} - \lambda Ru' - \mu Tu_{\prime} +\\
+                \amp \qquad + \lambda R \Bigl(\varphi' + \frac{\partial \varphi}{\partial z'} z'' + \frac{\partial \varphi}{\partial z_{\prime}} z'_{\prime}\Bigr) +\\
+                \amp \qquad + \mu T \Bigl(\varphi_{\prime} + \frac{\partial \varphi}{\partial z'} z'_{\prime} + \frac{\partial \varphi}{\partial z_{\prime}} z_{\prime\prime}\Bigr) = 0,
+                \end{aligned}\right.
+            </md>
+            und diese Gleichung muss sich vermöge der Gleichungen: <m>f = 0</m> und <xref ref="sonin-1897-eq-49" text="custom">(49)</xref> in eine Identität verwandeln, so dass, wenn wir <m>z''</m> und <m>z_{\prime\prime}</m> aus ihr wegschaffen, wir zu einer Beziehung gelangen müssen, die unabhängig von <m>z'_{\prime}</m> erfüllt ist. In Folge dessen zerfällt die Gleichung <xref ref="sonin-1897-eq-50" text="custom">(50)</xref> in eine Reihe von Gleichungen, denen die Function <m>\varphi</m> genügen muss und die entweder <em>erstens</em> unverträglich sind, oder <em>zweitens</em> einen Werth von <m>\varphi</m> mit einer willkürlichen Constanten oder einer willkürlichen Function liefern. Dementsprechend hat die gegebene Gleichung: <m>f = 0</m> entweder <em>erstens</em> kein Integral zweiter Ordnung und erster Classe oder sie hat <em>zweitens</em> ein Integral dieser Art, das entweder eine willkürliche Constante enthält oder eine willkürliche Function, in die <m>z</m> und dessen Ableitungen bis <em>höchstens zur ersten Ordnung</em> eingehen können.
+        </p>
+        <p>
+            Nehmen wir an, dass irgend ein Integral erster Classe bekannt ist, und sehen wir zu, wie die übrigen Integrale des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> gefunden werden.
+        </p>
+    </section>
+
+    <!-- Original: § 20. -->
+    <section xml:id="sonin-1897-section-20">
+        <title/>
+        <p>
+            Wenn wir neben: <m>f = 0</m>, <m>F = a</m> unter <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> verstehen, so haben wir:
+            <!-- page 437 (PDF 441) -->
+            <!-- Original: (51) -->
+            <!-- First line, second term: the page prints z'_{,} (one accent) where (36) and (37) have z''_{,}; kept as printed. -->
+            <md xml:id="sonin-1897-eq-51" number="yes">
+                \left\{\begin{aligned}
+                \amp \Phi' + \frac{\partial \Phi}{\partial z''} z''' + \frac{\partial \Phi}{\partial z'_{\prime}} z'_{\prime} + \frac{\partial \Phi}{\partial z_{\prime\prime}} z'_{\prime\prime} = 0,\\
+                \amp \Phi_{\prime} + \frac{\partial \Phi}{\partial z''} z''_{\prime} + \frac{\partial \Phi}{\partial z'_{\prime}} z'_{\prime\prime} + \frac{\partial \Phi}{\partial z_{\prime\prime}} z_{\prime\prime\prime} = 0.
+                \end{aligned}\right.
+            </md>
+            Da unter den Gleichungen <xref ref="sonin-1897-eq-37" text="custom">(37)</xref> und <xref ref="sonin-1897-eq-38" text="custom">(38)</xref> nur drei von einander unabhängig sind, so liefert die Verbindung der Gleichungen <xref ref="sonin-1897-eq-37" text="custom">(37)</xref>, <xref ref="sonin-1897-eq-38" text="custom">(38)</xref> und <xref ref="sonin-1897-eq-51" text="custom">(51)</xref> die Werthe der vier dritten Ableitungen von <m>z</m> und ausserdem noch eine von den dritten Ableitungen von <m>z</m> freie Gleichung, die zur Bestimmung der Function <m>\Phi</m> dienen wird. Man kann diese letztere Gleichung auch finden, indem man zugleich die vorhergehende Untersuchung der Integrale zweiter Ordnung und erster Classe in etwas anderer Form darstellt, ausgehend von den folgenden Erwägungen.
+        </p>
+        <p>
+            Obgleich unter den vier Gleichungen <xref ref="sonin-1897-eq-37" text="custom">(37)</xref> und <xref ref="sonin-1897-eq-38" text="custom">(38)</xref> nur drei von
+            <!-- Russian original p. 307 -->
+            einander unabhängig sind, so kann nichtsdestoweniger keine einzige unter ihnen mit einer andern, diese für sich genommen, identisch sein, denn die entgegengesetzte Annahme führt nothwendig zu den Gleichungen <xref ref="sonin-1897-eq-alpha" text="custom">(α)</xref> von <xref ref="sonin-1897-section-17" text="custom">§ 17</xref>. Daher sind die drei ersten Gleichungen von <xref ref="sonin-1897-eq-37" text="custom">(37)</xref>, <xref ref="sonin-1897-eq-38" text="custom">(38)</xref> und <xref ref="sonin-1897-eq-51" text="custom">(51)</xref> schon an und für sich hinreichend zur Bestimmung der drei Ableitungen <m>z'''</m>, <m>z''_{\prime}</m>, <m>z'_{\prime\prime}</m> und die drei zweiten Gleichungen von <xref ref="sonin-1897-eq-37" text="custom">(37)</xref>, <xref ref="sonin-1897-eq-38" text="custom">(38)</xref> und <xref ref="sonin-1897-eq-51" text="custom">(51)</xref> sind schon an und für sich hinreichend zur Bestimmung der drei Ableitungen <m>z''_{\prime}</m>, <m>z'_{\prime\prime}</m>, <m>z_{\prime\prime\prime}</m>.
+        </p>
+        <p>
+            Wenn wir der Kürze wegen:
+            <md>
+                \frac{\partial F}{\partial z''} = R_1, \quad \frac{\partial F}{\partial z'_{\prime}} = S_1, \quad \frac{\partial F}{\partial z_{\prime\prime}} = T_1
+            </md>
+            setzen und unter <m>\Delta</m> die Determinante:
+            <md>
+                \begin{vmatrix}
+                \frac{\partial \Phi}{\partial z''} \amp \frac{\partial \Phi}{\partial z'_{\prime}} \amp \frac{\partial \Phi}{\partial z_{\prime\prime}}\\
+                R \amp S \amp T\\
+                R_1 \amp S_1 \amp T_1
+                \end{vmatrix}
+            </md>
+            verstehen, so erhalten wir einerseits:
+            <!-- Original: (52) -->
+            <md xml:id="sonin-1897-eq-52" number="yes">
+                \left\{\begin{aligned}
+                \Delta z''' \amp = \Phi' (TS_1 - ST_1) + \frac{\partial \Phi}{\partial z'_{\prime}} (T_1 f' - TF') +\\
+                \amp \qquad + \frac{\partial \Phi}{\partial z_{\prime\prime}} (SF' - S_1 f'),\\
+                \Delta z''_{\prime} \amp = \frac{\partial \Phi}{\partial z''} (TF' - T_1 f') + \Phi' (RT_1 - TR_1) +\\
+                \amp \qquad + \frac{\partial \Phi}{\partial z_{\prime\prime}} (R_1 f' - RF'),\\
+                \Delta z'_{\prime\prime} \amp = \frac{\partial \Phi}{\partial z''} (S_1 f' - SF') + \frac{\partial \Phi}{\partial z'_{\prime}} (RF' - R_1 f') +\\
+                \amp \qquad + \Phi' (SR_1 - RS_1).
+                \end{aligned}\right.
+            </md>
+            <!-- page 438 (PDF 442) -->
+            und andrerseits:
+            <!-- Original: (52') -->
+            <md xml:id="sonin-1897-eq-52-prime">
+                \left\{\begin{aligned}
+                \Delta z''_{\prime} \amp = \Phi_{\prime} (TS_1 - ST_1) + \frac{\partial \Phi}{\partial z'_{\prime}} (T_1 f_{\prime} - TF_{\prime}) +\\
+                \amp \qquad + \frac{\partial \Phi}{\partial z_{\prime\prime}} (SF_{\prime} - S_1 f_{\prime}),\\
+                \Delta z'_{\prime\prime} \amp = \frac{\partial \Phi}{\partial z''} (TF_{\prime} - T_1 f_{\prime}) + \Phi_{\prime} (RT_1 - TR_1) +\\
+                \amp \qquad + \frac{\partial \Phi}{\partial z_{\prime\prime}} (R_1 f_{\prime} - RF_{\prime}),\\
+                \Delta z_{\prime\prime\prime} \amp = \frac{\partial \Phi}{\partial z''} (S_1 f_{\prime} - SF_{\prime}) + \frac{\partial \Phi}{\partial z'_{\prime}} (RF_{\prime} - R_1 f_{\prime}) +\\
+                \amp \qquad + \Phi_{\prime} (SR_1 - RS_1).
+                \end{aligned}\right. \tag{52'}
+            </md>
+            Indem wir die Ausdrücke für <m>\Delta z''_{\prime}</m> und <m>\Delta z'_{\prime\prime}</m> in dem einen und dem andern Systeme vergleichen, finden wir:
+            <!-- Russian original p. 308 -->
+            <!-- Original: (53) -->
+            <md xml:id="sonin-1897-eq-53" number="yes">
+                \left\{\begin{aligned}
+                \amp \frac{\partial \Phi}{\partial z''} (TF' - T_1 f') + \frac{\partial \Phi}{\partial z'_{\prime}} (TF_{\prime} - T_1 f_{\prime}) +\\
+                \amp \qquad + \frac{\partial \Phi}{\partial z_{\prime\prime}} (R_1 f' - RF' + S_1 f_{\prime} - SF_{\prime}) +\\
+                \amp \qquad + \Phi' (RT_1 - TR_1) + \Phi_{\prime} (ST_1 - TS_1) = 0,\\
+                \amp \frac{\partial \Phi}{\partial z''} (S_1 f' - SF' + T_1 f_{\prime} - TF_{\prime}) + \frac{\partial \Phi}{\partial z'_{\prime}} (RF' - R_1 f') +\\
+                \amp \qquad + \frac{\partial \Phi}{\partial z_{\prime\prime}} (RF_{\prime} - R_1 f_{\prime}) + \Phi' (SR_1 - RS_1) +\\
+                \amp \qquad + \Phi_{\prime} (TR_1 - RT_1) = 0.
+                \end{aligned}\right.
+            </md>
+        </p>
+        <p>
+            Wir haben auf diese Weise <em>zwei</em> Gleichungen bekommen, denen die Function <m>\Phi</m> genügen muss. Aber gleichzeitig wissen wir von vornherein, dass, wenn: <m>F = a</m> ein Integral erster Classe ist, nur eine derartige Gleichung bestehen kann. Damit demnach: <m>F = a</m> ein Integral erster Classe sei, müssen die zwei vorhergehenden Gleichungen nothwendig identisch sein, das heisst, bei Benutzung zweier Multiplicatoren <m>\lambda</m> und <m>\mu</m> müssen wir erhalten:
+            <!-- Original: (54) -->
+            <!-- Last line: the page prints two closing parentheses, "(TR_1 - RT_1))"; kept as printed. -->
+            <md xml:id="sonin-1897-eq-54" number="yes">
+                \left\{\begin{aligned}
+                \amp \mu(TF' - T_1 f') + \lambda(S_1 f' - SF' + T_1 f_{\prime} - TF_{\prime}) = 0,\\
+                \amp \mu(TF_{\prime} - T_1 f_{\prime}) + \lambda(RF' - R_1 f') = 0,\\
+                \amp \mu(R_1 f' - RF' + S_1 f_{\prime} - SF_{\prime}) + \lambda(RF_{\prime} - R_1 f_{\prime}) = 0,\\
+                \amp \mu(RT_1 - TR_1) + \lambda(SR_1 - RS_1) = 0,\\
+                \amp \mu(ST_1 - TS_1) + \lambda(TR_1 - RT_1)) = 0.
+                \end{aligned}\right.
+            </md>
+            Indem wir die beiden letzten Gleichungen der Reihe nach mit <m>\mu T</m> und <m>\lambda R</m> multipliciren und die eine von der andern abziehen, andrerseits sie mit <m>\lambda</m> und <m>\mu</m> multipliciren und addiren, erhalten<!-- the n of "erhalten" is broken on the page and looks like u --> wir:
+            <md>
+                <mrow>(T_1 R - R_1 T)(R\lambda^2 - S\lambda\mu + T\mu^2) = 0,</mrow>
+                <mrow>S(R_1 \lambda^2 + T_1 \mu^2) = S_1 (R\lambda^2 + T\mu^2).</mrow>
+            </md>
+        </p>
+        <!-- page 439 (PDF 443) -->
+        <p>
+            Die erste dieser Gleichungen verwandelt sich einfach in die Gleichung <xref ref="sonin-1897-eq-46" text="custom">(46)</xref> und sodann liefert die zweite die Gleichung <xref ref="sonin-1897-eq-45" text="custom">(45)</xref>. Endlich gehen die drei ersten der Gleichungen <xref ref="sonin-1897-eq-54" text="custom">(54)</xref> in die eine Gleichung <xref ref="sonin-1897-eq-44" text="custom">(44)</xref> über.
+        </p>
+        <p>
+            Indem wir auf diese Weise von der Betrachtung eines zweiten Integrals: <m>\Phi = A</m> der Gleichung: <m>f = 0</m> ausgegangen sind, haben wir zu gleicher Zeit die Gleichungen <xref ref="sonin-1897-eq-44" text="custom">(44)</xref>, <xref ref="sonin-1897-eq-45" text="custom">(45)</xref> und <xref ref="sonin-1897-eq-46" text="custom">(46)</xref> gefunden, die das Integral erster Classe: <m>F = a</m> bestimmen, ferner die mit einander
+            <!-- Russian original p. 309 -->
+            identischen Gleichungen <xref ref="sonin-1897-eq-53" text="custom">(53)</xref>, die das Integral: <m>\Phi = A</m> bestimmen und ausserdem die Gleichungen <xref ref="sonin-1897-eq-52" text="custom">(52)</xref> und <xref ref="sonin-1897-eq-52-prime" text="custom">(52')</xref>, das heisst, die Werthe der dritten Ableitungen von <m>z</m>.
+        </p>
+        <p>
+            Wenn das Integral: <m>\Phi = A</m>, das augenscheinlich eine willkürliche Function enthält, gefunden ist, so bleibt zur vollständigen Lösung unsrer Hauptaufgabe noch übrig, die Werthe der dritten Ableitungen von <m>z</m> in die Gleichungen <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> einzusetzen und die übrigen drei Integrale dieser Gleichungen zu finden, oder, was ganz dasselbe ist, die zweiten Ableitungen von <m>z</m> aus den Gleichungen: <m>f = 0</m>, <m>F = a</m>, <m>\Phi = A</m> zu bestimmen und das System <xref ref="sonin-1897-eq-2" text="custom">(2)</xref> zu integriren. Es ist klar, dass, wenn ein Integral erster Classe: <m>F = a</m> mit einer willkürlichen Function bekannt ist, wir dann ein endliches allgemeines Integral mit zwei willkürlichen Functionen finden. Wenn ein Integral: <m>F = a</m> mit einer willkürlichen Constanten bekannt ist, so erhalten wir, wenn wir uns auf eine particuläre Lösung der Gleichung <xref ref="sonin-1897-eq-53" text="custom">(53)</xref>, ohne willkürliche Grössen beschränken, schliesslich für <m>z</m> einen Ausdruck mit fünf willkürlichen Constanten, das heisst, ein <em>Lagrange</em>sches vollständiges Integral, das in dem gegenwärtigen Falle im Allgemeinen nicht dieselbe Beschaffenheit haben wird, wie ein vollständiges Integral, das aus einem Integrale erster Ordnung und erster Classe mit drei willkürlichen Constanten gefunden worden ist (§§ <xref ref="sonin-1897-section-12" text="custom">12</xref>, <xref ref="sonin-1897-section-13" text="custom">13</xref>).
+        </p>
+    </section>
+
+    <!-- Original: § 21. -->
+    <section xml:id="sonin-1897-section-21">
+        <title/>
+        <p>
+            Die Gleichung: <m>\Phi = A</m>, die durch Integration der Gleichung <xref ref="sonin-1897-eq-53" text="custom">(53)</xref> gefunden worden ist, wird, allgemein zu reden, ein Integral zweiter Classe der gegebenen Gleichung sein. Sollte sie ein Integral erster Classe sein, so müsste die Function <m>\Phi</m> augenscheinlich der Gleichung <xref ref="sonin-1897-eq-53" text="custom">(53)</xref> genügen und zwei Gleichungen ähnlich <xref ref="sonin-1897-eq-44" text="custom">(44)</xref> und <xref ref="sonin-1897-eq-45" text="custom">(45)</xref>. Es ist bemerkenswerth, dass, wenn die Systeme, die aus den Gleichungen <xref ref="sonin-1897-eq-44" text="custom">(44)</xref> und <xref ref="sonin-1897-eq-45" text="custom">(45)</xref> erhalten werden und von denen das eine den Werthen <m>\lambda_1</m> und <m>\mu_1</m>, das andre den Werthen <m>\lambda_2</m> und <m>\mu_2</m> entspricht, beide der Integration fähig sind, dass man dann von diesen beiden Integralen das eine als Function <m>F</m>, das andre als Function <m>\Phi</m> nehmen kann. In der That, nehmen wir an, dass die Function <m>F</m> den Werthen <m>\lambda_1</m> und <m>\mu_1</m> entspricht, so dass:
+            <!-- page 440 (PDF 444) -->
+            <md>
+                <!-- Original: (44') -->
+                <mrow xml:id="sonin-1897-eq-44-prime">\lambda_1 f' R_1 + \mu_1 f_{\prime} T_1 - \lambda_1 RF' - \mu_1 TF_{\prime} = 0, \tag{44'}</mrow>
+                <!-- Original: (45') -->
+                <mrow xml:id="sonin-1897-eq-45-prime">R_1 \lambda_1^2 - S_1 \lambda_1 \mu_1 + T_1 \mu_1^2 = 0, \tag{45'}</mrow>
+            </md>
+            <!-- Russian original p. 310 -->
+            so werden wir zeigen, dass die beiden Gleichungen:
+            <md>
+                <!-- Original: (44'') -->
+                <mrow xml:id="sonin-1897-eq-44-second">\lambda_2 f' \frac{\partial \Phi}{\partial z''} + \mu_2 f_{\prime} \frac{\partial \Phi}{\partial z_{\prime\prime}} - \lambda_2 R\Phi' - \mu_2 T\Phi_{\prime} = 0, \tag{44''}</mrow>
+                <!-- Original: (45'') -->
+                <mrow xml:id="sonin-1897-eq-45-second">\frac{\partial \Phi}{\partial z''} \lambda_2^2 - \frac{\partial \Phi}{\partial z'_{\prime}} \lambda_2 \mu_2 + \frac{\partial \Phi}{\partial z_{\prime\prime}} \mu_2^2 = 0 \tag{45''}</mrow>
+            </md>
+            die Gleichung <xref ref="sonin-1897-eq-53" text="custom">(53)</xref> nach sich ziehen.
+        </p>
+        <p>
+            Da <m>\frac{\lambda_1}{\mu_1}</m> und <m>\frac{\lambda_2}{\mu_2}</m> die Wurzeln der Gleichung <xref ref="sonin-1897-eq-46" text="custom">(46)</xref> sind, so haben wir:
+            <md>
+                R\lambda_1 \lambda_2 = T\mu_1 \mu_2
+            </md>
+            und dürfen setzen:
+            <md>
+                \mu_1 = R\lambda_2, \quad \lambda_1 = T\mu_2.
+            </md>
+        </p>
+        <p>
+            Durch Hinzufügung der Gleichung:
+            <md>
+                R\lambda_1^2 - S\lambda_1 \mu_1 + T\mu_1^2 = 0
+            </md>
+            zu der Gleichung <xref ref="sonin-1897-eq-45-prime" text="custom">(45')</xref> finden wir zwischen <m>\lambda_1</m> und <m>\mu_1</m> zwei Beziehungen, die den beiden letzten Gleichungen <xref ref="sonin-1897-eq-54" text="custom">(54)</xref> ähnlich sind, und bekommen:
+            <md>
+                \mu_1 = SR_1 - RS_1, \quad \lambda_1 = TR_1 - RT_1.
+            </md>
+            Demnach sind die zwei letzten Glieder der Gleichung <xref ref="sonin-1897-eq-44-second" text="custom">(44'')</xref> mit den beiden letzten Gliedern der zweiten Gleichung <xref ref="sonin-1897-eq-53" text="custom">(53)</xref> identisch. Wenn wir endlich zu der Gleichung <xref ref="sonin-1897-eq-44-second" text="custom">(44'')</xref> die mit:
+            <md>
+                \frac{RF' - R_1 f'}{\lambda_2 \mu_2}
+            </md>
+            multiplicirte Gleichung <xref ref="sonin-1897-eq-45-second" text="custom">(45'')</xref> hinzufügen, so erhalten wir die Gleichung:
+            <md>
+                <mrow>\lambda_2 \Bigl(f' + \frac{RF' - R_1 f'}{\mu_2}\Bigr) \frac{\partial \Phi}{\partial z''} - (RF' - R_1 f') \frac{\partial \Phi}{\partial z'_{\prime}} +</mrow>
+                <mrow>+ \mu_2 \Bigl(f_{\prime} + \frac{RF' - R_1 f'}{\lambda_2}\Bigr) \frac{\partial \Phi}{\partial z_{\prime\prime}} - \lambda_2 R\Phi' - \mu_2 T\Phi_{\prime} = 0,</mrow>
+            </md>
+            die mit Hülfe der gefundenen Werthe von <m>\lambda_2</m>, <m>\mu_2</m>, <m>\lambda_1</m>, <m>\mu_1</m> leicht in die Gleichung <xref ref="sonin-1897-eq-53" text="custom">(53)</xref> übergeführt wird; das aber war zu beweisen.
+        </p>
+    </section>
+
+    <!-- Original: § 22. -->
+    <!-- Russian original p. 311 (beside the heading) -->
+    <section xml:id="sonin-1897-section-22">
+        <title/>
+        <p>
+            Wenn die Aufsuchung von Integralen zweiter Ordnung und erster Classe nicht gelingt, so muss man sich zu den Integralen zweiter Classe wenden. Es ist klar, dass man auf Grund derselben Erwägungen wie in <xref ref="sonin-1897-section-15" text="custom">§ 15</xref> ganz naturgemäss zu den Integralen dritter Ordnung übergehen kann und wenn es bei dieser neuen Untersuchung nicht gelingt Integrale erster Classe zu finden, so geht man zu den Integralen vierter Ordnung über und so fort.
+        </p>
+        <!-- page 441 (PDF 445) -->
+        <p>
+            Betrachten wir allgemein Integrale <m>n^{\text{ter}}</m> Ordnung:
+            <!-- The right-hand side is printed alpha here (open bowl with a tail), not the italic a of the earlier integrals. -->
+            <md>
+                F(x, y, z, z', z_{\prime}, z'', \ldots, z^n, z_{\prime}^{n-1}, z_{\prime\prime}^{n-2}, \ldots, z''_{n-2}, z'_{n-1}, z_n) = \alpha.
+            </md>
+            Die Frage nach der Integration von: <m>f = 0</m> erscheint hierbei in der folgenden Gestalt:
+        </p>
+        <p>
+            Gegeben ist ein System von
+            <md>
+                \frac{(n+1)(n+2)}{2}
+            </md>
+            Gleichungen:
+            <!-- Original: (55) -->
+            <md xml:id="sonin-1897-eq-55" number="yes">
+                \left\{\begin{array}{lll}
+                dz = z' dx + z_{\prime} dy, \amp \amp \\
+                dz' = z'' dx + z'_{\prime} dy, \amp dz_{\prime} = z'_{\prime} dx + z_{\prime\prime} dy, \amp \\
+                \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \amp \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \amp \\
+                dz^{n-1} = z^n dx + z_{\prime}^{n-1} dy, \amp dz_{\prime}^{n-2} = z_{\prime}^{n-1} dx + z_{\prime\prime}^{n-2} dy, \amp \\
+                \amp \cdots, dz_{n-1} = z'_{n-1} dx + z_n dy, \amp \\
+                dz^n = z^{n+1} dx + z_{\prime}^n dy, \amp dz_{\prime}^{n-1} = z_{\prime}^n dx + z_{\prime\prime}^{n-1} dy, \amp \\
+                \amp \cdots, dz_n = z'_n dx + z_{n+1} dy, \amp
+                \end{array}\right.
+            </md>
+            wo die Coefficienten von <m>dx</m> und <m>dy</m> in der letzten Reihe als Functionen aller übrigen Grössen vorausgesetzt werden. Ausserdem ist gegeben das System der
+            <md>
+                \frac{(n-1)n}{2}
+            </md>
+            Gleichungen:
+            <!-- Russian original p. 312 -->
+            <!-- Original: (56) -->
+            <md xml:id="sonin-1897-eq-56" number="yes">
+                \left\{\begin{array}{c}
+                f(x, y, z, z', z_{\prime}, z'', z'_{\prime}, z_{\prime\prime}) = 0,\\
+                f' + Rz''' + Sz''_{\prime} + Tz'_{\prime\prime} = 0, \quad f_{\prime} + Rz''_{\prime} + Sz'_{\prime\prime} + Tz_{\prime\prime\prime} = 0,\\
+                f'' + Rz^{(4)} + Sz'''_{\prime} + Tz''_{\prime\prime} = 0, \quad f'_{\prime} + Rz'''_{\prime} + Sz''_{\prime\prime} + Tz'_{\prime\prime\prime} = 0,\\
+                f_{\prime\prime} + Rz''_{\prime\prime} + Sz'_{\prime\prime\prime} + Tz_{(4)} = 0,\\
+                \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\\
+                f^{(n-2)} + Rz^n + Sz_{\prime}^{n-1} + Tz_{\prime\prime}^{n-2} = 0, \quad f_{\prime}^{(n-3)} + Rz_{\prime}^{n-1} + Sz_{\prime\prime}^{n-2} +\\
+                + Tz_{\prime\prime\prime}^{n-3} = 0, \cdots, f_{n-2} + Rz''_{n-2} + Sz'_{n-1} + Tz_n = 0,
+                \end{array}\right.
+            </md>
+            und die Coefficienten der letzten Reihe der Gleichungen <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> sind unter einander durch die <m>n</m> linearen Beziehungen:
+            <!-- Original: (57) -->
+            <md xml:id="sonin-1897-eq-57" number="yes">
+                \left\{\begin{aligned}
+                \amp f^{(n-1)} + Rz^{n+1} + Sz_{\prime}^n + Tz_{\prime\prime}^{n-1} = 0, \quad f_{\prime}^{(n-2)} + Rz_{\prime}^n + Sz_{\prime\prime}^{n-1} +\\
+                \amp \qquad + Tz_{\prime\prime\prime}^{n-2} = 0, \ldots, f_{n-1} + Rz''_{n-1} + Sz'_n + Tz_{n+1} = 0
+                \end{aligned}\right.
+            </md>
+            verknüpft. Es wird verlangt, solche Werthe dieser Coefficienten zu finden, die das System <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> integrabel machen, und sodann dieses System wirklich zu integriren.
+        </p>
+        <p>
+            Bemerken wir hierbei, dass sich jede der Gleichungen <xref ref="sonin-1897-eq-56" text="custom">(56)</xref> auf Grund des entsprechenden Paares von Gleichungen der folgenden Reihe und jede Gleichung der letzten Reihe auf Grund des entsprechenden Paares der Gleichungen <xref ref="sonin-1897-eq-57" text="custom">(57)</xref> als ein particuläres Integral des
+            <!-- page 442 (PDF 446) -->
+            Systems <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> erweist, so dass, sobald die unbekannten Coefficienten gefunden sind, nur noch
+            <md>
+                \frac{(n+1)(n+2) - (n-1)n}{2} = 2n + 1
+            </md>
+            Integrale des Systems <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> zu finden bleiben, die dann zugleich Integrale <m>n^{\text{ter}}</m> Ordnung der gegebenen Gleichung: <m>f = 0</m> sein werden.
+        </p>
+    </section>
+
+    <!-- Original: § 23. -->
+    <section xml:id="sonin-1897-section-23">
+        <title/>
+        <p>
+            Indem wir uns zur Betrachtung der Integrale <m>n^{\text{ter}}</m> Ordnung: <m>F = a</m> wenden, bekommen wir zwei Gleichungen:
+            <!-- Original: (58) -->
+            <!-- Second line: the page prints F_1 (subscript one), where F with the lower stroke would be expected; kept as printed. -->
+            <md xml:id="sonin-1897-eq-58" number="yes">
+                \left\{\begin{aligned}
+                \amp F' + \frac{\partial F}{\partial z^n} z^{n+1} + \frac{\partial F}{\partial z_{\prime}^{n-1}} z_{\prime}^n + \cdots + \frac{\partial F}{\partial z'_{n-1}} z''_{n-1} + \frac{\partial F}{\partial z_n} z'_n = 0,\\
+                \amp F_1 + \frac{\partial F}{\partial z^n} z_{\prime}^n + \frac{\partial F}{\partial z_{\prime}^{n-1}} z_{\prime\prime}^{n-1} + \cdots + \frac{\partial F}{\partial z'_{n-1}} z'_n + \frac{\partial F}{\partial z_n} z_{n+1} = 0,
+                \end{aligned}\right.
+            </md>
+            <!-- Russian original p. 313 -->
+            und wenn es nicht möglich ist, aus diesen beiden Gleichungen in Verbindung mit den <m>n</m> Gleichungen <xref ref="sonin-1897-eq-57" text="custom">(57)</xref> die <m>n + 2</m> Ableitungen <m>(n+1)^{\text{ter}}</m> Ordnung der Function <m>z</m> zu bestimmen, so werden wir die Gleichung: <m>F = a</m> ein <em>Integral erster Classe</em> nennen, während wir die übrigen Integrale zur zweiten Classe rechnen.
+        </p>
+        <p>
+            Die Bedingung dafür, dass die Gleichung: <m>F = a</m> ein Integral erster Classe sei, können wir ausdrücken, indem wir annehmen, dass die Summe der Gleichungen <xref ref="sonin-1897-eq-57" text="custom">(57)</xref>, die der Reihe nach mit gewissen Grössen <m>\mu_1, \mu_2, \ldots \mu_n</m> multiplicirt sind, identisch gleich ist der Summe der Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref>, diese multiplicirt mit gewissen Multiplicatoren <m>\lambda'</m>, <m>\lambda_{\prime}</m>. Diese Bedingung zerfällt in die folgenden <m>n + 3</m> Bedingungen
+            <!-- Original: (59) -->
+            <md xml:id="sonin-1897-eq-59" number="yes">
+                \mu_1 f^{(n-1)} + \mu_2 f_{\prime}^{(n-2)} + \mu_3 f_{\prime\prime}^{(n-3)} + \cdots + \mu_{n-1} f'_{n-2} + \mu_n f_{n-1} = \lambda' F' + \lambda_{\prime} F_{\prime},
+            </md>
+            <!-- Original: (60) -->
+            <md xml:id="sonin-1897-eq-60" number="yes">
+                \left\{\begin{array}{rcl}
+                \mu_1 R \amp = \amp \lambda' \dfrac{\partial F}{\partial z^n},\\
+                \mu_1 S + \mu_2 R \amp = \amp \lambda' \dfrac{\partial F}{\partial z_{\prime}^{n-1}} + \lambda_{\prime} \dfrac{\partial F}{\partial z^n},\\
+                \mu_1 T + \mu_2 S + \mu_3 R \amp = \amp \lambda' \dfrac{\partial F}{\partial z_{\prime\prime}^{n-2}} + \lambda_{\prime} \dfrac{\partial F}{\partial z_{\prime}^{n-1}},\\
+                \mu_2 T + \mu_3 S + \mu_4 R \amp = \amp \lambda' \dfrac{\partial F}{\partial z_{\prime\prime\prime}^{n-3}} + \lambda_{\prime} \dfrac{\partial F}{\partial z_{\prime\prime}^{n-2}},\\
+                \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \amp \cdot \amp \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\\
+                \mu_{n-2} T + \mu_{n-1} S + \mu_n R \amp = \amp \lambda' \dfrac{\partial F}{\partial z'_{n-1}} + \lambda_{\prime} \dfrac{\partial F}{\partial z''_{n-2}},\\
+                \mu_{n-1} T + \mu_n S \phantom{{} + \mu_n R} \amp = \amp \lambda' \dfrac{\partial F}{\partial z_n} + \lambda_{\prime} \dfrac{\partial F}{\partial z'_{n-1}},\\
+                \mu_n T \phantom{{} + \mu_{n-1} S + \mu_n R} \amp = \amp \phantom{\lambda' \dfrac{\partial F}{\partial z_n} + {}} \lambda_{\prime} \dfrac{\partial F}{\partial z_n}.
+                \end{array}\right.
+            </md>
+            <!-- page 443 (PDF 447) -->
+            Indem wir die <m>n + 2</m> Gleichungen <xref ref="sonin-1897-eq-60" text="custom">(60)</xref> der Reihe nach mit:
+            <md>
+                \lambda_{\prime}^{n+1}, \ -\lambda_{\prime}^n \lambda', \ +\lambda_{\prime}^{n-1} \lambda'^2, \ -\lambda_{\prime}^{n-2} \lambda'^3, \ldots, \lambda_{\prime}^2 (-\lambda')^{n-1}, \ \lambda_{\prime} (-\lambda')^n, \ (-\lambda')^{n+1}
+            </md>
+            multipliciren, erhalten wir:
+            <!-- Original: (61) -->
+            <md xml:id="sonin-1897-eq-61" number="yes">
+                \left.\begin{aligned}
+                \amp (R\lambda_{\prime}^2 - S\lambda_{\prime}\lambda' + T\lambda'^2)\bigl(\mu_1 \lambda_{\prime}^{n-1} - \mu_2 \lambda_{\prime}^{n-2} \lambda' + \mu_3 \lambda_{\prime}^{n-3} \lambda'^2 - \cdots +\\
+                \amp \qquad\qquad + \mu_n (-\lambda')^{n-1}\bigr) = 0,
+                \end{aligned}\right.
+            </md>
+            eine Gleichung, die erfüllt wird, wenn entweder der erste oder der
+            <!-- Russian original p. 314 -->
+            zweite Factor verschwindet. Aber es ist nicht schwer sich zu überzeugen, dass die zweite Annahme unzulässig ist, so dass also die Gleichung <xref ref="sonin-1897-eq-61" text="custom">(61)</xref> übergeht in:
+            <!-- Original: (62) -->
+            <md xml:id="sonin-1897-eq-62" number="yes">
+                R\lambda_{\prime}^2 - S\lambda_{\prime}\lambda' + T\lambda'^2 = 0.
+            </md>
+        </p>
+        <p>
+            In der That, wenn der zweite Factor gleich Null ist, so kann eine der darin auftretenden Grössen durch die <m>n + 1</m> übrigen ausgedrückt werden, die einstweilen willkürlich bleiben. Statt dessen werden wir alle Grössen <m>\mu</m> mit Hülfe von <m>\lambda'</m>, <m>\lambda_{\prime}</m> und <m>n - 1</m> neuen willkürlichen Grössen ausdrücken, so dass wir durch Wegschaffung dieser letzteren zu der ursprünglichen Gleichung zurückkommen können, wir werden nämlich setzen:
+            <!-- nu: the same heavy v-shaped letter as in § 17 (flagged in the notes). -->
+            <md>
+                <mrow>\mu_1 = \nu_1 \lambda', \ \mu_2 = \nu_2 \lambda' + \nu_1 \lambda_{\prime}, \ \mu_3 = \nu_3 \lambda' + \nu_2 \lambda_{\prime}, \ldots,</mrow>
+                <mrow>\mu_{n-1} = \nu_{n-1} \lambda' + \nu_{n-2} \lambda_{\prime}, \ \mu_n = \nu_{n-1} \lambda_{\prime}.</mrow>
+            </md>
+            Durch Einsetzung dieser Werthe in die Gleichungen <xref ref="sonin-1897-eq-60" text="custom">(60)</xref> verwandeln wir diese in die <m>n + 1</m> folgenden von einander unabhängigen:
+            <!-- Fourth line: the subscript 4 of nu is worn on the page. -->
+            <md>
+                \begin{array}{rcl}
+                R\nu_1 \amp = \amp \dfrac{\partial F}{\partial z^n},\\
+                S\nu_1 + R\nu_2 \amp = \amp \dfrac{\partial F}{\partial z_{\prime}^{n-1}},\\
+                T\nu_1 + S\nu_2 + R\nu_3 \amp = \amp \dfrac{\partial F}{\partial z_{\prime\prime}^{n-2}},\\
+                T\nu_2 + S\nu_3 + R\nu_4 \amp = \amp \dfrac{\partial F}{\partial z_{\prime\prime\prime}^{n-3}},\\
+                \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \amp \cdot \amp \cdot\ \cdot\ \cdot\\
+                T\nu_{n-2} + S\nu_{n-1} \phantom{{} + R\nu_n} \amp = \amp \dfrac{\partial F}{\partial z'_{n-1}},\\
+                T\nu_{n-1} \phantom{{} + S\nu_{n-1} + R\nu_n} \amp = \amp \dfrac{\partial F}{\partial z_n}.
+                \end{array}
+            </md>
+            Wenn wir mit dem Buchstaben <m>D</m> das Differential bezeichnen, das unter der Annahme gebildet ist, dass sich nur die <m>n^{\text{ten}}</m> Ableitungen von <m>z</m> ändern, so erhalten wir auf Grund der vorhergehenden Gleichungen:
+            <!-- page 444 (PDF 448) -->
+            <!-- Russian original p. 315 -->
+            <md>
+                <mrow>DF = \nu_1 D(Rz^n + Sz_{\prime}^{n-1} + Tz_{\prime\prime}^{n-2}) + \nu_2 D(Rz_{\prime}^{n-1} + Sz_{\prime\prime}^{n-2} + Tz_{\prime\prime\prime}^{n-3}) +</mrow>
+                <mrow>+ \cdots + \nu_{n-1} D(Rz''_{n-2} + Sz'_{n-1} + Tz_n),</mrow>
+            </md>
+            eine Gleichung, die zeigt, dass die <m>n^{\text{ten}}</m> Ableitungen von <m>z</m> in die Function <m>F</m> nur in den <m>n - 1</m> Combinationen eingehen, die auf der rechten Seite auftreten, so dass die Function <m>F</m> mit Hülfe der Gleichungen <xref ref="sonin-1897-eq-56" text="custom">(56)</xref> auf die <m>(n-1)^{\text{te}}</m> Ordnung zurückgeführt werden kann und also die Gleichung: <m>F = a</m> kein Integral <m>n^{\text{ter}}</m> Ordnung ist, was der Voraussetzung widerspricht.
+        </p>
+        <p>
+            Der Bequemlichkeit wegen werden wir an Stelle von <m>\lambda'</m> und <m>\lambda_{\prime}</m> zwei neue Grössen <m>\lambda</m> und <m>\mu</m> einführen, indem wir setzen:
+            <md>
+                \lambda' = R\lambda, \quad \lambda_{\prime} = T\mu,
+            </md>
+            sodass sich die Gleichung <xref ref="sonin-1897-eq-62" text="custom">(62)</xref> in
+            <!-- Original: (63) -->
+            <md xml:id="sonin-1897-eq-63" number="yes">
+                R\lambda^2 - S\lambda\mu + T\mu^2 = 0
+            </md>
+            verwandelt. Wir wollen das System <xref ref="sonin-1897-eq-60" text="custom">(60)</xref> auf eine solche Form bringen, bei der jede Gleichung nur eine Ableitung von <m>F</m> enthält. Die erste Gleichung genügt dieser Bedingung. Indem wir die beiden ersten Gleichungen der Reihe nach mit: <m>-\lambda_{\prime}</m>, <m>\lambda'</m> multipliciren und addiren, sodann die drei ersten Gleichungen mit: <m>\lambda_{\prime}^2</m>, <m>-\lambda_{\prime}\lambda'</m>, <m>\lambda'^2</m> multipliciren und addiren, sodann die vier ersten Gleichungen mit: <m>-\lambda_{\prime}^3</m>, <m>\lambda_{\prime}^2 \lambda'</m>, <m>-\lambda_{\prime}\lambda'^2</m>, <m>\lambda'^3</m> multipliciren und addiren u. s. f., erhalten wir ein neues System, das die angegebene Bedingung erfüllt und das mit Hülfe der Gleichung <xref ref="sonin-1897-eq-62" text="custom">(62)</xref> schliesslich in die folgende einfache Gestalt übergeht:
+            <!-- Original: (64) -->
+            <md xml:id="sonin-1897-eq-64" number="yes">
+                \left\{\begin{array}{rcl}
+                \lambda \dfrac{\partial F}{\partial z^n} \amp = \amp \phantom{\mu_{n-1}\lambda + {}} \mu_1,\\
+                \mu\lambda \dfrac{\partial F}{\partial z_{\prime}^{n-1}} \amp = \amp \mu_1 \lambda \phantom{{}_{n-1}} + \mu_2 \mu,\\
+                \mu\lambda \dfrac{\partial F}{\partial z_{\prime\prime}^{n-2}} \amp = \amp \mu_2 \lambda \phantom{{}_{n-1}} + \mu_3 \mu,\\
+                \cdot\ \cdot\ \cdot\ \cdot\ \cdot \amp \cdot \amp \cdot\ \cdot\ \cdot\ \cdot\ \cdot\\
+                \mu\lambda \dfrac{\partial F}{\partial z'_{n-1}} \amp = \amp \mu_{n-1} \lambda + \mu_n \mu,\\
+                \mu \dfrac{\partial F}{\partial z_n} \amp = \amp \mu_n.
+                \end{array}\right.
+            </md>
+            <!-- Russian original p. 316 -->
+            Dieses System ersetzt zusammen mit der Gleichung <xref ref="sonin-1897-eq-63" text="custom">(63)</xref> das System <xref ref="sonin-1897-eq-60" text="custom">(60)</xref> vollständig. Es ergiebt leicht die Werthe von
+            <md>
+                \mu_1, \ldots \mu_n
+            </md>
+            und ausserdem eine von
+            <md>
+                \mu_1, \ldots \mu_n
+            </md>
+            freie Gleichung. Diese letztere lautet:
+            <!-- page 445 (PDF 449) -->
+            <!-- Original: (65) -->
+            <md xml:id="sonin-1897-eq-65" number="yes">
+                \left\{\begin{aligned}
+                \amp \lambda^n \frac{\partial F}{\partial z^n} - \lambda^{n-1} \mu \frac{\partial F}{\partial z_{\prime}^{n-1}} + \lambda^{n-2} \mu^2 \frac{\partial F}{\partial z_{\prime\prime}^{n-2}} - \cdots +\\
+                \amp \qquad\qquad + \lambda(-\mu)^{n-1} \frac{\partial F}{\partial z'_{n-1}} + (-\mu)^n \frac{\partial F}{\partial z_n} = 0;
+                \end{aligned}\right.
+            </md>
+            indem wir noch die Werthe von <m>\mu_1, \ldots \mu_n</m> in die Gleichung <xref ref="sonin-1897-eq-59" text="custom">(59)</xref> einsetzen und der Kürze wegen den Ausdruck:
+            <md>
+                \mu^{n-i} f_{i-1}^{n-i} - \mu^{n-i-1} \lambda f_i^{n-i-1} + \mu^{n-i-2} \lambda^2 f_{i+1}^{n-i-2} - \cdots + (-\lambda)^{n-i} f_{n-1}
+            </md>
+            mit <m>s_i</m> bezeichnen, erhalten wir:
+            <!-- Original: (66) -->
+            <!-- A stray mark after the label "(66)" on the page, not transcribed. -->
+            <md xml:id="sonin-1897-eq-66" number="yes">
+                \left\{\begin{aligned}
+                \amp \lambda\Bigl\{s_1 \frac{\partial F}{\partial z^n} + s_2 \mu \frac{\partial F}{\partial z_{\prime}^{n-1}} + s_3 \mu^2 \frac{\partial F}{\partial z_{\prime\prime}^{n-2}} + \cdots + s_n \mu^{n-1} \frac{\partial F}{\partial z'_{n-1}}\Bigr\} =\\
+                \amp \qquad\qquad = \mu^{n-1} (R\lambda F' + T\mu F_{\prime}).
+                \end{aligned}\right.
+            </md>
+            Auf diese Weise wird die Aufsuchung der Integrale <m>n^{\text{ter}}</m> Ordnung und erster Classe schliesslich auf die Gleichungen <xref ref="sonin-1897-eq-63" text="custom">(63)</xref>, <xref ref="sonin-1897-eq-65" text="custom">(65)</xref> und <xref ref="sonin-1897-eq-66" text="custom">(66)</xref> zurückgeführt. Für <m>n = 2</m> ergeben diese Gleichungen wieder die Gleichungen <xref ref="sonin-1897-eq-46" text="custom">(46)</xref>, <xref ref="sonin-1897-eq-45" text="custom">(45)</xref> und <xref ref="sonin-1897-eq-44" text="custom">(44)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 24. -->
+    <section xml:id="sonin-1897-section-24">
+        <title/>
+        <p>
+            Die Gleichung <xref ref="sonin-1897-eq-63" text="custom">(63)</xref> liefert im Allgemeinen zwei Werthepaare: <m>\lambda_1, \mu_1</m> und <m>\lambda_2, \mu_2</m>, denen zwei verschiedene Gleichungensysteme <xref ref="sonin-1897-eq-65" text="custom">(65)</xref> und <xref ref="sonin-1897-eq-66" text="custom">(66)</xref> entsprechen werden.
+        </p>
+        <p>
+            Es ist nicht schwer, sich zu überzeugen, dass diese beiden Gleichungen identisch erfüllt werden, wenn man für <m>F</m> die linken Seiten aller der Gleichungen <xref ref="sonin-1897-eq-56" text="custom">(56)</xref> einsetzt, die Ableitungen <m>n^{\text{ter}}</m> Ordnung von <m>z</m> enthalten. Ausser diesen <m>n - 1</m> particulären Integralen kann die Gleichung <xref ref="sonin-1897-eq-65" text="custom">(65)</xref> augenscheinlich nur noch <em>ein einziges</em> Integral mit den <m>n^{\text{ten}}</m> Ableitungen von <m>z</m> besitzen, und wenn wir das dieser Gleichung entsprechende System von gewöhnlichen Differentialgleichungen hinschreiben, so bemerken wir leicht, dass man, ähnlich wie in <xref ref="sonin-1897-section-18" text="custom">§ 18</xref>, als neues Integral <m>(F = a)</m> annehmen kann:
+            <!-- Russian original p. 317 -->
+            <!-- The sign before phi is printed as a single bar (minus), where "=" might be expected; kept as printed. -->
+            <md>
+                \mu z'_{n-1} + \lambda z_n - \varphi(x, y, z, \ldots, z_{n-1}),
+            </md>
+            wo <m>\varphi</m> eine willkürliche Function von <m>x, y, z</m> und von den Ableitungen <em>bis höchstens zur</em> <m>(n-1)^{\text{ten}}</m> <em>Ordnung</em> bezeichnet.
+        </p>
+        <p>
+            Indem wir den Werth von <m>F</m> in die Gleichung <xref ref="sonin-1897-eq-66" text="custom">(66)</xref> einsetzen und die Ableitungen <m>n^{\text{ter}}</m> Ordnung von <m>z</m> mit Hülfe der Gleichungen <xref ref="sonin-1897-eq-56" text="custom">(56)</xref> und: <m>F = a</m> wegschaffen, gelangen wir zu einem Ergebniss, das nur eine Ableitung <m>n^{\text{ter}}</m> Ordnung von <m>z</m> enthält und das in zwei Gleichungen zerfällt, aus denen wir unter Benutzung der Gleichungen <xref ref="sonin-1897-eq-56" text="custom">(56)</xref> die Function <m>\varphi</m> bestimmen müssen.
+        </p>
+        <!-- page 446 (PDF 450) -->
+        <p>
+            Auf diese Weise können wir uns entweder überzeugen, dass es unmöglich ist <m>\varphi</m> zu finden und dass also keine Integrale <m>n^{\text{ter}}</m> Ordnung und erster Classe vorhanden sind, oder wir können einen Ausdruck für <m>\varphi</m> und folglich auch für das Integral <m>n^{\text{ter}}</m> Ordnung finden, der eine willkürliche Constante oder eine willkürliche Function enthält.
+        </p>
+        <p>
+            Sobald ein Integral erster Classe bekannt ist, bietet die fernere Lösung der Aufgabe keine Schwierigkeiten. Wenn wir mit: <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> bezeichnen, so ist es nicht schwer, eine lineare partielle Differentialgleichung erster Ordnung zu finden, der die Function <m>\Phi</m> genügt. Entsprechend den Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref> haben wir:
+            <!-- Original: (67) -->
+            <!-- Second line, second term: the page prints z^{n-1} with one lower stroke, where the second line of (58) has two; kept as printed. A speck before the last "+" of that line, not transcribed. -->
+            <md xml:id="sonin-1897-eq-67" number="yes">
+                \left\{\begin{aligned}
+                \amp \Phi' + \frac{\partial \Phi}{\partial z^n} z^{n+1} + \frac{\partial \Phi}{\partial z_{\prime}^{n-1}} z_{\prime}^n + \cdots + \frac{\partial \Phi}{\partial z_n} z'_n = 0,\\
+                \amp \Phi_{\prime} + \frac{\partial \Phi}{\partial z^n} z_{\prime}^n + \frac{\partial \Phi}{\partial z_{\prime}^{n-1}} z_{\prime}^{n-1} + \cdots + \frac{\partial \Phi}{\partial z_n} z_{n+1} = 0.
+                \end{aligned}\right.
+            </md>
+            Die erste dieser Gleichungen in Verbindung mit der ersten der Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref> und mit den Gleichungen <xref ref="sonin-1897-eq-57" text="custom">(57)</xref>, nach Ausschluss der letzten, liefert die Werthe von <m>z^{n+1}, z_{\prime}^n, \ldots z'_n</m>. Sodann liefert die zweite der Gleichungen <xref ref="sonin-1897-eq-67" text="custom">(67)</xref> in Verbindung mit der zweiten der Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref> und mit allen Gleichungen <xref ref="sonin-1897-eq-57" text="custom">(57)</xref> nach Ausschluss der ersten ihrerseits die Werthe von <m>z_{\prime}^n, z_{\prime\prime}^{n-1}, \ldots, z_{n+1}</m>. Indem wir die auf dem einen und auf dem andern Wege gefundenen Werthe von <m>z_{\prime}^n, z_{\prime\prime}^{n-1}, \ldots z'_n</m> einander gleichsetzen, entstehen <m>n</m> Gleichungen, die in Bezug auf die Ableitungen der Function <m>\Phi</m> linear sind und die in eine einzige Gleichung übergehen, die noch zu integriren ist.
+        </p>
+        <!-- Russian original p. 318 -->
+        <p>
+            Wenn jedes der Systeme, die aus den Gleichungen <xref ref="sonin-1897-eq-65" text="custom">(65)</xref> und <xref ref="sonin-1897-eq-66" text="custom">(66)</xref> für <m>\lambda_1</m> und <m>\mu_1</m>, <m>\lambda_2</m> und <m>\mu_2</m> hervorgehen, eine Lösung zulässt, so können diese beiden Lösungen als die Functionen <m>F</m> und <m>\Phi</m> genommen werden.
+        </p>
+        <p>
+            Können wir ein Integral erster Classe mit nur einer willkürlichen Constanten finden, so erhalten wir, indem wir uns auf eine particuläre Lösung für <m>\Phi</m> beschränken und dann das System <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> integriren, einen Ausdruck für <m>z</m> mit <m>2n + 1</m> willkürlichen Constanten. Ist ein Integral erster Classe mit einer willkürlichen Function bekannt, so können wir noch ein zweites Integral: <m>\Phi = A</m> mit einer willkürlichen Function finden und die Integration des Systems <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> wird für <m>z</m> einen Ausdruck mit zwei willkürlichen Functionen und mit <m>2n - 1</m> willkürlichen Constanten liefern, die sich <em>möglicherweise</em> mit den willkürlichen Functionen vereinigen.
+        </p>
+    </section>
+
+    <!-- page 447 (PDF 451) -->
+    <!-- Original: § 25. -->
+    <section xml:id="sonin-1897-section-25">
+        <title/>
+        <p>
+            Durch die vorhergehenden Untersuchungen wird augenscheinlich die Frage nach der Integration simultaner Gleichungen vollständig beantwortet, wenn die eine unter diesen von der zweiten Ordnung ist, wobei die übrigen als Integrale dieser Gleichung betrachtet werden müssen.
+        </p>
+        <p>
+            Wir machen schliesslich noch eine Bemerkung.
+        </p>
+        <p>
+            Die vorhergehenden Untersuchungen sind unter der Annahme durchgeführt, dass <m>R</m> und <m>T</m> nicht gleich Null sind. Diese Annahme lässt sich immer verwirklichen, indem man die unabhängigen Veränderlichen transformirt, falls die Gleichung: <m>f = 0</m> <m>z''</m> oder <m>z_{\prime\prime}</m> nicht enthalten sollte. Aber auch ohne zu einer solchen Umformung der gegebenen Gleichung: <m>f = 0</m> zu greifen, kann man aus den Gleichungen <xref ref="sonin-1897-eq-59" text="custom">(59)</xref> und <xref ref="sonin-1897-eq-60" text="custom">(60)</xref> ohne Schwierigkeit Formeln ableiten, die den Fällen: <m>R = 0</m> oder: <m>T = 0</m> oder: <m>R = 0</m> und: <m>T = 0</m> entsprechen. Wir wollen erwähnen, dass man in diesem letzteren Falle entweder <m>\frac{\partial F}{\partial z^n} = 0</m> annehmen muss oder <m>\frac{\partial F}{\partial z_n} = 0</m>.
+        </p>
+    </section>
 </chapter>
