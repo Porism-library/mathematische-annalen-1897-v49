@@ -1,8 +1,283 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="basset-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- The article is in English: xml:lang sets PreTeXt's own words in English. -->
+<chapter xml:id="basset-1897" xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 247 (PDF 251) -->
     <title>A Theory of Magnetic Action upon Light</title>
+    <!-- Byline as printed: "By A. B. Basset M. A.; F. R. S." -->
     <author>A. B. Basset</author>
-    <p>
-        Not yet transcribed (printed pages 247-254).
-    </p>
+
+    <!-- Original: 1. -->
+    <paragraphs xml:id="basset-1897-art-1">
+        <title>1</title>
+        <p>
+            The object of this communication is to remove an objection to a theory of magnetic action upon light, which was first suggested by Prof. Rowland<fn xml:id="basset-1897-fn-1"><pubtitle>Phil. Mag.</pubtitle> April 1881, p. 254.</fn> of America in 1881, and afterwards fully developed by myself<fn xml:id="basset-1897-fn-2"><pubtitle>Phil Trans.</pubtitle> 1891, p. 371; Basset's. <pubtitle>Physical Optics</pubtitle>, Chapter XX.</fn> in 1890. The defect of this theory is that it makes the tangential component of the electromotive force <em>discontinuous</em> at the surface of separation of two different media; and I propose to show that the theory can be modified in such a manner as to get rid of this objection. The notation employed by Maxwell and other British mathematicians will be used through out.
+        </p>
+        <p>
+            It will be desirable to give a brief account of the principal Anglican theories on this subject.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 2. -->
+    <paragraphs xml:id="basset-1897-art-2">
+        <title>2</title>
+        <p>
+            At the date of the publication of Maxwell's <pubtitle>Electricity and Magnetism</pubtitle>, Faraday's discovery of the rotatory polarization produced by a magnetic field was the only known phenomenon of this character. To account for it, Maxwell<fn xml:id="basset-1897-fn-3"><pubtitle>Electricity and Magnetism</pubtitle>, vol II. Chap. XXI.</fn> introduced into the kinetic energy of the medium an additional term, which was supposed to arise from the displacement of certain hypothetical vortices. This theory suffices to explain Faraday's experiments, but no attempt was made to connect it with the author's previous electromagnetic theory of light.
+        </p>
+        <p>
+            In 1879, Prof Fitz Gerald of Dublin<fn xml:id="basset-1897-fn-4"><pubtitle>Phil. Trans.</pubtitle> 1880. p. 691.</fn> improved Maxwell's theory by establishing a connection between it and the electromagnetic theory of isotropic and doubly-refracting media. Fitz Gerald introduced a new vector <m>A</m>, whose time variation is the magnetic force; hence the curl of this vector is equal to the electric displacement multiplied by
+            <!-- page 248 (PDF 252) -->
+            <m>4\pi</m>. Accordingly if <m>\xi, \eta, \zeta</m> be the components of <m>A</m>, the electrostatic energy per unity of volume is
+            <!-- Original: (1). The denominator of the second fraction is printed "δz" (δ, not d): kept as printed. -->
+            <md>
+                <mrow xml:id="basset-1897-eq-1" number="yes">\frac{2\pi}{K}(f^2 + g^2 + h^2) = \frac{1}{8\pi K}\left\{\left(\frac{d\zeta}{dy} - \frac{d\eta}{\delta z}\right)^2 + \left(\frac{d\xi}{dz} - \frac{d\zeta}{dx}\right)^2 + \left(\frac{d\eta}{dx} - \frac{d\xi}{dy}\right)^2\right\}</mrow>
+            </md>
+            whilst the portion of the electrokinetic energy due to the motion of the medium is
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-2" number="yes">\frac{\mu}{8\pi}(\dot{\xi}^2 + \dot{\eta}^2 + \dot{\zeta}^2).</mrow>
+            </md>
+        </p>
+        <p>
+            To account for magnetic action, Fitz Gerald, following Maxwell, introduced into the kinetic energy the additional term
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-3" number="yes">4\pi C\left(\dot{f}\,\frac{d\xi}{d\varpi} + \dot{g}\,\frac{d\eta}{d\varpi} + \dot{h}\,\frac{d\zeta}{d\varpi}\right)</mrow>
+            </md>
+            which is supposed to arise from the displacement of the abovementioned hypothetical vortices. In <xref ref="basset-1897-eq-3"/>, <m>f</m>, <m>g</m>, <m>h</m> are the components of electric displacement; <m>\alpha_0, \beta_0, \gamma_0</m> of the magnetic forces <em>due to external causes</em>; <m>C</m> is a constant which depends upon the nature of the magnetized medium, and which varies for different media; and<fn xml:id="basset-1897-fn-5">Fitz Gerald and Larmor write <m>d/d\theta</m> for <m>d/d\varpi</m>.</fn>
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-4" number="yes">d/d\varpi = \alpha_0\, d/dx + \beta_0\, d/dy + \gamma_0\, d/dz.</mrow>
+            </md>
+        </p>
+        <p>
+            By means of these expressions for the energy of the medium, Fitz Gerald proceeded to deduce the equations of motion and the boundary conditions by means of the Principle of Least Action: but on working out the theory, a difficulty presented itself from the fact that the boundary conditions were too numerous.
+        </p>
+        <p>
+            In 1893, Mr. Larmor of Cambridge<fn xml:id="basset-1897-fn-6"><pubtitle>British Association Report</pubtitle>, 1893, p. 346.</fn> proposed to remedy this defect in the following manner. He observed that <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> are not independent, but are connected together by the equation
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-5" number="yes">d\xi/dx + d\eta/dy + d\zeta/dz = 0;</mrow>
+            </md>
+            it is therefore necessary to introduce into the variational equation the above expression multiplied by an undetermined quantity <m>\lambda</m>. The effect of this additional term is to furnish four equations of motion and four boundary conditions connecting the four unknown quantities <m>\xi, \eta, \zeta, \lambda</m>. There is consequently no superfluous equation as was the case in Fitz Gerald's theory; but there are just sufficient equations, and no more, for determining all the unknown quantities.
+        </p>
+        <p>
+            If this theory were satisfactory, it would be unnecessary to propose another; but as a matter of fact Mr. Larmor's theory contains two serious defects. In the first place, it involves the introduction into the general equations of the electromagnetic field of a new quantity <m>\lambda</m>, for which there is no justification on any electrical or optical ground
+            <!-- page 249 (PDF 253) -->
+            whatever. In the second place, the theory makes the tangential component of the electromotive force discontinuous at an interface.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 3. -->
+    <paragraphs xml:id="basset-1897-art-3">
+        <title>3</title>
+        <p>
+            We must now consider there objections in detail.
+        </p>
+        <p>
+            The equations of motion obtained by Larmor (see, <pubtitle>Brit. Assoc. Rep.</pubtitle> 1893, p. 348) are
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-6" number="yes">\frac{da}{dt} = \frac{4\pi}{K}\left(\frac{dg}{dz} - \frac{dh}{dy}\right) - 32\pi^2 C\,\frac{d\dot{f}}{d\varpi} - 4\pi\,\frac{d\lambda}{dx}.</mrow>
+            </md>
+        </p>
+        <p>
+            With the exception of the term <m>d\lambda/dx</m>, these equations are of the same form as equations (10) of my paper in the <pubtitle>Phil. Trans.</pubtitle><fn xml:id="basset-1897-fn-7">See also, <pubtitle>Physical Optics</pubtitle> p. 394, equation (6).</fn> 1891. Moreover if we eliminate <m>\lambda</m>, we obtain three equations of electric displacement which are exactly the same as equations (12) of that paper; hence, <em>so far as the propagation of light is concerned</em>, the two theories an identical. There is, however, an essential difference between them, owing to the introduction of the quantity <m>\lambda</m> which in Mr. Larmor's theory cannot be put equal to zero.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 4. -->
+    <paragraphs xml:id="basset-1897-art-4">
+        <title>4</title>
+        <p>
+            The introduction of the additional term <xref ref="basset-1897-eq-3"/> into the electrokinetic energy must necessarily produce some modification in Maxwell's general equations of the electromagnetic field. We must therefore enquire, which of the different sets of equations are modified? What is the nature of the modifications? Can any evidence, experimental or otherwise, be adduced in support of these modifications? But to all these <!-- The page prints "interestiug", the n broken. -->interesting and important questions Mr. Larmor maintains an impenetrable silence, and not a single hint is any where given with regard to their solution.
+        </p>
+        <p>
+            For a non-conducting medium, Maxwell's equations are
+            <!-- Original: (7), (8), (9), (10) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-7" number="yes">P \amp= -dF/dt - d\psi/dx,</mrow>
+                <mrow xml:id="basset-1897-eq-8" number="yes">P \amp= 4\pi f/K,</mrow>
+                <mrow xml:id="basset-1897-eq-9" number="yes">a \amp= dH/dy - dG/dz,</mrow>
+                <mrow xml:id="basset-1897-eq-10" number="yes">4\pi\mu\dot{f} \amp= dc/dy - db/dz.</mrow>
+            </md>
+        </p>
+        <p>
+            Equation <xref ref="basset-1897-eq-10"/> connects the electric displacement with the magnetic induction; and as this equation is expressly assumed in the theory, it cannot be modified.
+        </p>
+        <p>
+            Equation <xref ref="basset-1897-eq-9"/> connects the vector potential with the magnetic induction. Now the use of the vector potential is a mere mathematical artifice introduced by Maxwell, who found it convenient to employ this quantity in certain portions of the work. The vector itself is indeterminate, for if the magnetic force is given, and <m>F</m>, <m>G</m>, <m>H</m> are any <em>particular</em> values which satisfy <xref ref="basset-1897-eq-9"/>, these equations will also be satisfied by <m>F + d\varphi/dx</m>, <m>G + d\varphi/dy</m>, <m>H + d\varphi/dz</m>, where <m>\varphi</m> is an arbitrary function. The indeterminateness of the vector potential is
+            <!-- page 250 (PDF 254) -->
+            taken into account in <xref ref="basset-1897-eq-7"/> by the introduction of the function <m>\psi</m>; and in the theory of light all difficulty arising from this cause can be got rid of by eliminating it. Equation <xref ref="basset-1897-eq-9"/> cannot therefore be modified.
+        </p>
+        <p>
+            Equation <xref ref="basset-1897-eq-8"/> gives the relation between electromotive force and electric displacement; and as Mr. Larmor assumes this relation in his expression for the electrostatic energy, equation <xref ref="basset-1897-eq-8"/> cannot be modified.
+        </p>
+        <p>
+            Equation <xref ref="basset-1897-eq-7"/> is consequently the only one which is capable of modification. To ascertain the necessary modification, let <m>\Phi</m> be any solution of Laplace's equation <m>\nabla^2\Phi = 0</m>, and let us write in the place of <xref ref="basset-1897-eq-7"/>
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-11" number="yes">P = -\frac{dF}{dt} - p_3\dot{g} + p_2\dot{h} + z\,\frac{d\Phi}{dy} - y\,\frac{d\Phi}{dz} - \frac{d\psi}{dx}</mrow>
+            </md>
+            with two similar equations, where <m>p_1 = 32\pi^2 C\alpha_0</m> etc.
+        </p>
+        <p>
+            Substitute the value of <m>P</m> from <xref ref="basset-1897-eq-8"/> in <xref ref="basset-1897-eq-11"/>, differentiate the first of <xref ref="basset-1897-eq-11"/> will respect to <m>y</m> and the second with respect to <m>x</m> and subtract; then recollecting that <m>f</m>, <m>g</m>, <m>h</m> satisfy <xref ref="basset-1897-eq-5"/>, we shall obtain
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-12" number="yes">\frac{dc}{dt} = \frac{4\pi}{K}\left(\frac{df}{dy} - \frac{dg}{dx}\right) - \frac{d\dot{h}}{d\varpi} + \frac{d}{dx}\left(\Phi + x\,\frac{d\Phi}{dx} + y\,\frac{d\Phi}{dy} + z\,\frac{d\Phi}{dz}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Now according to Mr. Larmor's theory, <m>\lambda</m> is a potential function; we may therefore put
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-13" number="yes">-4\pi\lambda = \Phi + x\,\frac{d\Phi}{dx} + y\,\frac{d\Phi}{dy} + z\,\frac{d\Phi}{dz}</mrow>
+            </md>
+            in which case <xref ref="basset-1897-eq-12"/> will be identical with <xref ref="basset-1897-eq-6"/>.
+        </p>
+        <p>
+            We have therefore shown that Mr. Larmor's theory requires that Maxwell's equation <xref ref="basset-1897-eq-7"/> should be modified in the manner expressed by <xref ref="basset-1897-eq-11"/>. The second and third terms are equivalent to the introduction of Hall's effect, which was the procedure originally suggested by Prof. Rowland and afterwards more fully developed by myself; but for the introduction of the two terms in <m>\Phi</m>, there is no justification whatever: they are not required in optics nor in electromagnetism.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 5. -->
+    <paragraphs xml:id="basset-1897-art-5">
+        <title>5</title>
+        <p>
+            Having disposed of the equations of motion, we must now consider the boundary conditions.
+        </p>
+        <p>
+            Mr. Larmor takes the axis of <m>z</m> at right angles to the surface of separation, and on page 349 of the <pubtitle>British Association Report</pubtitle> for 1893, he obtains the condition that<fn xml:id="basset-1897-fn-8">Larmor writes <m>d/d\theta</m> for <m>d/d\varpi</m>.</fn>
+            <md>
+                <mrow>\frac{4\pi g}{K} + 4\pi C\,\frac{d\beta}{d\varpi} - 16\pi^2 C\gamma_0\,\frac{df}{dt}</mrow>
+            </md>
+            should be continuous at an interface. By <xref ref="basset-1897-eq-8"/> this requires that
+            <md>
+                <mrow>Q + 4\pi C\,\frac{d\beta}{d\varpi} - 16\pi^2 C\gamma_0\,\frac{df}{dt}</mrow>
+            </md>
+            <!-- page 251 (PDF 255) -->
+            should be continuous. In other words, <em>the tangential component of the electromotive force must be discontinuous at an interface.</em>
+        </p>
+        <p>
+            It thus appears that, so for from being any improvement on its predecessors, Mr. Larmor's theory is not only open to the original objection of making the electromotive force discontinuous at an interfaces, but at the same time necessitates the introduction of a new quantity for which there is no justification whatever.
+        </p>
+        <p>
+            Whether or not this theory is capable of accounting for the experiments of Kerr and Kundt on the reflection of light from magnetized substances is a question which it is unnecessary to discuss; since I shall now explain how the theory of Rowland and myself, which has already been shown to be capable of giving an explanation of this phenomenon<fn xml:id="basset-1897-fn-9"><articletitle>Provisional Theory of Kerr's Experiments</articletitle>. <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> vol. VIII p. 68. In this paper the results obtained in my paper in the Phil. Trans. 1891 are transformed by the method of Cauchy and Eisenlohr, by assuming that the refractive index for a metal is a complex quantity of the form <m>R\varepsilon^{\iota\alpha}</m>. The values of <m>R</m> and <m>\alpha</m> are obtained by means of the experimental values of the principal incidence and azimuth given by Jamin and Conroy, and the results agree very well with experiment.</fn>, can be modified to as to remedy the objection to which it was originally subject.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 6. -->
+    <paragraphs xml:id="basset-1897-art-6">
+        <title>6</title>
+        <p>
+            The theory of Rowland and myself consisted in introducing Hall's effect into Equations <xref ref="basset-1897-eq-7"/>, which were accordingly replaced by
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-14" number="yes">P = -\dot{F} - p_3\dot{g} + p_2\dot{h} - d\psi/dx</mrow>
+            </md>
+            where <m>p_1 = C\alpha_0</m> etc.; <m>\alpha_0, \beta_0, \gamma_0</m> being the components of the magnetic force produced by external causes, and <m>C</m> is Hall's constant. The boundary conditions are carefully discussed in my paper<fn xml:id="basset-1897-fn-10"><pubtitle>Phil. Trans.</pubtitle> 1891, p. 381; and <pubtitle>Physical Optics</pubtitle> p. 400.</fn>, from which it will be found that we are obliged to suppose that the tangential component of the electromotive force is discontinuous at an interface. This discontinuity constitutes a serious defect in the theory, which I shall now proceed to remedy.
+        </p>
+        <p>
+            In the absence of any experimental evidence to the contrary (of which there appears to be none), we may equally well assume that the effect of the external magnetic field may be represented by introducing the additional terms into <xref ref="basset-1897-eq-8"/> instead of <xref ref="basset-1897-eq-7"/>. We shall therefore replace <xref ref="basset-1897-eq-8"/> by
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-15" number="yes">P = 4\pi f/K + p_3\dot{g} - p_2\dot{h}</mrow>
+            </md>
+            keeping <xref ref="basset-1897-eq-7"/>, <xref ref="basset-1897-eq-9"/> and <xref ref="basset-1897-eq-10"/> unchanged. This is the first hypothesis.
+        </p>
+        <p>
+            According of Maxwell's theory, when electromotive force acts upon a dielectric it produces electric displacement; and the work done
+            <!-- page 252 (PDF 256) -->
+            is equal to half the product of the force into the electric displacement produced. Whence the electrostatic energy of the medium is equal to
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-16" number="yes">\tfrac{1}{2}(Pf + Qg + Rh).</mrow>
+            </md>
+        </p>
+        <p>
+            We shall now suppose that this theorem is true when the relation between electromotive force and electric displacement is given by <xref ref="basset-1897-eq-15"/> instead of <xref ref="basset-1897-eq-8"/>; whence the electrostatic energy per unit of volume will be given by <xref ref="basset-1897-eq-16"/>, where the values of <m>P</m>, <m>Q</m>, <m>R</m> are given by <xref ref="basset-1897-eq-15"/>; whilst the electrokinetic energy will be given by <xref ref="basset-1897-eq-2"/>. This is the second hypothesis.
+        </p>
+        <p>
+            Since
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-17" number="yes">4\pi f = \frac{d\zeta}{dy} - \frac{d\eta}{dz}\ \text{\&amp;c.}</mrow>
+            </md>
+            all the quantities can be expressed in terms of <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, and the equations of motion and the boundary conditions can be obtained by the Principle of Least Action
+            <!-- Original: (18). The d before z is broken on the page (its ascender lost, a dot left above it): read as dz. -->
+            <md>
+                <mrow xml:id="basset-1897-eq-18" number="yes">\iiiint \delta(T - W)\, dx\, dy\, dz\, dt = 0</mrow>
+            </md>
+            where <m>T</m> and <m>W</m> are the electrokinetic and electrostatic energies respectively.
+        </p>
+        <p>
+            Substituting in terms of <m>\xi, \eta, \zeta</m> the values of <m>T</m> from <xref ref="basset-1897-eq-2"/> and <m>W</m> from <xref ref="basset-1897-eq-16"/>, <xref ref="basset-1897-eq-15"/> and <xref ref="basset-1897-eq-17"/>, and working out the integral in <xref ref="basset-1897-eq-18"/> by the ordinary methods of the Calculus of Variations<fn xml:id="basset-1897-fn-11">In strictness, we ought to have introduced an indeterminante multiplier <m>\lambda</m>, as in <xref ref="basset-1897-art-2" text="custom">§ 2</xref>, but it will be found that <m>\lambda = 0</m>.</fn>, we shall find that the <em>non-magnetic</em> portion involving <m>\delta\xi</m> is
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-19" number="yes">\iiiint\left\{-\frac{\mu}{4\pi}\,\frac{d^2\xi}{dt^2} + \frac{1}{K}\left(\frac{dg}{dz} - \frac{dh}{dy}\right)\right\}\delta\xi\, dx\, dy\, dz\, dt</mrow>
+                <mrow number="no">\qquad {} - \frac{1}{K}\iiint(ng - mh)\,\delta\xi\, dS\, dt</mrow>
+            </md>
+            where <m>l</m>, <m>m</m>, <m>n</m> are the direction cosines of the normal to <m>dS</m> drawn outwards.
+        </p>
+        <p>
+            The magnetic part of <m>\delta W</m> is
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-20" number="yes">\tfrac{1}{2}\iiiint\{(p_3\dot{g} - p_2\dot{h})\,\delta f - (p_3 g - p_2 h)\,\delta\dot{f} + \cdots\}\, dx\, dy\, dz\, dt</mrow>
+                <mrow number="no">= \iiiint\{(p_3\dot{g} - p_2\dot{h})\,\delta f + \cdots\}\, dx\, dy\, dz\, dt</mrow>
+            </md>
+            the terms at the limits of the time being omitted. The right hand side of <xref ref="basset-1897-eq-20"/>, so far as it involves <m>\delta\xi</m>, can be shown by an integration by parts to be equal to
+            <!-- page 253 (PDF 257) -->
+            <!-- Original: (21) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-21" number="yes">\frac{1}{4\pi}\iiiint\frac{d\dot{f}}{d\varpi}\,\delta\xi\, dx\, dy\, dz\, dt</mrow>
+                <mrow number="no">\qquad {} + \frac{1}{4\pi}\iiint\{n(p_1\dot{h} - p_3\dot{f}) - m(p_2\dot{f} - p_1\dot{g})\}\,\delta\xi\, dS\, dt.</mrow>
+            </md>
+        </p>
+        <p>
+            Subtracting this expression from <xref ref="basset-1897-eq-19"/> and equating the result to zero, we obtain the equation
+            <!-- Original: (22) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-22" number="yes">\mu\,\frac{d^2\xi}{dt^2} = \frac{4\pi}{K}\left(\frac{dg}{dz} - \frac{dh}{dy}\right) - \frac{d\dot{f}}{d\varpi}</mrow>
+            </md>
+            and the condition that
+            <!-- Original: (23) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-23" number="yes">\left\{n\left(\frac{4\pi g}{K} + p_1\dot{h} - p_3\dot{f}\right) - m\left(\frac{4\pi h}{K} + p_2\dot{f} - p_1\dot{g}\right)\right\}\delta\xi + \cdots</mrow>
+            </md>
+            should be continuous at an interface.
+        </p>
+        <p>
+            Since <m>\mu\, d\xi/dt = a</m>, equation <xref ref="basset-1897-eq-22"/> is identical with equation (10) of my paper in the <pubtitle>Phil. Trans.</pubtitle> 1891. The modified theory accordingly furnishes exactly the same equations of motion as the original theory.
+        </p>
+        <p>
+            By virtue of <xref ref="basset-1897-eq-15"/> the condition <xref ref="basset-1897-eq-23"/>, when written out in full, is equivalent to the condition that
+            <!-- Original: (24) -->
+            <md>
+                <mrow xml:id="basset-1897-eq-24" number="yes">(nQ - mR)\,\delta\xi + (lR - nP)\,\delta\eta + (mP - lQ)\,\delta\zeta.</mrow>
+            </md>
+            should be continuous at an interface. If therefore we take the axis of <m>x</m> to be perpendicular to the interface, <m>l = 1</m>, <m>m = n = 0</m> and <xref ref="basset-1897-eq-24"/> requires that
+            <md>
+                <mrow>R\delta\eta - Q\delta\zeta.</mrow>
+            </md>
+            should be continuous.
+        </p>
+        <p>
+            Now Newton's third Law of Motion requires that the electromotive and the magnetic forces should be continuous at an interface; the latter condition requires that <m>\delta\eta</m> and <m>\delta\zeta</m> should be continuous, and this requires that <m>Q</m> and <m>R</m> should be continuous, which is the symbolical expression for the first condition. Hence the two assumptions, on which the modified theory has been based, lead to a consistent scheme of equations which do not violate any of the fundamental principles of Dynamics, as Mr. Larmor's theory does. The theory also gives a fairly good explanation of the experiments of Kerr and Kundt upon magnetic reflection.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 7. -->
+    <paragraphs xml:id="basset-1897-art-7">
+        <title>7</title>
+        <p>
+            With regard to the hypothesis on which the modified theory depends, we may point out that there are some grounds for thinking that the portion of the energy due to the external magnetic field is static instead of kinetic. For when magnetic force acts upon a magnetic substance, such as iron, a state of magnetic stress is produced within the substance, which must necessarily modify the
+            <!-- page 254 (PDF 258) -->
+            passage of electromagnetic waves. The kinetic energy, being due to the motion of the medium, will be unchanged by magnetic action; but the forces by which electromagnetic motions are resisted, will necessarily be affected by the presence of the external magnetic field; and the additional portion of the forces, due to this cause, will give rise to a term in the energy which will be static rather than kinetic.
+        </p>
+        <!-- The author's address, printed letterspaced at the end of the article. -->
+        <p>
+            Fledborough Hall, Holyport, Berks, England.
+        </p>
+    </paragraphs>
 </chapter>
