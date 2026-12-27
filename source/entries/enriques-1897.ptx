@@ -1,8 +1,989 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="enriques-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Sulle irrazionalità da cui può farsi dipendere la risoluzione d'un' equazione algebrica f(xyz) = 0 con funzioni razionali di due parametri</title>
+<!-- The article is in Italian: xml:lang sets PreTeXt's own words (Teorema, Corollario, Osservazione) in Italian. -->
+<chapter xml:id="enriques-1897" xml:lang="it-IT" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 1 (PDF 5) -->
+    <title>Sulle irrazionalità da cui può farsi dipendere la risoluzione d'un' equazione algebrica <m>f(xyz) = 0</m> con funzioni razionali di due parametri</title>
+    <!-- The running head of the odd pages, "Irrazionalità nella risoluzione di f(xyz) = 0." -->
+    <shorttitle>Irrazionalità nella risoluzione di f(xyz) = 0</shorttitle>
+    <!-- Byline as printed: "Di Federigo Enriques a Bologna." -->
     <author>Federigo Enriques</author>
-    <p>
-        Not yet transcribed (printed pages 1-23).
-    </p>
+
+    <section xml:id="enriques-1897-introduzione">
+        <title>Introduzione</title>
+
+        <!-- Original: 1. -->
+        <paragraphs xml:id="enriques-1897-n1">
+            <title>1</title>
+            <!-- The footnote is printed on the title ("parametri.*)"); PreTeXt allows no footnote in a title, so it hangs here. -->
+            <p>
+                Nella teoria<!-- Original: footnote *) on the title --><fn xml:id="enriques-1897-fn-title">I principali resultati contenuti in questo lavoro sono stati riassuntivamente enunciati in una nota inserita nei <pubtitle>Rendiconti delle R. Accademia dei Lincei</pubtitle>, Dec. 1895.</fn> della risoluzione delle equazioni algebriche con più variabili, si presentano successivamente due problemi generali:
+            </p>
+            <p>
+                1) data un' equazione
+                <md>
+                    <mrow>f(x_1 x_2 \ldots x_n) = 0</mrow>
+                </md>
+                decidere se e come essa possa <em>risolversi</em> ponendo <m>x_1 x_2 \ldots x_n</m> funzioni razionali di <m>n - 1</m> parametri e (eventualmente anche) di determinate funzioni irrazionali di questi parametri;
+            </p>
+            <p>
+                2) assegnare le irrazionalità numeriche che vengono a comparire nei coefficienti delle anzidette funzioni razionali, considerato come campo di razionalità (nel senso di Kronecker) quello definito dei coefficienti dell' equazione
+                <md>
+                    <mrow>f(x_1 x_2 \ldots x_n) = 0.</mrow>
+                </md>
+                Questo secondo problema si collega al primo, riferito ad equazioni con un numero maggiore di variabili, perchè se nell' equazione <m>f = 0</m> si suppone che i coefficienti varino dipendendo razionalmente da più parametri, le nominate irrazionalità numeriche divengono irrazionalità algebriche, funzioni di questi parametri.
+            </p>
+            <p>
+                In ordine al primo problema le equazioni algebriche
+                <md>
+                    <mrow>f(x_1 x_2 \ldots x_n) = 0</mrow>
+                </md>
+                vengono distribuite in <em>classi</em>, ponendosi in una medesima classe due equazioni che si possono trasformare l'una nell' altra mediante una trasformazione birazionale sulle <m>x_1 x_2 \ldots x_n</m>
+            </p>
+            <p>
+                In ordine al secondo problema si possono distribuire le equazioni
+                <md>
+                    <mrow>f(x_1 x_2 \ldots x_n) = 0</mrow>
+                </md>
+                <!-- page 2 (PDF 6) -->
+                di una data classe in più <em>sotto-classi</em>, ponendo in uua medesima sotto-classe due equazioni che si possono trasformare l'una nell' altra mediante una trasformazione birazionale su <m>x_1 x_2 \ldots x_n</m>, <em>a coefficienti razionali.</em>
+            </p>
+            <p>
+                Per brevità diremo che due equazioni sono trasformabili l'una nell' altra se appartengono alla medesima classe, e che sono trasformabili, l'una nell' altra, <em>razionalmente</em>, se appartengono alle medesima sottoclasse; vale a dire è sottinteso che la parola <q>trasformazione</q> denoti nel seguito <q>trasformazione birazionale</q> e che l'aggettivo <q>razionale</q> ad essa aggiunto, si riferisca alla razionalità dei coefficienti della trasformazione.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="enriques-1897-n2">
+            <title>2</title>
+            <p>
+                La più semplice risoluzione che un' equazione algebrica
+                <md>
+                    <!-- The page prints "x_2 . , . x_n" -->
+                    <mrow>f(x_1 x_2 \ldots x_n) = 0</mrow>
+                </md>
+                può ammettere, è una risoluzione con funzioni razionali di <m>n - 1</m> parametri, ottenuta ponendo
+                <!-- Original: (1) -->
+                <md xml:id="enriques-1897-eq-1" number="yes">\left\{\begin{aligned}
+                        \amp x_1 = x_1(u_1 \ldots u_{n-1}),\\
+                        \amp x_2 = x_2(u_1 \ldots u_{n-1}),\\
+                        \amp \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\\
+                        \amp x_n = x_n(u_1 \ldots u_{n-1}),
+                    \end{aligned}\right.</md>
+                dove le espressioni del 2º membro sono razionali.
+            </p>
+            <p>
+                Le formule <xref ref="enriques-1897-eq-1"/> saranno <em>in generale invertibili</em>, cioè permetteramo di esprimere inversamente i parametri <m>u_1 \ldots u_{n-1}</m> come funzioni razionali delle <m>x_1 \ldots x_n</m> legate dalla relazione <m>f = 0</m>: ma può darsi invece che le formule <xref ref="enriques-1897-eq-1"/> non sieno invertibili univocamente per modo che ad un gruppo di valori <m>x_1 \ldots x_n</m> corrispondano più gruppi di valori <m>u_1 \ldots u_{n-1}</m>.
+            </p>
+            <p>
+                Se le <xref ref="enriques-1897-eq-1"/> sono invertibili, esse stabiliscono una trasformazione dell' equazione
+                <md>
+                    <mrow>f(x_1 \ldots x_n) = 0</mrow>
+                </md>
+                nell' equazione lineare
+                <md>
+                    <mrow>u_n = 0.</mrow>
+                </md>
+                Per <m>n = 2</m> (Lüroth) e per <m>n = 3</m> (Castelnuovo) è stato dimostrato che se un' equazione <m>f = 0</m> ammette una risoluzione con funzioni razionali non invertibili, essa ammette altresì una (altra) risoluzione con funzioni razionali invertibili; perciò tutte le equazioni
+                <md>
+                    <mrow>f(x_1 \ldots x_n) = 0 \qquad (n = 2 \text{ o } n = 3)</mrow>
+                </md>
+                risolubili con funzioni razionali, formano l'unica classe che ha per tipo l'equazione <m>x_n = 0</m>.
+            </p>
+            <p>
+                Dunque per <m>n = 2</m>, <m>n = 3</m>, il problema di determinare le equazioni <m>f(x_1 \ldots x_n) = 0</m> risolubili con funzioni razionali si riduce al problema di caratterizzare la anzidetta classe di equazioni.
+            </p>
+            <p>
+                Tale problema è notoriamente risoluto: per <m>n = 2</m> da Clebsch; per <m>n = 3</m> dal sigr Castelnuovo: si hanno infatti, nel 1º caso un
+                <!-- page 3 (PDF 7) -->
+                carattere (il <em>genere</em>), nel 2º caso tre caratteri (il <em>genere geometrico</em> e <em>numerico</em> ed il <em>bigenere</em>), e l'annullarsi dei generi costituisce la condizione caratteristica della nominata classe di equazioni (risp. per <m>n = 2</m>, <m>n = 3</m>).
+            </p>
+            <p>
+                Sorge ora la questione:
+            </p>
+            <p>
+                Da quali irrazionalità si può far dipendere la risoluzione con funzioni razionali delle equazioni aventi i generi nulli?
+            </p>
+            <p>
+                E quindi: A quante sotto-classi o tipi di sotto-classi danno luogo le nominate equazioni?
+            </p>
+            <p>
+                Riferiamo tale questione ai casi <m>n = 2</m>, <m>n = 3</m>.
+            </p>
+            <p>
+                I) Per <m>n = 2</m> la questione è stata posta e risoluta dal sigr Noether<fn xml:id="enriques-1897-fn-noether-flaechen"><q>Ueber Flächen, welche Schaaren rationaler Curven besitzen</q>, <pubtitle>Mathem. Annalen</pubtitle> Bd. III.</fn>:
+            </p>
+            <p>
+                Un' equazione
+                <md>
+                    <mrow>f(xy) = 0</mrow>
+                </md>
+                risolubile con funzioni razionali d'un parametro (ossia di genere zero), può essere risoluta in tal modo <em>razionalmente</em> o coll' <em>estrazione di un radicale quadratico</em> (da aggiungersi al campo di razionalità dei coefficienti).
+            </p>
+            <p>
+                Pertanto si hanno due tipi di sotto-classi di equazioni
+                <md>
+                    <mrow>f(xy) = 0</mrow>
+                </md>
+                di genere zero (l'equazione lineare e l'equazione quadratica).
+            </p>
+            <p>
+                Si noti che se una equazione <m>f(xy) = 0</m> è stata risoluta con funzioni razionali non invertibili (di un parametro), si può, <em>razionalmente,</em> ottenere una (nuova) risoluzione di essa con funzioni razionali invertibili.
+            </p>
+            <p>
+                II) In questo lavoro ci proponiamo di trattare il problema analogo a quello sopra enunciato, per le equazioni fra tre variabili: <!-- The quotation encloses a display, which q cannot hold: lq and rq mark it. --><lq/>da quali irrazionalità si possa far dipendere la risoluzione di una equazione
+                <md>
+                    <mrow>f(xyz) = 0</mrow>
+                </md>
+                con funzioni razionali invertibili di due parametri (supposta possibile)<rq/>: la questione analoga che si riferisce alla risoluzione dell' equazione <m>f(xyz) = 0</m> con funzioni razionali non invertibili, comporta in qualche caso una soluzione più semplice, come verrà notato.
+            </p>
+            <p>
+                Il resultato a cui perveniamo può essere riassunto nell' enunciato:
+            </p>
+            <!-- The original sets this statement in roman type, with no heading, as part of the running text. -->
+            <p>
+                Se un' equazione
+                <md>
+                    <mrow>f(xyz) = 0</mrow>
+                </md>
+                è risolubile con funzioni razionali di due parametri (ossia ha tutti i generi nulli), si può sempre farne dipendere la effettiva risoluzione con funzioni razionali invertibili, da operazioni razionali (di eliminazione), dall' <em>estrazione di radicali quadratici e cubici</em>, e dalla risoluzione di una delle <em>equazioni per la bisezione degli argomenti:</em>
+                <ol marker="a)">
+                    <li>delle <em>funzioni abeliane di genere</em> 3,</li>
+                    <li>o di <em>funzioni abeliane di genere</em> 4,</li>
+                    <li>o delle <em>funzioni iperellittiche di genere <m>p</m></em> (<m>= 1, 2, 3 \ldots</m>).</li>
+                </ol>
+            </p>
+            <p>
+                <!-- page 4 (PDF 8) -->
+                Il procedimento su cui è fondato il presente studio conduce a distinguere le equazioni <m>f(xyz) = 0</m>, risolubili con funzioni razionali, in 4 <em>famiglie</em>: quelle della prima famiglia (due tipi di sotto-classi analoghe a quelle delle equazioni di genere zero tra due variabili) si risolvono coll' estrazione d'un radicale quadratico (al più); quelle della seconda famiglia danno luogo a più tipi di sotto-classi e la loro risoluzione si riattacca al caso a) dell' enunciato o all' estrazione di radicali quadratici e cubici; quelle della terza e quarta famiglia dan luogo a due tipi di sotto-classi, e la loro risoluzione si riattacca risp. ai casi b) e c) dell' enunciato.
+            </p>
+            <p>
+                Si aggiunga che delle equazioni della 2ª famiglia può sempre ottenersi una risoluzione con funzioni razionali, astrazione fatta dalla condizione d'invertibilità, colla sola estrazione di radicali quadratici e cubici.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 3. -->
+        <paragraphs xml:id="enriques-1897-n3">
+            <title>3</title>
+            <p>
+                Nell' ultima parte del lavoro i resultati ottenuti vengono applicati alla studio della risoluzione dell' equazione in 4 variabili
+                <!-- Original: (1), the second display so numbered in the article -->
+                <md xml:id="enriques-1897-eq-1-quattro">f(x_1 x_2 x_3 x_4) = 0, \tag{1}</md>
+                e danno luogo alle seguenti conclusioni:
+            </p>
+            <p>
+                a) Quando le equazioni
+                <md>
+                    <mrow>f(x_1 x_2 x_3 a) = 0,</mrow>
+                </md>
+                ottenute dalla <xref ref="enriques-1897-eq-1-quattro" text="custom">(1)</xref> col dare ad <m>x_4</m> un valore costante, sono risolubili con funzioni razionali, l'equazione <xref ref="enriques-1897-eq-1-quattro" text="custom">(1)</xref> può sempre essere risoluta esprimendo <m>x_1 x_2 x_3 x_4</m> come funzioni di tre parametri costruite con operazioni razionali e coll' estrazione di radicali quadratici e cubici.
+            </p>
+            <p>
+                b) Quando sono risolubili con funzioni razionali (di due parametri) tutte le equazioni
+                <md>
+                    <mrow>f(x_1, x_2, x_3, a x_3 + b) = 0</mrow>
+                </md>
+                (in <m>x_1 x_2 x_3</m>), la <xref ref="enriques-1897-eq-1-quattro" text="custom">(1)</xref> è risolubile ponendo <m>x_1 x_2 x_3 x_4</m> funzioni di tre parametri <m>u\, v\, w</m> e di un radicale quadratico che porta sopra un polinomio (di particolar forma) in <m>u\, v\, w</m>.
+            </p>
+            <p>
+                c) Quando sono risolubili con funzioni razionali (di due parametri) tutte le equazioni in <m>x_1 x_2 x_3</m>
+                <md>
+                    <mrow>f(x_1, x_2, x_3, a x_2 + b x_3 + c) = 0;</mrow>
+                </md>
+                la <xref ref="enriques-1897-eq-1-quattro" text="custom">(1)</xref> può risolversi ponendo <m>x_1 x_2 x_3 x_4</m> funzioni razionali di tre parametri (astrazion fatta dalla condizione d'invertibilità).
+            </p>
+            <p>
+                Nella risoluzione della
+                <md>
+                    <mrow>f(x_1 x_2 x_3 x_4) = 0,</mrow>
+                </md>
+                nei casi precedenti, si ottengono semplificazioni corrispondentemente al fatto che le equazioni in 3 variabili di cui l'enunciato discorre appartengono all' una piutosto che all' altra famiglia.
+            </p>
+            <p>
+                Del resto non è affatto escluso che della nominata equazione <m>f(x_1 x_2 x_3 x_4) = 0</m>, nei casi sopra enunciati, possa ottenersi con diverso
+                <!-- page 5 (PDF 9) -->
+                procedimento una risoluzione più semplice. Gli esempi in proposito che ho considerato provano soltanto questo, che: se tutte le equazioni <m>f(x_1 x_2 x_3 a) = 0</m> sono risolubili con funzioni razionali, non si può, in alcuni casi, risolvere <m>f(x_1 x_2 x_3 x_4) = 0</m> ponendo <m>x_1 x_2 x_3 x_4</m> funzioni razionali di <m>x_4</m> e di due altri parametri <m>u\, v</m>, cone avverrebbe se l'anzidetta risoluzione delle equazioni <m>f(x_1 x_2 x_3 a) = 0</m> si effettuasse razionalmente, o irrazionalmente in modo tale che le irrazionalità numeriche introdotte non venissero a dipendere dal parametro <m>x_4</m>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 4. -->
+        <paragraphs xml:id="enriques-1897-n4">
+            <title>4</title>
+            <p>
+                Nella introduzione che precede le questioni formanti oggetto di questo lavoro sono state esposte diffusamente in una forma puramente algebrica: è infatti l'interesse algebrico che in esse sembra a noi prevalente.
+            </p>
+            <p>
+                Nel corso del lavoro, dovendo ricorrere a procedimenti geometrici, faremo anche uso del linguaggio geometrico. Parleremo dunque della classe delle superficie razionali, e di sotto-classi di questa classe; di irrazionalità da cui può farsi dipendere la rappresentazione piana d'una superficie razionale; diremo che una superficie razionale viene trasformata <em>razionalmente</em> in un' altra data (o razionalmente rappresentata su di essa), ecc ecc in luogo di riferire le anzidette locuzioni alle corrispondenti equazioni.
+            </p>
+            <p>
+                Potremo ancora considerare indifferentemente, in luogo di superficie della spazio ordinario <m>S_3</m>, superficie appartenenti ad iperspazi: ciò corrisponde ad estendere le considerazioni relative ad equazioni <m>f(xyz) = 0</m> a sistemi equivalenti di equazioni tra più variabili.
+            </p>
+        </paragraphs>
+    </section>
+
+    <section xml:id="enriques-1897-famiglie">
+        <title>Distinzione delle superficie razionali in 4 famiglie</title>
+
+        <!-- Original: 5. -->
+        <paragraphs xml:id="enriques-1897-n5">
+            <title>5</title>
+            <p>
+                Sia <m>F</m> una superficie razionale, d'un certo ordine <m>n</m>, in <m>S_3</m>, o in uno spazio più elevato <m>S_r</m> (<m>r > 3</m>). Si dice <em>punto multiplo proprio</em> (o <em>isolato</em>) per <m>F</m>, un punto <m>O</m> di essa tale che la sezione di <m>F</m> con un piano (o iperpiano) per <m>O</m> abbia un genere inferiore a quello della sezione generica.
+            </p>
+            <p>
+                La superficie <m>F</m> può essere trasformata <em>razionalmente</em> in un' altra superficie, ad essa riferita punto per punto, priva di punti multipli propri.
+            </p>
+            <p>
+                Il procedimento che può servire ad effettuare una tale trasformazione è quello che andiamo ad esporre, riservandoci a giustificare subito dopo le affermazioni su cui esso riposa.
+            </p>
+            <p>
+                Ecco dunque il procedimento in parola.
+            </p>
+            <p>
+                Si considerino tutte le varietà <m>V_m</m> di un ordine <m>m</m> assai elevato dello <m>S_r</m> (o <m>S_3</m>) cui <m>F</m> appartiene: <em>i punti multipli propri di <m>F</m> essendo in numero finito</em>, le <m>V_m</m> passanti per essi formano un sistema lineare ampio quanto si vuole (preso <m>m</m> assai grande); questo sistema si lascia
+                <!-- page 6 (PDF 10) -->
+                staccare razionalmente da quello di tutte le <m>V_m</m>. Si riferiscano proiettivamente le sezioni di <m>F</m> colle indicate <m>V_m</m> (considerate come elementi del sistema lineare che esse formano) agli iperpiani di un conveniente <m>S_\varrho</m>, e si trasformi così la <m>F</m> in una nuova superficie <m>F'</m> di cui le sezioni iperpiane rappresentino quindi le nominate sezioni della <m>F</m> colle <m>V_m</m>.
+            </p>
+            <p>
+                Ad ogni punto multiplo proprio di <m>F</m> (punto base pel sistema delle <m>V_m</m>) corrisponde sopra <m>F'</m> una curva (semplice o multipla) e in generale anche un certo numero di punti multipli propri su di esse.
+            </p>
+            <p>
+                La <m>F'</m> non possiede altri punti multipli propri che quelli provenienti nel detto modo dai punti multipli propri di <m>F</m>. Applichiamo ora ad <m>F'</m> una trasformazione analoga a quella fatta subire ad <m>F</m>, ciò che può farsi pure razionalmente. <em>Dopo un numero finito di operazioni il procedimento ha termine</em> e si arriva ad una superficie trasformata di <m>F</m> priva di punti multipli propri.
+            </p>
+            <p>
+                Dobbiamo giustificare le affermazioni sulle quali riposa la validità del procedimento indicato.
+            </p>
+            <p>
+                La cosa è molto facile posto che si tratta d'una superficie <m>F</m> razionale.
+            </p>
+            <p>
+                Rappresentiamola punto per punto sul piano e sia <m>|C|</m> il sistema della immagini delle sue sezioni iperpiane: ad un punto multiplo proprio di <m>F</m> corrisponde sul piano una <em>curva fondamentale propria</em> di <m>|C|</m>, ossia una curva che presenta <em>una</em> condizione alle <m>C</m> che debbono contenerla, e diminuisce il genere delle curve residue. Si può escludere che qualcuna di tali curve sia ridotta all' intorno d'un punto base di <m>|C|</m>; basta per ciò (eventualmente) trasformare <m>|C|</m> in guisa che esso abbia tutti i punti base distinti; ciò è possibile per un noto teorema del sigr Noether<fn xml:id="enriques-1897-fn-noether-werthsysteme"><q>Ueber die singulären Werthsysteme einer algebraischen Function ..</q> <pubtitle>Mathem. Annalen</pubtitle> t. IX e <q>Rationale Ausführung der Operationen . . .</q>, ibid. t. XXIII. Cfr. anche Bertini <q>Sopra alcuni teoremi fondamentali delle curve piane algebriche</q>, <pubtitle>Rendic. Istituto lombardo</pubtitle> 1888.</fn>. Ora una curva fondamentale propria per <m>|C|</m> è egualmente curva fondamentale propria del sistema <m>|mC|</m> multiplo di <m>|C|</m> secondo un qualsiasi intero <m>m</m>, sistema rappresentativo del sistema delle sezioni di <m>F</m> con tutte le <m>V_m</m>.
+            </p>
+            <p>
+                Il procedimento di trasformazione fatto subire alla superficie <m>F</m> si traduce sul piano rappresentativo nel modo seguente:
+            </p>
+            <p>
+                1) si moltiplichi il sistema <m>|C|</m> per un conveniente intero <m>m</m> e si stacchino da esso le curve fondamentali proprie di <m>|C|</m> ed <m>|mC|</m>: perchè questo sia possibile, preso <m>m</m> assai grande, occorre provare che le dette curve sono in numero finito;
+            </p>
+            <p>
+                2) una curva <m>X</m> fondamentale propria per <m>|C|</m> può costituire una o più curve fondamentali proprie per il sistema innanzi costruito
+                <!-- page 7 (PDF 11) -->
+                <md>
+                    <mrow>|C'| = |mC - X - \cdots|;</mrow>
+                </md>
+                in tal caso ciascuna di queste curve fondamentali proprie deve essere staccata da un multiplo conveniente del sistema <m>|C'|</m>: occorre provare che ripetendo convenientemente queste operazioni si arriva ad un sistema privo di curve fondamentali proprie.
+            </p>
+            <p>
+                In definitiva tutto ciò che basta provare per la giustificazione del procedimento sopra indicato è contenuto nella affermazione seguente: si può prendere un multiplo così elevato del sistema <m>|C|</m>, che, estratte da esso una o più volte le curve fondamentali proprie di <m>|C|</m> o le sue parti irriducibili, si ottenga un sistema residuo per cui tali curve o parti irriducibili non sono più fondamentali.
+            </p>
+            <p>
+                Questa affermazione si giustifica per assurdo con un semplice calcolo numerico.
+            </p>
+            <p>
+                Si neghi l'affermazione precedente. Allora da un sistema <m>|mC|</m> multiplo di <m>|C|</m>, si possono sempre estrarre curve fondamentali (proprie) pel sistema, finchè la dimensione del sistema stesso lo permette. Ammettiamo dunque tale ipotesi.
+            </p>
+            <p>
+                Indicato con <m>s</m> l'ordine delle curve piane <m>C</m>, e con <m>h_1, h_2, \ldots h_\sigma</m> le molteplicità dei punti base di <m>|C|</m>, si ha che le dimensione del sistema <m>|mC|</m> <m>m</m>plo di <m>|C|</m> vale (almeno)
+                <md>
+                    <mrow>\frac{ms(ms + 3)}{2} - \Sigma_i \frac{mh_i(mh_i + 1)}{2}</mrow>
+                </md>
+                ossia
+                <md>
+                    <mrow>m^2 \frac{s^2 - \Sigma h_i^2}{2} + m \frac{3s - \Sigma h_i}{2},</mrow>
+                </md>
+                dove
+                <md>
+                    <mrow>s^2 > \Sigma h_i^2.</mrow>
+                </md>
+                Al crescere di <m>m</m> il valore dell' espressione precedente dipende essenzialmente dal 1º termine, il quale diviene (da un certo punto in poi) maggiore di
+                <md>
+                    <mrow>m \frac{3s - \Sigma h_i}{2} + sm.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- The page shows a mark like a diaeresis over the a of "enunciata"; read as a speck. -->
+                Allora, nella ipotesi sopra enunciata, si deve poter estrarre dal sistema <m>|mC|</m> d'ordine <m>sm</m>, <m>sm</m> curve fondamentali proprie; il sistema residuo, per <m>m</m> assai alto, viene ad avere una dimensione quanto si vuole elevata, mentre, l'ordine di ciascuna curva fondamentale di <m>|C|</m> essendo <m>\geq 1</m>, l'ordine di tale sistema residuo sarebbe nullo (o negativo).
+            </p>
+            <p>
+                Tale assurdo prova ciò che sopra è stato enunciato. E rimane quindi stabilito che:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 7 (PDF 11) -->
+        <theorem xml:id="enriques-1897-thm-punti-multipli">
+            <statement>
+                <p>
+                    Ogni superficie razionale può essere trasformata razionalmente in un' altra priva di punti multipli propri.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: 6. -->
+        <paragraphs xml:id="enriques-1897-n6">
+            <title>6</title>
+            <p>
+                Sia <m>F</m> una superficie razionale priva di punti multipli propri, e indichiamone con <m>n</m> l'ordine: possiamo supporre che <m>F</m> sia (o sia stata proiettata da punti esterni) in <m>S_3</m>.
+            </p>
+            <p>
+                <!-- page 8 (PDF 12) -->
+                Supposto che le sezioni piane di <m>F</m> abbiano il genere <m>\pi > 1</m>, consideriano le <m>\infty^{\pi-1}</m> superficie <m>\varphi_{n-3}</m> d'ordine <m>n - 3</m> aggiunte ad <m>F</m>: queste superficie possono essere determinate <em>razionalmente</em> data <m>F</m>, poichè la determinazione di una di esse, passante per <m>\pi - 1</m> punti generici dati, è algebrica e univoca (data <m>F</m>): il problema concreto di assegnare le equazioni delle <m>\varphi_{n-3}</m>, con operazioni di eliminazione, a partire dall' equazione di <m>F</m>, è analogo a quello che il sigr Noether ha risoluto per le curve algebriche piane<fn xml:id="enriques-1897-fn-rationale-ausfuehrung"><q>Rationale Ausführung . . .</q> l. c.</fn>; questo problema a noi, non importa qui di trattare.
+            </p>
+            <p>
+                Accade, in generale (<m>\pi > 3</m>), che le superficie <m>\varphi_{n-3}</m> segano su <m>F</m> (fuori della curva multipla) un sistema lineare di curve irriducibili, <em>semplice</em>, cioè tale che le curve di esso passanti per un punto generico di <m>F</m> non passano in conseguenza per altri punti variabili col primo; in tal caso questo sistema è anche privo di curve fondamentali proprie<fn xml:id="enriques-1897-fn-castelnuovo-genere-zero">Castelnuovo <q>Sulle superficie di genere <em>o</em></q>, <pubtitle>Memorie della Società Italiana delle Scienze</pubtitle>, ser. III, t. X, 1896.</fn>.
+            </p>
+            <p>
+                Allora se riferiamo proiettivamente gli elementi (curve) del sistema (o ciò che è la stesso le <m>\varphi_{n-3}</m>) agli iperpiani <m>S_{\pi-2}</m> di un <m>S_{\pi-1}</m>, si ottiene <em>razionalmente</em> una superficie <m>F'</m> trasformata di <m>F</m>, ancora priva di punti multipli propri.
+            </p>
+            <p>
+                Noi proietteremo (eventualmente) la <m>F'</m> in <m>S_3</m>, e applicheremo ad <m>F'</m> (se è possibile) una trasformazione analoga a quella operata su <m>F</m>, costruendo una nuova superficie <m>F''</m> ecc.
+            </p>
+            <p>
+                Otteniamo razionalmente una serie di superficie, l'una trasformata della precedente col procedimento indicato,
+                <md>
+                    <mrow>F\, F'\, F''\, F''' \ldots:</mrow>
+                </md>
+                si tratta di decidere se il procedimento avrà termine dopo un numero finito di operazioni, e a quale ultima superficie ci condurrà.
+            </p>
+            <p>
+                Per esaminare la questione, supponiamo rappresentata la superficie razionale <m>F</m> sopra un piano, e sia <m>|C|</m> il sistema delle immagini delle sezioni piane di <m>F</m> (immagini aventi un certo ordine <m>m</m>): vediamo di costruire sul piano i successivi sistemi <m>|C'|\, |C''| \ldots</m> rappresentativi (delle sezioni piane) risp. di <m>F'\, F'' \ldots</m>.
+            </p>
+            <p>
+                Tale costruzione si effettua subito, giacchè un teorema noto<fn xml:id="enriques-1897-fn-enriques-ricerche">Enriques <q>Ricerche di Geometria sulle superficie algebriche <mdash/> III, 3 <mdash/></q>, <pubtitle>Memorie dell' Accademia di Torino</pubtitle>, 1893 <mdash/> e <q>Introduzione alla Geometria sopra le superficie algebriche <mdash/> 31 <mdash/></q>, <pubtitle>Memorie della Società Italiana delle Scienze</pubtitle> 1896. Cfr. anche Humbert, <pubtitle>Math. Annalen</pubtitle> Bd. 45, 1895.</fn> ci avverte che <m>|C'|</m> non è altro che il sistema delle curve d'ordine <m>m - 3</m> aggiunte alle <m>C</m>, spogliato eventualmente di parti fisse, ossia
+                <!-- page 9 (PDF 13) -->
+                il <em>sistema aggiunto</em> a <m>|C|</m>: analogamente <m>|C''|</m> è il sistema aggiunto a <m>|C'|</m> ecc.
+            </p>
+            <p>
+                Gli ordini delle curve di tali sistemi decrescono dall' uno all' altro di 3 (almeno), quindi il procedimento di aggiunzione si esaurisce.
+            </p>
+            <p>
+                <!-- The superscript of C and of F, here and below, has the shape of a Greek nu (v / nu unsettled in the conventions). -->
+                L' ultimo sistema aggiunto <m>|C^\nu|</m> (<m>\infty^1</m> almeno) si compone di curve razionali o ellittiche, o di gruppi di curve razionali o ellittiche d'un fascio.
+            </p>
+            <p>
+                Per conseguenza la serie delle superficie
+                <md>
+                    <mrow>F\, F'\, F'' \ldots,</mrow>
+                </md>
+                necessariamente si arresta. Però essa può aver termine o quando ha termine la serie dei successivi sistemi aggiunti a <m>|C|</m>, se questi sistemi sono tutti irriducibili e semplici, o prima. Nel primo caso l'ultima superficie <m>F^\nu</m> della serie è una superficie e sezioni razionali o ellittiche. Per esaminare il secondo caso bisogna domandarci quand' è che il procedimento di aggiunzione applicato nel piano, a partire dal sistema <m>|C|</m> irriducibile, semplice e privo di curve fondamentali proprie, può condurre ad un sistema lineare riducibile, o non semplice. La risposta a tale questione è la seguente<fn xml:id="enriques-1897-fn-piani-doppi">Cfr. l'aggiunta del sigr Castelnuovo alla mia memoria <q>Sui piani doppi di genere uno</q>, <pubtitle>Memorie della Società Italiana delle Scienze</pubtitle>, 1896.</fn>:
+            </p>
+            <p>
+                Nel procedimento di aggiunzione applicato a <m>|C|</m> il primo sistema non più irriducibile, semplice, che può incontrarsi è:
+                <ol marker="a)">
+                    <li>un fascio di curve razionali o un sistema costituito con gruppi di curve di un tal fascio, se il penultimo sistema aggiunto è costituito di curve iperellittiche;</li>
+                    <li>oppure una rete di curve ellittiche (trasformabile in una rete di cubiche con 7 punti base);</li>
+                    <!-- "cure" as printed; a reader's pencil mark in the scan inserts a v. -->
+                    <li>oppure un sistema lineare <m>\infty^3</m> di cure di genere due, trasformabile nel sistema delle sestiche con 8 punti base doppi.</li>
+                </ol>
+            </p>
+            <p>
+                Se ne ricava che se la serie delle superficie
+                <md>
+                    <mrow>F\, F'\, F'' \ldots</mrow>
+                </md>
+                non termina con una superficie a sezioni razionali o ellittiche, essa termina con una superficie a sezioni iperellittiche, oppure con una superficie la cui successiva trasformata (secondo il procedimento indicato) è un piano doppio con quartica limite rappresentato sul piano semplice dalla rete di curve ellittiche, o un cono quadrico doppio con sestica limite rappresentato sul piano semplice dal sistema <m>\infty^3</m> delle curve di genere due.
+            </p>
+            <p>
+                Possiamo dire che negli ultimi due casi il piano o risp. il cono doppio chiudono la serie delle superficie <m>F\, F'\, F'' \ldots</m>, e sono superficie (doppie) trasformate di <m>F</m>, ottenute razionalmente.
+            </p>
+            <p>
+                <!-- page 10 (PDF 14) -->
+                Anzi nel riassumere i resultati stabiliti, possiamo considerare i piani doppi con quartica limite come superficie a sezioni ellittiche (d'ordine 2), e però possiamo enunciare che:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 10 (PDF 14); the words "(d'ordine n ≥ 2)" are printed in roman. -->
+        <theorem xml:id="enriques-1897-thm-quattro-famiglie">
+            <statement>
+                <p>
+                    Le superficie razionali prive di punti multipli propri si distinguono in 4 famiglie secondochè il procedimento d'aggiunzione a partire dalle loro sezioni piane (o iperpiane) conduce a rappresentare la superficie, senza aggiunta di irrazionali numerici:
+                    <ol marker="1)">
+                        <li>sopra una superficie a sezioni razionali,</li>
+                        <li>o sopra una superficie a sezioni ellittiche (d'ordine <m>n \geq 2</m>) che, per <m>n > 2</m>, è priva di punti doppi,</li>
+                        <li>o sopra una superficie a sezioni iperellittiche possedente un fascio razionale di coniche,</li>
+                        <li>o sopra un cono quadrico doppio con sestica di diramazione.</li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            I 4 tipi di superficie qui enumerati possono dunque riguardarsi come tipi a cui si possono sempre ricondurre le superficie razionali con una trasformazione effettuata senza aggiunta di irrazionalità.
+        </p>
+        <p>
+            Procediamo ad esaminare partitamente le irrazionalità da cui dipende la rappresentazione piana delle superficie delle 4 famiglie enumerate.
+        </p>
+    </section>
+
+    <section xml:id="enriques-1897-irrazionalita-famiglie">
+        <title>Le irrazionalità da cui può farsi dipendere la rappresentazione piana delle superficie razionali delle 4 famiglie</title>
+
+        <!-- Original: 7. -->
+        <paragraphs xml:id="enriques-1897-n7">
+            <title>7</title>
+            <p>
+                1ª <em>famiglia.</em> Tipo di questa famiglia sono le superficie a sezioni razionali; dunque (in <m>S_3</m>) il <em>piano</em>, <em>la quadrica</em>, <em>le rigate razionali</em> d'ordine <m>> 2</m>, e la <em>superficie romana di Steiner</em><fn xml:id="enriques-1897-fn-picard">Cfr. Picard <q>Sur les surfaces dont toutes les sections planes sont unicursales</q>, <pubtitle>Crelle's Journal</pubtitle> Bd. C, 1886.</fn> (del 4º ordine con un punto triplo ecc).
+            </p>
+            <p>
+                Per rappresentare una quadrica sul piano basta la proiezione da un suo punto, e la determinazione di un punto della quadrica esige l'estrazione d'un radicale quadratico.
+            </p>
+            <p>
+                Una rigata razionale d'ordine <m>> 2</m> si può rappresentare sul piano, riferendo proiettivamente gli elementi (generatrici) del suo fascio di rette alle rette d'un fascio nel piano, e proiettando da un qualsiasi asse ciascuna generatrice sulla retta corrispondente del detto piano. La prima operazione esige in sostanza la rappresentazione punto per punto d'una sezione piana della rigata sopra una retta, ossia la rappresentazione sulla retta d'una curva razionale; essa si effettua dunque razionalmente o estraendo un radicale quadratico<fn xml:id="enriques-1897-fn-noether-lc">Noether, l. c. <pubtitle>Mathem. Annalen</pubtitle> Bd. III.</fn>.
+            </p>
+            <p>
+                Infine la superficie di Steiner si rappresenta sul piano razionalmente con proiezione dal punto triplo.
+            </p>
+            <p>
+                <!-- page 11 (PDF 15) -->
+                In conclusione, dunque:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 11 (PDF 15) -->
+        <theorem xml:id="enriques-1897-thm-prima-famiglia">
+            <statement>
+                <p>
+                    Le superficie razionali della 1ª famiglia si possono rappresentare sul piano estraendo (al più) un radicale quadratico.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: 8. -->
+        <paragraphs xml:id="enriques-1897-n8">
+            <title>8</title>
+            <p>
+                2ª <em>famiglia.</em> Tipo di questa famiglia sono le superficie razionali a sezioni ellittiche: possiamo (razionalmente) renderle normali in uno spazio assai elevato; esse divengono allora superficie (non rigate) d'un certo ordine <m>n</m> in <m>S_n</m>, dove <m>9 \geq n \geq 2</m>. Tali superficie sono state studiate dal sigr Del Pezzo<fn xml:id="enriques-1897-fn-del-pezzo"><q>Sulle superficie dello nº ordine immerse nello spazio ad <m>n</m> dimensioni</q>, <pubtitle>Circolo Matematico di Palermo</pubtitle>, t. I. Cfr. anche il mio lavoro nei <pubtitle>Mathem. Annalen</pubtitle> Bd. 46.</fn>.
+            </p>
+            <p>
+                Dobbiamo analizzarle partitamente a seconda del loro ordine <m>n</m>.
+            </p>
+            <p>
+                a) <m>n = 2</m>, <q>piano doppio con quartica di diramazione</q>.
+            </p>
+            <p>
+                La sua rappresentazione sul piano semplice è stata data dal Clebsch<fn xml:id="enriques-1897-fn-clebsch-zusammenhang"><q>Ueber den Zusammenhang . . .</q>, <pubtitle>Mathem. Annalen</pubtitle> Bd. III.</fn>. L'equazione da cui tale rappresentazione dipende è quella che serve a separare le tangenti doppie della quartica, vale a dire è l'equazione per la bisezione dell' argomento delle funzioni abeliane di genere 3.
+            </p>
+            <p>
+                b) <m>n = 3</m>, <q>superficie cubica</q>.
+            </p>
+            <p>
+                Essa si rappresenta sul piano doppio con quartica limite per proiezione da un suo punto: la determinazione di un suo punto importa la risoluzione di un' equazione del 3º grado, ossia l'estrazione d'un radicale quadratico e d'un radicale cubico.
+            </p>
+            <p>
+                Dopo ciò la rappresentazione della superficie sul piano semplice può effettuarsi mediante la risoluzione dell' equazione delle tangenti doppie alla quartica limite del piano doppio, semplificata però in questo caso perchè della nominata equazione è data una radice (è data la tangente doppia della quartica sezione del piano tangente alla superficie cubica nel centro di proiezione scelto)<fn xml:id="enriques-1897-fn-schlaefli">Il consueto modo di Schläfli per rappresentare la superficie cubica sul piano conduce a risolvere <em>l'equazione delle</em> 27 <em>rette</em> della superficie, equazione studiata dai sigi Klein e Burkhardt, e da loro risoluta.</fn>.
+            </p>
+            <p>
+                c) <m>n = 4</m>, <q>superficie del 4º ordine <m>F_4</m> normale in <m>S_4</m>, che, per proiezione da un punto esterno, dà una superficie del 4º ordine di <m>S_3</m> dotata di conica doppia</q>.
+            </p>
+            <p>
+                La superficie viene rappresentata sul piano doppio con quartica limite per proiezione da un punto della conica doppia: la determinazione di un tal punto esige (al più) l'estrazione d'un radicale quadratico; dopo ciò la questione di rappresentare la superficie sul piano semplice è ricondotta al caso a), dove però la relativa equazione appare semplificata essendo data una coppia di tangenti doppie alla quartica limite; è noto, anzi che la nominata equazione si riduce ad un' equazione di
+                <!-- page 12 (PDF 16) -->
+                5º grado e all' estrazione di 4 radicali quadratici: infatti tale circostanza è rappresentata geometricamente dal fatto che la costruzione di due rette sghembe sopra una superficie cubica <m>F_3</m> di cui è data una retta <m>r</m>, dipende dalla separazione dei 5 piani tritangenti alla <m>F_3</m> passanti per <m>r</m> ecc.
+            </p>
+            <p>
+                d) <m>n = 5</m> <q>superficie <m>F_5</m> del 5º ordine normale in <m>S_5</m></q>.
+            </p>
+            <p>
+                Questa superficie <m>F_5</m> si può rappresentare sul piano razionalmente. Basta procedere nel seguente modo.
+            </p>
+            <p>
+                Si proietti la <m>F_5</m> da punti esterni in <m>S_3</m>: la superficie proiezione, del 5º ordine, possiede una curva doppia del 5º ordine dotata di punto triplo (triplo per la superficie)<fn xml:id="enriques-1897-fn-caporali">Cfr. Clebsch, Cremona e soprattutto Caporali <q>Sulle superficie del 5º ordine dotota di una curva doppia del 5º ordine</q>, <pubtitle>Annali di Matematica</pubtitle>, <!-- printed "s" with a superscript "e" -->se II, t. 7.</fn>. A questo punto triplo corrisponde su <m>F_5</m> una terna di punti che viene così determinata razionalmente: si seghi ora <m>F_5</m> con un <m>S_3</m> passante per i 3 punti della terna nominata, costruiremo in tal modo razionalmente su <m>F_5</m> una coppia di punti. Proiettiamo <m>F_5</m> dalla coppia di punti in <m>S_3</m>: la superficie proiezione è una superficie cubica su cui è data (razionalmente) una coppia di rette sghembe; ora questa superficie cubica (e quindi <m>F_5</m>) si rappresenta sul piano razionalmente, col noto procedimento del sigr Schläfli, usando della congruenza lineare di rette che ha come direttrici le rette della coppia nominata.
+            </p>
+            <p>
+                e) <m>n = 6</m>, <q>superficie <m>F_6</m> del 6º ordine in <m>S_6</m></q>.
+            </p>
+            <p>
+                Per rappresentarla sul piano basta fissarne un punto <m>O</m>, proiettarla dal piano tangente in esso sopra una quadrica, e quindi proiettare la quadrica da un suo punto che può essere fissato razionalmente come immagine di un punto infinitamente vicino ad <m>O</m> sulla superficie obiettiva.
+            </p>
+            <p>
+                Vediamo da che si può far dipendere la determinazione di un punto della superficie <m>F_6</m> di <m>S_5</m>.
+            </p>
+            <p>
+                Basta evidentemente determinare su <m>F_6</m> una retta.
+            </p>
+            <p>
+                Ora (e ciò che si afferma qui vien subito verificato esaminando la rappresentazione piana di <m>F_6</m> col sistema delle cubiche per 3 punti base, non in linea retta) sopra <m>F_6</m> vi sono 6 rette le quali si distribuiscono in due terne; quelle di una terna sono incidenti a quelle dell' altra e sghembe fra loro. Dunque l'equazione del 6º grado da cui dipende la separazione delle 6 rette su <m>F_6</m> si spezza in due equazioni del 3º grado (corrispondenti alle due terne) separabili coll' estrazione d'un radicale quadratico.
+            </p>
+            <p>
+                Mediante la risoluzione di equazioni siffatte si può quindi rappresentare la <m>F_6</m> sul piano.
+            </p>
+            <p>
+                f) <m>n = 7</m>, <q>superficie <m>F_7</m> del 7º ordine in <m>S_7</m></q>.
+            </p>
+            <p>
+                <!-- page 13 (PDF 17) -->
+                La <m>F_7</m> (come risulta dalla sua rappresentazione piana) contiene 3 rette; due sghembe fra loro e l'altra incidente ad esse: da quest' ultima retta (che è costruibile razionalmente) la <m>F_7</m> vien proiettata in una superficie di Veronese di <m>S_5</m>, e quindi da punti esterni sulla superficie di Steiner in <m>S_3</m>; dunque (<!-- printed "v" with a superscript "i" -->vi a)), la <m>F_7</m> si può rappresentare sul piano razionalmente.
+            </p>
+            <p>
+                g) <m>n = 8</m>, <q>superficie <m>F_8</m> dell' 8º ordine in <m>S_8</m></q>.
+            </p>
+            <p>
+                Vi sono due tipi di superficie <m>F_8</m>: la superficie rappresentabile sul piano col sistema delle cubiche con un punto base, e quella rappresentabile col sistema delle quartiche con due punti base doppi: ambedue possono rappresentarsi sul piano razionalmente.
+            </p>
+            <p>
+                <!-- "di" is followed by a speck like an apostrophe; "S_8" after F_7 is as printed. -->
+                Invero la <m>F_8</m> di 1ª specie possiede una retta da cui viene proiettata in una rigata del 5º ordine di <m>S_5</m>, la quale si rappresenta sul piano razionalmente. Invece la <m>F_8</m> di 2ª specie possiede una rete di quartiche dotata di un punto base semplice, e da questo punto viene proiettata nella <m>F_7</m> di <m>S_8</m> che, come abbiam visto, si rappresenta sul piano razionalmente.
+            </p>
+            <p>
+                h) <m>n = 9</m>, <q>superficie <m>F_9</m> del 9º ordine in <m>S_9</m></q>.
+            </p>
+            <p>
+                La rappresentazione piana della <m>F_9</m> può farsi dipendere dalla determinazione di un suo punto, dal quale le <m>F_9</m> vien proiettata su una <m>F_8</m> di <m>S_8</m>.
+            </p>
+            <p>
+                Vediamo come si può determinare un punto della <m>F_9</m> risolvendo soltanto un' equazione di 4º e una di 3º grado, mentre a priori apparirebbe soltanto la possibilità di far dipendere la determinazione di un punto di <m>F_9</m> dalla risoluzione di un' equazione di 9º grado.
+            </p>
+            <p>
+                Notiamo per questo che la relazione tra una cubica e la sua hessiana nel piano (rappresentativo di <m>F_9</m>), si rispecchia in una relazione per la quale ad ogni sezione iperpiana di <m>F_9</m> corrisponde un' altra sezione iperpiana, razionalmente determinabile, che chiameremo la hessiana della prima.
+            </p>
+            <p>
+                Ora fra le sezioni iperpiane di <m>F_9</m>, che sono curve ellittiche, si distinguono quelle equianarmoniche: le sezione hessiana corrispondente ad una sezione equianarmonica di <m>F_9</m> si spezza in 3 cubiche secantisi due a due in <em>un</em> punto. In un fascio di sezioni iperpiane di <m>F_9</m> ve ne sono 4 equianarmoniche: se ne può determinare <em>una</em> risolvendo una equazione dal 4º grado; dopo ciò si potranno separare i 3 punti doppi della sua curva hessiana su <m>F_9</m> (spezzata in 3 cubiche) risolvendo un' equazione del 3º grado: dunque colla risoluzione delle menzionate equazioni di 4º e 3º grado (che importano l'estrazione di radicali quadratici e cubici) si può determinare un punto di <m>F_9</m> e quindi rappresentare la <m>F_9</m> sul piano.
+            </p>
+            <p>
+                Riassumendo i resultati ottenuti avremo il seguente enunciato:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, pages 13-14 (PDF 17-18), followed by a second italic paragraph -->
+        <theorem xml:id="enriques-1897-thm-seconda-famiglia">
+            <statement>
+                <p>
+                    Le superficie razionali della 2ª famiglio si possono rappresentare senza introdurre irrazionalità
+                    <!-- page 14 (PDF 18) -->
+                    <ol marker="1)">
+                        <li>sopra il piano semplice,</li>
+                        <li>o sopra il piano doppio con quartica di diramazione,</li>
+                        <li>o sopra la superficie cubica di <m>S_3</m>,</li>
+                        <!-- The words in brackets are printed in roman. -->
+                        <li>o sopra la superficie del 4º ordine con conica doppia di <m>S_3</m> (o ciò, che è lo stesso, sulla superficie normale del 4º ordine in <m>S_4</m> di cui questa è proiezione),</li>
+                        <li>o sopra la superficie del 6º ordine a sezioni ellittiche di <m>S_6</m>,</li>
+                        <li>o sopra la superficie del 9º ordine a sezioni ellittiche di <m>S_9</m>.</li>
+                    </ol>
+                </p>
+                <p>
+                    La rappresentazione piana di queste superficie razionali della 2ª famiglia si può sempre ottenere estraendo radicali quadratici e cubici e risolvendo un' equazione per la bisezione delle funzioni abeliane di genere 3.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: "Osservazione." (italic run-in head), page 14 (PDF 18). The remark is taken to end before "Deduciamo:"'s statement. -->
+        <remark xml:id="enriques-1897-osservazione">
+            <p>
+                Sia data una superficie <m>F</m> e sopra di esse una rete di curve ellittiche. Allora (seguendo il sigr Castelnuovo)<fn xml:id="enriques-1897-fn-castelnuovo-iperellittiche"><q>Sulle superficie algebriche che contengono una rete di curve iperellittiche</q>, <pubtitle>Rendic. Accad. dei Lincei</pubtitle>, 1894.</fn> si può rappresentare la <m>F</m> sopra una involuzione del piano, nel modo seguente.
+            </p>
+            <p>
+                Si prenda su <m>F</m> un punto <m>O</m> e si considerino le curve (ellittiche) <m>C</m> della rete passanti per <m>O</m>: esse formano un fascio razionale. Indicando con <m>n</m> l'ordine delle nominate curve <m>C</m>, resta determinata su ciascuna <m>C</m> una serie completa <m>g_n^n</m>: la serie segata sulla <m>C</m> dai piani (o iperpiani) del suo spazio, resa completa. Il punto <m>O</m> contato <m>n - 1</m> volte dà luogo ad <em>un</em> gruppo della <m>g_n^n</m> che ha un punto residuo <m>O'</m> Variando la <m>C</m> nel fascio, <m>O'</m> descrive su <m>F</m> una curva razionale <m>K</m> coordinata ad <m>O</m>.
+            </p>
+            <p>
+                Prendiano ora un punto <m>O'</m> sulla <m>K</m>; la curva razionale <m>K'</m> ad esso coordinata su <m>F</m>, descriverà una serie razionale <m>\infty^1</m>. Possiamo far corrispondere le curve della serie alle rette d'un fascio nel piano, riferendo queste rette ai punti della <m>K</m>: ciò si effettua razionalmente, perchè la <m>K</m> (pel modo di costruzione) è già rappresentata sopra il fascio delle curve <m>C</m> per <m>O</m>, e quindi sui fascio delle tangenti (ad esse e) ad <m>F</m> in <m>O</m>. Dopo ciò possiamo riferire punto per punto ciascuna <m>K'</m> alla corrispondente retta del fascio nel piano; anche ciò si effettua (in modo analogo) razionalmente. Ne risulta una rappresentazione della <m>F</m> sopra una involuzione dal piano, rappresentazione costruita razionalmente appena è dato il punto <m>O</m> di <m>F</m>.
+            </p>
+            <p>
+                Deduciamo:
+            </p>
+        </remark>
+
+        <!-- Original: unnumbered statement in italics, page 14 (PDF 18); "(al più)" is printed in roman. -->
+        <theorem xml:id="enriques-1897-thm-involuzione">
+            <statement>
+                <p>
+                    Una superficie razionale della 2ª famiglia può essere rappresentata sopra una involuzione piana coll' introduzione delle sole irrazionalità occorrenti a fissarne un punto; ossia coll' estrazione di radicali qaadratici e cubici (al più).
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Vale a dire:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, pages 14-15 (PDF 18-19) -->
+        <corollary xml:id="enriques-1897-cor-non-invertibili">
+            <statement>
+                <p>
+                    Un' equazione della 2ª famiglia può essere risoluta con funzioni razionali non invertibili mediante la sola estrazione di radicali quadratici
+                    <!-- page 15 (PDF 19) -->
+                    e cubici: le irrazionalità superiori, di cui si è discorso, compariscono solo quando si voglia una risoluzione di essa con funzioni razionali invertibili.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: 9. -->
+        <paragraphs xml:id="enriques-1897-n9">
+            <title>9</title>
+            <p>
+                3ª <em>famiglia.</em> Tipo di questa famiglia sono le superficie, a sezioni iperellittiche, contenenti un fascio lineare di coniche.
+            </p>
+            <p>
+                La rappresentazione piana di tali superficie è stata data dal sigr Noether<fn xml:id="enriques-1897-fn-noether-lc-2">l. c. <pubtitle>Mathem. Annalen</pubtitle> Bd. III.</fn> il quale ha dimostrato l'esistenza di una curva unisecante le coniche del fascio sopra la superficie, curva da cui dipende (razionalmente) la menzionata rappresentazione.
+            </p>
+            <p>
+                Per vedere da quali irrazionalità si possa far dipendere la costruzione della unisecante e quindi la rappresentazione della superficie basterà estendere ciò che Clebsch<fn xml:id="enriques-1897-fn-clebsch-abbildung"><q>Ueber die Abbildung algebraischer Flächen . . .</q>, <pubtitle>Mathem. Annalen</pubtitle> Bd. I; <q>Ueber den Zusammenhang . . .</q>, ibid. Bd. III.</fn> ha fatto per la superficie del 4º ordine con retta doppia. Procediamo dunque nel modo seguente. Cominciamo dal riferire proiettivamente gli elementi (coniche) del fascio sulla superficie, alle rette di un fascio nel piano: tale riferimento di un ente razionale ad un fascio di raggi, esige (al più) l'estrazione di un radicale quadratico. Dopo ciò proiettiamo (da un punto del suo piano) ciascuna conica sulla corrispondente retta: con questa costruzione (effettuabile razionalmente) si rappresenta la data superficie sopra un piano doppio con curva di diramazione <m>C_{2n}</m>, d'un certo ordine <m>2n</m>, dotata di un punto <m>(2n-2)</m>plo <m>O</m>.
+            </p>
+            <p>
+                Una curva, sopra la superficie, unisecante le coniche del fascio, dà nel piano una curva d'un certo ordine <m>m</m>, avente il punto <m>O</m> come <m>(m-1)</m>plo, e tangente, ovunque la incontra, alla <m>C_{2n}</m>.
+            </p>
+            <p>
+                Per <m>m = 2n - 2</m> possiamo risolvere il problema della determinazione di una <m>F_m</m> siffatta, colla estrazione di radicali quadratici e la risoluzione di un' equazione per la bisezione delle funzioni iperellittiche inerenti a <m>C_{2n}</m>. Supponiamo qui, dapprima, che <m>C_{2n}</m> sia irriducibile; denotiamo con <m>p</m> il genere di essa curva. Si prendano su <m>C_{2n}</m> <m>n - 1</m> punti generici che possono determinarsi (con altrettante estrazioni di radicali quadratici) sopra <m>n - 1</m> rette uscenti da <m>O</m>. Allora (come è noto) vi sono <m>2^{2p}</m> curve <m>C_{2n-2}</m>, d'ordine <m>2n - 2</m>, aggiunte a <m>C_{2n}</m> che toccano <m>C_{2n}</m> negli <m>n - 1</m> punti assegnati ed altrove in <m>p</m> punti: la separazione di queste <m>C_{2n-2}</m> dipende appunto dalla risoluzione di un' equazione per la bisezione degli argomenti delle funzioni abeliane (iperellittiche) inerenti a <m>C_{2n}</m><fn xml:id="enriques-1897-fn-clebsch-gordan">Cfr. Clebsch e Gordan <q><pubtitle>Theorie der Abel'schen Functionen</pubtitle>, S. 265</q>. L'equazione, come è noto, si riduce ad una equazione di grado <m>2p + 2</m> e all' estrazione di radicali quadratici. Questo fatto fondamentale risale a Riemann. Cfr. a questo proposito vari lavori nei <pubtitle>Mathematische Annalen</pubtitle>, di Weber (Bd. 13), Noether (Bde. 14, 16), e, per <m>p = 2</m>, di Burkhardt (Bd. 35).</fn>.
+            </p>
+            <p>
+                <!-- page 16 (PDF 20) -->
+                Lievi modificazioni occorrono pel caso che <m>C_{2n}</m> sia riducibile. In tal caso lo spezzamento di <m>C_{2n}</m> può supporsi consistere soltanto nello staccarsi da essa di un certo numero <m>h</m> di rette distinte per <m>O</m>, in guisa che la residua curva <m>C_{2n-h}</m> sia irriducibile ad abbia <m>O</m> come punto <m>(2n-h-2)</m>plo: invero nella curva di diramazione d'un piano doppio si può sempre contare una volta sola (al più) le componenti multiple, e d'altra parte se da <m>C_{2n}</m> si staccasse una curva unisecante le rette per <m>O</m> (fuori di <m>O</m>) tale curva fornirebbe già sopra la data superficie una unisecante delle coniche del fascio ivi considerato.
+            </p>
+            <p>
+                <!-- The first C_{2n-h} of this paragraph is printed upright. -->
+                Denoteremo ora con <m>p</m> il genere di <m>C_{2n-h}</m>. Ciò posto si prenda su ciascuna delle <m>h</m> rette per <m>O</m> facenti parte di <m>C_{2n}</m>, una delle due intersezioni con <m>C_{2n-h}</m>; si hanno così <m>h</m> punti di <m>C_{2n-h}</m>: ulteriormente si fissino (come innanzi) su <m>C_{2n-h}</m>, <m>n - 1 - h</m> punti, e si considerino le curve <m>C_{2n-h-2}</m> d'ordine <m>2n - h - 2</m> aggiunte a <m>C_{2n-h}</m> che passano per questi <m>n - 1 - h</m> punti e toccano ivi la <m>C_{2n-h}</m>, e che passano inoltre (semplicemente) per gli <m>h</m> punti prima nominati: queste <m>C_{2n-h-2}</m> segano su <m>C_{2n-h}</m> una serie <m>g_{2p}^p</m>; fra esse vi sono <m>2^{2p}</m> <m>C_{2n-h-2}</m> che toccano (fuori dei punti fissati) la <m>C_{2n-h}</m> in <m>p</m> punti; tali curve toccano, ovunque la incontrano, la <m>C_{2n}</m> di diramazione del piano doppio. La loro determinazione dipende dalla risoluzione di un' equazione per la bisezione degli argomenti delle funzioni iperellittiche inerenti a <m>C_{2n-h}</m>.
+            </p>
+            <p>
+                Come abbiamo innanzi accennato, una curva unisecante le rette per <m>O</m> (fuori di <m>O</m>) e tangente alla <m>C_{2n}</m> di diramazione dal piano doppio ovunque la incontra, rappresenta due curve unisecanti le coniche del fascio sopra la data superficie <m>F</m>, curve staccabili coll' estrazione di un radicale quadratico. Data una di queste curve unisecanti si può rappresentare la superficie <m>F</m> sul piano, proiettando ogni conica di <m>F</m> sopra una retta del suo piano dal punto della nominata unisecante posto sopra la conica.
+            </p>
+            <p>
+                Concludiamo che:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 16 (PDF 20); "(qualsiasi)" is printed in roman. -->
+        <theorem xml:id="enriques-1897-thm-terza-famiglia">
+            <statement>
+                <p>
+                    Le superficie razionali della 3ª famiglia si possono rappresentare sul piano coll' estrazione di radicali quadratici e la risoluzione di un' equazione per la bisezione degli argomenti delle funzioni iperellittiche di genere (qualsiasi) <m>p</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: 10. -->
+        <paragraphs xml:id="enriques-1897-n10">
+            <title>10</title>
+            <p>
+                4ª <em>famiglia.</em> Tipo di questa famiglia è il cono quadrico doppio con sestica di diramazione (genere 4).
+            </p>
+            <p>
+                Questo cono quadrico doppio si riduce (per proiezione da un suo punto) al piano doppio con sestica di diramazione dotata di due punti tripli infinitamente vicini: la rappresentazione di questo piano doppio sul piano semplice è dovuta al sigr Noether<fn xml:id="enriques-1897-fn-noether-ebenentransformationen"><q>Ueber die ein-zweideutigen Ebenentransformationen</q>, <pubtitle>Sitzungsberichte der physik. medicin. Soc. zu Erlangen</pubtitle>, 1878, 14. Januar.</fn> che l'ha ottenuta
+                <!-- page 17 (PDF 21) -->
+                mediante la determinazione delle cubiche aggiunte alla sestica, che la toccano ovunque la incontrano, cubiche spezzate nella retta dei due punti tripli e in una conica per essi. Veramente il sigr Noether (l. c. p. 85) nota soltanto come data <em>una</em> tal conica tritangente alla detta sestica il piano doppio dato si riconduce al piano doppio con quartica limite; ma se in luogo di una sola, vengono date più, <m>\varrho > 1</m>, convenienti coniche tritangenti, il piano doppio si può ricondurre (razionalmente) ad una superficie a sezioni ellittiche d'ordine <m>\varrho + 1</m>, e quindi (p. e. per <m>\varrho = 4</m>) rappresentarsi razionalmente sul piano semplice. Dunque la rappresentazione sul piano semplice del cono quadrico doppio con sestica di diramazione di genere 4, si può ottenere determinando i piani tritangenti alla nominata sestica. Perciò <em>il problema della rappresentazione piana delle superficie della</em> 4ª <em>famiglia si può ridurre alla risoluzione dell' equazione per la bisezione degli argomenti delle funzioni abeliane di genere</em> 4 inerenti alla sestica, equazione da cui dipende la separazione dei <m>2^3(2^4 - 1)</m> piani tritangenti alla sestica stessa<fn xml:id="enriques-1897-fn-clebsch-gordan-264">Cfr. Clebsch e Gordan, <q><pubtitle>Theorie der Abel'schen Functionen</pubtitle></q> S. 264; Weber, <pubtitle>Math. Ann.</pubtitle> 13, Noether ibid. 28, 33; Schottky, <pubtitle>Crelle's Journal</pubtitle> 103.</fn>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 11. -->
+        <paragraphs xml:id="enriques-1897-n11">
+            <title>11</title>
+            <p>
+                Riassumendo:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 17 (PDF 21); the two cases are set as indented lines without labels. -->
+        <theorem xml:id="enriques-1897-thm-riassunto">
+            <statement>
+                <p>
+                    La rappresentazione piana delle superficie razionali si può far dipendere, oltrechè da operazioni razionali e dall' estrazione di radicali quadratici e cubici, dalla risoluzione di una delle equazioni per la bisezione degli argomenti
+                    <ul marker="">
+                        <li>delle funzioni abeliane di genere 3 o 4,</li>
+                        <li>o delle funzioni iperellittiche di genere <m>p</m> (<m>= 1, 2, \ldots</m>).</li>
+                    </ul>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <section xml:id="enriques-1897-applicazioni">
+        <title>Applicazioni alle varietà con un sistema lineare di superficie razionali</title>
+
+        <!-- Original: 12. -->
+        <paragraphs xml:id="enriques-1897-n12">
+            <title>12</title>
+            <p>
+                I resultati ottenuti innanzi permettono una applicazione immediata alle varietà algebriche <m>V</m> (di tre dimensioni) che posseggono un <em>fascio</em> di superficie razionali, cioè un sistema di superficie razionali siffatto che per ogni punto della varietà passi <em>una</em> superficie del sistema.
+            </p>
+            <p>
+                Ci limiteremo al caso più notevole in cui il fascio (considerato come un ente <m>\infty^1</m> di cui le superficie sono gli elementi) sia razionale. Possiamo allora riferire proiettivamente gli elementi (superficie) del fascio su <m>V</m> agli iperpiani (<m>S_3</m>) passanti per un piano fisso di <m>S_4</m> (o agli iperpiani d'un fascio in uno spazio più elevato) e rappresentare ciascuna superficie su una superficie del corrispondente iperpiano; <em>purchè questa operazione si compia razionalmente</em> si otterrà una trasformazione birazionale facente passare dalla data varietà ad una varietà avente come sezioni iperpiane di un fascio le superficie costruite: questa trasformazione risulterebbe invece irrazionale, se nell' eseguire l'operazione precedente comparissero delle irrazionalità numeriche, giacchè, al
+                <!-- page 18 (PDF 22) -->
+                variare della superficie nel dato fascio su <m>V</m>, queste irrazionalità verrebbero a dipendere da un parametro.
+            </p>
+            <p>
+                Ciò posto esaminiamo partitamente i 4 casi che si ottengono corrispondentemente alle 4 famiglie cui le superficie del fascio su <m>V</m> possono appartenere.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 13. -->
+        <paragraphs xml:id="enriques-1897-n13">
+            <title>13</title>
+            <p>
+                a) Se le dette superficie appartengono alla 1ª famiglia, si può anzitutto trasformare <m>V</m> in una varietà <m>W</m> di <m>S_4</m> le cui sezioni iperpiane d'un fascio sieno a sezioni razionali: ciascuna di queste superficie <m>F</m> si può rappresentare <em>razionalmente</em> sul piano appena se ne sia determinato un punto. Si otterrà dunque la rappresentazione di <m>W</m> sopra <m>S_3</m>, rappresentando le dette superficie <m>F</m> risp. sopra i piani per una retta in <m>S_3</m>, purchè si costruisca su <m>W</m> una curva unisecante le <m>F</m>.
+            </p>
+            <p>
+                Ora una tale curva esiste sempre: infatti si seghi <m>W</m> con un iperpiano generico; questo iperpiano sega le <m>F</m> secondo curve razionali formanti un fascio razionale sulla superficie <m>\varphi</m> sezione di <m>W</m> coll' iperpiano; come il sigr Noether<fn xml:id="enriques-1897-fn-noether-lc-3">l. c. <pubtitle>Mathem. Annalen</pubtitle> Bd. III.</fn> ha dimostrato esiste sempre una curva unisecante quelle del fascio su <m>\varphi</m>, questa curva sega in <em>un</em> punto le <m>F</m>. Risulta così provato che:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 18 (PDF 22); "(di tre dimensioni)" is printed in roman. -->
+        <theorem xml:id="enriques-1897-thm-varieta-prima">
+            <statement>
+                <p>
+                    Le varietà (di tre dimensioni) contenenti un fascio razionale di superficie razionali della 1ª famiglia si possono rappresentare punto per punto su <m>S_3</m>, rappresentando le nominate superficie sui piani per una retta in <m>S_3</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: 14. -->
+        <paragraphs xml:id="enriques-1897-n14">
+            <title>14</title>
+            <p>
+                b) Si abbia una varietà <m>V</m> con un fascio razionale di superficie razionali della 2ª famiglia: si può supporre che la varietà sia in <m>S_4</m>, e le superficie del fascio sieno le sezioni iperpiane per un piano fisso, e sieno superficie <m>F</m> a sezioni ellittiche di un certo ordine <m>n \leq 9</m> (incluso il caso <m>n = 2</m> in cui la <m>V</m> si riduce ad un <m>S_3</m> doppio con superficie limite d'un certo ordine <m>2m</m> dotata di retta <m>(2m - 4)</m> pla). Per <m>n = 5</m> o per <m>n = 7, 8</m> la <m>V</m> si può rappresentare su <m>S_3</m> rappresentando punto per punto le <m>F</m> sopra i piani d'un fascio.
+            </p>
+            <p>
+                Per <m>n = 4</m> si può rappresentare ciascuna <m>F</m> sopra un piano doppio con quartica limite, razionalmente, appena si sia determinato un punto della conica doppia di <m>F</m>: ora le coniche doppie delle superficie <m>F</m> formano una superficie su cui si può costruire una unisecante di quelle coniche<fn xml:id="enriques-1897-fn-noether-lc-4">Noether l. c.</fn> (se le dette coniche sono spezzate la affermazione vale ancora); dunque per <m>n = 4</m> si può sempre rappresentare la varietà <m>V</m> sullo <m>S_3</m> doppio con superficie di diramazione d'un certo ordine <m>2m</m> dotata di retta <m>(2m - 4)</m> pla.
+            </p>
+            <p>
+                Concludiamo che:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 19 (PDF 23) -->
+        <theorem xml:id="enriques-1897-thm-varieta-seconda">
+            <statement>
+                <p>
+                    <!-- page 19 (PDF 23) -->
+                    Una varietà <m>V</m> con un fascio di superficie razionali <m>F</m> della 2ª famiglia si può rappresentare
+                    <ol marker="1)">
+                        <li>sopra le <m>S_3</m> in modo che le <m>F</m> vengano rappresentate sui piani d'un fascio;</li>
+                        <li>o sopra lo <m>S_3</m> doppio con superficie di diramazione d'un certo ordine <m>2m</m> dotata di retta <m>(2m - 4)</m> pla, rappresentando le <m>F</m> sui piani doppi per questa retta (dotati di quartica limite);</li>
+                        <li>o sopra una varietà di un certo ordine <m>m</m> in <m>S_4</m>, dotata di piano <m>(m - 3)</m> plo, rappresentando le <m>F</m> sulle superficie cubiche sezioni della varietà cogli iperpiani pel detto piano;</li>
+                        <li>o sopra una varietà di <m>S_4</m> possedente un fascio di superficie sezioni del 6º ordine a curve sezioni ellittiche, immagini delle <m>F</m>;</li>
+                        <li>o sopra una varietà di <m>S_4</m> possedente un fascio di superficie sezioni del 9º ordine a curve sezioni ellittiche, immagini delle <m>F</m>.</li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Se vi è su <m>V</m> una curva unisecante le <m>F</m>, la <m>V</m> nei casi 4), 5) si può rappresentare nel modo 1) sullo <m>S_3</m> semplice, e nel caso 3) si può rappresentare nel modo 2) sopra uno <m>S_3</m> doppio con superficie di diramazione d'un certo ordine <m>2m</m> dotata di retta <m>(2m - 4)</m> pla.
+        </p>
+        <p>
+            Infatti le superficie razionali a sezioni ellittiche degli ordini 6 e 9 si possono rappresentare sopra un piano razionalmente dato un loro punto; mentre, dato un punto di una superficie cubica, questa vien proiettata da esso sul piano doppio con quartica limite.
+        </p>
+        <p>
+            È dubbio se tali riduzioni possono ottenersi in generale. Certo è soltanto che i casi 2) e 3) dell' enunciato non possono sempre ridursi al caso 1). Per convincersene basta considerare il fascio generale di superficie cubiche di <m>S_3</m>, e riconoscere (come è facile) che non è possibile trasformarlo in un fascio di piani mediante una trasformazione cremoniana.
+        </p>
+
+        <!-- Original: 15. -->
+        <paragraphs xml:id="enriques-1897-n15">
+            <title>15</title>
+            <p>
+                <!-- The statement is printed in italics, run into the numbered paragraph after "c)"; it is kept as em rather than a theorem block, since it begins the paragraph's sentence. -->
+                c) <em>Una varietà <m>V</m> con un fascio di superficie razionali della</em> 3ª <em>famiglia si può rappresentare sopra una varietà contenente una congruenza</em> (<em>d'indice</em> 1) <em>di coniche</em> (cioè un sistema <m>\infty^2</m> di coniche tale che per un punto ne passi una): la congruenza sarà razionale se è razionale il fascio delle superficie considerate.
+            </p>
+            <p>
+                La dimostrazione dell' enunciato è immediata posto che già sappiamo potersi trasformare ogni superficie della 3ª famiglia, razionalmente, in una superficie con un fascio di coniche; basta notare che una serie di fasci di coniche appartenenti alle superficie d'un fascio dà appunto luogo ad una congruenza (d'indice 1).
+            </p>
+            <p>
+                Come corollario si ha subito:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 19 (PDF 23) -->
+        <corollary xml:id="enriques-1897-cor-varieta-terza">
+            <statement>
+                <p>
+                    Una varietà <m>V</m> con un fascio razionale di superficie razionali della 3ª famiglia si può rappresentare sopra lo <m>S_3</m> doppio con superficie di diramazione d'un certo ordine <m>2n</m> dotata di punto <m>(2n - 2)</m> plo.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Omettiamo la ovvia dimostrazione.
+        </p>
+
+        <!-- Original: "Digressione." (italic run-in head), page 20 (PDF 24) -->
+        <paragraphs xml:id="enriques-1897-digressione">
+            <title>Digressione</title>
+            <p>
+                <!-- page 20 (PDF 24) -->
+                Notiamo piuttosto un' altra forma (alquanto più comprensiva) che si può dare facilmente ai resultati precedenti:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 20 (PDF 24); "(d'indice 1)" is printed partly in roman -->
+        <theorem xml:id="enriques-1897-thm-congruenza">
+            <statement>
+                <p>
+                    Una varietà <m>V</m> che contenga una congruenza (d'indice 1) di curve razionali, si può trasformare in una varietà con una congruenza di coniche.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Questo teorema appare come una diretta estensione del teorema del sigr Noether relativo alle superficie con un fascio di curve razionali (l. c.), e si può dimostrare collo stesso procedimento, generalizzato. È da notarsi che le coniche della congruenza su <m>V</m> possono essere riferite alle rette d'un cono di <m>S_4</m> (o, in particolare d'una stella di <m>S_3</m>) se esiste su <m>V</m> una superficie che le seghi in <em>un</em> punto: una tale superficie esiste sempre se le dette curve sono d'ordine dispari (cfr. Noether l. c.); ma nel caso opposto non esiste sempre, neppure se la congruenza è razionale: infatti si hanno esempi in proposito relativi alle congruenze di coniche di <m>S_3</m>, di cui il sigr Montesano ha assegnato i tipi irriducibili per trasformazioni birazionali<fn xml:id="enriques-1897-fn-montesano">Montesano <q>Su i varii tipi di congruenze lineari di coniche dello spazio</q>, <pubtitle>Rendic. dell' Accad. di Napoli</pubtitle> 1895.</fn>.
+        </p>
+        <p>
+            Un corollario della precedente osservazione ci permette di affermare che:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, page 20 (PDF 24); "(d'indice 1)" is printed in roman -->
+        <corollary xml:id="enriques-1897-cor-stella">
+            <statement>
+                <p>
+                    Una congruenza (d'indice 1) di curve razionali d'ordine dispari in <m>S_3</m> si può sempre trasformare birazionalmente in una stella di rette.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: 16. -->
+        <paragraphs xml:id="enriques-1897-n16">
+            <title>16</title>
+            <p>
+                d) Si abbia una varietà <m>V</m> con un fascio razionale di superficie razionali <m>F</m> della 4ª famiglia: la <m>V</m> si può trasformare in una varietà doppia <m>W</m> riferendo le <m>F</m> ai coni quadrici doppi con sestica limite, d'un fascio: siccome questo fascio è razionale si può costruire una curva unisecante i detti coni quadrici (cfr. <xref ref="enriques-1897-n13" text="custom">nº 13</xref>); si può quindi proiettare ciascun cono quadrico doppio dal punto della curva unisecante che gli appartiene, sopra un piano doppio con sestica limite dotata di due punti tripli infinitamente vicini. Così si perviene al resultato:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 20 (PDF 24); "(congiunti da una retta (2n - 6) pla)" is printed in roman -->
+        <theorem xml:id="enriques-1897-thm-varieta-quarta">
+            <statement>
+                <p>
+                    Una varietà <m>V</m> con un fascio razionale di superficie razionali della 4ª famiglia si può rappresentare sopra lo <m>S_3</m> doppio dotato di superficie di diramazione d'un certo ordine <m>2n</m> con due punti <m>(2n - 3)</m> pli infinitamente vicini (congiunti da una retta <m>(2n - 6)</m> pla).
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: 17. -->
+        <paragraphs xml:id="enriques-1897-n17">
+            <title>17</title>
+            <p>
+                Si abbia una varietà <m>V</m> (algebrica, di tre dimensioni) contenente una <em>rete</em> di superficie razionali <m>F</m>; cioè un sistema <m>\infty^2</m> di esse, tale che per due punti generici di <m>V</m> ne passi <em>una</em> (sistema necessariamente razionale, essendo sottintesa la irriducibilità delle <m>F</m><fn xml:id="enriques-1897-fn-enriques-linearita">Enriques <q>Una questione sulla linearità ecc.</q>, <pubtitle>Rendic dell' Accad. dei Lincei</pubtitle> 1893.</fn>). Le <m>F</m> passanti per un punto generico di <m>V</m> formano un fascio razionale: il punto base del fascio tien luogo di una curva unisecante le <m>F</m>. Per
+                <!-- page 21 (PDF 25) -->
+                conseguenza ricordando i resultati ottenuti per le varietà con un fascio di superficie razionali, possedenti una unisecante, si avrà:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 21 (PDF 25); "(congiunti da una retta (2n - 6) pla)" is printed in roman -->
+        <theorem xml:id="enriques-1897-thm-rete">
+            <statement>
+                <p>
+                    Una varietà <m>V</m> con una rete di superficie razionali può sempre essere rappresentata
+                    <ol marker="1)">
+                        <li>sopra lo <m>S_3</m> semplice,</li>
+                        <li>o sopra lo <m>S_3</m> doppio con superficie di diramazione d'un certo ordine <m>2n</m> con retta <m>(2n - 4)</m> pla,</li>
+                        <li>o sopra lo <m>S_3</m> doppio con superficie di diramazione d'un certo ordine <m>2n</m> dotata di punto <m>(2n - 2)</m> plo,</li>
+                        <li>o sopra lo <m>S_3</m> doppio con superficie di diramazione d'un certo ordine <m>2n</m> dotata di due punti <m>(2n - 3)</m> pli (congiunti da una retta <m>(2n - 6)</m> pla).</li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Nel caso 2) si può rappresentare la <m>V</m> sopra una involuzione di <m>S_3</m> (cfr. <xref ref="enriques-1897-n8" text="custom">nº 8</xref>) ossia risolvere con funzioni razionali non invertibili di tre parametri, l'equazione della <m>V</m>.
+        </p>
+        <p>
+            Un resultato analogo si ottiene anche nei casi 3) e 4), col procedimento che andiamo ad indicare, sotto le condizioni che dal procedimento stesso appariranno necessarie.
+        </p>
+        <p>
+            Ragioniamo come se le superficie razionali <m>F</m> della rete su <m>V</m> sieno tutte prive di punti multipli propri: non è questa una restrizione che introduciamo, perchè, se tale ipotesi non fosse verificata, sarebbe facile di mostrare come si possa trasformare <m>V</m> in modo che contemporaneamente tutte le <m>F</m> della rete perdano i loro punti multipli propri.
+        </p>
+        <p>
+            Ciò posto, col procedimento di aggiunzione esposto si può (nei casi 3), 4) che stiamo considerando) costruire razionalmente sopra ciascuna <m>F</m> un fascio (ultimo aggiunto) di curve <m>C</m>, fascio di curve razionali (3)), o fascio di curve ellittiche aggiunto al sistema <m>\infty^3</m> di curve di genere due (4)).
+        </p>
+        <p>
+            Poniamoci nel caso 3) e supponiamo che le intersezioni delle superficie <m>F</m> (due a due) non si compongano delle curve razionali <m>C</m>, sopra nominate. Allora le curve <m>C</m> su <m>V</m> sono <m>\infty^3</m>: le <m>C</m> per un punto <m>O</m> di <m>V</m> formano una serie <m>\infty^1</m> razionale, essendovi una <m>C</m> sopra ogni <m>F</m> pel punto <m>O</m>, visto che le <m>F</m> per <m>O</m> formano un fascio razionale: tracciamo sopra una <m>F</m> una qualsiasi curva razionale <m>K</m>; le <m>\infty^2</m> <m>C</m> che si appoggiano a <m>K</m> in un punto formano una serie razionale <m>\infty^2</m> e (essendo la <m>K</m> arbitraria) invadono tutta la varietà <m>V</m>:
+        </p>
+        <p>
+            possiamo far corrispondere agli elementi <m>C</m> della detta serie razionale <m>\infty^3</m>, le rette d'nna stella in <m>S_3</m>, e rappresentare ciascuna <m>C</m> sulla corrispondente retta, ciò che si effettua razionalmente avendosi sopra ogni <m>C</m> <em>un</em> punto<fn xml:id="enriques-1897-fn-noether-lc-5">Noether l. c.</fn>, il punto in cui essa <m>C</m> si appoggia alla <m>K</m>. Così si viene a far corrispondere ad ogni punto di <m>S_3</m> <em>un</em> punto di <m>V_3</m>.
+        </p>
+        <p>
+            <!-- page 22 (PDF 26) -->
+            Poniamoci invece nel caso 4) e supponiamo che le intersezioni delle <m>F</m> due a due, non si compongano delle curve ellittiche <m>C</m>. Queste <m>C</m> sono dunque <m>\infty^3</m>, e le <m>\infty^1</m> <m>C</m> passanti per un punto <m>O</m> di <m>V</m> formano una serie razionale. Sopra ogni <m>C</m> per <m>O</m> si può costruire razionalmente un punto <m>A</m> residuo di <m>O</m> contato <m>n - 1</m> volte rispetto alle serie <m>g_n^n</m> determinata su <m>C</m> dagli iperpiani dello spazio cui essa appartiene: variando <m>C</m> per <m>O</m> il punto <m>A</m> descrive una curva razionale <m>K_0</m>.
+        </p>
+        <p>
+            Ad ogni punto <m>A</m> di <m>K_0</m> corrisponde analogamente una curva razionale <m>K_A</m> e l'insieme di queste curve costituisce una superficie <m>\varphi</m> su <m>V</m>, che si può riferire, razionalmente, ad una involuzione sopra un piano.
+        </p>
+        <p>
+            È facile costruire una serie <m>\infty^1</m> razionale di superficie <m>\varphi</m> su <m>V</m>; basta far variare il punto <m>O</m> sopra una curva razionale su <m>V</m> (p. e. appartenente ad una <m>F</m>): allora se si fan corrispondere gli elementi <m>\varphi</m> della serie ai piani d'un fascio in <m>S_3</m>, e si rappresenta ciascuna <m>\varphi</m> sopra una involuzione appartenente al piano omologo (operazione che si compie razionalmente), si sarà in definitiva rappresentato <m>V</m> sopra una involuzione di <m>S_3</m>.
+        </p>
+        <p>
+            Concludiamo:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, page 22 (PDF 26); "un" in the last line is letter-spaced -->
+        <theorem xml:id="enriques-1897-thm-rete-involuzione">
+            <statement>
+                <p>
+                    Se una varietà <m>V</m> contiene una rete di superficie razionali di cui le mutue intersezioni variabili non si compongono di curve razionali o ellittiche, la <m>V</m> può essere rappresentata sopra una involuzione di <m>S_3</m>, in modo che ad ogni punto di <m>S_3</m> corrisponda <em>un</em> punto di <m>V</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: 18. -->
+        <paragraphs xml:id="enriques-1897-n18">
+            <title>18</title>
+            <p>
+                Il precedente teorema dà luogo ad un corollario relativo alle varietà <m>V</m> possedenti un sistema lineare <m>\infty^3</m> di superficie razionali <m>F</m>, le cui intersezioni, due a due, sieno irriducibili. In questo caso se le intersezioni di due <m>F</m> sono razionali o ellittiche si ha sopra ciascuna <m>F</m> una rete di curve razionali o ellittiche (segata dalle altre <m>F</m>) onde ciascuna <m>F</m> può essere riferita, razionalmente, ad una superficie razionale della 1ª o 2ª famiglia e quindi ad una involuzione piana.
+            </p>
+            <p>
+                Abbiamo dunque:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 22 (PDF 26) -->
+        <corollary xml:id="enriques-1897-cor-sistema-lineare">
+            <statement>
+                <p>
+                    Una varietà contenente un sistema lineare <m>\infty^3</m> di superficie razionali ad intersezioni variabili irriducibili può essere rappresentata sopra una involuzione di <m>S_3</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: 19. -->
+        <paragraphs xml:id="enriques-1897-n19">
+            <title>19</title>
+            <p>
+                Tutti gli enunciati precedenti possono essere tradotti sotto forma algebrica, come nell' <xref ref="enriques-1897-introduzione" text="custom">introduzione</xref>.
+            </p>
+            <p>
+                Per averne l'espressione più semplice, giova supporre la <m>V</m> in <m>S_4</m>, e supporre che le superficie razionali formanti il fascio, o la rete, o il sistema lineare <m>\infty^3</m>, su <m>V</m>, sieno sezioni iperpiane di essa. Allora si può prendere risp. come fascio, rete, sistema <m>\infty^3</m> degli iperpiani secanti, il fascio
+                <md>
+                    <mrow>x_4 = a,</mrow>
+                </md>
+                o la rete
+                <!-- page 23 (PDF 27) -->
+                <md>
+                    <mrow>x_4 = a x_3 + b,</mrow>
+                </md>
+                o la stella
+                <md>
+                    <mrow>x_4 = a x_1 + b x_2 + c</mrow>
+                </md>
+                dove <m>a</m>, <m>b</m>, <m>c</m> sono parametri. È inutile ripetere quì gli enunciati che si trovano nell' <xref ref="enriques-1897-introduzione" text="custom">introduzione</xref>. Ci limitiamo a notare che, relativamente all' ultimo caso, si può sopprimere in esso la condizione di irriducibilità delle mutue intersezioni delle <m>\infty^3</m> superficie razionali (segate su <m>V</m> dagli iperpiani d'una stella), giacchè tali intersezioni possono esser riducibili soltanto se la <m>V</m> è un cono (razionale). Pertanto siamo condotti ad enunciare il resultato:
+            </p>
+        </paragraphs>
+
+        <!-- Original: unnumbered statement in italics, page 23 (PDF 27); "(dove a, b, c sono parametri fissi)" and "(fatta astrazione dalla condizione di invertibilità)" are printed in roman -->
+        <theorem xml:id="enriques-1897-thm-equazione-quattro">
+            <statement>
+                <p>
+                    Si abbia una equazione
+                    <md>
+                        <mrow>f(x_1, x_2, x_3, x_4) = 0,</mrow>
+                    </md>
+                    e si supponga che tutte le equazioni
+                    <md>
+                        <!-- The first argument is printed "x" without a subscript. -->
+                        <mrow>f(x, x_2, x_3,\ a x_1 + b x_2 + c x_3) = 0</mrow>
+                    </md>
+                    (dove <m>a</m>, <m>b</m>, <m>c</m> sono parametri fissi) sieno risolubili ponendo <m>x_1 x_2 x_3</m> funzioni razionali di due parametri; allora la equazione
+                    <md>
+                        <mrow>f(x_1, x_2, x_3, x_4) = 0</mrow>
+                    </md>
+                    si può risolvere ponendo <m>x_1 x_2 x_3 x_4</m> funzioni razionali di tre parametri (fatta astrazione dalla condizione di invertibilità).
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Come caso particolare desumeremo la possibilità di risolvere con funzioni razionali di 3 parametri: l'equazione generale del 3º grado in 4 variabili (resultato cui il sigr Noether è giunto direttamente nel modo più semplice); l'equazione
+            <md>
+                <mrow>x_4^2 = f_4(x_1 x_2 x_3)</mrow>
+            </md>
+            dove <m>f</m> è un polinomio generale del 4º grado; l'equazione
+            <md>
+                <mrow>x_4^2 = f(x_1 x_2 x_3)</mrow>
+            </md>
+            dove <m>f</m> è un polinomio di 6º grado che posto <m>= 0</m> rappresenta una superficie del 6º ordine con due rette triple infinitamente vicine ecc. Ma le risoluzioni ottenute di tali equazioni sono tutte risoluzioni con funzioni razionali (di 3 parametri) non invertibili. Se, in altro modo, si possano risolvere le predette equazioni con funzioni razionali invertibili (di 3 parametri), è una questione che rimane tuttora insoluta.
+        </p>
+        <!-- End of the article, page 23 (PDF 27). -->
+    </section>
 </chapter>
