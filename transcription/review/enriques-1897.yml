@@ -1,0 +1,66 @@
+entry: enriques-1897
+decisions:
+  - pdf_page: 5
+    where: "byline, after the author's name"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "new rule: the page prints 'Di Federigo Enriques a Bologna.'; the chapter's author element holds the name only, and the full byline with its place is kept in the comment above it, as the transcription already does. Rule added to conventions.md (Structure, Byline, PDF 5)."
+  - pdf_page: 6
+    where: "§ 1, 'ponendo in uua medesima sotto-classe'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page really prints 'uua' (turned n); the misprint is kept as printed"
+  - pdf_page: 7
+    where: "§ 2, II), quotation 'da quali irrazionalità ... (supposta possibile)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "the quotation encloses the display f(xyz) = 0, which a q element cannot hold; lq/rq are the PreTeXt way, and the file says so in a comment"
+  - pdf_page: 9
+    where: "§ 3, 'Gli esempi in proposito che ho considerato'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints 'ho' (Italian 'I have'), which is right; 'bo' would make no sense"
+  - pdf_page: 11
+    where: "§ 5, 'essendo ≥ 1' (also PDF 14, 16)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "new rule: the page prints ≥ with a single bar, which \\geq renders; rule added to conventions.md (≥ / ≤, PDF 11, 22)"
+  - pdf_page: 13
+    where: "§ 6, 'L' ultimo sistema aggiunto |C^ν|' and 'l'ultima superficie F^ν'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "both superscripts have the heavy v shape with the curved right stroke the conventions give for ν, and an index ν is the usual choice for the last adjoint; either letter would name the same index, so the sense does not depend on it. Kept as ν with the existing comment. The book-wide v / ν rule stays open: this low-resolution page gives no Latin italic v of the same size to compare it with, and the zoom command could not be run in this session."
+  - pdf_page: 20
+    where: "§ 9, 'Concludiamo che:' (also PDF 22, 26)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints 'Concludiamo' correctly; 'coneludiamo' is OCR damage elsewhere, not here"
+  - pdf_page: 22
+    where: "§ 14, 'n ≤ 9'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints ≤ with a single bar, written \\leq; covered by the new ≥ / ≤ rule in conventions.md"
+  - pdf_page: 25
+    where: "§ 17, 'le rette d'nna stella in S_3'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page really prints 'd'nna'; the misprint is kept as printed"
+summary: "None of the findings needed a change to the transcription. The 'words' the checks flagged are either correct Italian or misprints that really are on the page; the quotation and byline markup are right under PreTeXt's rules; and the ν superscripts and ≥/≤ match the scan. Two book-wide rules were added to conventions.md: the ≥/≤ glyphs and the byline. The v / ν convention stays open."
