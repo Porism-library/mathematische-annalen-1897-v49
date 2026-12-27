@@ -1,8 +1,657 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bouwman-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 24 (PDF 28) -->
     <title>Die Plücker'schen Zahlen der Abweichungscurve</title>
+    <!-- Byline as printed: "Von W. Bouwman in Schiedam (Holland)." (name in small capitals) -->
     <author>W. Bouwman</author>
-    <p>
-        Not yet transcribed (printed pages 24-38).
-    </p>
+
+    <!-- Original: 1. -->
+    <section xml:id="bouwman-1897-section-1">
+        <title/>
+        <p>
+            <!-- The footnote *) is printed on the title, where PreTeXt allows none: hung on the first words of the article. -->
+            Die Form<fn xml:id="bouwman-1897-fn-1">W. Bouwman, Dissert. Groningen 1896.</fn> einer Curve <m>C^n</m> in der Nähe eines Punktes <m>A</m> wird durch den Krümmungskreis bestimmt. Die Untersuchung dieser Form erhält eine Ausdehnung durch die Betrachtung der vier- und fünfpunktig berührenden Kegelschnitte und der Abweichungsaxen<fn xml:id="bouwman-1897-fn-2">Salmon: <pubtitle>Analytische Geometrie der höheren ebenen Curven</pubtitle>, § 386. Zweite Auflage.</fn>. Ebenso schliesst sich an die Entwundene der Curve <m>C^n</m> der Ort der Mittelpunkte dieser fünfpunktig berührenden Kegelschnitte, die wir <em>Abweichungskegelschnitte</em> nennen, an. In den folgenden Zeilen werden wir die Plücker'schen Zahlen dieser <q><em>Abweichungscurve</em></q> zu bestimmen versuchen, zuerst auf geometrischem Wege. Nachher werden die erhaltenen Formeln auf analytischem Wege sich als völlig richtig bewähren.
+        </p>
+        <p>
+            Für die geometrischen Betrachtungen setzen wir die Aufgabe also in projective Form:
+        </p>
+        <p>
+            Die Plücker'schen Zahlen des Ortes <m>\Delta</m> der Pole einer Geraden <m>l</m> in Bezug auf die Abweichungskegelschnitte der gegebenen Curve <m>C^n</m> zu bestimmen.
+        </p>
+        <p>
+            Der Ort <m>\Delta</m> wird die Abweichungscurve, wenn die Gerade <m>l</m> ins Unendliche rückt.
+        </p>
+        <p>
+            Zuerst bemerken wir, dass die Curven <m>C^n</m> und <m>\Delta</m> dasselbe Geschlecht haben, weil sie sich eindeutig entsprechen. Denn in jedem Punkte der Curve <m>C^n</m> ist ein Abweichungskegelschnitt bestimmt und somit ein Pol der Geraden <m>l</m> und umgekehrt.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="bouwman-1897-section-2">
+        <title/>
+        <p>
+            Wie die Normalen einer Curve die Entwundene einhüllen, ebenso ist <m>\Delta</m> die Enveloppe der Geraden, welche die Punkte der Curve <m>C^n</m> mit den zugehörigen Polen verbinden. Dies zu beweisen ist
+            <!-- page 25 (PDF 29) -->
+            leicht. Sei <m>a</m> (<xref ref="bouwman-1897-figure-1" text="custom">Fig. 1</xref>) die Tangente der Curve in <m>A</m>, und ziehen wir durch den Durchschnittspunkt der geraden Linien <m>a</m> und <m>l</m> eine unendlich wenig von <m>a</m> abweichende Gerade <m>a_1</m>, welche mit der Curve <m>C^n</m> unter andern die zwei in der Nähe von <m>A</m> liegenden Punkte 1 und 4 gemein hat. Zwei Durchschnittspunkte 2 und 3 von <m>a</m> und <m>C^n</m> sind in <m>A</m> zusammengefallen. Die vier Punkte 1, 2, 3, 4 dürfen als vier auf einander folgende Punkte der Curve <m>C^n</m> betrachtet werden; die Abweichungskegelschnitte (01234) und (12345) haben dieselben gemein. Wenn nun <m>P'</m> der vierte harmonische Punkt ist zu <m>P</m> in Bezug auf die Punkte 1 und 4, so ist die Gerade <m>\overline{AP'}</m> oder <m>l'</m> die Polargerade von <m>P</m> in Bezug auf die Kegelschnitte (01234) und (12345). Weil <m>P</m> auf <m>l</m> liegt, liegen die zwei Pole der Geraden <m>l</m> auf <m>l'</m>, m. a. W. die Tangente der Curve <m>\Delta</m> geht durch den zugehörigen Punkt <m>A</m> der Curve <m>C^n</m>.
+        </p>
+        <!-- Original: Fig. 1. (set beside the paragraph above) -->
+        <figure xml:id="bouwman-1897-figure-1">
+            <caption/>
+            <image source="bouwman-1897-figure-1" width="40%">
+                <description><p>A horizontal line <m>l</m> at the top, with the point <m>P</m> on it. Two nearly vertical lines run down from <m>P</m>: <m>a</m>, the tangent at <m>A</m>, and <m>a_1</m>. A curve rises through <m>A</m> (where the points 2 and 3 coincide), meets <m>a_1</m> at 1 above and at 4 below. A slanting line <m>l'</m> passes through <m>A</m> and meets <m>a_1</m> at <m>P'</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Wir dürfen somit auch sagen, dass <m>\Delta</m> die Enveloppe ist der Polargeraden der Punkte <m>P</m> von <m>l</m> in Bezug auf die betreffenden Abweichungskegelschnitte. Diese Geraden sind auch die reciproken Polargeraden von <m>l</m> in Bezug auf die Schaaren, welche durch zwei auf einander folgende als Büschel zweiter Classe betrachtete Kegelschnitte bestimmt werden. Es leuchtet ein, dass der Dualismus nicht ein völliger ist.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="bouwman-1897-section-3">
+        <title/>
+        <p>
+            Fassen wir jetzt die Singularitäten der Curve <m>\Delta</m> und zwar die Spitzen und Inflexionen ins Auge. Diese können nicht anders entstehen als:
+            <ol marker="I)">
+                <li>
+                    <p>
+                        aus den Punkten der Curve <m>C^n</m>, in denen sechspunktige Berührung mit einem Abweichungskegelschnitt stattfindet, also aus den sextactischen Punkten<fn xml:id="bouwman-1897-fn-3">Halphen, Recherche etc. <pubtitle>Journal de Math. pures et appliquées</pubtitle>, Série III, Tome II, p. 257.</fn>;
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <!-- page 26 (PDF 30) -->
+                        aus den singulären Punkten von <m>C^n</m>, wo die Abweichungskegelschnitte zerfallen;
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        aus den Durchschnittspunkten von <m>l</m> und <m>C^n</m>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            In einem gewöhnlichen Doppelpunkte der Curve <m>C^n</m> z. B. verhält jeder Ast sich als ob der andere nicht da wäre.
+        </p>
+        <!-- The original prints here a centred bold heading over articles 4 to 6. Articles 1-3 and 15-24 belong to no such group, so it cannot be a division; it is kept as a paragraph in its place, between article 3 and article 4. -->
+        <p>
+            A. Nicht auf <m>l</m> liegende Punkte von <m>C^n</m>.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="bouwman-1897-section-4">
+        <title/>
+        <p>
+            <em>Sextactischer Punkt</em> <m>S</m>. Der Kegelschnitt (12345) hat auch den Punkt 6 mit <m>C^n</m> gemein, der Kegelschnitt (23456) geht auch durch den Punkt 1. Die Kegelschnitte (12345, 6) und (1, 23456) fallen zusammen. Die zwei Pole von <m>l</m> fallen deshalb auch unbedingt zusammen: es entsteht eine Spitze der Curve <m>\Delta</m>.
+        </p>
+        <p>
+            Die drei Kegelschnitte (12345, 6), (1, 23456) und (34567) haben die vier Punkte 3, 4, 5, 6 gemein, folglich liegen die drei Pole der Geraden <m>l</m> auf der Rückkehrtangente von <m>\Delta</m>.
+        </p>
+        <p>
+            Diese Spitze zeigt also keine höhere Singularität.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="bouwman-1897-section-5">
+        <title/>
+        <p>
+            <em>Inflexion</em> <m>B</m>. (<xref ref="bouwman-1897-figure-2" text="custom">Fig. 2</xref>). Auf der Inflexionstangente <m>b</m> liegen drei auf einander folgende Punkte 3, 4, 5 der Curve <m>C^n</m>. Die drei Kegelschnitte <m>(12\overline{345})</m>, <m>(2\overline{345}6)</m> und <m>(\overline{345}67)</m> zerfallen respective in
+            <md>
+                <mrow>b \text{ und die Gerade } \overline{12},</mrow>
+                <mrow>b \text{ und die Gerade } \overline{26},</mrow>
+                <mrow>b \text{ und die Gerade } \overline{67}.</mrow>
+            </md>
+            <!-- page 27 (PDF 31) -->
+            Dies sind jedesmal zwei unendlich wenig verschiedene Geraden, deren Durchschnittspunkt auf <m>l</m> liegt und dem Punkte <m>B</m> unendlich nahe ist. Diese drei Durchschnittspunkte sind die drei Pole von <m>l</m>, so dass <m>\Delta</m> eine mit <m>B</m> zusammenfallende Inflexion erhält, welche <m>b</m> als Inflexionstangente hat.
+        </p>
+        <!-- Original: Fig. 2. (printed on PDF 30 between "Die drei" and "Kegelschnitte") -->
+        <figure xml:id="bouwman-1897-figure-2">
+            <caption/>
+            <image source="bouwman-1897-figure-2" width="70%">
+                <description><p>A horizontal line <m>b</m>, the inflexional tangent. A curve descends from upper left to lower right, crossing <m>b</m> at its point of inflexion, with seven marked points 1 to 7 on it: 1 and 2 above <m>b</m> on the left, 3, 4, 5 close together on <m>b</m>, 6 and 7 below on the right. Dotted lines join 1 and 2, 2 and 6, and 6 and 7, each crossing <m>b</m> near the inflexion, where small crosses mark the intersections.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="bouwman-1897-section-6">
+        <title/>
+        <p>
+            <em>Spitze</em> <m>K</m>. Wir fassen vollkommen umgekehrt wie bei der Inflexion den Abweichungskegelschnitt als einen Büschel zweiter Classe auf, der fünf auf einander folgende Tangenten mit der Curve <m>C^n</m> gemein hat. Es gehen durch <m>K</m> drei auf einander folgende Tangenten <m>3'</m>, <m>4'</m>, <m>5'</m> der Curve <m>C^n</m>. Die drei Büschel <m>(1'2'\underline{3'4'5'})</m>, <m>(2'\underline{3'4'5'}6')</m>, <m>(\underline{3'4'5'}6'7')</m> zerfallen respective in
+            <md>
+                <mrow>\text{den Büschel erster Classe } K \text{ und den Büschel erster Classe } \underline{1'2'},</mrow>
+                <mrow>\text{den Büschel erster Classe } K \text{ und den Büschel erster Classe } \underline{2'6'},</mrow>
+                <mrow>\text{den Büschel erster Classe } K \text{ und den Büschel erster Classe } \underline{6'7'}.</mrow>
+            </md>
+            Die drei Polargeraden der drei betreffenden auf den Geraden <m>l</m> liegenden Punkte in Bezug auf diese drei degenerirten Büschel sind die drei Geraden, welche <m>K</m> verbinden mit den drei Durchschnittspunkten <m>\underline{1'2'}</m>, <m>\underline{2'6'}</m>, <m>\underline{6'7'}</m>. Diese drei Verbindungsgeraden weichen unendlich wenig von der Rückkehrtangente <m>k</m> der Classe <m>C^n</m> ab. Folglich erhält <m>\Delta</m> eine Spitze, die mit <m>K</m> zusammenfällt und <m>k</m> als Tangente hat.
+        </p>
+        <!-- The original prints here a centred bold heading over articles 7 to 14; kept as a paragraph in its place, as heading A above. -->
+        <p>
+            B. Punkte auf der Geraden <m>l</m>.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="bouwman-1897-section-7">
+        <title/>
+        <p>
+            Sei <m>A</m> (<xref ref="bouwman-1897-figure-3" text="custom">Fig. 3</xref>) ein gewöhnlicher Durchschnittspunkt von <m>l</m> und <m>C^n</m>. Wir ziehen in <m>A</m> die Tangente <m>a</m>. Zwei Durchschnittspunkte 3, 4 von <m>a</m> und <m>C^n</m> sind in <m>A</m> zusammengefallen. Durch den folgenden Punkt 5 der Curve <m>C^n</m> ziehen wir die Gerade <m>a'</m> so, dass die in der Nähe von <m>A</m> liegenden Durchschnittspunkte 5 und 2 von <m>a'</m> und <m>C^n</m> harmonisch getrennt sind von den Durchschnittspunkten <m>M'</m> und <m>M</m> von <m>a'</m> mit <m>l</m> und <m>a</m>. Dies ist leicht auszuführen mit Hilfe der Geraden <m>\overline{A2}</m>. Es ist dann einleuchtend, dass die Pole der zwei Kegelschnitte (12345) und (23456) in <m>M</m> unbedingt zusammenfallen. Also ist <m>M</m> eine Spitze von <m>\Delta</m>.
+        </p>
+        <!-- Original: Fig. 3. (set beside the paragraph above) -->
+        <figure xml:id="bouwman-1897-figure-3">
+            <caption/>
+            <image source="bouwman-1897-figure-3" width="35%">
+                <description><p>Two lines <m>a</m> and <m>a'</m> run down steeply from the point <m>M</m> at the top. A curve passes from 1 at the upper right through 2 (on <m>a'</m>) and <m>A</m> (where the points 3 and 4 coincide, on <m>a</m>) to 5 at the lower right (on <m>a'</m>). A slanting line <m>l</m> passes through <m>A</m> and meets <m>a'</m> at <m>M'</m>. Dotted lines join 2 to <m>A</m> and <m>A</m> to 5.</p></description>
+            </image>
+        </figure>
+        <p>
+            <!-- page 28 (PDF 32) -->
+            Die vier Kegelschnitte (01234), (12345), (23456), (34567) haben die Punkte 3, 4 gemein, d. h. eine Tangente und den Contactpunkt. Folglich liegen die vier betreffenden Pole auf der Tangente <m>a</m> dem Punkte <m>M</m> unendlich nahe. Deshalb schneidet die Rückkehrtangente <m>a</m> die Curve <m>\Delta</m> in <m>M</m> in vier auf einander folgenden Punkten, von denen zwei unbedingt zusammenfallen. Folglich ist <m>M</m> eine Knotenspitze und somit einer Spitze, einer Inflexion, einem Doppelpunkt und einer Doppeltangente äquivalent (<xref ref="bouwman-1897-figure-5" text="custom">Fig. 5</xref>).
+        </p>
+        <p>
+            Die nachstehende Beweisführung gewährt denselben Erfolg. Die vier Geraden, welche die vier Punkte <m>M(M_2, M_3, M_4, M_5)</m> mit den vier Punkten 2, 3, 4, 5 (<xref ref="bouwman-1897-figure-4" text="custom">Fig. 4</xref>) verbinden, wo die vier betreffenden Kegelschnitte die Curve <m>C^n</m> berühren, sind vier auf einander folgende Tangenten der Curve <m>\Delta</m>. Man darf sie als durch <m>M</m> gehend betrachten, weil die Abweichungen davon höherer Ordnung sind. Deshalb hat <m>M</m>
+            <!-- page 29 (PDF 33) -->
+            vier auf einander folgende Tangenten mit <m>\Delta</m> gemein, von denen zwei, die Verbindungsgeraden des Punktes <m>M</m> mit 3 und 4, unbedingt zusammenfallen. Also zeigt <m>M</m> die Kennzeichen einer Knotenspitze.
+        </p>
+        <!-- Original: Fig. 4. (PDF 32, between "Die" and "vier Geraden") -->
+        <figure xml:id="bouwman-1897-figure-4">
+            <caption/>
+            <image source="bouwman-1897-figure-4" width="70%">
+                <description><p>On the left, an arch of a curve with the points 5, 4, 3, 2 on it from left to right, 4 and 3 together at the top, where a nearly horizontal tangent touches it; a steep line <m>l</m> crosses the arch near 4 and 3. Lines run from 5, from 4 and 3, and from 2 to the right, where they meet near four points marked <m>M_2</m>, <m>M_3</m>, <m>M_4</m>, <m>M_5</m>, crowded together. Two arcs below on the right rise towards these points.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Fig. 5 (PDF 32, between "folgende" and "Tangenten der Curve") -->
+        <figure xml:id="bouwman-1897-figure-5">
+            <caption/>
+            <image source="bouwman-1897-figure-5" width="65%">
+                <description><p>A knotted cusp (Knotenspitze): a curve comes down from the upper left, passes through a small circle where it crosses itself, makes a loop below a horizontal line, and runs out to a cusp at the right end of that line, which is the cuspidal tangent. A straight line from the upper left touches the curve.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="bouwman-1897-section-8">
+        <title/>
+        <p>
+            <em>Sextactischer Punkt</em> <m>S</m> auf <m>l</m>. Der Kegelschnitt (12345) geht auch durch den Punkt 6, und der Kegelschnitt (23456) geht auch durch den Punkt 1. Die drei Kegelschnitte (12345, 6), (1, 23456), (34567) haben die vier Punkte 3, 4, 5, 6 gemein. Folglich fallen die drei auf einander folgenden Pole <m>\Sigma_1</m>, <m>\Sigma_2</m>, <m>\Sigma_3</m> unbedingt zusammen.
+        </p>
+        <!-- Original: Fig. 6a. (PDF 33, after the paragraph above) and Fig. 6b. (PDF 33, beside the paragraph "Die fünf Kegelschnitte"), set as one figure with two subfigures so that PreTeXt numbers them 6(a), 6(b). -->
+        <figure xml:id="bouwman-1897-figure-6">
+            <caption/>
+            <sidebyside widths="60% 35%" valign="bottom">
+                <figure xml:id="bouwman-1897-figure-6a">
+                    <caption/>
+                    <image source="bouwman-1897-figure-6a">
+                        <description><p>Fig. 6a: a curve descending from the upper left with two small circles marking crossings of nearby lines, a loop below a horizontal line, and a cusp at the right end of the horizontal line; two straight lines from the upper left and a short line at the lower right touch the curve.</p></description>
+                    </image>
+                </figure>
+                <figure xml:id="bouwman-1897-figure-6b">
+                    <caption/>
+                    <image source="bouwman-1897-figure-6b">
+                        <description><p>Fig. 6b: a horizontal line touching a curve that comes down from the upper left, runs along the line, and turns down to the lower right.</p></description>
+                    </image>
+                </figure>
+            </sidebyside>
+        </figure>
+        <p>
+            Der Zusammenfall der Punkte <m>\Sigma_1</m> und <m>\Sigma_2</m> deutet auf eine Spitze, der Zusammenfall von <m>\Sigma_2</m> und <m>\Sigma_3</m> auf eine zweite Spitze, der Zusammenfall von <m>\Sigma_1</m> und <m>\Sigma_3</m> auf einen Knoten.
+        </p>
+        <p>
+            Die fünf Kegelschnitte (12345, 6), (1, 23456), (34567), (45678), (56789) haben die zwei Punkte 5, 6 gemein, d. h. die Tangente <m>s</m> und den Contactpunkt <m>S</m>. Hieraus ergiebt sich, dass die Tangente <m>s</m> in <m>\Sigma</m> fünf Durchschnittspunkte mit <m>\Delta</m> gemein hat.
+        </p>
+        <p>
+            Die fünf Geraden, welche die fünf Punkte mit den Berührungspunkten der fünf betreffenden Kegelschnitte verbinden, sind fünf auf einander folgende Tangenten, die <m>\Sigma</m> mit der Curve <m>\Delta</m> gemein hat. Zwei von diesen fallen unbedingt zusammen. Also gilt <m>\Sigma</m> für eine Inflexion und für wenigstens eine Doppeltangente.
+        </p>
+        <p>
+            <!-- page 30 (PDF 34) -->
+            <!-- A speck like a full stop stands before "Die" at the start of this line on PDF 34: not transcribed. -->
+            Die Anzahl der Spitzen und Inflexionen in <m>\Sigma</m> ist auch durch folgende Auseinandersetzung zu bestimmen. Vorausgesetzt <m>l</m> geht zuerst nicht durch den sextactischen Punkt und jetzt bewegen wir <m>l</m>, bis dies der Fall sei. Der Punkt <m>\Sigma</m> aus <m>S</m> ist jetzt entstanden aus einer gewöhnlichen Spitze und einer Knotenspitze, enthält also zwei Spitzen und eine Inflexion. (<xref ref="bouwman-1897-figure-6a" text="custom">Fig. 6a</xref> und <xref ref="bouwman-1897-figure-6b" text="custom">6b</xref>, s. <xref ref="bouwman-1897-figure-6" text="custom">Seite 29</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="bouwman-1897-section-9">
+        <title/>
+        <p>
+            <em>Gewöhnlicher Contactpunkt</em> von <m>l</m> und <m>C^n</m>. Von Secante werde <m>l</m> zur Tangente. Aus jedem der zwei zusammenfallenden Durchschnittspunkte von <m>l</m> und <m>C^n</m> entstand vorher eine Knotenspitze. Sobald <m>l</m> Tangente ist, ist der Durchschnittspunkt von <m>l</m> mit der in <m>R</m> an <m>C^n</m> gezogenen Tangente unbestimmt. Die ganze Gerade <m>l</m> vertritt diesen Durchschnittspunkt; die Polargerade in Bezug auf den Abweichungskegelschnitt wird gleichfalls unbestimmt und entartet in den Strahlenbüschel erster Classe <m>R</m>. Dieser Büschel trennt sich von <m>\Delta</m> und die Classe wird um eins verringert.
+        </p>
+        <p>
+            Ordnung und Geschlecht bleiben unverändert. Mit Hilfe der Plücker'schen Formeln schliessen wir, dass die Zahl der Spitzen um eins wächst und die Zahl der Inflexionen um zwei abnimmt. Aus zwei Knotenspitzen erhalten wir also einen Punkt, der drei Spitzen und keine Inflexion enthält.
+        </p>
+        <p>
+            Die nachstehende Auseinandersetzung ergiebt denselben Erfolg. Vier auf einander folgende Kegelschnitte haben zwei Punkte oder die Tangente <m>l</m> und den Contactpunkt <m>R</m> gemein. Die vier betreffenden Pole fallen in <m>R</m> unbedingt zusammen. Durch den Zusammenfall von <m>R_1</m> und <m>R_2</m>, <m>R_2</m> und <m>R_3</m>, <m>R_3</m> und <m>R_4</m> enthält dieser Punkt drei Spitzen; durch den Zusamenfall von <m>R_1</m> und <m>R_3</m>, <m>R_1</m> und <m>R_4</m>, <m>R_2</m> und <m>R_4</m> enthält derselbe drei Knoten.
+        </p>
+        <!-- Original: Fig. 7a. and Fig. 7b. (PDF 34, side by side between "Durch den Zusammenfall von" and "R_1 und R_2"), set as one figure with two subfigures. -->
+        <figure xml:id="bouwman-1897-figure-7">
+            <caption/>
+            <sidebyside widths="55% 40%" valign="bottom">
+                <figure xml:id="bouwman-1897-figure-7a">
+                    <caption/>
+                    <image source="bouwman-1897-figure-7a">
+                        <description><p>Fig. 7a: two branches, one rising to the upper right and one falling to the lower right, meet at the left in a small tangle of short lines with three small circles marking crossings.</p></description>
+                    </image>
+                </figure>
+                <figure xml:id="bouwman-1897-figure-7b">
+                    <caption/>
+                    <image source="bouwman-1897-figure-7b">
+                        <description><p>Fig. 7b: a simple cusp opening to the right, its point at the left.</p></description>
+                    </image>
+                </figure>
+            </sidebyside>
+        </figure>
+        <p>
+            Fünf auf einander folgende Kegelschnitte berühren die Gerade <m>l</m>. Die fünf Pole sind fünf auf einander folgende auf <m>l</m> liegende Punkte. <m>R</m> hat die fünf Geraden, welche diese fünf Pole mit den betreffenden Berührungspunkten verbinden, als auf einander folgende Tangenten mit
+            <!-- page 31 (PDF 35) -->
+            <m>\Delta</m> gemein. Weil <m>R</m> diesen fünf Punkten unendlich nahe liegt, fallen nicht zwei dieser Tangenten unbedingt zusammen. Also enthält <m>R</m> keine Inflexion. Eine geometrische Darstellung geben <xref ref="bouwman-1897-figure-7a" text="custom">Fig. 7a</xref> und <xref ref="bouwman-1897-figure-7b" text="custom">7b</xref> (s. <xref ref="bouwman-1897-figure-7" text="custom">Seite 30</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="bouwman-1897-section-10">
+        <title/>
+        <p>
+            Die Gerade <m>l</m> sei <em>Tangente</em> in einem <em>sextactischen Punkte</em> <m>Q</m> von <m>C^n</m>.
+        </p>
+        <p>
+            Wir setzen voraus, dass <m>l</m> Tangente in einem andern Punkte von <m>C^n</m> sei, und bewegen <m>l</m> jetzt, bis <m>Q</m> der Contactpunkt ist. Der in <xref ref="bouwman-1897-section-9" text="custom">§ 9</xref> betrachtete Punkt fällt dann mit einer einfachen Spitze zusammen. Der entstandene Punkt enthält also vier Spitzen und keine Inflexion.
+        </p>
+        <p>
+            Der Beweisführung in <xref ref="bouwman-1897-section-9" text="custom">§ 9</xref> analog dürfen wir auch sagen: Sechs Kegelschnitte haben die Tangente <m>l</m> gemein. Folglich liegen auf der Tangente <m>l</m> sechs auf einander folgende Punkte von <m>\Delta</m>, von denen fünf unbedingt zusammenfallen. Deshalb gilt <m>Q</m> für vier Spitzen und sechs Knoten. <m>Q</m> hat sechs auf einander folgende Tangenten mit <m>\Delta</m> gemein, von denen keine zwei gänzlich zusammenfallen. Folglich enthält <m>Q</m> keine Inflexion. (<xref ref="bouwman-1897-figure-8" text="custom">Fig. 8</xref>).
+        </p>
+        <!-- Original: Fig. 8. (PDF 35, between "sechs" and "Knoten") -->
+        <figure xml:id="bouwman-1897-figure-8">
+            <caption/>
+            <image source="bouwman-1897-figure-8" width="65%">
+                <description><p>Two drawings side by side. On the left, several nearly straight lines and a curve cross in a narrow tangle: a curve rises from the lower left to a point at the right, two lines from the upper left cross it, and a long line falls steeply to the lower right. On the right, a horizontal line touches an arch from above.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="bouwman-1897-section-11">
+        <title/>
+        <p>
+            <em>Inflexion <m>B</m> auf</em> <m>l</m>, mit <m>b</m> als Inflexionstangente.
+        </p>
+        <p>
+            Die Gerade <m>l</m> hat hier bloss einen Durchschnittspunkt mit <m>C^n</m>. In diesem Punkte degenerirt der Abweichungskegelschnitt in zwei unendlich wenig verschiedene Geraden <m>b</m> und <m>b_1</m>, die sich in dem genannten Durchschnittspunkte schneiden. Der Pol von <m>l</m> wird unbestimmt und degenerirt in <m>c</m>, die vierte harmonische Gerade zu <m>l</m> in Bezug auf <m>b</m> und <m>b_1</m>. Man darf <m>c</m> als mit <m>b</m> zusammenfallende betrachten. Folglich trennt sich die Gerade <m>b</m> von <m>\Delta</m>.
+        </p>
+        <p>
+            Wenn wir alle Punkte des in die Gerade <m>b</m> degenerirten Poles nach einander mit dem betreffenden Punkt <m>B</m> der Curve <m>C^n</m> verbinden, finden wir stets die Gerade <m>b</m>. Wenn wir aber <m>B</m> von <m>b</m> mit <m>B</m> verbinden, wird die Verbindungsgerade unbestimmt und degenerirt in den Büschel erster Classe <m>B</m>. Dieser Büschel trennt sich folglich von <m>\Delta</m>.
+        </p>
+        <p>
+            Wenn wir deshalb die Gerade <m>l</m> aus einer anderen Lage bewegen,
+            <!-- page 32 (PDF 36) -->
+            bis sie durch <m>B</m> geht, so werden Ordnung und Classe beide um eins reducirt.
+        </p>
+        <p>
+            Mit Hilfe der Plücker'schen Formeln finden wir leicht, dass die Zahl der Inflexionen wie die der Spitzen eins weniger wird.
+        </p>
+        <p>
+            Bei der genannten Bewegung von <m>l</m> fällt eine Knotenspitze von <m>\Delta</m> mit einer Inflexion zusammen, und es entsteht ein Punkt, der bloss für eine Inflexion gilt, m. a. W. eine einfache Inflexion. Weil die Knotenspitze und nicht die Inflexion aus <m>B</m> die Lage ändert, erhellt, dass auch wenn <m>l</m> durch <m>B</m> geht, die Inflexion mit <m>B</m> zusammenfällt und <m>b</m> als Tangente hat.
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="bouwman-1897-section-12">
+        <title/>
+        <p>
+            Wir setzen nun voraus, dass die <em>Gerade</em> <m>l</m> aus einer willkürlichen Lage zur <em>Inflexionstangente</em> im Punkte <m>T</m> wird. Jeder der Abweichungskegelschnitte in den drei auf einander folgenden Durchschnittspunkten von <m>C^n</m> und <m>l</m> degenerirt in <m>l</m> und eine unendlich wenig von <m>l</m> verschiedene Gerade. Die drei Pole werden unbestimmt und degeneriren alle drei in die Gerade <m>l</m>, die sich folglich dreimal von <m>\Delta</m> trennt.
+        </p>
+        <p>
+            Als Verbindungsgeraden der drei Pole mit den betreffenden Berührungspunkten erhalten wir dreimal die Gerade <m>l</m> und drei Büschel erster Classe. Der Büschel erster Classe <m>T</m> trennt sich somit dreimal von <m>\Delta</m>.
+        </p>
+        <p>
+            Bei der genannten Bewegung von <m>l</m> werden Ordnung und Classe also um drei herabgesetzt; folglich wird auch die Zahl der Spitzen und die der Inflexionen drei weniger. Drei Knotenspitzen und eine einfache Inflexion fallen zusammen; es bleibt bloss eine gewöhnliche Inflexion übrig, die in <m>T</m> liegt und <m>l</m> als Tangente hat.
+        </p>
+    </section>
+
+    <!-- Original: 13. -->
+    <section xml:id="bouwman-1897-section-13">
+        <title/>
+        <p>
+            <!-- "Spitse" as printed (PDF 36): the italic letter after t has the shape of the italic s, not of the italic z printed in "Spitze" in § 6 (PDF 31). -->
+            <em>Spitse <m>K</m> auf</em> <m>l</m>. Die Gerade <m>k</m> sei Rückkehrtangente. Die Gerade <m>l</m> schneidet <m>C^n</m> in <m>K</m> in zwei zusammenfallenden Punkten. Die zwei denselben entsprechenden Kegelschnitte degeneriren beide in die doppelt gezählte Rückkehrtangente. Man muss bei diesen Kegelschnitten <m>K</m> betrachten als den Durchschnittspunkt dieser zwei nicht gänzlich zusammenfallenden Geraden. Die zwei Pole von <m>l</m> degeneriren beide in die Gerade <m>k</m>, die sich folglich zweimal von <m>\Delta</m> trennt.
+        </p>
+        <p>
+            Wenn wir nach einander alle Punkte des degenerirten Poles <m>k</m> mit dem Berührungspunkt <m>K</m> verbinden, erhalten wir die Gerade <m>k</m> und den Büschel erster Classe <m>K</m>. Dieser Büschel trennt sich deshalb zweimal von <m>\Delta</m>.
+        </p>
+        <p>
+            Also werden Ordnung und Classe von <m>\Delta</m> um zwei herabgesetzt, wenn eine Spitze auf <m>l</m> liegt und daraus ergiebt sich mit Hilfe der Plücker'schen Formeln, dass die Zahl der Spitzen wie die der Inflexionen um zwei weniger wird.
+        </p>
+        <p>
+            Wenn wir die Gerade <m>l</m> also aus einer anderen Lage bewegen, bis sie durch <m>K</m> geht, so fallen zwei Knotenspitzen mit einer gewöhnlichen
+            <!-- page 33 (PDF 37) -->
+            Spitze zusammen, und eine einfache Spitze entsteht in <m>K</m> mit <m>k</m> als Rückkehrtangente.
+        </p>
+    </section>
+
+    <!-- Original: 14. -->
+    <section xml:id="bouwman-1897-section-14">
+        <title/>
+        <p>
+            Sei <m>l</m> zum Schluss <em>Rückkehrtangente</em> in <m>L</m>. Mit den drei Durchschnittspunkten in <m>L</m> correspondiren drei degenerirte Kegelschnitte. Der in <m>l</m> degenerirte Pol trennt sich dreimal von <m>\Delta</m>.
+        </p>
+        <p>
+            Die drei betreffenden Verbindungsgeraden werden gleichfalls unbestimmt, und der Büschel erster Classe <m>L</m> trennt sich dreimal von <m>\Delta</m>.
+        </p>
+        <p>
+            Ordnung und Classe werden um drei reducirt. Die Zahl der Spitzen und die der Inflexionen wird um drei weniger; anstatt einer einfachen Spitze und drei Knotenspitzen erhalten wir bloss eine gewöhnliche Spitze in <m>L</m>, die <m>l</m> als Tangente hat.
+        </p>
+        <p>
+            Hiermit sind alle Fälle der Curven ohne höhere Singularitäten erschöpft. Die geometrische Behandlung dieser höheren Singularitäten bietet leider zu grosse Schwierigkeiten.
+        </p>
+        <p>
+            Wir wollen jetzt noch kurz darauf hinweisen, wie wir zu den erhaltenen Ergebnissen auch auf analytischem Wege gelangen können, und wie die analytische Behandlungsweise leicht auf jede höhere Singularität ausgedehnt wird.
+        </p>
+    </section>
+
+    <!-- Original: 15. -->
+    <section xml:id="bouwman-1897-section-15">
+        <title/>
+        <p>
+            <!-- "van den Berg" is letter-spaced in the text and in the footnote, as Halphen's name is: the period's setting of names, not emphasis. -->
+            F. J. van den Berg<fn xml:id="bouwman-1897-fn-4">F. J. v. d. Berg. Over Krommingskegelsneden van vlakke kromme lÿnen. <pubtitle>Verslagen en Mededeelingen der Kon. Acad. van Wetensch.</pubtitle>, <em>Afd. Natuurkunde</em>, 3de <em>reeks</em>, <em>Dl IX</em>.<!-- "3de": the "de" is set as a superscript on PDF 37; "lÿnen" as printed (the Dutch ij set as ÿ). --></fn> giebt die folgenden Formeln
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-1" number="yes">x' = x + \frac{3y_2 y_3}{5y_3^2 - 3y_2 y_4},\quad y' = y - \frac{3y_2(3y_2^2 - y_1 y_3)}{5y_3^2 - 3y_2 y_4}.</mrow>
+            </md>
+            Hierin sind <m>x'</m>, <m>y'</m> die Coordinaten des Abweichungsmittelpunktes, d. h. des Mittelpunktes des Abweichungskegelschnitts <m>x</m>, <m>y</m> die Coordinaten des Berührungspunktes, <m>y_1</m>, <m>y_2</m> u. s. w., die mit Hilfe der Gleichung von <m>C^n</m> abgeleiteten Differentialquotienten von <m>y</m> nach <m>x</m> u. s. w.
+        </p>
+        <p>
+            Es ist leicht die Tangentialcoordinaten <m>u'</m>, <m>v'</m> der Geraden, welche diesen Mittelpunkt mit dem betreffenden Contactpunkt verbindet, zu bestimmen. Man findet
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-2" number="yes">u' = -\frac{3y_2^2 - y_1 y_3}{(3y_2^2 - y_1 y_3)x + y y_3},\quad v' = -\frac{y_3}{(3y_2^2 - y_1 y_3)x + y y_3}.</mrow>
+            </md>
+            Wie bekannt ist, sind die Bedingungen für eine Spitze <m>\frac{dy'}{dx'}</m> entweder <m>= \frac{0}{0}</m> oder <m>= \frac{\infty}{\infty}</m> und <m>\frac{d^2 y'}{dx'^2} = \infty</m>; für eine Inflexion sind dieselben <m>\frac{dv'}{du'}</m> entweder <m>= \frac{0}{0}</m> oder <m>= \frac{\infty}{\infty}</m> und <m>\frac{d^2 v'}{du'^2} = \infty</m>.
+        </p>
+        <p>
+            Den ersten Bedingungen genügen die Punkte, welche durch die Differentialgleichung
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-3" number="yes">9y_2^2 y_5 - 45y_2 y_3 y_4 + 40y_3^3 = 0</mrow>
+            </md>
+            bestimmt werden, d. h. die sextactischen Punkte.
+        </p>
+        <p>
+            <!-- page 34 (PDF 38) -->
+            Letzteren Bedingungen genügen die durch die Differentialgleichung <m>y_2 = 0</m> bestimmten Inflexionen von <m>C^n</m>.
+        </p>
+        <p>
+            Hinsichtlich beider Arten von Singularitäten bedürfen die singulären Punkte und die unendlich weit entfernten Punkte von <m>C^n</m> einer Untersuchung.
+        </p>
+    </section>
+
+    <!-- Original: 16. -->
+    <section xml:id="bouwman-1897-section-16">
+        <title/>
+        <p>
+            Wir setzen voraus, die Gleichung der Curve <m>C^n</m> sei in einer solchen Form gegeben, dass die zu untersuchenden Punkte mit Beziehung zu den Coordinatenaxen keine besondere Lage haben, und wir brauchen daher auf <m>y_1 = 0</m> und <m>y_1 = \infty</m> nicht zu achten.
+        </p>
+        <p>
+            Für die Untersuchung wollen wir die Coordinaten der Curve in der Nähe des betrachteten Punktes mit Hilfe eines Parameters <m>t</m> darstellen.
+        </p>
+        <p>
+            Nehmen wir zuerst einen nicht unendlich weit liegenden <em>linearen</em> Ast. Sei <m>(\xi_1, \eta_1)</m> der feste Punkt auf <m>C^n</m>, <m>(x, y)</m> der sich bewegende Punkt in der Nähe von <m>(\xi_1, \eta_1)</m>. Wir haben
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-4" number="yes">x - \xi_1 = t,\quad y - \eta_1 = \alpha t + \beta t^2 + \gamma t^3 + \delta t^4 + \varepsilon t^5 + \cdots.</mrow>
+            </md>
+            Hieraus ergiebt sich
+            <md>
+                <mrow>y_1 = \alpha + 2\beta t + 3\gamma t^2 + \cdots</mrow>
+            </md>
+            u. s. w., und mit Hilfe der Formeln <xref ref="bouwman-1897-equation-1"/>
+            <!-- Original: (5), one label for the four lines in a brace -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-5" number="yes">\left\{\begin{aligned} \amp \quad x' - \xi_1 = \frac{T_1}{N_1},\quad y' - \eta_1 = \frac{T_1'}{N_1},\\ T_1 \amp = \beta\gamma + 8\gamma^2 t + (-10\beta\varepsilon + 46\gamma\delta)t^2 + \cdots,\\ T_1' \amp = \alpha\beta\gamma - 2\beta^3 + (8\alpha\gamma^2 + 16\beta^2\gamma)t + \cdots,\\ N_1 \amp = 5\gamma^2 - 4\beta\delta + (-20\beta\varepsilon + 28\gamma\delta) + \cdots. \end{aligned}\right.</mrow>
+            </md>
+            <!-- The last line of (5) has no t after (-20βε + 28γδ): as printed (PDF 38). -->
+            Wenn zwischen <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> u. s. w. keine Beziehung besteht, zeigt die Abweichungscurve <m>D</m> nichts besonderes.
+        </p>
+    </section>
+
+    <!-- Original: 17. -->
+    <section xml:id="bouwman-1897-section-17">
+        <title/>
+        <p>
+            Die Differentialgleichung eines sextactischen Punktes wird
+            <md>
+                <mrow>\beta^2\varepsilon - 3\beta\gamma\delta + 2\gamma^3 = 0</mrow>
+            </md>
+            und unter dieser Bedingung kann man die Formeln <xref ref="bouwman-1897-equation-5"/> unter die folgende Form bringen
+            <!-- Original: (6), one label for the two lines in a brace -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-6" number="yes">\left\{\begin{aligned} x' - \xi_1 - \frac{\beta\gamma}{5\gamma^2 - 4\beta\delta} \amp = \frac{1}{5\gamma^2 - 4\beta\delta}\cdot\frac{\nu_1 t^2 + \nu_2 t^3 + \cdots}{N_1},\\ y' - \eta_1 - \frac{\alpha\beta\gamma - 2\beta^3}{5\gamma^2 - 4\beta\delta} \amp = \frac{1}{5\gamma^2 - 4\beta\delta}\cdot\frac{\mu_1 t^2 + \mu_2 t^3 + \cdots}{N_1}. \end{aligned}\right.</mrow>
+            </md>
+            <!-- nu_1, nu_2 in (6): read as Greek nu beside mu_1, mu_2; the glyph is close to the Latin v of v' in (2) (PDF 37), so the reading is flagged in the notes (PDF 38). -->
+            Dies ist eine Spitze.
+        </p>
+        <p>
+            Substituiren wir den Werth von <m>x'</m> und <m>y'</m> in die Gleichung
+            <md>
+                <mrow>\frac{X - \xi_1}{\beta\gamma} = \frac{Y - \eta_1}{\alpha\beta\gamma - 2\beta^3}</mrow>
+            </md>
+            der Tangente, so finden wir, dass diese Tangente die Curve <m>D</m> in drei auf einander folgenden Punkten schneidet. Aus einem sextactischen Punkte erhalten wir folglich eine einfache Spitze.
+        </p>
+    </section>
+
+    <!-- Original: 18. -->
+    <section xml:id="bouwman-1897-section-18">
+        <title/>
+        <p>
+            <!-- page 35 (PDF 39) -->
+            Der betrachtete Ast zeigt eine Inflexion, wenn <m>\beta = 0</m>. Die Formeln <xref ref="bouwman-1897-equation-6"/> werden
+            <!-- Original: (7), one label for the two lines in a brace -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-7" number="yes">\left\{\begin{aligned} x' - \xi_1 \amp = \frac{8\gamma^2 t + 46\gamma\delta t^2 + (80\gamma\varepsilon + 80\delta^2)t^3 + \cdots}{5\gamma^2 + 28\gamma\delta t + \cdots},\\ y' - \eta_1 \amp = \frac{8\alpha\gamma^2 t + 46\alpha\gamma\delta t^2 + (80\alpha\gamma\varepsilon + 80\alpha\delta^2 + 40\gamma^3)t^3 + \cdots}{5\gamma^2 + 28\gamma\delta t + \cdots}. \end{aligned}\right.</mrow>
+            </md>
+            Dies ist eine Inflexion, die mit der Inflexion von <m>C^n</m> zusammenfällt und dieselbe Tangente hat.
+        </p>
+        <p>
+            Eine Spitze von <m>C^n</m> wird vorgestellt durch
+            <md>
+                <mrow>x - \xi_1 \amp = t^2,</mrow>
+                <mrow>y - \eta_1 \amp = \alpha t^2 + \beta t^3 + \gamma t^4 + \cdots.</mrow>
+            </md>
+            Hieraus geht wieder eine Spitze hervor.
+        </p>
+    </section>
+
+    <!-- Original: 19. -->
+    <section xml:id="bouwman-1897-section-19">
+        <title/>
+        <p>
+            Einen unendlich weit entfernten linearen Ast kann man darstellen durch
+            <md>
+                <mrow>x \amp = \frac{1}{t},</mrow>
+                <mrow>y \amp = \frac{\alpha}{t} + \beta + \gamma t + \delta t^2 + \varepsilon t^3 + \cdots,</mrow>
+            </md>
+            Hieraus findet man
+            <!-- Original: (8), one label for the two lines in a brace -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-8" number="yes">\left\{\begin{aligned} x' - \frac{\delta}{\gamma} \amp = \frac{1}{\gamma}\,\frac{(-10\gamma^2\zeta + 30\gamma\delta\varepsilon - 20\delta^3)t^2 + (-40\gamma^2\eta + 60\gamma\delta\zeta + 80\gamma\varepsilon^2 - 100\delta^2\varepsilon)t^3 + \cdots}{\gamma^2 + 8\gamma\delta t + (16\gamma\varepsilon + 20\delta^2)t^2 + \cdots},\\ y' - \beta - \frac{\alpha\delta}{\gamma} \amp = \frac{1}{\gamma}\,\frac{\alpha(-10\gamma^2\zeta + 30\gamma\delta\varepsilon - 20\delta^3)t^2 + \cdots}{\gamma^2 + 8\gamma\delta t + (16\gamma\varepsilon + 20\delta^2)t^2 + \cdots}. \end{aligned}\right.</mrow>
+            </md>
+            Dies ist eine Spitze.
+        </p>
+        <p>
+            Aus der Gleichung der Rückkehrtangente
+            <md>
+                <mrow>\frac{(-5\gamma^2\zeta + 15\gamma\delta\varepsilon - 10\delta^3)t^4 + \cdots}{\gamma^2 + 8\gamma\delta t + \cdots} = 0</mrow>
+            </md>
+            erhellt, dass diese Tangente die Curve <m>D</m> in vier auf einander folgenden Punkten schneidet.
+        </p>
+        <p>
+            Aus den Formeln <xref ref="bouwman-1897-equation-2"/> finden wir
+            <!-- Original: (9), one label for the two lines in a brace -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-9" number="yes">\left\{\begin{aligned} u' - \frac{\alpha}{\beta} \amp = \frac{1}{\beta}\cdot\frac{(\beta\gamma^2 + \alpha\gamma\delta)t^2 + \cdots}{\beta\gamma + 4\beta\delta t + \cdots},\\ v' + \frac{1}{\beta} \amp = -\frac{1}{\beta}\cdot\frac{\gamma\delta t^2 + \cdots}{\beta\gamma + 4\beta\delta t + \cdots}. \end{aligned}\right.</mrow>
+            </md>
+            Zwei auf einander folgende Tangenten fallen gänzlich zusammen. Aus der Gleichung des Contactpunktes geht hervor, dass dieser Punkt vier auf einander folgende Tangenten mit der Curve <m>D</m> gemein hat.
+        </p>
+        <p>
+            Der entstandene Punkt ist also eine Knotenspitze.
+        </p>
+    </section>
+
+    <!-- Original: 20. -->
+    <section xml:id="bouwman-1897-section-20">
+        <title/>
+        <p>
+            Der betrachtete unendlich weit entfernte Punkt ist ein sextactischer Punkt unter der Bedingung
+            <!-- page 36 (PDF 40) -->
+            <md>
+                <mrow>-\gamma^2\zeta + 3\gamma\delta\varepsilon - 2\delta^3 = 0.</mrow>
+            </md>
+            Unter dieser Bedingung werden die erhaltenen Formeln <xref ref="bouwman-1897-equation-8"/> reducirt in
+            <!-- Original: (10), one label for the two lines in a brace -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-10" number="yes">\left\{\begin{aligned} x' - \frac{\delta}{\gamma} \amp = \frac{1}{\gamma}\cdot\frac{\lambda_1 t^3 + \cdots}{\gamma^2 + 8\gamma\delta t + \cdots},\\ y' - \beta - \frac{\alpha\delta}{\gamma} \amp = \frac{1}{\gamma}\cdot\frac{\alpha\lambda_1 t^3 + \cdots}{\gamma^2 + 8\gamma\delta t + \cdots}. \end{aligned}\right.</mrow>
+            </md>
+            Die Gleichung der Tangente wird
+            <md>
+                <mrow>\frac{\rho_1 t^5 + \cdots}{\gamma^2 + 8\gamma\delta t + \cdots}.</mrow>
+            </md>
+            <!-- The display above has no "= 0": as printed (PDF 40). -->
+            Die Formeln <xref ref="bouwman-1897-equation-9"/> bleiben unverändert. Der Contactpunkt hat fünf auf einander folgende Tangenten mit der Curve <m>D</m> gemein. Aus diesen Formeln ergiebt sich, dass der entstandene Punkt zwei Spitzen, zwei Knoten, einer Inflexion und einer Doppeltangente äquivalent ist.
+        </p>
+        <p>
+            Der betrachtete unendlich weit entfernte Punkt ist eine Inflexion wenn <m>\gamma = 0</m>
+            <md>
+                <mrow>x' \amp = \frac{1}{t}\cdot\frac{8\delta^2 + 46\delta\varepsilon t + (80\delta\zeta + 180\varepsilon^2)t^2 + (95\delta\eta + 340\varepsilon\zeta)t^3 + \cdots}{20\delta^2 + 100\delta\varepsilon t + \cdots},</mrow>
+                <mrow>y' - \beta \amp = \frac{1}{t}\cdot\frac{8\alpha\delta^2 + 46\alpha\delta\varepsilon t + (80\alpha\delta\zeta + 180\alpha\varepsilon^2)t^2 + (95\alpha\delta\eta + 340\alpha\varepsilon\zeta - 10\delta^3)t^3 + \cdots}{20\delta^2 + 100\delta\varepsilon t + \cdots}.</mrow>
+            </md>
+            Dies ist wieder eine Inflexion an derselben Stelle und mit derselben Tangente.
+        </p>
+    </section>
+
+    <!-- Original: 21. -->
+    <section xml:id="bouwman-1897-section-21">
+        <title/>
+        <p>
+            Einen Ast, welcher die unendlich weit entfernte Gerade in einem Punkte berührt, kann man darstellen durch
+            <md>
+                <mrow>x \amp = \frac{1}{t^2},</mrow>
+                <mrow>y \amp = \frac{\alpha}{t^2} + \frac{\beta}{t} + \delta t + \varepsilon t^2 + \cdots.</mrow>
+            </md>
+            Hieraus geht ein vierfacher Punkt hervor, der drei Spitzen und drei Knoten äquivalent ist.
+        </p>
+        <p>
+            Dieser Contactpunkt ist sextactischer Punkt unter der Bedingung <m>\varepsilon = 0</m>. Es entsteht ein fünffacher Punkt, der für vier Spitzen und sechs Knoten gilt.
+        </p>
+        <p>
+            Eine unendlich weit entfernte Spitze kann man darstellen durch
+            <md>
+                <mrow>x \amp = \frac{1}{t^2},</mrow>
+                <mrow>y \amp = \frac{\alpha}{t^2} + \gamma + \delta t + \varepsilon t^2 + \cdots.</mrow>
+            </md>
+            Die unendlich weit entfernte Gerade ist Inflexionstangente:
+            <md>
+                <mrow>x \amp = \frac{1}{t^3},</mrow>
+                <mrow>y \amp = \frac{\alpha}{t^3} + \frac{\beta}{t^2} + \frac{\gamma}{t} + \delta + \varepsilon t + \cdots.</mrow>
+            </md>
+            <!-- page 37 (PDF 41) -->
+            Diese Gerade ist Rückkehrtangente:
+            <md>
+                <mrow>x \amp = \frac{1}{t^3},</mrow>
+                <mrow>y \amp = \frac{\alpha}{t^3} + \frac{\gamma}{t} + \delta + \varepsilon t + \cdots.</mrow>
+            </md>
+        </p>
+        <p>
+            Auch in diesen Fällen werden sich die auf geometrischem Wege erhaltenen Ergebnisse als richtig erweisen.
+        </p>
+    </section>
+
+    <!-- Original: 22. -->
+    <section xml:id="bouwman-1897-section-22">
+        <title/>
+        <p>
+            Fassen wir jetzt das Resultat zusammen:
+        </p>
+        <p>
+            Jede Inflexion von <m>C^n</m> veranlasst eine Inflexion der Curve <m>D</m>, an demselben Ort und mit derselben Tangente.
+        </p>
+        <p>
+            Aus jeder Spitze von <m>C^n</m> geht eine Spitze von <m>D</m> hervor an demselben Ort und mit derselben Tangente.
+        </p>
+        <p>
+            Jeder nicht auf <m>l_\infty</m> liegende sextactische Punkt von <m>C^n</m> verursacht eine Spitze von <m>D</m>.
+        </p>
+        <p>
+            Jeder gewöhnliche Durchschnittspunkt von <m>l_\infty</m> und <m>C_n</m> veranlasst eine Knotenspitze.
+        </p>
+        <p>
+            Aus einem sextactischen Durchschnittspunkt entsteht ein dreifacher Punkt, der zwei Spitzen, zwei Knoten, eine Inflexion und eine Doppeltangente enthält.
+        </p>
+        <p>
+            Aus einem gewöhnlichen Contactpunkt von <m>C^n</m> und <m>l_\infty</m> geht ein einfacher Punkt hervor, der für drei Spitzen und drei Knoten gilt. Er fällt mit dem Contactpunkt zusammen und hat <m>l_\infty</m> als Tangente.
+        </p>
+        <p>
+            Aus einem sextactischen Contactpunkt entsteht ein fünffacher Punkt, der vier Spitzen und sechs Knoten äquivalent ist.
+        </p>
+    </section>
+
+    <!-- Original: 23. -->
+    <section xml:id="bouwman-1897-section-23">
+        <title/>
+        <p>
+            Aus unseren Betrachtungen werden die nachstehenden Formeln leicht abgeleitet
+            <!-- Original: (11), one label for the five lines in a brace -->
+            <md>
+                <mrow xml:id="bouwman-1897-equation-11" number="yes">\left\{\begin{aligned} G \amp = g,\\ K \amp = 2(m + 3n + 10g - 10) - (\beta - \rho + 2\varkappa + 3\beta' + 3\varkappa'),\\ B \amp = 2(m + g - 1) - (\beta + 2\rho + 2\varkappa + 3\beta' + 3\varkappa'),\\ N \amp = 2(m + 2n + 6g - 6) - (\beta + 2k + 3\beta' + 3\varkappa'),\\ M \amp = 2(m + 2n + 3g - 3) - (\beta + \rho + 2\varkappa + 3\beta' + 3\varkappa'). \end{aligned}\right.</mrow>
+            </md>
+            <!-- In the line for N the page prints a Latin k ("2k"), not the varkappa of the other lines: as printed (PDF 41). -->
+            Durch <m>n</m>, <m>m</m>, <m>g</m>, <m>k</m>, <m>b</m> stellen wir respective Ordnung, Classe, Geschlecht, Zahl der Spitzen, Zahl der Inflexionen der Curve <m>C^n</m> dar. Durch <m>N</m>, <m>M</m>, <m>G</m>, <m>K</m>, <m>B</m> bezeichnen wir die betreffenden Zahlen bei der Abweichungscurve.
+        </p>
+        <p>
+            Es liegen <m>\beta</m> Inflexionen und <m>\varkappa</m> Spitzen auf <m>l_\infty</m>, für welche <m>l_\infty</m> nicht Tangente ist; <m>l_\infty</m> ist Tangente von <m>C^n</m> in <m>\beta'</m> Inflexionen, <m>\varkappa'</m> Spitzen und <m>\rho</m> anderen Punkten.
+        </p>
+    </section>
+
+    <!-- Original: 24. -->
+    <section xml:id="bouwman-1897-section-24">
+        <title/>
+        <p>
+            Es ist einleuchtend, dass wir auch im Falle höherer Singularitäten die Curve in der Nähe eines jeden zu untersuchenden Punktes mit Hilfe eines Parameters darstellen können. Man substituirt den
+            <!-- page 38 (PDF 42) -->
+            hieraus abgeleiteten Werth von <m>y_1</m>, <m>y_2</m> u. s. w. in die Formeln <xref ref="bouwman-1897-equation-1"/> und <xref ref="bouwman-1897-equation-2"/>, und sieht, wieviel auf einander folgende Punkte, respective Tangenten, unbedingt zusammenfallen. Die Zahl der enthaltenen Spitzen, respective Inflexionen ist jedesmal eins weniger.
+        </p>
+        <p>
+            Aus der Zahl der Spitzen und Inflexionen und dem Geschlecht von <m>D</m> können die anderen Plücker'schen Zahlen abgeleitet werden.
+        </p>
+        <p>
+            Endlich weise ich noch darauf hin, dass der von Herrn Halphen<fn xml:id="bouwman-1897-fn-5">Halphen l. c.</fn> zur Bestimmung der Zahl der Punkte, welche einer Differentialgleichung genügen, benutzte Weg unserem Zwecke völlig entspricht, so lange die unendlich weit entfernten Aeste nichts Besonderes darbieten.
+        </p>
+        <p>
+            Wir sehen aus den Formeln <xref ref="bouwman-1897-equation-1"/> leicht, dass die unendlich weit entfernten Punkte der Abweichungscurve der Differentialgleichung
+            <md>
+                <mrow>5y_3^2 - 3y_2 y_4 = 0</mrow>
+            </md>
+            genügen müssen; aus den Formeln <xref ref="bouwman-1897-equation-2"/> finden wir, dass die Punkte der Curve <m>C^n</m>, welche die durch den Anfangspunkt der Coordinaten gehenden Tangenten veranlassen, durch die Gleichung
+            <md>
+                <mrow>(3y_2^2 - y_1 y_3)x + y y_3 = 0</mrow>
+            </md>
+            bestimmt werden.
+        </p>
+        <p>
+            Der ersten dieser zwei Gleichungen genügen <m>8m - 8n + 6k</m> Punkte, der zweiten Gleichung genügen <m>5m - 4n + 3k</m> Punkte.
+        </p>
+        <p>
+            <!-- A small mark like a full stop or comma follows "Bezug" on PDF 42, mid-sentence: not transcribed. -->
+            So lange also die unendlich weit entfernten Gerade in Bezug auf <m>C^n</m> keine besondere Lage hat, ist die Ordnung von <m>D</m>
+            <md>
+                <mrow>N = 8m - 8n + 6k</mrow>
+            </md>
+            und die Classe von <m>D</m>
+            <md>
+                <mrow>M = 5m - 4n + 3k.</mrow>
+            </md>
+        </p>
+        <p>
+            Mit Hilfe der Plücker'schen Formeln ergiebt sich, dass dieses Resultat mit den Formeln <xref ref="bouwman-1897-equation-11"/> in Einklang ist.
+        </p>
+    </section>
 </chapter>

@@ -1,0 +1,17 @@
+entry: bouwman-1897
+decisions:
+  - pdf_page: 38
+    where: "§ 17, display (6), numerators nu_1 t^2 + nu_2 t^3 + ..."
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Neither reviewer reports an error, only the v/ν flag that conventions.md asks for. Here the letter's company decides it: the paired coefficients are ν_1, ν_2 in the x′ line and μ_1, μ_2 in the y′ line, just like the 'μ und ν' case the convention describes. The entry's other unnamed coefficients are Greek too (λ_1 in (10), ρ_1 after it). The letter names an arbitrary coefficient, so the reading changes no mathematics. ν is kept, and the existing comment in the source records the flag. The book-wide v/ν rule stays open in conventions.md (not changed)."
+  - pdf_page: 41
+    where: "§ 23, display (11) (lines K, B, N, M) and the paragraph 'Es liegen ... ϰ Spitzen ... ϰ′ Spitzen'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Neither reviewer reports an error, only the x/ϰ flag that conventions.md asks for. The convention says to decide by context, and the context settles it. The letter counts cusps on l_∞ and is paired with β, β′ (inflexions) and ρ. It is primed like β′. The paragraph after (11) uses it in words as a number ('ϰ Spitzen'), and x is the coordinate throughout the entry. ϰ is kept at every place. The Latin k printed in '2k' in the N line is kept as printed; both reviewers confirm it, and the existing comment records it. The book-wide x/ϰ rule stays open in conventions.md (not changed)."
+summary: "Both reviewers found no transcription errors. Their only findings were the convention-mandated flags on the look-alike readings ν (display (6)) and ϰ (display (11) and the paragraph after it). Context in this entry settles both, so they are rejected and the transcription is unchanged. Settling the book-wide v/ν and x/ϰ rules in conventions.md is left to a person."
