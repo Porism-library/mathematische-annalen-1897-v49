@@ -1,0 +1,63 @@
+entry: staeckel-1897-2
+decisions:
+  - pdf_page: 159
+    where: "§ on Johann's youth, quotation 'und bat mich weiter zu gehen'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'bat' (asked), which the sentence needs; not OCR damage."
+  - pdf_page: 160
+    where: "Johann's autobiography, 'ihm zu übergeben'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'übergeben' (hand over), which the sense needs."
+  - pdf_page: 174
+    pdf_pages: [174, 176, 178, 180, 182, 184, 186, 188, 192, 194, 196, 206]
+    where: "Latin text, 'Hinc' / 'hinc'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Latin 'hinc' (hence) is right; 'hine' is OCR damage in the comparison text."
+  - pdf_page: 176
+    where: "Latin text, 'sic'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Latin 'sic' (thus) is right in the Latin passage; German 'sie' does not apply."
+  - pdf_page: 190
+    pdf_pages: [190, 191, 192, 193, 194, 195]
+    where: "Theoria Parallelarum / German, Prob. 3–4, Th. 7, Fig. 14: \\varkappa"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Fig. 14 prints a Greek κ among Greek labels (α, μ), clearly distinct from the italic x of 'α = x'; the context settles \\varkappa, as the x/ϰ convention directs."
+  - pdf_page: 198
+    where: "Supplementum XII 2) (Fig. 5″), 'adeoque a′, b′, k′ sunt in rectâ'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\alpha", "a"]
+    note: "The glyph matches the bold a of 'ab', 'ad'; in Fig. 5″ a is the curve point near d, and the argument (abk = dγα, then 'recta ab … secabit rectam ed') needs a′, b′, k′ collinear. Changed α′ to a′."
+  - pdf_page: 199
+    where: "Nachtrag XII 2) (Fig. 5″), 'und a′, b′, k′ liegen [ebenso wie d′, γ′, α′]'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\alpha", "a"]
+    note: "Same reading as the Latin: the first point is bold a (unlike the α′ in the bracket). Changed α′ to a′."
+  - pdf_page: 208
+    where: "Latin Supplementum, 'sed eum attingere nunquam poterit'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Latin 'eum' (it, the limit λ) is printed and right; 'cum' would make no sense."
+summary: "Fixed the a/α misreading in Supplementum XII 2) in both the Latin (PDF 198) and German (PDF 199). The κ reading in Fig. 14 and all six word checks (Latin hinc, sic, eum; German bat, übergeben) were already right."
