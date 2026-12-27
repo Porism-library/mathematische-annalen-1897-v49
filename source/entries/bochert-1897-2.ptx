@@ -20,7 +20,7 @@
     <theorem xml:id="bochert-1897-2-thm-1">
         <statement>
             <p>
-                Werden zwei Substitutionen nicht durch einander in sich selbst transformirt (sind sie nicht gegen einander vertauschbar), so finden sich unter den blossen Zusammensetzungen derselben mit sich selbst und einander (und also in jeder Gruppe, der beide angehören) von der identischen verschiedene (gerade) Substitutionen, die nicht mehr als dreimal soviel Buchstaben vertauschen, wie von den beiden gegebenen gemeinsam betroffen werden.
+                (1) Werden zwei Substitutionen nicht durch einander in sich selbst transformirt (sind sie nicht gegen einander vertauschbar), so finden sich unter den blossen Zusammensetzungen derselben mit sich selbst und einander (und also in jeder Gruppe, der beide angehören) von der identischen verschiedene (gerade) Substitutionen, die nicht mehr als dreimal soviel Buchstaben vertauschen, wie von den beiden gegebenen gemeinsam betroffen werden.
             </p>
         </statement>
     </theorem>
@@ -36,7 +36,7 @@
     <theorem xml:id="bochert-1897-2-thm-2">
         <statement>
             <p>
-                Alles, was für beliebige Bedeutungen gegebener Buchstaben gilt, besteht auch mit jeder Vertauschung dieser Buchstaben unter einander.
+                (2) Alles, was für beliebige Bedeutungen gegebener Buchstaben gilt, besteht auch mit jeder Vertauschung dieser Buchstaben unter einander.
             </p>
         </statement>
     </theorem>
