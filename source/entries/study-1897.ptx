@@ -700,9 +700,9 @@
                 <p>
                     Die Bedingung dafür, dass vier Kreise von einem fünften berührt werden, ist das Bestehen einer Relation der Form:
                     <!-- Original: (40), set between the determinant and the product. -->
-                    <!-- The last entry of the first row and of the last row is read F_44; the second digit is faint in both and could be taken for a 1. -->
+                    <!-- Misprint kept as printed: the last entry of the first row is printed \sqrt{-F_41} (its subscript matches F_41 of the last row, not \sqrt{-F_44}); F_44 is meant. -->
                     <md>
-                        <mrow xml:id="study-1897-eq-40">0 = - \frac{1}{16} \begin{vmatrix} -1 \amp \sqrt{-F_{11}} \amp \sqrt{-F_{22}} \amp \sqrt{-F_{33}} \amp \sqrt{-F_{44}} \\ \sqrt{-F_{11}} \amp F_{11} \amp F_{12} \amp F_{13} \amp F_{14} \\ \sqrt{-F_{22}} \amp F_{21} \amp F_{22} \amp F_{23} \amp F_{24} \\ \sqrt{-F_{33}} \amp F_{31} \amp F_{32} \amp F_{33} \amp F_{34} \\ \sqrt{-F_{44}} \amp F_{41} \amp F_{42} \amp F_{43} \amp F_{44} \end{vmatrix} = \tag{40}</mrow>
+                        <mrow xml:id="study-1897-eq-40">0 = - \frac{1}{16} \begin{vmatrix} -1 \amp \sqrt{-F_{11}} \amp \sqrt{-F_{22}} \amp \sqrt{-F_{33}} \amp \sqrt{-F_{41}} \\ \sqrt{-F_{11}} \amp F_{11} \amp F_{12} \amp F_{13} \amp F_{14} \\ \sqrt{-F_{22}} \amp F_{21} \amp F_{22} \amp F_{23} \amp F_{24} \\ \sqrt{-F_{33}} \amp F_{31} \amp F_{32} \amp F_{33} \amp F_{34} \\ \sqrt{-F_{44}} \amp F_{41} \amp F_{42} \amp F_{43} \amp F_{44} \end{vmatrix} = \tag{40}</mrow>
                         <mrow>= \bigl\{ - \sqrt{P_{12}} \sqrt{P_{34}} - \sqrt{P_{13}} \sqrt{P_{42}} - \sqrt{P_{14}} \sqrt{P_{23}} \bigr\} \cdot</mrow>
                         <mrow>\cdot \bigl\{ - \sqrt{P_{12}} \sqrt{P_{34}} + \sqrt{P_{13}} \sqrt{P_{42}} + \sqrt{P_{14}} \sqrt{P_{23}} \bigr\} \cdot</mrow>
                         <mrow>\cdot \bigl\{ \phantom{-} \sqrt{P_{12}} \sqrt{P_{34}} - \sqrt{P_{13}} \sqrt{P_{42}} + \sqrt{P_{14}} \sqrt{P_{23}} \bigr\} \cdot</mrow>
