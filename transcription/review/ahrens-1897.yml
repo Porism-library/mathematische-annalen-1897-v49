@@ -1,0 +1,45 @@
+entry: ahrens-1897
+decisions:
+  - pdf_page: 316
+    where: "§ 1, inline \"in dem n ≥ 3 Linien münden\""
+    reviewers: [claude, codex, checks]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "At 300 dpi the sign is the book's usual single-bar ≥; conventions.md writes it \\geq. Changed \\geqq to \\geq (the only \\geqq in the entry)."
+  - pdf_page: 319
+    where: "§ 4, first line, \"könuen\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"könuen\" (turned n). The file keeps the misprint as printed, with a comment saying so."
+  - pdf_page: 322
+    where: "§ 5, display of the first Kirchhoff law, subscript of the second J"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Settled on the archive's full-size photograph (zoom p322-second-J-subscript). The digit under the second J has a rounded hooked top and a straight horizontal foot. That is the same shape as the clear 2s under w_{k_2} and E_{k_2} on the same line (zooms p322-w-k2-subscript, p322-E-k2-subscript). It has none of the lower bowl of a 3; compare the printed k_3 on PDF 316 (zoom p316-k3-close2, only 300 dpi there). The page prints J_{k_2}, as the file has. This rests on the photograph, not on what the law requires."
+  - pdf_page: 325
+    where: "§ 7, partitioned determinant, last row above the horizontal rule"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "The row has eight cells: three, then δ_μ w_μ in column 4 (the last column of the left block, above ε), then δ_{μ+1} w_{μ+1} in column 5 (above ε_1), then three empty cells. That matches the page. The reviewer miscounted the source."
+  - pdf_page: 325
+    where: "§ 7, text before the determinant, \"nnd\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"nnd\". The file keeps it as printed, with a comment saying so."
+  - pdf_page: 326
+    where: "§ 8, \"multiplicirt\" (also PDF 328)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"multiplicirt\". \"multiplieirt\" is an OCR error in the text layer."
+summary: "One real fix: \\geqq became \\geq by the book's convention (PDF 316). The determinant finding and the worker's spelling checks were false alarms. The archive's photograph of PDF 322 shows that the subscript under the second J is a printed 2, so no question is left open."
