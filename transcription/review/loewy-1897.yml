@@ -1,0 +1,17 @@
+entry: loewy-1897
+decisions:
+  - pdf_page: 452
+    where: "paragraph beginning 'Der Zweck', title of Taber's article"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints „On the Automorphic … Form“. The articletitle element already prints quotation marks when it renders, so wrapping it in q would print the quotation marks twice."
+  - pdf_page: 453
+    where: "footnote *) to 'Herrn Frobenius', date '16, Januar 1896'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed to 300 dpi, the mark after 16 has a tail and is a comma, unlike the full stop after 1896. It was transcribed as a full stop and is now the comma the page prints. The comment was updated to match."
+summary: "Two findings. The comma after '16' in the Frobenius footnote (p. 453) was really on the page and is now restored. The request for q markup around Taber's title is rejected, because articletitle already prints the quotation marks."
