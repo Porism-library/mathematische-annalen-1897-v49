@@ -353,7 +353,7 @@
                 <theorem xml:id="staeckel-1897-3-thm-translationsflaeche">
                     <statement>
                         <p>
-                            <q>Ist die Fläche <m>S</m> eine Translationsfläche, deren erzeugende Curven die Linien <m>p = \text{const.}</m> und <m>q = \text{const.}</m> sind, so werden auch die Flächen <m>\Sigma</m> Translationsflächen, deren erzeugende Curven die Linien <m>p = \text{const.}</m> und <m>q = \text{const.}</m> sind.</q>
+                            <!-- the page prints an opening quotation mark and no closing one, so lq alone --><lq/>Ist die Fläche <m>S</m> eine Translationsfläche, deren erzeugende Curven die Linien <m>p = \text{const.}</m> und <m>q = \text{const.}</m> sind, so werden auch die Flächen <m>\Sigma</m> Translationsflächen, deren erzeugende Curven die Linien <m>p = \text{const.}</m> und <m>q = \text{const.}</m> sind.
                         </p>
                     </statement>
                 </theorem>
@@ -1152,9 +1152,10 @@
                     </md>
                     so ergiebt sich an Stelle von <xref ref="staeckel-1897-3-eq-Bp" text="custom">(B'.)</xref> die Gleichung:
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-C">\left\{\begin{aligned} 0 = {} \amp \mu^2U^4 - 2\mu U^4(\mu U'^2 + \nu UU'')\alpha - U^2\big(\lambda^2 + 2\mu(\mu - \nu)\big)\beta\\ \amp + U^4(\mu U'^2 + \nu UU'')^2\alpha^2\\ \amp + U^2\big(\lambda^2U'^2 + 2(\mu - \nu)(\mu U'^2 + UU'')\big)\alpha\beta + \big(\lambda^2 + (\mu - \nu)^2\big)\beta^2. \end{aligned}\right. \tag{C.}</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-C">\left\{\begin{aligned} 0 = {} \amp \mu^2U^4 - 2\mu U^4(\mu U'^2 + \nu UU'')\alpha - U^2\big(\lambda^2 + 2\mu(\mu - \nu)\big)\beta\\ \amp + U^4(\mu U'^2 + \nu UU'')^2\alpha^2\\ \amp + U^2\big(\lambda^2U'^2 + 2(\mu - \nu)(\mu U'^2 + UU'')\big)a\beta + \big(\lambda^2 + (\mu - \nu)^2\big)\beta^2. \end{aligned}\right. \tag{C.}</mrow>
                     </md>
                     <!-- Third line of (C.): "(\mu U'^2 + UU'')", without \nu, as printed (PDF 288). -->
+                    <!-- Third line of (C.): "a\beta" with a Latin italic a, as printed (PDF 288); misprint for \alpha\beta, cf. (D.) and (C'.). -->
                 </p>
                 <p>
                     Soll <xref ref="staeckel-1897-3-eq-C" text="custom">(C.)</xref> bestehen, indem <m>\alpha</m> und <m>\beta</m> unabhängig von einander variiren, so müsen alle sechs Coefficienten identisch verschwinden. Es ist mithin zuerst <m>\mu = 0</m>, dann <m>\lambda = 0</m> und schliesslich <m>\nu = 0</m>. Das bedeutet aber, dass die Fundamentalgrössen zweiter Ordnung von <m>S_{a_1,b_1}</m> den entsprechenden Grössen von <m>S_{a_2,b_2}</m> proportional sind, was nur möglich ist, wenn diese Flächen durch eine Bewegung oder durch eine Bewegung und eine Spiegelung in einander übergeführt werden können<!-- Original: footnote *) --><fn xml:id="staeckel-1897-3-fn-bonnet-beweis">Einen einfachen Beweis dieses Satzes, den zuerst wohl Ossian Bonnet (1861) ausgesprochen hat, findet man in meiner Abhandlung: Ueber Abbildungen, diese Annalen Bd. 44, S. 562.</fn>.
