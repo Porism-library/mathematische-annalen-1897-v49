@@ -1,8 +1,132 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="staeckel-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Ueber die Integration der Hamilton'schen Differentialgleichung mittels Separation der Variabeln</title>
+    <!-- page 145 (PDF 149) -->
+    <title>Ueber die Integration der Hamilton'schen Differentialgleichung mittelst Separation der Variabeln</title>
+    <!-- Byline as printed: "Von Paul Stäckel in Königsberg i. Pr." -->
     <author>Paul Stäckel</author>
+
     <p>
-        Not yet transcribed (printed pages 145-147).
+        In der Abhandlung: <em>Eine charakteristische Eigenschaft der Flächen,
+        deren Linienelement <m>ds</m> durch</em>
+        <md>
+            <mrow>ds^2 = \bigl(\varkappa(q_1) + \lambda(q_2)\bigr)\,(dq_1^{\,2} + dq_2^{\,2})</mrow>
+        </md>
+        <em>gegeben wird</em> (diese Annalen, Bd. 35, 1889, S. 91<ndash/>103)<!-- XREF: Mathematische Annalen Bd. 35, not in this book --> habe ich die
+        Frage, wann eine <em>Hamilton'sche Differentialgleichung:</em>
+        <md>
+            <mrow>H \equiv E\Bigl(\frac{\partial W}{\partial q_1}\Bigr)^2 + 2F\,\frac{\partial W}{\partial q_1}\,\frac{\partial W}{\partial q_2} + G\Bigl(\frac{\partial W}{\partial q_2}\Bigr)^2 - 2(\Pi + \alpha) = 0</mrow>
+        </md>
+        mittelst <em>Separation der Variabeln</em> integrirt werden kann, unter der
+        Voraussetzung beantwortet, dass alle betrachteten Grössen <em>reell</em> seien.
+        Lässt man diese Voraussetzung fallen, so verliert meine damalige
+        Beweisführung ihre Kraft, da bei ihr die Thatsache benutzt wurde,
+        dass <m>E</m> und <m>G</m> im reellen Gebiete nur für besondere Werthe von <m>q_1</m>
+        und <m>q_2</m> verschwinden können. Nichts destoweniger bleiben die Ergebnisse
+        meiner Untersuchung auch im Gebiete der <em>complexen Werthe</em>
+        ausnahmslos gültig, und das nachzuweisen ist der Zweck dieser Note.
+    </p>
+
+    <p>
+        Ist zunächst <m>E = G = 0</m>, so folgt, wenn Separation der Variabeln
+        stattfindet, aus der Gleichung
+        <md>
+            <mrow>H \equiv 2F\,W_1 W_2 - 2(\Pi + \alpha) = 0</mrow>
+        </md>
+        durch zweimalige Differentiation:
+        <md>
+            <mrow>\frac{\partial^2 \log F}{\partial q_1\,\partial q_2} - \frac{\partial^2 \log(\Pi + \alpha)}{\partial q_1\,\partial q_2} = 0,</mrow>
+        </md>
+        und da <m>F</m> und <m>\Pi</m> von <m>\alpha</m> unabhängig sind, so muss für sich
+        <md>
+            <!-- The page prints a baseline full stop between Pi_1 and Pi_2. -->
+            <mrow>\frac{\partial^2 \log F}{\partial q_1\,\partial q_2} = 0, \quad \Pi_{12} = 0, \quad \Pi_1 \,.\, \Pi_2 = 0</mrow>
+        </md>
+        sein. Man darf daher unbeschadet der Allgemeinheit <m>F = 1</m> setzen,
+        während <m>\Pi</m> entweder nur von <m>q_1</m> oder nur von <m>q_2</m> abhängt. Mithin
+        <!-- page 146 (PDF 150) -->
+        hat die Gleichung <m>H = 0</m> entweder den Typus <m>\mathrm{II}^{\mathrm{a}}</m>)<!-- XREF: Stäckel, Math. Ann. Bd. 35, Typus IIa), not in this book --> oder den Typus <m>\mathrm{II}^{\mathrm{b}}</m>)<!-- XREF: Stäckel, Math. Ann. Bd. 35, Typus IIb), not in this book -->
+        meiner früheren Abhandlung.
+    </p>
+
+    <p>
+        Verschwindet aber nur eine der Grössen <m>E</m> und <m>G</m>, etwa <m>G</m>, so
+        behalten die Betrachtungen in Nr. 2<!-- XREF: Stäckel, Math. Ann. Bd. 35, Nr. 2, not in this book --> ihre Gültigkeit. Geht man nun
+        die vier Fälle durch, die dort unterschieden wurden, so kann <em>Fall</em> 1.
+        und <em>Fall</em> 3. nicht eintreten, weil sonst <m>E = 0</m> wäre.
+    </p>
+
+    <p>
+        Im <em>Falle</em> 4. wird
+        <md>
+            <mrow>E\Pi_2 - E_2(\Pi + \alpha) = 0,</mrow>
+        </md>
+        folglich darf man <m>E = 1</m> setzen, und <m>\Pi</m> hängt nur von <m>q_1</m> ab.
+        Weiter ist
+        <md>
+            <mrow>F = \frac{1}{W_2} \cdot \frac{\Pi + \alpha - W_1^{\,2}}{2\,W_1} = \psi(q_2) \cdot \varphi(q_1),</mrow>
+        </md>
+        oder, indem man statt <m>q_2</m> eine Function von <m>q_2</m> als zweite Veränderliche
+        einführt:
+        <md>
+            <mrow>F = \varphi(q_1),</mrow>
+        </md>
+        das heisst, die Gleichung <m>H = 0</m> gehört zu dem Typus <m>\mathrm{II}^{\mathrm{a}}</m>)<!-- XREF: Stäckel, Math. Ann. Bd. 35, Typus IIa), not in this book -->.
+    </p>
+
+    <p>
+        Im <em>Falle</em> 2. wird:
+        <md>
+            <mrow>\frac{d}{b} = -\frac{\Pi_2}{\Pi + \alpha} + 2\,\frac{F_2}{F} - \frac{E_2}{E} = \mathfrak{d}(q_2, \alpha).</mrow>
+        </md>
+        Folglich ist
+        <md>
+            <mrow>-\frac{\Pi_{12}}{\Pi + \alpha} + \frac{\Pi_1 \Pi_2}{(\Pi + \alpha)^2} + \frac{\partial^2 \log \dfrac{F^2}{E}}{\partial q_1\,\partial q_2} = 0,</mrow>
+        </md>
+        und da <m>E</m>, <m>F</m> und <m>\Pi</m> von <m>\alpha</m> unabhängig sind, so muss
+        <md>
+            <mrow>\frac{\partial^2 \log \dfrac{F^2}{E}}{\partial q_1\,\partial q_2} = 0</mrow>
+        </md>
+        sein, sodass man unbeschadet der Allgemeinheit <m>E = F^2</m> setzen
+        darf.
+    </p>
+
+    <p>
+        Weiter hat man:
+        <md>
+            <mrow>-\frac{f}{b} = \mathfrak{d}(q_2, \alpha)\,\frac{F_2}{F} + \Bigl(\frac{F_2}{F}\Bigr)^2 = \mathfrak{f}(q_2, \alpha).</mrow>
+        </md>
+        Hieraus folgt:
+        <md>
+            <mrow>F = \chi(q_1)\,\omega(q_2), \qquad E = \chi^2(q_1)\,\omega^2(q_2)</mrow>
+        </md>
+        und indem man statt <m>q_1</m> eine Function von <m>q_1</m> als erste Veränderliche
+        einführt:
+        <md>
+            <mrow>F = \omega(q_2), \qquad E = \omega^2(q_2).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Endlich besteht die Gleichung:
+        <md>
+            <mrow>-2\,\frac{g}{b} = (\Pi + \alpha)\Bigl(\mathfrak{d}(q_2, \alpha) + 2\,\frac{\omega'(q_2)}{\omega(q_2)}\Bigr)^2 = \mathfrak{g}(q_2, \alpha).</mrow>
+        </md>
+        <!-- page 147 (PDF 151) -->
+        Ist der zweite Factor von Null verschieden, so wird <m>\Pi</m> eine Function
+        von <m>q_2</m> allein, und die Gleichung <m>H = 0</m> hat den Typus <m>\mathrm{II}^{\mathrm{b}}</m>)<!-- XREF: Stäckel, Math. Ann. Bd. 35, Typus IIb), not in this book -->. Verschwindet
+        aber der zweite Factor, so muss gleichzeitig
+        <md>
+            <mrow>\Pi_2 = 0 \quad \text{und} \quad \omega'(q_2) = 0</mrow>
+        </md>
+        sein, und es tritt der Typus <m>\mathrm{II}^{\mathrm{a}}</m>)<!-- XREF: Stäckel, Math. Ann. Bd. 35, Typus IIa), not in this book --> ein.
+    </p>
+
+    <p>
+        <em>Hiermit ist bewiesen, dass man im Gebiete der complexen Grössen
+        keine neuen Typen erhält.</em>
+    </p>
+
+    <p>
+        Königsberg i. Pr., im Mai 1896.
     </p>
 </chapter>
