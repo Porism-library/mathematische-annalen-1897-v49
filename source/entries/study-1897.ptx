@@ -1,8 +1,1721 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="study-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- The article is in German: xml:lang sets PreTeXt's own words in German. -->
+<chapter xml:id="study-1897" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 497 (PDF 501) -->
     <title>Das Apollonische Problem</title>
+    <!-- Byline as printed: "Von E. Study in Greifswald*)." (the name in small capitals); its footnote *) is hung on the first words of § 1. -->
     <author>E. Study</author>
-    <p>
-        Not yet transcribed (printed pages 497-542).
-    </p>
+    <!-- Letter-spaced names (Klein, Leibnitz, Hamilton, Grassmann, Plücker, Gergonne, ...) are typography: plain text. -->
+    <!-- The coefficients of the circles and several covariants are set in Fraktur (\mathfrak). Mathematics is set in a heavy face throughout the article; it is written in ordinary math letters. -->
+
+    <!-- Original: § 1. -->
+    <section xml:id="study-1897-section-1">
+        <title>Einleitung</title>
+        <p>
+            <!-- Original: footnote *) to the byline "E. Study in Greifswald*)"; PreTeXt allows no footnote in the author, so it is hung here. -->
+            Die<fn xml:id="study-1897-fn-1">Die folgende Mittheilung bietet eine Uebersicht der hauptsächlichsten Ergebnisse einer Untersuchung, die als Theil eines grösseren Ganzen später veröffentlicht werden soll. Die Grundgedanken hat der Verfasser bereits in der math. Section der Naturforscherversammlung zu Frankfurt a. Main (im Sept. 1896) vorgetragen.</fn> nach Apollonius von Perga benannte Aufgabe <q>Einen Kreis zu bestimmen, der drei gegebene Kreise berührt</q> hat bekanntlich im Allgemeinen acht (reelle oder imaginäre) Lösungen, die auf vier Paare vertheilt sind. Die grösste Gruppe nun, nicht nur von Punkt- sondern auch von Berührungstransformationen, die Kreise in Kreise und <em>jede</em> Lösung des Apollonischen Problems in eine Lösung der transformirten Aufgabe verwandelt, ist die Gruppe aller Punkttransformationen, die überhaupt Kreise in Kreise überführen. Das Problem gehört also in gewissem Sinne zu der bekannten sechsgliedrigen, aus zwei continuirlichen Schaaren <m>G_6</m>, <m>H_6</m> bestehenden Gruppe, die durch die Aufeinanderfolge beliebig vieler Inversionen (Transformationen durch reciproke Radien) erzeugt wird<!-- Original: footnote **) --><fn xml:id="study-1897-fn-2">Diese Art von Zugehörigkeit geometrischer Probleme zu bestimmten Transformationsgruppen ist bekanntlich zuerst von Herrn F. Klein dargelegt worden (<pubtitle>Vergleichende Betrachtungen über neuere geometrische Forschungen</pubtitle>. Erlangen 1872. Abgedruckt <pubtitle>Math. Ann.</pubtitle> Bd. 43). Dort wird auch (S. 38<ndash/>39) auf die Möglichkeit hingewiesen, noch für andere Gruppen als die allgemeine projective, algebraische Invariantentheorien zu entwerfen. Herr F. Klein hat die Güte gehabt, mich auf diese von mir und Anderen übersehene Stelle seiner Schrift aufmerksam zu machen. Die Willkür des Coordinatensystems aus den Formeln nach Möglichkeit verschwinden zu lassen, haben Leibnitz, Hamilton und H. Grassmann gefordert.</fn>. Aus dieser Bemerkung ergiebt sich für das Apollonische Problem, und für alle Aufgaben, von denen Aehnliches
+            <!-- page 498 (PDF 502) -->
+            zu sagen ist, die Forderung: Wo möglich auch die bei der algebraischen oder constructiven Lösung zu verwendenden Hülfsmittel so einzurichten, dass sie gegenüber der genannten <q>Gruppe der Inversionen</q> die Invarianteneigenschaft haben. Es werden danach <mdash/> sofern es möglich ist, eine solche Forderung zu erfüllen <mdash/> Formeln und Constructionen so zu wählen sein, dass alle vermöge der Transformationen von <m>G_6</m>, <m>H_6</m> äquivalenten Aufgaben gleichzeitig und durch äquivalente Processe erledigt werden.
+        </p>
+        <p>
+            Ausserdem werden wir noch andere Anforderungen an die Lösung unserer Aufgabe, wie überhaupt an die Lösung algebraisch-geometrischer Probleme stellen: Wir bestehen darauf, bei der Lösung durch Formeln, wie bei der geometrischen Construction, mit einem Mindestaufwand von irrationalen Operationen auszukommen. Ferner werden wir der Lösung einen möglichst hohen Grad von Allgemeinheit zu geben wünschen, jedenfalls aber sie so einzurichten suchen, dass sie höchstens in solchen Grenzfällen illusorisch wird, in denen die Aufgabe selbst ihr eigentliches Interesse verliert. Endlich werden wir von der Lösung verlangen, dass sie unbeschadet der algebraischen Allgemeinheit auf reelle Figuren besondere Rücksicht nimmt, dass also namentlich die geometrische Construction bei reeller Lösung auch immer ausführbar ist.
+        </p>
+        <p>
+            Die drei letzten Forderungen wird man wohl ohne Weiteres als berechtigt anerkennen, wiewohl man thatsächlich oft genug, und zwar leider auch vielfach ganz ohne Noth, ihnen Rechnung zu tragen unterlassen hat, und wiewohl man ihnen, wie auch der ersten Forderung, in manchen Fällen zur Zeit wirklich wohl noch nicht genügen kann. Was nun die erste Forderung angeht, so kann man heute <em>vielleicht</em> noch verschiedener Meinung darüber sein, ob und wie weit einer solchen Zumuthung nachzugeben ist. Insbesondere bei den Aufgaben über Kreise wird sie vielleicht Mancher als unbequem empfinden, der mit der herkömmlichen Behandlungsweise solcher Probleme ganz zufrieden ist. Indessen hat das Beispiel der projectiven Geometrie und der zugehörigen Algebra der linearen Transformationen gezeigt, dass der wahre Reichthum und die grosse Schönheit der geometrischen Gestalten erst dann zu Tage kommen, wenn man sich auf den geschlossenen Bereich der invarianten Operationen beschränkt, dass also die Anfangs<!-- "Anfangs" is letter-spaced in the print. --> allerdings aufzuwendende grössere Mühe sich reichlich lohnt.
+        </p>
+        <p>
+            Der beste Weg, über den Werth methodischer Principien in's Reine zu kommen, wird jedenfalls der sein, dass man ihre Tragweite durch Behandlung bestimmter Aufgaben zu ermitteln sucht. Das Apollonische Problem aber fordert ganz besonders zu einem solchen Unternehmen heraus. Denn obgleich gerade diese Aufgabe bis auf die neueste Zeit schier unzählige Male bearbeitet worden ist, und obgleich man sie
+            <!-- page 499 (PDF 503) -->
+            daher wohl gar schon als <q>erledigt</q> angesehen hat, so ist es doch kaum zweifelhaft, dass alle bis jetzt gelieferten algebraischen und geometrischen Lösungen weit davon entfernt sind, der Gesammtheit der oben gestellten Forderungen Genüge zu leisten. Ueberhaupt nur die bekannte von Plücker angegebene (übrigens unvollständige) Lösung dürfte als eine Vorstufe zu der von uns abzuleitenden geometrischen Construction hier zu nennen sein<!-- Original: footnote *); its two paragraphs are joined, since a footnote holds no paragraphs. --><fn xml:id="study-1897-fn-3"><pubtitle>Crelle's Journal</pubtitle>, Bd. 10, S. 293 oder Plücker's <pubtitle>Gesammelte Abhandlungen</pubtitle>, Bd. I, S. 251. Die meisten Lehrbücher bringen die Gergonne'sche Construction. An Eleganz lässt diese allerdings Nichts zu wünschen übrig; sie ist aber weder invariant, noch allgemein, noch algebraisch vollständig, also wohl nicht gerade <q>mustergültig</q>.</fn>.
+        </p>
+        <p>
+            Natürlich wird man nicht erwarten dürfen, dass unsere Lösungen so <q>einfach</q> ausfallen, nämlich sich mit so wenigen Worten beschreiben lassen werden, wie mehrere der bekannten. Die zu erstrebende wahre Einfachheit liegt aber unseres Erachtens nicht so sehr in der Kürze des Ausdrucks, als in der grundsätzlichen Anwendung der angemessensten Mittel. Diese sind zunächst zu entwickeln. Die präcisere Problemstellung erfordert natürlich auch sorgfältiger gearbeitete Werkzeuge.
+        </p>
+        <p>
+            Da wir nur sehr wenige Formeln und Constructionen aus der vorhandenen Litteratur übernehmen können, und da auch diese in einer unseren Zwecken entsprechenden Gestalt nicht vorliegen, so müssen wir ziemlich weit ausholen. Die an die Spitze gestellten Sätze, die sich auf <m>n</m> Dimensionen ausdehnen lassen, geben eine geeignete Grundlage ab für die algebraische Theorie noch vieler anderer geometrischer Probleme.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="study-1897-section-2">
+        <title>Inversionsinvarianten von Kreisen</title>
+        <p>
+            Es sei zunächst vorgelegt eine beliebige Zahl von Kreisen einer Ebene, dargestellt, wie wir der Kürze wegen annehmen wollen, etwa durch ihre Gleichungen in rechtwinkligen Cartesischen Coordinaten <m>x_2 : x_1</m>, <m>x_3 : x_1</m>, z. B.
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="study-1897-eq-1" number="yes">\mathfrak{C}_0 x_1^2 + \mathfrak{C}_1 (x_2^2 + x_3^2) + 2 \mathfrak{C}_2 x_1 x_2 + 2 \mathfrak{C}_3 x_1 x_3 = 0,</mrow>
+            </md>
+            oder auch in tetracyclischen, der Gleichung
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="study-1897-eq-2" number="yes">X_0^2 - X_1^2 - X_2^2 - X_3^2 = 0</mrow>
+            </md>
+            genügenden Coordinaten<!-- Original: footnote **) --><fn xml:id="study-1897-fn-4">Um nicht mehrere Formelsysteme schreiben zu müssen, haben wir zwischen den Grössen <m>\mathfrak{C}_i</m>, <m>C_i</m> einen bestimmten Zusammenhang angenommen, nämlich diesen:<!-- The footnote sets this formula as a display; PreTeXt allows no md in a footnote, so it is inline. --> <m>\displaystyle \mathfrak{C}_0 = C_0 - C_1, \quad \mathfrak{C}_1 = C_0 + C_1, \quad \mathfrak{C}_2 = C_2, \quad \mathfrak{C}_3 = C_3.</m></fn>:
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="study-1897-eq-3" number="yes">C_0 X_0 - C_1 X_1 - C_2 X_2 - C_3 X_3 = 0.</mrow>
+            </md>
+        </p>
+        <!-- page 500 (PDF 504) -->
+        <p>
+            Wir unterscheiden nun die einzelnen Kreise durch angehängte Indices <m>\alpha</m>, <m>\beta</m>, <m>\ldots</m>, und verstehen unter einer <em>ganzen Invariante</em> dieser Kreise, genauer der zugehörigen algebraischen Formen, gegenüber der oben erwähnten continuirlichen Gruppe <m>G_6</m>, d. i. gegenüber den eigentlichen linearen Transformationen der quadratischen Gleichung <xref ref="study-1897-eq-2"/> eine solche ganze rationale allseitig-homogene Function der Coefficienten <m>\mathfrak{C}_{\alpha i}</m>, <m>\mathfrak{C}_{\beta i}</m>, <m>\ldots</m> oder <m>C_{\alpha i}</m>, <m>C_{\beta i}</m>, <m>\ldots</m>, die sich nach Ausführung einer Transformation von <m>G_6</m> mit einem Factor reproducirt, der nur von den Transformationscoefficienten abhängt.
+        </p>
+        <p>
+            Die Frage nach der Gesammtheit dieser Functionen lässt sich erschöpfend beantworten: Es giebt nur zwei Typen elementarer Invarianten dieser Art, dargestellt durch die Ausdrücke
+            <!-- Original: (4), set against both lines; PreTeXt puts the number on the last line. -->
+            <md>
+                <mrow>\amp \mathfrak{C}_{\alpha 0} \mathfrak{C}_{\beta 1} + \mathfrak{C}_{\alpha 1} \mathfrak{C}_{\beta 0} - 2 \mathfrak{C}_{\alpha 2} \mathfrak{C}_{\beta 2} - 2 \mathfrak{C}_{\alpha 3} \mathfrak{C}_{\beta 3} =</mrow>
+                <mrow xml:id="study-1897-eq-4" number="yes">\amp = 2 (C_{\alpha 0} C_{\beta 0} - C_{\alpha 1} C_{\beta 1} - C_{\alpha 2} C_{\beta 2} - C_{\alpha 3} C_{\beta 3}) = (\Phi_\alpha \Phi_\beta),</mrow>
+            </md>
+            <!-- Original: (5) -->
+            <!-- A speck between Phi_gamma and Phi_delta on the right of (5) looks like a comma; it is taken for a blemish. -->
+            <md>
+                <mrow xml:id="study-1897-eq-5" number="yes">| \mathfrak{C}_{\alpha 0} \mathfrak{C}_{\beta 1} \mathfrak{C}_{\gamma 2} \mathfrak{C}_{\delta 3} | = 2 | C_{\alpha 0} C_{\beta 1} C_{\gamma 2} C_{\delta 3} | = (\Phi_\alpha \Phi_\beta \Phi_\gamma \Phi_\delta).</mrow>
+            </md>
+        </p>
+        <!-- Original: an italic paragraph with no heading, stating the fundamental theorem. -->
+        <theorem xml:id="study-1897-theorem-1">
+            <statement>
+                <p>
+                    Es gilt der für die Geometrie und Algebra der Inversionen grundlegende Satz, dass alle ganzen Invarianten von Kreisen gegenüber der Gruppe <m>G_6</m> ganze und rationale Functionen von Invarianten dieser beiden Arten sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Zwischen den Invarianten dieser beiden Typen bestehen ferner die folgenden beiden <em>irreduciblen Relationen</em> (und keine weiteren):
+            <!-- Original: (6), set against the middle line of the three. -->
+            <md>
+                <mrow>0 = {}\amp (\Phi_\beta \Phi_\gamma \Phi_\delta \Phi_\varepsilon)(\Phi_\alpha \Psi) + (\Phi_\gamma \Phi_\delta \Phi_\varepsilon \Phi_\alpha)(\Phi_\beta \Psi) + (\Phi_\delta \Phi_\varepsilon \Phi_\alpha \Phi_\beta)(\Phi_\gamma \Psi)</mrow>
+                <mrow xml:id="study-1897-eq-6" number="yes">\amp + (\Phi_\varepsilon \Phi_\alpha \Phi_\beta \Phi_\gamma)(\Phi_\delta \Psi) + (\Phi_\alpha \Phi_\beta \Phi_\gamma \Phi_\delta)(\Phi_\varepsilon \Psi),</mrow>
+                <mrow>0 = {}\amp 4 (\Phi_\alpha \Phi_\beta \Phi_\gamma \Phi_\delta)(\Psi_\alpha \Psi_\beta \Psi_\gamma \Psi_\delta) + | (\Phi_\alpha \Psi_\alpha) \ldots (\Phi_\delta \Psi_\delta) | .</mrow>
+            </md>
+        </p>
+        <p>
+            Wegen der zweiten dieser Identitäten braucht man Invarianten des zweiten Typus nicht in höherem als dem ersten Grade zuzulassen. Bezeichnen wir also die beiden Invariantentypen kurz mit <m>J</m> und <m>J'</m>, so wird sich jede Invariante von beliebig vielen Kreisen in folgender Form schreiben lassen:
+            <md>
+                \mathfrak{F}(J) + \Sigma J' . \mathfrak{F}'(J) .
+            </md>
+            In den beiden Bestandtheilen dieser Summe <m>\mathfrak{F}(J)</m> und <m>\Sigma J' . \mathfrak{F}'(J)</m>, haben wir dann die ähnlich wie oben zu definirenden ganzen Invarianten der umfassenderen Gruppe <m>G_6</m>, <m>H_6</m> (s. <xref ref="study-1897-section-1" text="custom">§ 1</xref>), der Gruppe aller <mdash/> eigentlichen und uneigentlichen <mdash/> automorphen linearen Transformationen der quadratischen Gleichung <xref ref="study-1897-eq-2"/>. <em>Solcher Invarianten der Gruppe <m>(G_6, H_6)</m> giebt es also zwei wesentlich verschiedene Arten;</em> und diese unterscheiden sich, wie wir hinzufügen wollen, durch die Factoren, die bei den Transformationen der Schaar <m>H_6</m> zu ihnen hinzutreten<!-- As printed: no full stop after "hinzutreten" at the foot of page 500; page 501 begins "Man kann sie ...". -->
+            <!-- page 501 (PDF 505) -->
+            Man kann sie als Invarianten geraden und ungeraden Charakters auseinanderhalten<!-- Original: footnote *) --><fn xml:id="study-1897-fn-5">Ich habe schon früher darauf aufmerksam gemacht, dass es bei den Untergruppen der allgemeinen projectiven Gruppe nicht genügt, nach solchen Formen zu fragen, die, je nach der Darstellungsart der betrachteten Gruppe mit dem Factor Eins, oder mit Potenzen eines und desselben Factors reproducirt werden. Was unter dem <q>vollständigen Formensystem</q> einer (discontinuirlichen) projectiven Gruppe verstanden wird, scheint mir einen solchen Namen nicht immer zu verdienen.</fn>.
+        </p>
+        <p>
+            Es bedeutet nun die Gleichung <m>(\Phi \Psi) = 0</m> die Orthogonalität zweier Kreise <m>\Phi</m>, <m>\Psi</m>, und ähnlich zeigt eine Gleichung der Form <m>(\Phi_\alpha \Phi_\beta \Phi_\gamma \Phi_\delta) = 0</m> eine lineare Abhängigkeit zwischen vier Kreisen, also das Vorhandensein eines gemeinsamen Orthogonalkreises an. Verstehen wir also unter <m>X</m>, <m>Y</m>, <m>\ldots</m> Kreise, die als veränderlich gelten, <q><em>Veränderliche</em></q>, wie wir kurz sagen wollen, so können wir zunächst einen jeden Kreis durch eine Gleichung von der Form
+            <md>
+                (\Phi X) = (C_0 X_0 - C_1 X_1 - C_2 X_2 - C_3 X_3) = 0
+            </md>
+            darstellen, auch ohne zwischen den Grössen <m>X_i</m> die Relation <xref ref="study-1897-eq-2"/> anzunehmen, d. h. wir können den Kreis als geometrischen Ort seiner sämmtlichen Orthogonalkreise auffassen.
+        </p>
+        <p>
+            Verstehen wir schliesslich unter einer <em>Covariante</em> eine solche simultane Invariante von Kreisen, an deren Bildung auch die veränderlichen Kreise <m>X</m>, <m>Y</m>, <m>\ldots</m> betheiligt sind (die man, beiläufig bemerkt, bei einer grossen Classe von Problemen nur in der Zweizahl zuzulassen braucht), so haben wir nunmehr alle Voraussetzungen beisammen, die zur Formulirung und zur Lösung unseres algebraischen Problems nöthig sind.
+        </p>
+        <!-- Original: the problem is set in italic between quotation marks, indented, with its three equations displayed. -->
+        <!-- The quotation spans a display, which a q cannot hold: its marks are lq and rq. -->
+        <p>
+            <lq/><em>Vorgelegt sind die Gleichungen dreier Kreise</em>
+            <md>
+                (\Phi_1 X) = 0, \quad (\Phi_2 X) = 0, \quad (\Phi_3 X) = 0.
+            </md>
+            <em>Gesucht ist eine irrationale Covariante der linearen Formen <m>(\Phi_i X)</m>, deren verschiedene Werthe, gleich Null gesetzt, die Berührungskreise einzeln darstellen.</em><rq/><!-- Original: footnote **) --><fn xml:id="study-1897-fn-6">Wegen des Begriffs der <em>irrationalen</em> Covariante vergleiche man den I. Abschnitt von des Verfassers <q><pubtitle>Methoden zur Theorie der ternären Formen</pubtitle></q> (Leipzig, 1889). Alles dort Gesagte lässt sich ohne Weiteres auf die Invariantentheorie der Gruppen <m>G_6</m> und <m>G_6</m>, <m>H_6</m> übertragen.</fn>
+        </p>
+        <p>
+            Völlig bestimmt ist diese Aufgabe freilich nicht; die Zahl der in Betracht kommenden Möglichkeiten wird aber bedeutend eingeschränkt durch unsere zweite und dritte Forderung, sowie dadurch, dass die gesuchte Covariante die Berührungskreise selbstverständlich rein, ohne fremde Factoren, ausdrücken soll. Es können, wenn man von trivialen Umänderungen absieht, wie sich zeigen wird, überhaupt nur zwei Ausdrücke als Lösungen ernsthaft in Frage kommen.
+        </p>
+        <p>
+            Die Lösung wird sich in der Weise vollziehen, dass der Bereich
+            <!-- page 502 (PDF 506) -->
+            der ganzen rationalen Invarianten und Covarianten durch Adjunction gewisser irrationaler <mdash/> ebenfalls ganzer <mdash/> Invarianten erweitert wird, wobei es theils auf die Werthe der einzuführenden Irrationalitäten selbst, theils nur auf ihre Verhältnisse ankommt. <em>Als einziges<!-- "einziges" is letter-spaced as well as italic. --> Hülfsmittel der Rechnung fungiren die beiden Identitäten</em> <xref ref="study-1897-eq-6"/>. Ein Hinaustreten aus dem Bereiche der invarianten Bildungen wird also auch in den Hülfsrechnungen grundsätzlich vermieden; eine Abweichung von diesem Princip würde, soviel wir uns haben überzeugen können, auch nicht den geringsten Nutzen bringen.
+        </p>
+        <p>
+            Eigenschaften der Apollonischen Figur, die zu den vier- und dreigliedrigen Untergruppen der Gruppe <m>G_6</m>, <m>H_6</m> gehören, die von den Aehnlichkeitstransformationen und den Bewegungen und Umlegungen der Euclidischen Ebene gebildet werden, bleiben von unserer Untersuchung ausgeschlossen. Von Mittelpunkten und Radien der vorkommenden Kreise wird also keine Rede sein. Wir bemerken aber ausdrücklich, dass die angewendete Methode, nach geringer Erweiterung, auch zur Untersuchung dieser Gegenstände völlig ausreichend ist. Ein Gleiches gilt von den durch Kreise definirten dreigliedrigen Untergruppen, also von metrischen Eigenschaften der Apollonischen Figur auf der Kugelfläche.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="study-1897-section-3">
+        <title>Algebraische Lösung des Apollonischen Problems. Copulirte Lösungen</title>
+        <!-- The index kappa of F_{i\varkappa}, R_{i\varkappa} is printed as an open kappa, unlike the italic x of x_1 on page 499; written \varkappa (the conventions leave x / kappa to the reviewer). -->
+        <p>
+            Die drei linearen Formen <m>(\Phi_i X)</m> haben sechs Invarianten <m>F_{i\varkappa} = (\Phi_i \Phi_\varkappa)</m>, zwischen denen keine Relation besteht. Von den aus diesen zusammenzusetzenden rationalen Invarianten haben wir nur zu betrachten die Determinante
+            <!-- Original: (6), as printed: the label (6) is printed a second time here (the first is on page 500). -->
+            <md xml:id="study-1897-eq-6-bis">
+                R = | F_{11} F_{22} F_{33} |, \tag{6}
+            </md>
+            eine sogenannte Combinante, deren Verschwinden aussagt, dass die drei Kreise <m>(\Phi_i X) = 0</m> einen Punkt gemein haben; ferner die zugehörigen Unterdeterminanten <m>R_{i\varkappa}</m>, von denen die der Diagonalglieder durch ihr Verschwinden anzeigen, dass zwei der gegebenen Kreise einander berühren. In dem Product
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="study-1897-eq-7" number="yes">D = F_{11} \cdot F_{22} \cdot F_{33} \cdot R_{11} \cdot R_{22} \cdot R_{33} \cdot R</mrow>
+            </md>
+            haben wir dann bereits <em>die Discriminante des Apollonischen Problems,</em> die Invariante nämlich, deren Verschwinden ausdrückt, dass zwei oder mehr der Lösungen sich vereinigen. Von rationalen Covarianten haben wir nur zu bilden die Combinante
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="study-1897-eq-8" number="yes">(\Phi X) = 2 (X \Phi_1 \Phi_2 \Phi_3),</mrow>
+            </md>
+            <!-- page 503 (PDF 507) -->
+            die, gleich Null gesetzt, den Orthogonalkreis der gegebenen Kreise darstellt, und deren nach Analogie von <m>F_{ii}</m> gebildete Invariante den Werth <m>-R</m> hat, sowie die drei Covarianten
+            <md>
+                (X Y \Phi_2 \Phi_3), \quad (X Y \Phi_3 \Phi_1), \quad (X Y \Phi_1 \Phi_2),
+            </md>
+            deren Bedeutung ebenfalls unmittelbar ersichtlich ist.
+        </p>
+        <p>
+            Wir adjungiren nun die Irrationalitäten <m>\sqrt{-F_{11}}</m>, <m>\sqrt{-F_{22}}</m>, <m>\sqrt{-F_{33}}</m><!-- Original: footnote *), its mark after the third radical --><fn xml:id="study-1897-fn-7">Nämlich der Symmetrie wegen. In der Lösung selbst kommen nur die Verhältnisse dieser Grössen vor, wie weiterhin noch ausgeführt werden soll.</fn>, und bilden die irrationalen Invarianten und Covarianten
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="study-1897-eq-9" number="yes">\Delta = - \begin{vmatrix} 0 \amp \sqrt{-F_{11}} \amp \sqrt{-F_{22}} \amp \sqrt{-F_{33}} \\ \sqrt{-F_{11}} \amp F_{11} \amp F_{12} \amp F_{13} \\ \sqrt{-F_{22}} \amp F_{21} \amp F_{22} \amp F_{23} \\ \sqrt{-F_{33}} \amp F_{31} \amp F_{32} \amp F_{33} \end{vmatrix}</mrow>
+            </md>
+            <!-- Original: (10), set against the first line. -->
+            <md>
+                <mrow xml:id="study-1897-eq-10" number="yes">(\mathfrak{S} X)(\mathfrak{T} Y) = - (\mathfrak{S} Y)(\mathfrak{T} X) =</mrow>
+                <mrow number="no">= \sqrt{-F_{11}} (X Y \Phi_2 \Phi_3) + \sqrt{-F_{22}} (X Y \Phi_3 \Phi_1) + \sqrt{-F_{33}} (X Y \Phi_1 \Phi_2),</mrow>
+            </md>
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="study-1897-eq-11" number="yes">(\mathfrak{P} X) = \begin{vmatrix} 0 \amp (\Phi_1 X) \amp (\Phi_2 X) \amp (\Phi_3 X) \\ \sqrt{-F_{11}} \amp F_{11} \amp F_{12} \amp F_{13} \\ \sqrt{-F_{22}} \amp F_{21} \amp F_{22} \amp F_{23} \\ \sqrt{-F_{33}} \amp F_{31} \amp F_{32} \amp F_{33} \end{vmatrix},</mrow>
+            </md>
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="study-1897-eq-12" number="yes">(\mathfrak{R} X)(\mathfrak{R} Y) = \begin{vmatrix} -1 \amp 0 \amp \sqrt{-F_{11}} \amp \sqrt{-F_{22}} \amp \sqrt{-F_{33}} \\ 0 \amp (X Y) \amp (\Phi_1 X) \amp (\Phi_2 X) \amp (\Phi_3 X) \\ \sqrt{-F_{11}} \amp (\Phi_1 Y) \amp F_{11} \amp F_{12} \amp F_{13} \\ \sqrt{-F_{22}} \amp (\Phi_2 Y) \amp F_{21} \amp F_{22} \amp F_{23} \\ \sqrt{-F_{33}} \amp (\Phi_3 Y) \amp F_{31} \amp F_{32} \amp F_{33} \end{vmatrix};</mrow>
+            </md>
+        </p>
+        <p>
+            Wir adjungiren ferner die Wurzelgrösse <m>\sqrt{R + \Delta}</m>. In dem Ausdruck
+            <!-- Original: (13), the expression printed in a box. -->
+            <md>
+                <mrow xml:id="study-1897-eq-13" number="yes">\boxed{(\mathfrak{R} X)(\mathfrak{R} Y) + 2 \sqrt{R + \Delta} \cdot (\mathfrak{S} X)(\mathfrak{T} Y)}</mrow>
+            </md>
+            haben wir dann bereits die vollständige Lösung unserer Aufgabe, soweit es sich dabei um die Bestimmung eines <em>einzelnen</em> Berührungskreises handelt:
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-2">
+            <statement>
+                <p>
+                    Das Verschwinden eines Werthes der Covariante <xref ref="study-1897-eq-13"/> sagt aus, dass entweder der Kreis <m>X</m> oder der Kreis <m>Y</m> zu einem Berührungskreis der Kreise <m>\Phi_i = 0</m> orthogonal ist.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 504 (PDF 508) -->
+        <p>
+            Man erhält also die Gleichungen aller Berührungskreise, wenn man den Hülfskreis <m>Y</m>, der auch ein Punktkreis sein darf, willkürlich annimmt (doch so, dass er nicht selbst schon zu einem Berührungskreis orthogonal ist), und dann in der gleich Null gesetzten Covariante <xref ref="study-1897-eq-13"/> den vorkommenden Irrationalitäten ihre verschiedenen Werthe beilegt. Die hierin liegende Lösung hat gleichzeitig den grössten überhaupt möglichen Grad der Allgemeinheit, weshalb wir sie als <q><em>allgemeine Lösung</em></q> des algebraisch gefassten Apollonischen Problems bezeichnen: <em>Nur dann kann ein Werth der Covariante <xref ref="study-1897-eq-13"/> identisch, d. h. für jedes beliebige Kreispaar <m>X</m>, <m>Y</m> verschwinden, wenn das Problem selbst unbestimmt wird.</em> Das tritt aber nur dann ein, wenn die drei gegebenen Kreise sich in einem und demselben Punkte berühren, oder <mdash/> was dasselbe besagt <mdash/> wenn gleichzeitig die vier Invarianten <m>R</m>, <m>R_{11}</m>, <m>R_{22}</m>, <m>R_{33}</m> den Werth Null haben<!-- Original: footnote *) --><fn xml:id="study-1897-fn-8">Hierin liegen nur <em>drei</em> unabhängige Bedingungen; die im Texte besprochene Figur hängt bemerkenswerther Weise von ebensovielen Constanten ab, wie die Figur dreier Kreise, die einander in verschiedenen Punkten berühren.</fn>, und wenn überdies den Irrationalitäten <m>\sqrt{-F_{ii}}</m> geeignete Werthe beigelegt werden.
+        </p>
+        <p>
+            Die Covariante <xref ref="study-1897-eq-13"/> geht in den conjugirten Werth
+            <md>
+                (\mathfrak{R} X)(\mathfrak{R} Y) - 2 \sqrt{R + \Delta} \cdot (\mathfrak{S} X)(\mathfrak{T} Y)
+            </md>
+            über, wenn man <m>X</m> und <m>Y</m> vertauscht. Sie stellt also, wenn man <m>X</m> und <m>Y</m> beide variiren lässt, ein Paar <q><em>copulirter</em></q> Lösungen dar, solcher, die einander durch die Spiegelung an dem Orthogonalkreis <m>\Phi = 0</m> zugeordnet sind. Die eine von diesen ist geschrieben mit der Veränderlichen <m>X</m>, die andere mit <m>Y</m>. <em>Die Covariante <xref ref="study-1897-eq-13"/> ist also reducibel, ein Product zweier verschiedener Formen, nach dem Reducibilitätsbegriff der Functionentheorie. Sie ist aber nicht auch reducibel im Sinne der Algebra, nicht in Factoren zerlegbar im Bereiche der ganzen Covarianten, mit denen wir es hier zu thun haben.</em> Es besteht nämlich der noch allgemeinere Satz, dass überhaupt keine irrationale Covariante mit nur einem veränderlichen Kreis <m>X</m> vorhanden ist, die die Lösungen des Apollonischen Problems darstellte, und so zu thun fortführe auch in dem Falle, wo die Invariante <m>R</m> verschwindet. <em>Der Hülfskreis <m>Y</m> kann also nicht entbehrt werden, so lange man den Fall <m>R = 0</m> mit berücksichtigen will.</em> Nimmt man dagegen an, dass <m>R \neq 0</m><!-- The sign is printed as an equals sign with a vertical stroke; written \neq. --> ist, wie wir nun thun wollen, so kann man den Ausdruck <xref ref="study-1897-eq-13"/> allerdings durch einen einfacheren ersetzen: <em>Das Product der Covariante <xref ref="study-1897-eq-13"/> mit der Invariante <m>R</m> ist reducibel:</em>
+            <!-- Original: (14), set against both lines. -->
+            <md>
+                <mrow>\amp - R \bigl\{ (\mathfrak{R} X)(\mathfrak{R} Y) + 2 \sqrt{R + \Delta} (\mathfrak{S} X)(\mathfrak{T} Y) \bigr\} =</mrow>
+                <mrow xml:id="study-1897-eq-14" number="yes">\amp = \bigl\{ (\mathfrak{P} X) + \sqrt{R + \Delta} (\Phi X) \bigr\} \bigl\{ (\mathfrak{P} Y) - \sqrt{R + \Delta} (\Phi Y) \bigr\} .</mrow>
+            </md>
+        </p>
+        <!-- page 505 (PDF 509) -->
+        <p>
+            Hiermit haben wir eine zweite, die <q><em>specielle Lösung</em></q> unseres Problems, dargestellt durch die gleich Null gesetzte Covariante
+            <!-- Original: (15), the formula printed in a box, the full stop outside it. -->
+            <md>
+                <mrow xml:id="study-1897-eq-15" number="yes">\boxed{(\mathfrak{Y} X) = (\mathfrak{P} X) + \sqrt{R + \Delta} (\Phi X)} .</mrow>
+            </md>
+            <em>Diese Lösung versagt dann und nur dann, wenn <m>R</m> verschwindet.</em> In diesem Falle verschwindet nämlich immer der eine Werth der Covariante <xref ref="study-1897-eq-15"/> identisch, und der andere, mit dem ersten <q>copulirte</q> Werth stellt die triviale Lösung vor, die sich mit dem gemeinsamen Schnittpunkt der drei Kreise vereinigt <mdash/> falls nicht etwa die drei Kreise einem Büschel angehören, und daher beide Werthe identisch gleich Null sind.
+        </p>
+        <p>
+            Natürlich ist es einfacher, mit der Form <xref ref="study-1897-eq-15"/> zu operiren, als mit der etwas unbequem zu handhabenden Covariante <xref ref="study-1897-eq-13"/>. Wir werden weiterhin von dieser Erleichterung Gebrauch machen.
+        </p>
+        <p>
+            Wir fügen, unter der Annahme reeller Kreise <m>\Phi_i = 0</m> mit reellen Punkten (<m>F_{ii} \lt 0</m>) die auf die <em>Realität der Lösungen</em> bezüglichen Kriterien hinzu. Es sind, wenn <m>D \neq 0</m>, die folgenden Fälle zu unterscheiden:
+            <!-- Original: six lines labelled (A) to (F) at the left margin. -->
+            <!-- The indices lambda, mu, nu in (C), (D) are Greek (in Greek company); nu is flagged per the conventions. -->
+            <md>
+                <mrow xml:id="study-1897-eq-A">R \lt 0, \quad n = 4. \tag{A}</mrow>
+                <mrow xml:id="study-1897-eq-B">R \gt 0, \quad R_{11} \gt 0, \quad R_{22} \gt 0, \quad R_{33} \gt 0, \quad n = 4. \tag{B}</mrow>
+                <mrow xml:id="study-1897-eq-C">R_{\lambda\lambda} \lt 0, \quad R_{\mu\mu} \gt 0, \quad R_{\nu\nu} \gt 0, \quad n = 2. \tag{C}</mrow>
+                <mrow xml:id="study-1897-eq-D">R_{\lambda\lambda} \gt 0, \quad R_{\mu\mu} \lt 0, \quad R_{\nu\nu} \lt 0, \quad n = 2. \tag{D}</mrow>
+                <mrow xml:id="study-1897-eq-E">R_{11} \lt 0, \quad R_{22} \lt 0, \quad R_{33} \lt 0, \quad F_{23} F_{31} F_{12} \gt 0, \quad n = 4. \tag{E}</mrow>
+                <mrow xml:id="study-1897-eq-F">R_{11} \lt 0, \quad R_{22} \lt 0, \quad R_{33} \lt 0, \quad F_{23} F_{31} F_{12} \lt 0, \quad n = 0. \tag{F}</mrow>
+            </md>
+            <m>n</m> bedeutet die Zahl der vorhandenen Paare reeller Lösungen.
+        </p>
+        <p>
+            Ein besonderes Interesse hat unter diesen Fällen der erste <xref ref="study-1897-eq-A" text="custom">(A)</xref>. Es ist der Fall, in dem die gegebenen Kreise einander paarweise schneiden, und so liegen, dass ihr Orthogonalkreis keine reellen Punkte hat. Diesem Falle insbesondere sind die von uns angewendeten Bezeichnungen angepasst. Die anderen Annahmen <xref ref="study-1897-eq-B" text="custom">(B)</xref> <m>\ldots</m> <xref ref="study-1897-eq-F" text="custom">(F)</xref> können natürlich in ähnlicher Weise behandelt werden.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="study-1897-section-4">
+        <title>Fortsetzung: Abhängigkeit der verschiedenen Lösungen. Tripel und Quadrupel</title>
+        <p>
+            Bis hierher haben wir nur ein einzelnes Paar von Berührungskreisen betrachtet. Nunmehr wollen wir sie alle zugleich in's Auge fassen. Wir versehen zu diesem Zwecke die eingeführten Covarianten mit unteren Indices 0, 1, 2, 3, entsprechend den verschiedenen Werthsystemen
+            <!-- page 506 (PDF 510) -->
+            <!-- Original: four lines, each with its label 0] ... 3] at the left margin. -->
+            <md>
+                \begin{array}{llll}
+                0] \amp \sqrt{-F_{11}}, \amp \sqrt{-F_{22}}, \amp \sqrt{-F_{33}}; \\
+                1] \amp \sqrt{-F_{11}}, \amp -\sqrt{-F_{22}}, \amp -\sqrt{-F_{33}}; \\
+                2] \amp -\sqrt{-F_{11}}, \amp \sqrt{-F_{22}}, \amp -\sqrt{-F_{33}}; \\
+                3] \amp -\sqrt{-F_{11}}, \amp -\sqrt{-F_{22}}, \amp \sqrt{-F_{33}}.
+                \end{array}
+            </md>
+            Wir schreiben demgemäss
+            <!-- Original: (16), set against the four lines together; PreTeXt puts the number on the last line. -->
+            <md>
+                <mrow>(\mathfrak{Y}_0^\pm X) = (\mathfrak{P}_0 X) \pm \sqrt{R + \Delta_0} \cdot (\Phi X),</mrow>
+                <mrow>(\mathfrak{Y}_1^\pm X) = (\mathfrak{P}_1 X) \pm \sqrt{R + \Delta_1} \cdot (\Phi X),</mrow>
+                <mrow>(\mathfrak{Y}_2^\pm X) = (\mathfrak{P}_2 X) \pm \sqrt{R + \Delta_2} \cdot (\Phi X),</mrow>
+                <mrow xml:id="study-1897-eq-16" number="yes">(\mathfrak{Y}_3^\pm X) = (\mathfrak{P}_3 X) \pm \sqrt{R + \Delta_3} \cdot (\Phi X).</mrow>
+            </md>
+        </p>
+        <p>
+            Zwischen den verschiedenen eingeführten Irrationalitäten besteht nun eine und auch nur eine Abhängigkeit: <em>Das Product der letzten vier Wurzelgrössen ist rational:</em>
+            <!-- Original: (17), the formula printed in a box, the full stop outside it. -->
+            <md>
+                <mrow xml:id="study-1897-eq-17" number="yes">\boxed{\sqrt{R + \Delta_0} \sqrt{R + \Delta_1} \sqrt{R + \Delta_2} \sqrt{R + \Delta_3} = 4 R_{11} R_{22} R_{33}} .</mrow>
+            </md>
+        </p>
+        <p>
+            Wenn einer der Factoren rechts verschwindet, so vereinfacht sich das Problem bedeutend, wie wir schon angedeutet haben. Schliessen wir diesen Fall aus, so können wir jede der Wurzeln <m>\sqrt{R + \Delta_i}</m> durch die drei übrigen rational ausdrücken.
+        </p>
+        <p>
+            Hieraus ergiebt sich die <em>Galois'sche Gruppe</em> des Apollonischen Problems, die 32 Substitutionen umfasst.
+        </p>
+        <p>
+            Besonders wichtig ist für die Theorie unseres Problems das Verhalten der Paare, Tripel und Quadrupel von Lösungen gegenüber den Substitutionen dieser Gruppe <m>G_{32}</m>.
+        </p>
+        <p>
+            Von den vier copulirten <em>Paaren</em>, die durch die sogenannte Vierergruppe unter einander vertauscht werden, haben wir schon gesprochen.
+        </p>
+        <p>
+            Unter den <em>Tripeln</em> giebt es 32 <q><em>unabhängige</em></q>, nämlich die Tripel von Berührungskreisen, die drei verschiedenen Paaren entnommen sind. <em>Diese Tripel werden von der Gruppe <m>G_{32}</m> transitiv unter einander vertauscht. Sie entsprechen daher den Wurzeln der Galois'schen Resolvente des Problems.</em>
+        </p>
+        <p>
+            Von <em>Quadrupeln</em> haben wir vier Arten zu unterscheiden.
+        </p>
+        <p>
+            Es giebt zunächst acht gleichberechtigte <q><em>syzygetische Quadrupel 1. Art</em></q>, solche wie <m>\mathfrak{Y}_0^+</m>, <m>\mathfrak{Y}_1^+</m>, <m>\mathfrak{Y}_2^+</m>, <m>\mathfrak{Y}_3^+</m>. Sie sind charakterisirt durch die Relation
+            <md>
+                \Pi \sqrt{R + \Delta} = 4 R_{11} R_{22} R_{33} .
+            </md>
+            Sodann haben wir acht ebenfalls gleichberechtigte <q><em>syzygetische Quadrupel 2. Art</em></q>, wie <m>\mathfrak{Y}_0^-</m>, <m>\mathfrak{Y}_1^+</m>, <m>\mathfrak{Y}_2^+</m>, <m>\mathfrak{Y}_3^+</m>. Sie sind charakterisirt durch die Relation
+            <md>
+                \Pi \sqrt{R + \Delta} = - 4 R_{11} R_{22} R_{33} .
+            </md>
+            <!-- page 507 (PDF 511) -->
+            Ferner giebt es drei Figuren von je sechszehn gleichberechtigten <q><em>asyzygetischen Quadrupeln</em></q>, oder <q><em>Quadrupeln 3. Art</em></q>, solchen, die ein copulirtes Paar enthalten, endlich drei Figuren von je zwei gleichberechtigten <q><em>gepaarten Quadrupeln</em></q>, solchen, die aus zweimal zwei copulirten Berührungskreisen bestehen.
+        </p>
+        <p>
+            Von den verschiedenen Arten von Quadrupeln werden wir weiterhin noch mehr zu reden haben; hier wollen wir noch die oben bereits angeführte Eigenschaft der unabhängigen Tripel bestimmter aussprechen: <em>Hat man auf irgend einem Wege die Gleichungen eines unabhängigen Tripels von Berührungskreisen gefunden</em><!-- Original: footnote *) --><fn xml:id="study-1897-fn-9">Es genügt sogar, wenn man gewisse durch Gleichungen der Form<!-- The footnote sets this formula as a display; PreTeXt allows no md in a footnote, so it is inline. A speck after the first F_{\mu\mu} is not read as a mark. --> <m>\displaystyle F_{\mu\mu} R_{\mu\mu} - F_{\nu\nu} R_{\nu\nu} = 0</m> charakterisirte Fälle ausschliesst, schon die Kenntniss je eines der dreimal drei Berührungspunkte. S. <xref ref="study-1897-section-18" text="custom">§ 18</xref>.</fn><em>, so kann man <mdash/> falls keine der Invarianten <m>R_{\lambda\lambda}</m> verschwindet <mdash/> die Gleichungen der sämmtlichen übrigen Berührungskreise durch rationale Operationen finden.</em>
+        </p>
+        <p>
+            Hieraus ergiebt sich noch eine weitere merkwürdige Folgerung. Bilden nämlich drei Kreise <m>\mathfrak{Y}_i = 0</m> ein unabhängiges Tripel von Berührungskreisen dreier anderer Kreise <m>\Phi_i = 0</m>, so ist auch das Umgekehrte der Fall. Man kann also die sämmtlichen Berührungskreise eines unabhängigen Tripels Apollonischer Berührungskreise bestimmen, ohne dazu andere Irrationalitäten nöthig zu haben, als die, die zur Lösung des Apollonischen Problems selbst dienen. Unter diesen Berührungskreisen kann man dann wieder ein Tripel von unabhängigen herausgreifen, und das zugehörige Apollonische Problem mit denselben Hülfsmitteln lösen, u. s. w. <em>Es ist also mit der Lösung des ursprünglichen Apollonischen Problems eine unendliche Mannigfaltigkeit weiterer Probleme dieser Art gegeben, deren Lösung die Adjunction neuer Irrationalitäten nicht erfordert.</em>
+        </p>
+        <p>
+            Kehren wir zurück zu unseren Covarianten <xref ref="study-1897-eq-13"/> und <xref ref="study-1897-eq-15"/>, und betrachten wir die algebraischen Gleichungen, deren Wurzeln sie sind.
+        </p>
+        <p>
+            Wir erkennen unmittelbar, dass die Covariante <xref ref="study-1897-eq-13"/> und ebenso z. B. das Product
+            <md>
+                \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} (\mathfrak{Y} X)
+            </md>
+            Wurzeln je einer irreducibelen Gleichung 8. Grades sind, deren Galois'sche Gruppe eben die Gruppe <m>G_{32}</m> ist. Diese Gleichungen gehören zu der Classe algebraischer Gleichungen mit Parametern, deren Auflösung von Resolventen abhängt, die diese Parameter (<m>X</m>, <m>Y</m>) nicht enthalten<!-- Original: footnote **) --><fn xml:id="study-1897-fn-10">Vgl. die Abhandlung des Verfassers: <articletitle>On Irrational Covariants of certain Binary Forms</articletitle>. <pubtitle>American Journal</pubtitle>, vol. XVII, 1894.</fn>. Man hat, um die Wurzeln der genannten Gleichungen zu finden,
+            <!-- page 508 (PDF 512) -->
+            zunächst zwei der Producte <m>\sqrt{-F_{ii}} \sqrt{-F_{\varkappa\varkappa}}</m>, hierauf drei der Producte <m>\sqrt{-F_{ii}} \sqrt{R + \Delta_\varkappa}</m> oder <m>\sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_\varkappa}</m> zu adjungiren, insgesammt also <em>fünf</em> Quadratwurzeln auszuziehen.
+        </p>
+        <p>
+            Dagegen sind die Covarianten <m>(\mathfrak{Y} X)</m> und <m>-(\mathfrak{Y} X)</m> Wurzeln einer Gleichung 16. Grades, mit einer Gruppe <m>G_{64}</m>, die sich erst nach Adjunction des Productes <m>\sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}}</m> auf die Gruppe <m>G_{32}</m> reducirt. Zur Auflösung dieser Gleichung muss man die Wurzelgrössen <m>\sqrt{-F_{ii}}</m>, <m>\sqrt{R + \Delta_i}</m> selbst adjungiren; man hat also in diesem Falle <em>sechs</em> Quadratwurzeln auszuziehen.
+        </p>
+        <p>
+            Die besprochenen Gleichungen sind ziemlich umständlich zu bilden. Wir begnügen uns daher, die quadratischen Gleichungen anzugeben, von denen die <q>copulirten</q> Werthe der genannten Covarianten abhängen.
+        </p>
+        <p>
+            Die beiden copulirten Werthe der Covariante <xref ref="study-1897-eq-13"/> sind die Wurzeln der quadratischen Gleichung
+            <!-- Original: (18) -->
+            <md>
+                <mrow xml:id="study-1897-eq-18" number="yes">\mathfrak{X}^2 - 2 (\mathfrak{R} X)(\mathfrak{R} Y) \cdot \mathfrak{X} + (\mathfrak{R} X)(\mathfrak{R} X) \cdot (\mathfrak{R} Y)(\mathfrak{R} Y) = 0,</mrow>
+            </md>
+            ebenso die beiden Werthe <m>(\mathfrak{Y}^\pm X)</m> von <m>(\mathfrak{Y} X)</m> die Wurzeln der quadratischen Gleichung
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="study-1897-eq-19" number="yes">\mathfrak{Y}^2 - 2 (\mathfrak{P} X) \cdot \mathfrak{Y} - R \cdot (\mathfrak{R} X)(\mathfrak{R} X) = 0.</mrow>
+            </md>
+            <em>In der Gleichung <m>(\mathfrak{R} X)(\mathfrak{R} X) = 0</m> werden je zwei copulirte Lösungen zusammengefasst</em><!-- Original: footnote *) --><fn xml:id="study-1897-fn-11">Diese Zusammenfassung je zweier Lösungen in eine Gleichung ist, in einer metrisch specialisirten Gestalt, bereits von dem irischen Mathematiker Casey angegeben worden. Vgl. <xref ref="study-1897-section-8" text="custom">§ 8</xref>.</fn>. So lange man darauf verzichtet, die Lösungen des Apollonischen Problems vollständig zu trennen, ist demnach die Einführung des Hülfskreises <m>Y</m> auch dann nicht nöthig, wenn man den Fall <m>R = 0</m> mit umspannen will.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="study-1897-section-5">
+        <title>Nebenkreise</title>
+        <p>
+            Durch das in <xref ref="study-1897-section-3" text="custom">§ 3</xref> und <xref ref="study-1897-section-4" text="custom">§ 4</xref> Beigebrachte kann die in <xref ref="study-1897-section-2" text="custom">§ 2</xref> gestellte algebraische Aufgabe als erledigt gelten, so lange wenigstens, als man annimmt, dass die Gleichung 8. Grades, von der das Apollonische Problem abhängt, in ihrer Art allgemein bleibt (keinen neuen Affect bekommt), dass also die Gruppe des Problems sich nicht reducirt<!-- Original: footnote **) --><fn xml:id="study-1897-fn-12">Eine Aufzählung der verschiedenen Fälle, in denen sich der algebraische Charakter der Lösung noch vereinfacht, scheint uns wenig Interesse zu bieten.</fn>. Wir wünschen aber noch an einigen Beispielen zu zeigen, dass die entwickelten Formeln den Zugang zu einem grossen Reichthum von algebraischen und geometrischen Sätzen eröffnen, die in ihrer
+            <!-- page 509 (PDF 513) -->
+            Gesammtheit doch noch einen genaueren Einblick in die Natur unserer Aufgabe vermitteln.
+        </p>
+        <p>
+            Wir beginnen damit, dass wir die betrachtete Figur, unter der Voraussetzung <m>D \neq 0</m>, durch Hinzufügung dreier neuer Kreise erweitern, die durch die Kreise <m>\Phi_i = 0</m> rational bestimmt sind, und <q>Nebenkreise</q> genannt werden sollen. Wir wollen diese Kreise durch Gleichungen <m>\Psi_i = 0</m> darstellen, wobei wir in die Bezeichnung auf der linken Seite einen irrationalen Nenner aufnehmen, der den Zweck hat, die zu entwickelnden Formeln möglichst symmetrisch zu gestalten, der aber natürlich jederzeit leicht wieder beseitigt werden kann. <em>Diese Nebenkreise sind geometrisch dadurch definirt, dass sie auf je zweien der Kreise <m>\Phi_i = 0</m> und auf deren gemeinsamem Orthogonalkreis <m>\Phi = 0</m> senkrecht stehen.</em> Analytisch werden sie dargestellt durch die gleich Null gesetzten Covarianten:
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="study-1897-eq-20" number="yes">\sqrt{-R} \cdot (\Psi_i X) = R_{i1} (\Phi_1 X) + R_{i2} (\Phi_2 X) + R_{i3} (\Phi_3 X) \quad (i = 1, 2, 3).</mrow>
+            </md>
+            Zwischen ihnen und den ursprünglichen Kreisen <m>(\Phi_i X) = 0</m> besteht eine vollkommene Reciprocität im Falle <m>R = -1</m>, sobald der Grösse <m>\sqrt{-R}</m> der Werth Eins beigelegt wird.
+        </p>
+        <!-- From here on the printed labels are not the next numbers of the run (21a, 21b, ...), so every label is written by hand. -->
+        <p>
+            Stellen wir nun die Apollonische Aufgabe auch für diese Figur von drei Kreisen, so zeigt sich, dass die zur Lösung einzuführenden Irrationalitäten von den von uns bereits adjungirten Wurzelgrössen nicht unabhängig sind. Diese Irrationalitäten sind zunächst (wenn wir uns der einfacheren Darstellung halber der <q>speciellen Lösung</q> bedienen) die Wurzelgrössen <m>\sqrt{R_{ii}}</m>, sodann gewisse Wurzelgrössen <m>\sqrt{R + \nabla}</m>, deren Radicanden, analog zu den Ausdrücken
+            <!-- Original: (21a) -->
+            <md xml:id="study-1897-eq-21a">
+                R + \Delta = 2 \bigl\{ F_{23} F_{31} F_{12} - F_{11} F_{22} F_{33} + \Sigma R_{\mu\nu} \sqrt{-F_{\mu\mu}} \sqrt{-F_{\nu\nu}} \bigr\} \tag{21a}
+            </md>
+            (vgl. <xref ref="study-1897-eq-9" text="custom">Nr. 9</xref>) durch die Ausdrücke
+            <!-- Original: (21b) -->
+            <md xml:id="study-1897-eq-21b">
+                R + \nabla = 2 \bigl\{ F_{23} F_{31} F_{12} - F_{11} F_{22} F_{33} - \Sigma F_{\mu\nu} \sqrt{R_{\mu\mu}} \sqrt{R_{\nu\nu}} \bigr\} \tag{21b}
+            </md>
+            definirt sind.
+        </p>
+        <p>
+            Setzen wir nun
+            <!-- Original: (22a), a brace before the two lines. -->
+            <md xml:id="study-1897-eq-22a">
+                \left\{ \begin{array}{c} 2 P_\lambda^+ = \sqrt{-F_{\mu\mu}} \sqrt{-F_{\nu\nu}} + F_{\mu\nu}, \quad 2 P_\lambda^- = \sqrt{-F_{\mu\mu}} \sqrt{-F_{\nu\nu}} - F_{\mu\nu}, \\ 2 \sqrt{P_\lambda^+} \sqrt{P_\lambda^-} = \sqrt{R_{\lambda\lambda}}, \end{array} \right. \tag{22a}
+            </md>
+            <!-- Original: (22b), a brace before the two lines. -->
+            <md xml:id="study-1897-eq-22b">
+                \left\{ \begin{array}{c} 2 Q_\lambda^+ = \sqrt{R_{\mu\mu}} \sqrt{R_{\nu\nu}} - R_{\mu\nu}, \quad 2 Q_\lambda^- = \sqrt{R_{\mu\mu}} \sqrt{R_{\nu\nu}} + R_{\mu\nu}, \\ 2 \sqrt{Q_\lambda^+} \sqrt{Q_\lambda^-} = \sqrt{-R} \sqrt{-F_{\lambda\lambda}}, \end{array} \right. \tag{22b}
+            </md>
+            so erlauben die zwischen den eingeführten Irrationalitäten bestehenden Abhängigkeiten ohne Widerspruch anzunehmen, dass
+            <!-- page 510 (PDF 514) -->
+            <!-- Original: (23), set against the four lines together. -->
+            <md>
+                <mrow>\sqrt{R + \Delta_0} \amp = 4 \sqrt{P_1^+} \sqrt{P_2^+} \sqrt{P_3^+}, \amp \sqrt{-R} \sqrt{R + \nabla_0} \amp = 4 \sqrt{Q_1^+} \sqrt{Q_2^+} \sqrt{Q_3^+},</mrow>
+                <mrow>\sqrt{R + \Delta_1} \amp = 4 \sqrt{P_1^+} \sqrt{P_2^-} \sqrt{P_3^-}, \amp \sqrt{-R} \sqrt{R + \nabla_1} \amp = 4 \sqrt{Q_1^+} \sqrt{Q_2^-} \sqrt{Q_3^-},</mrow>
+                <mrow>\sqrt{R + \Delta_2} \amp = 4 \sqrt{P_1^-} \sqrt{P_2^+} \sqrt{P_3^-}, \amp \sqrt{-R} \sqrt{R + \nabla_2} \amp = 4 \sqrt{Q_1^-} \sqrt{Q_2^+} \sqrt{Q_3^-},</mrow>
+                <mrow xml:id="study-1897-eq-23">\sqrt{R + \Delta_3} \amp = 4 \sqrt{P_1^-} \sqrt{P_2^-} \sqrt{P_3^+}, \amp \sqrt{-R} \sqrt{R + \nabla_3} \amp = 4 \sqrt{Q_1^-} \sqrt{Q_2^-} \sqrt{Q_3^+}, \tag{23}</mrow>
+            </md>
+            und dass ausserdem
+            <!-- Original: (24), set against the four lines together. -->
+            <md>
+                <mrow>2 \sqrt{R + \nabla_0} \amp = - \sqrt{R + \Delta_0} + \sqrt{R + \Delta_1} + \sqrt{R + \Delta_2} + \sqrt{R + \Delta_3},</mrow>
+                <mrow>2 \sqrt{R + \nabla_1} \amp = \phantom{-} \sqrt{R + \Delta_0} - \sqrt{R + \Delta_1} + \sqrt{R + \Delta_2} + \sqrt{R + \Delta_3},</mrow>
+                <mrow>2 \sqrt{R + \nabla_2} \amp = \phantom{-} \sqrt{R + \Delta_0} + \sqrt{R + \Delta_1} - \sqrt{R + \Delta_2} + \sqrt{R + \Delta_3},</mrow>
+                <mrow xml:id="study-1897-eq-24">2 \sqrt{R + \nabla_3} \amp = \phantom{-} \sqrt{R + \Delta_0} + \sqrt{R + \Delta_1} + \sqrt{R + \Delta_2} - \sqrt{R + \Delta_3}. \tag{24}</mrow>
+            </md>
+        </p>
+        <p>
+            Dieses Formelsystem, durch das die bis jetzt eingeführten Irrationalitäten so vollständig als überhaupt möglich erklärt sind, liefert sofort einen bemerkenswerthen Satz:
+        </p>
+        <!-- Original: an italic paragraph with no heading; "einer" is also letter-spaced. -->
+        <theorem xml:id="study-1897-theorem-3">
+            <statement>
+                <p>
+                    Nach Lösung der ursprünglichen Apollonischen Aufgabe ist zur Lösung des Apollonischen Problems für die Figur der Nebenkreise nur noch die Adjunction einer Quadratwurzel erforderlich.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Behufs gleichzeitiger Lösung beider Aufgaben hat man also sechs Quadratwurzeln auszuziehen. Hierbei kann man in symmetrischer Weise vorgehen: Adjungirt man zunächst zwei unter den Wurzeln <m>\sqrt{-F_{\mu\mu}} \sqrt{-F_{\nu\nu}}</m> und zwei unter den Wurzeln <m>\sqrt{R_{\mu\mu}} \sqrt{R_{\nu\nu}}</m>, so genügt die Adjunction etwa von <m>\sqrt{+F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_0}</m><!-- As printed: "+F_11" under the first radical (elsewhere -F_11). --> zur Lösung des ersten, und die Adjunction von
+            <md>
+                \sqrt{-R} \sqrt{R_{11}} \sqrt{R_{22}} \sqrt{R_{33}} \sqrt{R + \nabla_0}
+            </md>
+            zur Lösung des zweiten Apollonischen Problems. <mdash/> Zur Aufstellung der der <q>speciellen Lösung</q> beider Aufgaben entsprechenden Covarianten sind dann noch zwei weitere Quadratwurzeln,
+            <md>
+                \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \quad \text{und} \quad \sqrt{-R} \sqrt{R_{11}} \sqrt{R_{22}} \sqrt{R_{33}}
+            </md>
+            erforderlich.
+        </p>
+        <p>
+            Wir bilden nun, zur Vorbereitung neuer Entwickelungen, auch die Ausdrücke der irrationalen Covarianten, die die specielle Lösung des Apollonischen Problems für die Figur der Nebenkreise darstellen. Wir haben zu diesem Zweck neben die aus dem Vorhergehenden sich ergebenden Ausdrücke
+            <!-- Original: (25a), set against the four lines together. -->
+            <md>
+                <mrow>(\mathfrak{P}_0 X) \amp = \sqrt{-R} \bigl\{ - \sqrt{-F_{11}} \Psi_1 - \sqrt{-F_{22}} \Psi_2 - \sqrt{-F_{33}} \Psi_3 \bigr\},</mrow>
+                <mrow>(\mathfrak{P}_1 X) \amp = \sqrt{-R} \bigl\{ - \sqrt{-F_{11}} \Psi_1 + \sqrt{-F_{22}} \Psi_2 + \sqrt{-F_{33}} \Psi_3 \bigr\},</mrow>
+                <mrow>(\mathfrak{P}_2 X) \amp = \sqrt{-R} \bigl\{ \phantom{-} \sqrt{-F_{11}} \Psi_1 - \sqrt{-F_{22}} \Psi_2 + \sqrt{-F_{33}} \Psi_3 \bigr\},</mrow>
+                <mrow xml:id="study-1897-eq-25a">(\mathfrak{P}_3 X) \amp = \sqrt{-R} \bigl\{ \phantom{-} \sqrt{-F_{11}} \Psi_1 + \sqrt{-F_{22}} \Psi_2 - \sqrt{-F_{33}} \Psi_3 \bigr\} \tag{25a}</mrow>
+            </md>
+            <!-- page 511 (PDF 515) -->
+            (vgl. <xref ref="study-1897-eq-11" text="custom">Nr. 11</xref>) die folgenden, analog gebildeten zu stellen:
+            <!-- Original: (25b), set against the four lines together. The middle radical is printed sqrt(-R_22) in every line, the others sqrt(R_11), sqrt(R_33): kept as printed. -->
+            <md>
+                <mrow>(\mathfrak{Q}_0 X) \amp = \sqrt{-R} \bigl\{ - \sqrt{R_{11}} \Phi_1 - \sqrt{-R_{22}} \Phi_2 - \sqrt{R_{33}} \Phi_3 \bigr\},</mrow>
+                <mrow>(\mathfrak{Q}_1 X) \amp = \sqrt{-R} \bigl\{ - \sqrt{R_{11}} \Phi_1 + \sqrt{-R_{22}} \Phi_2 + \sqrt{R_{33}} \Phi_3 \bigr\},</mrow>
+                <mrow>(\mathfrak{Q}_2 X) \amp = \sqrt{-R} \bigl\{ \phantom{-} \sqrt{R_{11}} \Phi_1 - \sqrt{-R_{22}} \Phi_2 + \sqrt{R_{33}} \Phi_3 \bigr\},</mrow>
+                <mrow xml:id="study-1897-eq-25b">(\mathfrak{Q}_3 X) \amp = \sqrt{-R} \bigl\{ \phantom{-} \sqrt{R_{11}} \Phi_1 + \sqrt{-R_{22}} \Phi_2 - \sqrt{R_{33}} \Phi_3 \bigr\}. \tag{25b}</mrow>
+            </md>
+            Die gesuchten Covarianten sind dann, nach Analogie der Formen
+            <!-- Original: (26a) -->
+            <md xml:id="study-1897-eq-26a">
+                (\mathfrak{Y}_i^\pm X) = (\mathfrak{P}_i X) \pm \sqrt{R + \Delta_i} (\Phi X) \tag{26a}
+            </md>
+            (s. <xref ref="study-1897-eq-15" text="custom">Nr. 15</xref>) gegeben durch die Ausdrücke
+            <!-- Original: (26b) -->
+            <md xml:id="study-1897-eq-26b">
+                (\mathfrak{Z}_i^\pm X) = (\mathfrak{Q}_i X) \pm \sqrt{R + \nabla_i} (\Phi X). \tag{26b}
+            </md>
+        </p>
+        <p>
+            Bilden wir nun für jede der Formen <m>(\mathfrak{Y}_i X)</m>, <m>(\mathfrak{Z}_i X)</m> ihre Invariante, negativ genommen, bilden wir also die Grössen <m>-(\mathfrak{Y}_i \mathfrak{Y}_i)</m>, <m>-(\mathfrak{Z}_i \mathfrak{Z}_i)</m>, so ergiebt sich ein bemerkenswerthes Resultat:
+        </p>
+        <p>
+            <em>Alle diese Invarianten haben einen und denselben Werth und dieser Werth ist überdies ein Quadrat, nämlich das Quadrat der Invariante <m>R</m>. Wir können daher erklären, dass</em>
+            <!-- Original: (27), the formula printed in a box. -->
+            <md xml:id="study-1897-eq-27">
+                \boxed{\sqrt{-(\mathfrak{Y}_i^\pm \mathfrak{Y}_i^\pm)} = R = \sqrt{-(\mathfrak{Z}_i^\pm \mathfrak{Z}_i^\pm)}} \tag{27}
+            </md>
+            <em>sein soll</em> (<m>i = 0, 1, 2, 3</m>).
+        </p>
+        <p>
+            Hieraus ergiebt sich eine Menge von Eigenschaften der Apollonischen Figur. Es folgt unter Anderem, dass man nach Lösung des ursprünglichen Apollonischen Problems, die <em>Steiner'schen Potenzkreise</em> von je zweien der Apollonischen Kreise rational bestimmen kann, was übrigens auch geometrisch leicht zu erkennen ist. Einer, der <q>eigentliche</q> Potenzkreis der Kreise <m>(\mathfrak{Y}_i X) = 0</m>, <m>(\mathfrak{Y}_\varkappa X) = 0</m> wird dargestellt durch die Gleichung
+            <!-- Original: (28) -->
+            <md xml:id="study-1897-eq-28">
+                (\mathfrak{Y}_i X) - (\mathfrak{Y}_\varkappa X) = 0, \tag{28}
+            </md>
+            der zweite <q>uneigentliche</q> durch die Gleichung
+            <!-- Original: (29) -->
+            <md xml:id="study-1897-eq-29">
+                (\mathfrak{Y}_i X) + (\mathfrak{Y}_\varkappa X) = 0. \tag{29}
+            </md>
+            Hieraus folgt dann weiter, dass auch alle Schaaren von <em>Isogonalkreisen</em> der Apollonischen Berührungskreise, d. h. von solchen Kreisen, die mehrere der genannten Kreise unter gleichen Winkeln schneiden, rational bestimmt werden können.
+        </p>
+        <p>
+            Die genannten Potenzkreise bilden eine merkwürdige Figur. Sehen wir von denen der copulirten Paare ab, die sich offenbar auf den Orthogonalkreis <m>\Phi = 0</m> und auf die Kreise <m>\mathfrak{P} = 0</m> reduciren, so bleiben vierundzwanzig eigentliche und vierundzwanzig uneigentliche Potenzkreise. Die uneigentlichen sind zu achten auf drei Kreisbüschel vertheilt, dieselben Büschel, die den Orthogonalkreis <m>\Phi = 0</m> mit je einem
+            <!-- page 512 (PDF 516) -->
+            der Nebenkreise verbinden; die eigentlichen aber gehören zu vieren sechs Büscheln an. In jedem der sechs Potenzkreise der drei Kreise <m>\Phi_i = 0</m> und der entsprechenden Nebenkreise <m>\Psi_i = 0</m> durchdringen sich ferner acht Kreisbüschel, von denen jedes einen der besprochenen vierundzwanzig uneigentlichen Potenzkreise der ersten Apollonischen Figur mit einem der vierundzwanzig uneigentlichen Potenzkreise verbindet, die den Apollonischen Kreisen der Nebenfigur zugehören; u. dgl. mehr.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="study-1897-section-6">
+        <title>Sphärische Dreiecke und Quadrupelinvarianten</title>
+        <p>
+            Setzen wir
+            <!-- Original: (30), set against both lines. -->
+            <md>
+                <mrow>2 [\pm\pm\pm\pm] \amp = \pm \sqrt{R + \Delta_0} \pm \sqrt{R + \Delta_1} \pm \sqrt{R + \Delta_2} \pm \sqrt{R + \Delta_3},</mrow>
+                <mrow xml:id="study-1897-eq-30">2 \{\pm\pm\pm\pm\} \amp = \pm \sqrt{R + \nabla_0} \pm \sqrt{R + \nabla_1} \pm \sqrt{R + \nabla_2} \pm \sqrt{R + \nabla_3} \tag{30}</mrow>
+            </md>
+            und schreiben wir sodann
+            <!-- Original: (31a), set against the four lines together. -->
+            <md>
+                <mrow>2 X_0 \amp = [++++], \amp 2 Y_0 \amp = [-+++], \amp 2 Z_0 \amp = \sqrt{R + \Delta_0},</mrow>
+                <mrow>2 X_1 \amp = [--++], \amp 2 Y_1 \amp = [+-++], \amp 2 Z_1 \amp = \sqrt{R + \Delta_1},</mrow>
+                <mrow>2 X_2 \amp = [-+-+], \amp 2 Y_2 \amp = [++-+], \amp 2 Z_2 \amp = \sqrt{R + \Delta_2},</mrow>
+                <mrow xml:id="study-1897-eq-31a">2 X_3 \amp = [-++-], \amp 2 Y_3 \amp = [+++-], \amp 2 Z_3 \amp = \sqrt{R + \Delta_3}, \tag{31a}</mrow>
+            </md>
+            so folgt
+            <!-- Original: (31b), set against the four lines together. -->
+            <md>
+                <mrow>2 X_0 \amp = \{++++\}, \amp 2 Z_0 \amp = \{-+++\}, \amp 2 Y_0 \amp = \sqrt{R + \nabla_0},</mrow>
+                <mrow>2 X_1 \amp = \{++--\}, \amp 2 Z_1 \amp = \{+-++\}, \amp 2 Y_1 \amp = \sqrt{R + \nabla_1},</mrow>
+                <mrow>2 X_2 \amp = \{+-+-\}, \amp 2 Z_2 \amp = \{++-+\}, \amp 2 Y_2 \amp = \sqrt{R + \nabla_2},</mrow>
+                <mrow xml:id="study-1897-eq-31b">2 X_3 \amp = \{+--+\}, \amp 2 Z_3 \amp = \{+++-\}, \amp 2 Y_3 \amp = \sqrt{R + \nabla_3}. \tag{31b}</mrow>
+            </md>
+            Grössen, die in der Beziehung der Grössen <m>X_i</m>, <m>Y_i</m>, <m>Z_i</m> stehen, kann man als zusammengehörige Parametersysteme einer orthogonalen Substitution auffassen<!-- Original: footnote *) --><fn xml:id="study-1897-fn-13">S. des Verfassers <pubtitle>Sphärische Trigonometrie</pubtitle>, Abh. der K. Sächs. G. d. W. 1893, II. (Leipzig, Hirzel.) S. 142.</fn>. Die Ausdrücke der zugehörigen Substitutionscoefficienten <m>a_{i\varkappa}</m> lassen sich nun in unserem Falle so schreiben:
+            <!-- Original: (32), a brace before the seven lines. -->
+            <md xml:id="study-1897-eq-32">
+                \left\{ \begin{array}{c}
+                a_{00} = 2 \{ F_{23} F_{31} F_{12} - F_{11} F_{22} F_{33} \}, \\
+                a_{11} = 2 \sqrt{-F_{22}} \sqrt{-F_{22}} \sqrt{R_{22}} \sqrt{R_{33}}, \\
+                a_{22} = 2 \sqrt{-F_{33}} \sqrt{-F_{11}} \sqrt{R_{33}} \sqrt{R_{11}}, \\
+                a_{33} = 2 \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{R_{11}} \sqrt{R_{22}}, \\
+                a_{23} = - 2 F_{23} \sqrt{R_{22}} \sqrt{R_{33}}, \quad a_{32} = 2 R_{23} \sqrt{-F_{22}} \sqrt{-F_{33}}, \\
+                a_{31} = - 2 F_{31} \sqrt{R_{33}} \sqrt{R_{11}}, \quad a_{13} = 2 R_{31} \sqrt{-F_{33}} \sqrt{-F_{11}}, \\
+                a_{12} = - 2 F_{12} \sqrt{R_{11}} \sqrt{R_{22}}, \quad a_{21} = 2 R_{12} \sqrt{-F_{11}} \sqrt{-F_{22}},
+                \end{array} \right. \tag{32}
+            </md>
+            <!-- As printed: a_11 has sqrt(-F_22) twice (a_22 and a_33 pair two different indices). -->
+            <!-- page 513 (PDF 517) -->
+            während gleichzeitig
+            <!-- Original: (33), set against both lines. -->
+            <md>
+                <mrow>2 \sqrt{Y_0 Y_1 Y_2 Y_3} \amp = \sqrt{-R} \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}},</mrow>
+                <mrow xml:id="study-1897-eq-33">2 \sqrt{Z_0 Z_1 Z_2 Z_3} \amp = \phantom{\sqrt{-R}} \sqrt{R_{11}} \sqrt{R_{22}} \sqrt{R_{33}} \tag{33}</mrow>
+            </md>
+            erklärt werden darf.
+        </p>
+        <p>
+            Aus diesen Grössen kann man sodann die Elemente eines <em>eigentlichen</em> sphärischen Dreiecks ableiten<!-- Original: footnote *) --><fn xml:id="study-1897-fn-14">Ebenda, S. 143 u. ff.</fn>:
+            <!-- Original: (34), set against the four lines together. -->
+            <md>
+                <mrow>\cos a_1 \amp = \frac{-F_{23}}{\sqrt{-F_{22}} \sqrt{-F_{33}}}, \amp \cos \alpha_1 \amp = \frac{R_{23}}{\sqrt{R_{22}} \sqrt{R_{33}}},</mrow>
+                <mrow>\sin a_1 \amp = \frac{\sqrt{R_{11}}}{\sqrt{-F_{22}} \sqrt{-F_{33}}}, \amp \sin \alpha_1 \amp = \frac{\sqrt{-R} \sqrt{-F_{11}}}{\sqrt{R_{22}} \sqrt{R_{33}}},</mrow>
+                <mrow>P \amp = \frac{\sqrt{-R}}{\sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}}}, \amp \Pi \amp = \frac{-R}{\sqrt{R_{11}} \sqrt{R_{22}} \sqrt{R_{33}}},</mrow>
+                <mrow xml:id="study-1897-eq-34">l_1 \amp = \frac{\sqrt{R_{11}}}{2 P_1^+} = \frac{2 P_1^-}{\sqrt{R_{11}}}, \amp \lambda_1 \amp = \frac{\sqrt{-R} \sqrt{-F_{11}}}{2 Q_1^+} = \frac{2 Q_1^-}{\sqrt{-R} \sqrt{-F_{11}}}, \tag{34}</mrow>
+            </md>
+            <!-- Original: (35), set against the four lines together. -->
+            <md>
+                <mrow>\sin \frac{a_1}{2} \amp = \frac{\sqrt{P_1^+}}{\sqrt[4]{-F_{22}} \sqrt[4]{-F_{33}}}, \amp \sin \frac{\alpha_1}{2} \amp = \frac{\sqrt{Q_1^+}}{\sqrt[4]{R_{22}} \sqrt[4]{R_{33}}},</mrow>
+                <mrow>\cos \frac{a_1}{2} \amp = \frac{\sqrt{P_1^-}}{\sqrt[4]{-F_{22}} \sqrt[4]{-F_{33}}}, \amp \cos \frac{\alpha_1}{2} \amp = \frac{\sqrt{Q_1^-}}{\sqrt[4]{R_{22}} \sqrt[4]{R_{33}}},</mrow>
+                <mrow>2 \sin s_i \amp = \frac{\sqrt{R + \nabla_i}}{\sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}}}, \amp 2 \sin \sigma_i \amp = \frac{\sqrt{-R} \sqrt{R + \Delta_i}}{\sqrt{R_{11}} \sqrt{R_{22}} \sqrt{R_{33}}},</mrow>
+                <mrow xml:id="study-1897-eq-35">r_i \amp = \frac{\sqrt{R + \Delta_i}}{\sqrt{-R}}, \amp \varrho_i \amp = \frac{\sqrt{R + \nabla_i}}{\sqrt{-R}}, \tag{35}</mrow>
+            </md>
+            u. s. w. Bestimmen wir andrerseits die Invarianten von je vieren der Apollonischen Kreise, <em>Quadrupelinvarianten</em>, wie wir sie nennen wollen, so zeigt sich, dass diese, abgesehen von den identisch verschwindenden Invarianten der gepaarten Quadrupel, zu den Ausdrücken <xref ref="study-1897-eq-30" text="custom">(30)</xref>, <xref ref="study-1897-eq-31a" text="custom">(31)</xref> proportional sind, und zwar für beide Figuren <m>\Phi_i = 0</m>, <m>\Psi_i = 0</m>. Es findet sich:
+            <!-- Original: (36), set against the middle line of the five. -->
+            <md>
+                <mrow>(\mathfrak{Y}_0^\pm \mathfrak{Y}_1^\pm \mathfrak{Y}_2^\pm \mathfrak{Y}_3^\pm) \amp = - 4 R^3 \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \, [\pm\pm\pm\pm],</mrow>
+                <mrow>(\mathfrak{Y}_0^+ \mathfrak{Y}_0^- \mathfrak{Y}_\mu \mathfrak{Y}_\nu) \amp = \phantom{-} 4 R^3 \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_0},</mrow>
+                <mrow xml:id="study-1897-eq-36">(\mathfrak{Y}_\lambda^+ \mathfrak{Y}_\lambda^- \mathfrak{Y}_\nu \mathfrak{Y}_\mu) \amp = - 4 R^3 \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_\lambda}, \tag{36}</mrow>
+                <mrow>(\mathfrak{Y}_\lambda^+ \mathfrak{Y}_\lambda^- \mathfrak{Y}_0 \mathfrak{Y}_\mu) \amp = \phantom{-} 4 R^3 \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_\lambda},</mrow>
+                <mrow>(\mathfrak{Y}_\lambda^+ \mathfrak{Y}_\lambda^- \mathfrak{Y}_0 \mathfrak{Y}_\nu) \amp = - 4 R^3 \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_\lambda},</mrow>
+            </md>
+            ebenso
+            <!-- page 514 (PDF 518) -->
+            <!-- Original: (36b), with "u. s. w." centred on the line below. -->
+            <md>
+                <mrow xml:id="study-1897-eq-36b">\sqrt{-R} (\mathfrak{Z}_0^\pm \mathfrak{Z}_1^\pm \mathfrak{Z}_2^\pm \mathfrak{Z}_3^\pm) = - 4 R^3 \sqrt{R_{11}} \sqrt{R_{22}} \sqrt{R_{33}} \, \{\pm\pm\pm\pm\} \tag{36b}</mrow>
+                <mrow>\text{u. s. w.}</mrow>
+            </md>
+        </p>
+        <p>
+            Hiermit ist der folgende Satz bewiesen:
+        </p>
+        <!-- Original: four italic paragraphs with no heading, introduced as "der folgende Satz". -->
+        <theorem xml:id="study-1897-theorem-4">
+            <statement>
+                <p>
+                    Die drei Arten von nicht identisch verschwindenden Quadrupelinvarianten der Apollonischen Berührungskreise sind abgesehen von den Vorzeichen proportional zu dreimal vier Grössen <m>X_i</m>, <m>Y_i</m>, <m>Z_i</m>, zwischen denen die bekannten für die Figur der desmischen Tetraeder charakteristischen linearen Gleichungen bestehen.
+                </p>
+                <p>
+                    Es sind nämlich die acht Invarianten der syzygetischen Quadrupel 1. Art zu zweien proportional zu den vier Grössen <m>X_i</m>, ebenso die acht Invarianten 2. Art zu zweien proportional zu den vier Grössen <m>Y_i</m>, und die achtundvierzig Invarianten 3. Art (die der asyzygetischen Quadrupel) zu zwölfen proportional zu den vier Grössen <m>Z_i</m>.
+                </p>
+                <p>
+                    Zu diesem System von zwölf Verhältnissgrössen ist ferner, wieder bis auf die Vorzeichen, das System von zwölf Grössen proportional, das entsteht, wenn man die gegebenen drei Kreise durch ihre Nebenkreise ersetzt. (<xref ref="study-1897-eq-31a" text="custom">31a</xref>, <xref ref="study-1897-eq-31b" text="custom">b</xref>.)<!-- "(31a, b.)" is set upright in the italic paragraph. --> Und zwar entsprechen einander in beiden Figuren die Quadrupelinvarianten 1. Art wechselweise, während den Invarianten 2. Art der einen Figur die Quadrupelinvarianten 3. Art der Nebenfigur zugeordnet sind, und umgekehrt.
+                </p>
+                <p>
+                    Bildet man nun mit den Grössen <m>X_i</m> <mdash/> also mit den Quadrupelinvarianten erster Art <mdash/> als Euler'schen Parametern eine orthogonale Substitution, so sind die Seiten <m>a_i</m> des zugehörigen sphärischen Dreiecks die Winkel (genauer: ein System von Winkeln) der gegebenen Kreise <m>\Phi_i = 0</m>, und die Winkel <m>\alpha_i</m> des Dreiecks sind die Winkel der Nebenkreise <m>\Psi_i = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dass die Formeln der sphärischen Trigonometrie in der Theorie des Apollonischen Problems auftreten müssen, war vorauszusehen. Man kann nämlich offenbar, wenn <m>R \neq 0</m> ist, ohne damit eine Beschränkung einzuführen, die Kreise <m>\Phi_i = 0</m> als Hauptkreise einer Kugel betrachten, und zwar als reelle Hauptkreise (grösste Kreise), wenn die Invarianten <m>F_{ii}</m> und <m>R</m> negativ sind. (Vgl. <xref ref="study-1897-section-19" text="custom">§ 19</xref>.) Die Nebenkreise, wie überhaupt alle zu dem Kreise <m>\Phi = 0</m> orthogonalen Kreise, werden dann ebenfalls Hauptkreise: Ihre Ebenen bestimmen zusammen mit denen der Kreise <m>\Phi_i = 0</m> die Figur zweier zu einander polarer Dreiflache. Unsere Formeln enthalten jedoch eine wesentliche Ergänzung zu den vom Verfasser früher schon abgeleiteten Sätzen; denn die genaue Natur des in Rede stehenden Zusammenhangs, namentlich die Bedeutung der Quadrupelinvarianten liegt nicht auf der Hand.
+        </p>
+        <p>
+            Die Zahl der zur Figur dreier Kreise gehörigen orthogonalen Substitutionen ist sechzehn, entsprechend den verschiedenen Werthsystemen der in die Formeln <xref ref="study-1897-eq-32" text="custom">(32)</xref> eintretenden Wurzelgrössen.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="study-1897-section-7">
+        <!-- page 515 (PDF 519) -->
+        <title>Einführung elliptischer Functionen</title>
+        <p>
+            Natürlich lassen sich die Formeln, die zur Darstellung sphärischer Dreiecke durch elliptische Functionen dienen<!-- Original: footnote *) --><fn xml:id="study-1897-fn-15">S. des Verfassers <pubtitle>Trigonometrie</pubtitle>, III. Abschnitt.</fn>, auch auf die Theorie der Apollonischen Figur anwenden. Man wird versuchen, nicht nur die Ausdrücke <xref ref="study-1897-eq-34" text="custom">(34)</xref> durch elliptische Functionen darzustellen, sondern die Grössen selbst, aus denen diese Ausdrücke als Quotienten hervorgehen. Der Zusammenhang der simultanen Invarianten <m>F_{i\varkappa}</m> mit elliptischen Functionen zweier Argumente ist indessen nicht so einfach, wie man vielleicht erwarten wird. Es genügen nämlich zur eindeutigen Darstellung dieser Grössen nicht eigentlich elliptische Functionen, sondern man muss solche Functionen einführen, die aus elliptischen durch Wurzelziehen hervorgehen. Der fragliche Zusammenhang wird dargestellt durch den folgenden Satz:
+        </p>
+        <!-- Original: an italic paragraph with no heading, introduced as "den folgenden Satz"; its formulas (37) continue onto page 516. -->
+        <!-- The sign written \backcong is printed as a tilde over a double bar; the footnote to "u. s. w." explains it. The sigma functions are printed in Fraktur (\mathfrak{S}). -->
+        <theorem xml:id="study-1897-theorem-5">
+            <statement>
+                <p>
+                    Die simultanen Invarianten <m>F_{i\varkappa}</m>, <m>R_{i\varkappa}</m>, <m>R</m> dreier Kreise, d. h. die Elemente einer dreireihigen symmetrischen Determinante und ihrer Adjungirten, sowie gewisse aus diesen Grössen abgeleitete Irrationalitäten, lassen sich, wie folgt, durch Parameter <m>\omega_\lambda</m>, <m>\omega_\mu</m>, <m>\omega_\nu</m>; <m>s_1</m>, <m>s_2</m>, <m>s_3</m>; <m>K</m>, <m>K_1</m>, <m>K_2</m>, <m>K_3</m> ausdrücken, zwischen denen die Relationen
+                    <md>
+                        \omega_\lambda + \omega_\mu + \omega_\nu = 0, \quad s_1 + s_2 + s_3 = 0, \quad K_1 K_2 K_3 = 1
+                    </md>
+                    stattfinden:
+                    <!-- Original: (37), its label printed once on page 515 and again on page 516, against each part. The display is kept as one. -->
+                    <!-- The exponents of the bracket (eps sqrt(e - e)) are small fractions at the limit of the scan: read as -2/3, 1/3, 2/3, 2/3, -1/3 in each group of five lines, 1/3 twice in the last line. The middle factor of the second numerator is printed as a sigma, sigma_1, where its neighbours have s_1. -->
+                    <md>
+                        <mrow>\sqrt{P_1^+} \amp \backcong \pm \frac{K K_1 \cdot \mathfrak{S} s_1 \mathfrak{S}_\nu s_1}{(\varepsilon_\mu \sqrt{e_\mu - e_\lambda})^{-\frac{2}{3}} \sqrt[4]{\tau_\lambda(2 s_1)}},</mrow>
+                        <mrow>\sqrt{P_1^-} \amp \backcong \pm \frac{K K_1 \cdot \mathfrak{S}_\lambda \sigma_1 \mathfrak{S}_\mu s_1}{(\varepsilon_\mu \sqrt{e_\mu - e_\lambda})^{\frac{1}{3}} \sqrt[4]{\tau_\lambda(2 s_1)}},</mrow>
+                        <mrow>F_{23} \amp \backcong - \frac{K^2 K_1^2 \cdot \mathfrak{S}_\mu(2 s_1)}{(\varepsilon_\mu \sqrt{e_\mu - e_\lambda})^{\frac{2}{3}} \sqrt{\tau_\lambda(2 s_1)}},</mrow>
+                        <mrow>\sqrt{-F_{22}} \sqrt{-F_{33}} \amp \backcong \frac{K^2 K_1^2 \cdot \mathfrak{S}_\lambda(2 s_1)}{(\varepsilon_\mu \sqrt{e_\mu - e_\lambda})^{\frac{2}{3}} \sqrt{\tau_\lambda(2 s_1)}},</mrow>
+                        <mrow>\sqrt{R_{11}} \amp \backcong \frac{K^2 K_1^2 \cdot \mathfrak{S}(2 s_1)}{(\varepsilon_\mu \sqrt{e_\mu - e_\lambda})^{-\frac{1}{3}} \sqrt{\tau_\lambda(2 s_1)}},</mrow>
+                        <!-- page 516 (PDF 520) -->
+                        <mrow>\frac{\sqrt{Q_1^+}}{\sqrt[6]{-R}} \amp \backcong \mp \frac{K K_1^{-1} \mathfrak{S} s_1 \mathfrak{S}_\mu s_1}{(\varepsilon_\nu \sqrt{e_\nu - e_\lambda})^{-\frac{2}{3}} \sqrt[4]{\tau_\lambda(2 s_1)}},</mrow>
+                        <mrow>\frac{\sqrt{Q_1^-}}{\sqrt[6]{-R}} \amp \backcong \mp \frac{K K_1^{-1} \cdot \mathfrak{S}_\lambda s_1 \mathfrak{S}_\nu s_1}{(\varepsilon_\nu \sqrt{e_\nu - e_\lambda})^{\frac{1}{3}} \sqrt[4]{\tau_\lambda(2 s_1)}},</mrow>
+                        <mrow>\frac{-R_{23}}{\sqrt[3]{-R}} \amp \backcong - \frac{K^2 K_1^{-2} \cdot \mathfrak{S}_\nu(2 s_1)}{(\varepsilon_\nu \sqrt{e_\nu - e_\lambda})^{\frac{2}{3}} \sqrt{\tau_\lambda(2 s_1)}},</mrow>
+                        <mrow>\frac{\sqrt{R_{22}} \sqrt{R_{33}}}{\sqrt[3]{-R}} \amp \backcong \frac{K^2 K_1^{-2} \cdot \mathfrak{S}_\lambda(2 s_1)}{(\varepsilon_\nu \sqrt{e_\nu - e_\lambda})^{\frac{2}{3}} \sqrt{\tau_\lambda(2 s_1)}},</mrow>
+                        <mrow>\sqrt[6]{-R} \sqrt{-F_{11}} \amp \backcong \frac{K^2 K_1^{-2} \cdot \mathfrak{S}(2 s_1)}{(\varepsilon_\nu \sqrt{e_\nu - e_\lambda})^{-\frac{1}{3}} \sqrt{\tau_\lambda(2 s_1)}},</mrow>
+                        <mrow xml:id="study-1897-eq-37">\sqrt[6]{-R} \amp \backcong \frac{K \cdot (\varepsilon_\mu \sqrt{e_\mu - e_\lambda})^{\frac{1}{3}} (\varepsilon_\nu \sqrt{e_\nu - e_\lambda})^{\frac{1}{3}} \sqrt{\mathfrak{S}(2 s_1) \mathfrak{S}(2 s_2) \mathfrak{S}(2 s_3)}}{\sqrt[4]{\tau_\lambda(2 s_1)} \sqrt[4]{\tau_\lambda(2 s_2)} \sqrt[4]{\tau_\lambda(2 s_3)}}, \tag{37}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            u. s. w.<!-- Original: footnote *) --><fn xml:id="study-1897-fn-16">Wir bedienen uns des Zeichens <m>\backcong</m> statt des gewöhnlichen Gleichheitszeichens, um anzudeuten, dass es sich um ein sogenanntes Uebertragungsprincip handelt.</fn> Dabei ist
+            <md>
+                \sqrt{e_\mu - e_\lambda} = \frac{\mathfrak{S}_\lambda \omega_\mu}{\mathfrak{S} \omega_\mu}, \quad \sqrt{e_\nu - e_\lambda} = \frac{\mathfrak{S}_\lambda \omega_\nu}{\mathfrak{S} \omega_\nu}, \quad \tau_\lambda(u) = \mathfrak{S}(u) \mathfrak{S}_\lambda(u);
+            </md>
+            <m>\varepsilon_\mu</m> und <m>\varepsilon_\nu</m> bezeichnen jedes die positive oder die negative Einheit; <m>K</m> ist ein Proportionalitätsfactor; endlich ist in alle Formeln zugleich entweder das obere oder das untere Vorzeichen einzutragen.
+        </p>
+        <p>
+            Wir übergehen die aus den Formeln <xref ref="study-1897-eq-37" text="custom">(37)</xref> abzuleitenden Ausdrücke der Grössen <m>X_i</m>, <m>Y_i</m>, <m>Z_i</m>, wiewohl sie nicht ohne Interesse sind, und fügen nur die Werthe der Grössen <m>\cos a_i</m> etc. (<xref ref="study-1897-eq-34" text="custom">Nr. 34</xref>) hinzu, die aus <xref ref="study-1897-eq-37" text="custom">(37)</xref> durch Quotientenbildung hervorgehen:
+            <!-- Original: (38), set against the middle line. -->
+            <md>
+                <mrow>\cos a_1 \amp \backcong \frac{\mathfrak{S}_\mu(2 s_1)}{\mathfrak{S}_\lambda(2 s_1)}, \amp \cos \alpha_1 \amp \backcong \frac{\mathfrak{S}_\nu(2 s_1)}{\mathfrak{S}_\lambda(2 s_1)},</mrow>
+                <mrow xml:id="study-1897-eq-38">\sin a_1 \amp \backcong \varepsilon_\mu \sqrt{e_\mu - e_\lambda} \, \frac{\mathfrak{S}(2 s_1)}{\mathfrak{S}_\lambda(2 s_1)}, \amp \sin \alpha_1 \amp \backcong \varepsilon_\nu \sqrt{e_\nu - e_\lambda} \, \frac{\mathfrak{S}(2 s_1)}{\mathfrak{S}_\lambda(2 s_1)}, \tag{38}</mrow>
+                <mrow>l_1 \amp \backcong \frac{\varepsilon_\mu}{\sqrt{e_\mu - e_\lambda}} \, \frac{\mathfrak{S}_\lambda s_1 \mathfrak{S}_\mu s_1}{\mathfrak{S} s_1 \mathfrak{S}_\nu s_1}, \amp \lambda_1 \amp \backcong \frac{\varepsilon_\nu}{\sqrt{e_\nu - e_\lambda}} \, \frac{\mathfrak{S}_\lambda s_1 \mathfrak{S}_\nu s_1}{\mathfrak{S} s_1 \mathfrak{S}_\mu s_1} .</mrow>
+            </md>
+            Es sind das die vom Verfasser bereits aufgestellten Formeln, abgesehen von den hier zugefügten willkürlichen Einheiten <m>\varepsilon_\mu</m> und <m>\varepsilon_\nu</m>, die Trig. S. 220 und 221 unzweckmässiger Weise <m>= +1</m> gesetzt worden sind.
+        </p>
+        <!-- page 517 (PDF 521) -->
+        <p>
+            Aus den Formeln <xref ref="study-1897-eq-38" text="custom">(38)</xref> sind die dem Bereich der elliptischen Functionen nicht angehörigen Irrationalitäten herausgefallen. Es gilt aber der noch allgemeinere Satz:
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-6">
+            <statement>
+                <p>
+                    Die Cosinus der sämmtlichen Winkel, die in der Figur von 22 Kreisen vorkommen, die von irgend drei Kreisen, ihren Nebenkreisen und den 2. 8. zugehörigen Apollonischen Berührungskreisen gebildet werden, lassen sich darstellen als eindeutige homogene Functionen nullten Grades der sechs Argumente <m>\omega_\lambda</m>, <m>\omega_\mu</m>, <m>\omega_\nu</m>, <m>s_1</m>, <m>s_2</m>, <m>s_3</m>, zwischen denen die beiden linearen Gleichungen
+                    <md>
+                        \omega_\lambda + \omega_\mu + \omega_\nu = 0, \quad s_1 + s_2 + s_3 = 0
+                    </md>
+                    stattfinden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Uebrigens lässt sich auch dieser Satz noch bedeutend erweitern: Es lassen sich noch eine Menge anderer Winkelfunctionen, die in der Apollonischen Figur auftreten, in derselben Weise ausdrücken.
+        </p>
+        <p>
+            Die in den Formeln <xref ref="study-1897-eq-37" text="custom">(37)</xref> rechts auftretenden Argumente können insbesondere so gewählt werden, dass alle Werthsysteme der Grössen links entstehen, die bei einem <em>reellen</em> sphärischen Dreieck (<m>a_i</m>, <m>\alpha_i</m>) auftreten können.
+        </p>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="study-1897-section-8">
+        <title>Hülfssätze: Isogonalkreise von vier Kreisen</title>
+        <p>
+            Die in <xref ref="study-1897-section-6" text="custom">§ 6</xref> und <xref ref="study-1897-section-7" text="custom">§ 7</xref> angestellten Betrachtungen haben vorwiegend analytisches Interesse. Wir wenden uns nunmehr zu geometrischen Eigenschaften der Apollonischen Figur. Dabei werden wir uns, was den Ausdruck der vorkommenden Sätze durch Formeln anlangt, auf einige der hauptsächlichsten Angaben beschränken: Die algebraische Theorie, die die Grundlage der folgenden Untersuchung bildet, lässt sich nicht gut in Kürze darstellen.
+        </p>
+        <p>
+            Es giebt, wie bereits Steiner bekannt war und wie dann zuerst Plücker gezeigt hat<!-- Original: footnote *) --><fn xml:id="study-1897-fn-17">In den <pubtitle>analytisch-geometrischen Entwickelungen</pubtitle>, 1828. Plücker's Behandlung der Steiner'schen Aufgaben in dieser Schrift ist von neueren Autoren unverdienter Weise mit Stillschweigen übergangen worden.</fn>, acht im Allgemeinen verschiedene Kreise, die vier gegebene Kreise <m>(\Phi_i X) = 0</m> unter gleichen Winkeln schneiden (falls nicht im besonderen Falle deren unendlich viele vorhanden sind). Wir können leicht ihre Gleichungen bestimmen:
+        </p>
+        <!-- Original: an italic paragraph with no heading; its formula (39) is on page 518. -->
+        <theorem xml:id="study-1897-theorem-7">
+            <statement>
+                <p>
+                    Die acht Kreise, die vier gegebene linear-unabhängige Kreise unter gleichen Winkeln schneiden (also deren <q>Isogonalkreise</q>), werden dargestellt durch die gleich Null gesetzte irrationale Covariante<!-- Original: footnote **) --><fn xml:id="study-1897-fn-18">Wenn <m>(\Phi_1 \Phi_2 \Phi_3 \Phi_4) = 0</m> ist, so vereinigen sich alle acht Isogonalkreise mit dem gemeinsamen Orthogonalkreis der vier Kreise, oder es giebt ihrer unendlich viele. Der letzte Fall ist charakterisirt durch das Verschwinden eines Werthes oder dreier Werthe der Invariante <xref ref="study-1897-eq-40" text="custom">(40)</xref>.</fn>:
+                    <!-- page 518 (PDF 522) -->
+                    <!-- Original: (39), set against both lines. As printed, "+" ends the first line and begins the second. -->
+                    <md>
+                        <mrow>\amp \sqrt{-F_{11}} (X \Phi_2 \Phi_3 \Phi_4) + \sqrt{-F_{22}} (X \Phi_1 \Phi_4 \Phi_3) +</mrow>
+                        <mrow xml:id="study-1897-eq-39">\amp + \sqrt{-F_{33}} (X \Phi_4 \Phi_1 \Phi_2) + \sqrt{-F_{44}} (X \Phi_3 \Phi_2 \Phi_1). \tag{39}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es folgt beiläufig, was übrigens auch geometrisch leicht zu beweisen ist, dass diese acht Kreise zusammen mit den Orthogonalkreisen von je dreien der gegebenen eine merkwürdige Figur bilden, die man wegen ihres Zusammenhangs mit den desmischen Tetraedern eine <em>desmische Kreisfigur</em> nennen kann. <mdash/> Drücken wir aus, dass einer der acht Isogonalkreise von vier Kreisen <m>\Phi_i = 0</m> einen von diesen und folglich auch die übrigen berührt, so kommen wir zu dem folgenden Satz:
+        </p>
+        <!-- Original: italic paragraphs with no heading, introduced as "dem folgenden Satz". -->
+        <theorem xml:id="study-1897-theorem-8">
+            <statement>
+                <p>
+                    Die Bedingung dafür, dass vier Kreise von einem fünften berührt werden, ist das Bestehen einer Relation der Form:
+                    <!-- Original: (40), set between the determinant and the product. -->
+                    <!-- The last entry of the first row and of the last row is read F_44; the second digit is faint in both and could be taken for a 1. -->
+                    <md>
+                        <mrow xml:id="study-1897-eq-40">0 = - \frac{1}{16} \begin{vmatrix} -1 \amp \sqrt{-F_{11}} \amp \sqrt{-F_{22}} \amp \sqrt{-F_{33}} \amp \sqrt{-F_{44}} \\ \sqrt{-F_{11}} \amp F_{11} \amp F_{12} \amp F_{13} \amp F_{14} \\ \sqrt{-F_{22}} \amp F_{21} \amp F_{22} \amp F_{23} \amp F_{24} \\ \sqrt{-F_{33}} \amp F_{31} \amp F_{32} \amp F_{33} \amp F_{34} \\ \sqrt{-F_{44}} \amp F_{41} \amp F_{42} \amp F_{43} \amp F_{44} \end{vmatrix} = \tag{40}</mrow>
+                        <mrow>= \bigl\{ - \sqrt{P_{12}} \sqrt{P_{34}} - \sqrt{P_{13}} \sqrt{P_{42}} - \sqrt{P_{14}} \sqrt{P_{23}} \bigr\} \cdot</mrow>
+                        <mrow>\cdot \bigl\{ - \sqrt{P_{12}} \sqrt{P_{34}} + \sqrt{P_{13}} \sqrt{P_{42}} + \sqrt{P_{14}} \sqrt{P_{23}} \bigr\} \cdot</mrow>
+                        <mrow>\cdot \bigl\{ \phantom{-} \sqrt{P_{12}} \sqrt{P_{34}} - \sqrt{P_{13}} \sqrt{P_{42}} + \sqrt{P_{14}} \sqrt{P_{23}} \bigr\} \cdot</mrow>
+                        <mrow>\cdot \bigl\{ \phantom{-} \sqrt{P_{12}} \sqrt{P_{34}} + \sqrt{P_{13}} \sqrt{P_{42}} - \sqrt{P_{14}} \sqrt{P_{23}} \bigr\},</mrow>
+                    </md>
+                    wo zur Abkürzung gesetzt ist
+                    <md>
+                        F_{i\varkappa} = (\Phi_i \Phi_\varkappa), \quad 2 P_{i\varkappa} = F_{i\varkappa} + \sqrt{-F_{ii}} \sqrt{-F_{\varkappa\varkappa}}
+                    </md>
+                    <!-- Original: footnote *), its mark after F_{\varkappa\varkappa} inside the display, before the full stop; attached after the display. -->
+                    <fn xml:id="study-1897-fn-19">Soweit ist der Satz, allerdings in einer metrisch specialisirten und daher nicht immer brauchbaren Gestalt, von Casey angegeben worden. S. etwa Salmon-Fiedler, <pubtitle>Kegelschnitte</pubtitle>, 5. Aufl. Nr. 140.</fn>.
+                </p>
+                <p>
+                    Der gemeinschaftliche Berührungskreis wird dann, falls nicht auch die Invariante <m>(\Phi_1 \Phi_2 \Phi_3 \Phi_4)</m> verschwindet, dargestellt durch den gleich Null gesetzten entsprechenden Werth der Covariante <xref ref="study-1897-eq-39" text="custom">(39)</xref><!-- Original: footnote **) --><fn xml:id="study-1897-fn-20">Der gemeinsame Berührungskreis kann im Allgemeinen auch rational ermittelt werden; wir haben aber keine Veranlassung, darauf einzugehen. <mdash/> In dem genannten Ausnahmefall existirt (mindestens) ein Büschel von Isogonalkreisen; der entsprechende Werth der Covariante <xref ref="study-1897-eq-39" text="custom">(39)</xref> verschwindet identisch, und die Ermittelung der zugehörigen Berührungskreise verlangt die Auflösung einer <em>quadratischen</em> Gleichung.</fn>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Beide Sätze sind von der grössten Wichtigkeit für die Theorie des Apollonischen Problems. Wir wollen hier zunächst von dem
+            <!-- page 519 (PDF 523) -->
+            ersten eine Anwendung machen, deren Bedeutung für die Apollonische Figur aus dem Folgenden hervorgehen wird.
+        </p>
+        <p>
+            Aus den acht Kreisen, die die Nebenkreise <m>\Psi_i = 0</m> berühren, entstehen durch eine gewisse Berührungstransformation die acht Kreise, die je drei der Schnittpunkte der Kreise <m>\Phi_i = 0</m> verbinden. Wir wollen diese Kreise <q><em>umschriebene Kreise des Kreisbogendreiseits <m>\Phi_i = 0</m></em></q> nennen. Sie werden dargestellt durch Gleichungen <m>\bigl(\mathfrak{U}_i^\pm X\bigr) = 0</m>, wo
+            <!-- Original: (41), set against the four lines together. -->
+            <md>
+                <mrow>\bigl(\mathfrak{U}_0^\pm X\bigr) \amp = \Phi \pm \sqrt{R_{11}} \, \Phi_1 \pm \sqrt{R_{22}} \, \Phi_2 \pm \sqrt{R_{33}} \, \Phi_3,</mrow>
+                <mrow>\bigl(\mathfrak{U}_1^\pm X\bigr) \amp = \Phi \pm \sqrt{R_{11}} \, \Phi_1 \mp \sqrt{R_{22}} \, \Phi_2 \mp \sqrt{R_{33}} \, \Phi_3,</mrow>
+                <mrow>\bigl(\mathfrak{U}_2^\pm X\bigr) \amp = \Phi \mp \sqrt{R_{11}} \, \Phi_1 \pm \sqrt{R_{22}} \, \Phi_2 \mp \sqrt{R_{33}} \, \Phi_3,</mrow>
+                <mrow xml:id="study-1897-eq-41">\bigl(\mathfrak{U}_3^\pm X\bigr) \amp = \Phi \mp \sqrt{R_{11}} \, \Phi_1 \mp \sqrt{R_{22}} \, \Phi_2 \pm \sqrt{R_{33}} \, \Phi_3. \tag{41}</mrow>
+            </md>
+        </p>
+        <p>
+            Vergleicht man nun diese Formeln mit den Formeln <xref ref="study-1897-eq-39" text="custom">(39)</xref>, und berücksichtigt man den angegebenen Zusammenhang zwischen den Kreisen <m>\Phi_i = 0</m> und deren Nebenkreisen <m>\Psi_i = 0</m>, so ergiebt sich:
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-9">
+            <statement>
+                <p>
+                    Die acht umschriebenen Kreise des Kreisbogendreiseits <m>\Phi_i = 0</m> sind identisch mit den acht Kreisen, die den Orthogonalkreis <m>\Phi = 0</m> und die drei Nebenkreise <m>\Psi_i = 0</m> unter gleichen Winkeln schneiden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Umgekehrt:
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-10">
+            <statement>
+                <p>
+                    Die acht Isogonalkreise zu drei Kreisen <m>\Phi_i = 0</m> und deren Orthogonalkreis <m>\Phi = 0</m> sind identisch mit den umschriebenen Kreisen der Nebenkreise <m>\Psi_i = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 9. -->
+    <section xml:id="study-1897-section-9">
+        <title>Die Quadrupel 2. Art und die Hart'schen Kreise</title>
+        <p>
+            Wenden wir nun das im vorigen Paragraphen abgeleitete Casey'sche Kennzeichen für das Vorhandensein gemeinsamer Berührungskreise von vier Kreisen auf die verschiedenen Quadrupel von Apollonischen Kreisen <m>\mathfrak{Y}_i^\pm = 0</m> an, so kommen wir, bei gehöriger Bestimmung der Vorzeichen der auftretenden Quadratwurzeln, zu dem folgenden Satze:
+        </p>
+        <!-- Original: italic paragraphs with no heading. "vier" in the first is also letter-spaced. -->
+        <theorem xml:id="study-1897-theorem-11">
+            <statement>
+                <p>
+                    Man kann zu drei Kreisen im Allgemeinen<!-- Original: footnote *) --><fn xml:id="study-1897-fn-21">Die Aufzählung und Untersuchung gewisser Grenzfälle bietet weder Schwierigkeiten, noch hat sie besonderes Interesse.</fn> auf vierzehn Arten einen weiteren Kreis fügen, der mit den gegebenen zusammen vier gemeinsame Berührungskreise hat.
+                </p>
+                <p>
+                    Die Gleichung, von der dieses Problem abhängt, ist reducibel, und zerfällt in drei Gleichungen 2. Grades und eine Gleichung 8. Grades,
+                    <!-- page 520 (PDF 524) -->
+                    deren Galois'sche Gruppe <m>G'_{32}</m> isomorph ist mit der Gruppe <m>G_{32}</m> des Apollonischen Problems<!-- Original: footnote *) --><fn xml:id="study-1897-fn-22">Die Beziehung beider Gleichungen 8. Grades ist so beschaffen, dass durch geeignete drei Wurzeln der einen sich alle Wurzeln der anderen rational ausdrücken lassen.</fn>.
+                </p>
+                <p>
+                    Es werden nämlich sowohl die sechs gepaarten Quadrupel Apollonischer Berührungskreise als auch die acht syzygetischen Quadrupel 2. Art von je einem weiteren Kreise berührt<!-- Original: footnote **). The mark **) is printed a second time on this page, after "nennen" below, with only this one note **) at the foot; the note speaks of "der im Texte angeführte Hart'sche Satz", the statement here. --><fn xml:id="study-1897-fn-23">Der im Texte angeführte Hart'sche Satz ist bis jetzt, soviel ich weiss, geometrisch überhaupt nicht und auch algebraisch nicht vollständig bewiesen worden. U. A. scheint mir der in mehrere Lehrbücher übergegangene Casey'sche Beweis eine Lücke zu enthalten: Es fehlt in diesem Beweise, von dem der erste der beiden im Texte angedeuteten Beweise den Grundgedanken entlehnt, die Bestimmung der Vorzeichen gewisser Quadratwurzeln. Casey beruft sich daher, wie auch andere Autoren, auf eine <em>Figur</em>, um die Quadrupel 2. Art von denen 1. Art (die keinen weiteren Berührungskreis haben) zu trennen.</fn>.
+                </p>
+                <p>
+                    Es giebt danach zwei gänzlich verschiedene Figuren von solchen vier Kreisen, die vier gemeinsame Berührungskreise zulassen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Betrachten wir zuerst die zweite, von einem syzygetischen Quadrupel 2. Art und seinen vier Berührungskreisen gebildete Figur. Wir wollen sie nach ihrem Entdecker, eine <em>Hart'sche Kreisfigur</em> nennen<!-- A second footnote mark **) is printed here; its note is attached to "berührt" above. -->; und ausserdem wollen wir als <em>Hart'schen Kreis</em> eines Kreistripels <m>\Phi_i = 0</m> jeden der acht Kreise bezeichnen, die man den Kreisen <m>\Phi_i = 0</m> hinzufügen kann, um das zweite Quadrupel einer Hart'schen Kreisfigur zu erhalten. Wir können dann behaupten:
+        </p>
+        <!-- Original: italic paragraphs with no heading. -->
+        <theorem xml:id="study-1897-theorem-12">
+            <statement>
+                <p>
+                    Die Beziehung zwischen den beiden Quadrupeln einer Hart'schen Kreisfigur ist gegenseitig. Die Kreise dieser Quadrupel sind einander in bestimmter Weise zugeordnet, so dass nach geeigneter Festsetzung eines Umlaufssinnes für alle Kreise der Figur jeder Kreis des einen Quadrupels bestimmte drei Kreise des anderen eigentlich (oder uneigentlich) und einen uneigentlich (oder eigentlich) berührt<!-- Original: footnote ***) --><fn xml:id="study-1897-fn-24">Wenn zwei Kreise <m>\Phi_i = 0</m>, <m>\Phi_k = 0</m> einander berühren, so heisst die Berührung, nach Festsetzung bestimmter Umlaufsrichtungen (d. h., nach Adjunction des Productes <m>\sqrt{-F_{ii}} \sqrt{-F_{\varkappa\varkappa}}</m>) eigentlich, wenn die Umlaufsrichtungen im Berührungspunkt übereinstimmen (wenn <m>\sqrt{-F_{ii}} \sqrt{-F_{\varkappa\varkappa}} + F_{i\varkappa} = 0</m> ist), uneigentlich im anderen Falle (wenn <m>\sqrt{-F_{ii}} \sqrt{-F_{\varkappa\varkappa}} - F_{i\varkappa} = 0</m> ist).</fn>.
+                </p>
+                <p>
+                    Wählt man aus irgend einem der beiden Quadrupel einer Hart'schen Kreisfigur drei Kreise nach Belieben aus, so ist der letzte Kreis des Quadrupels einer der acht zugehörigen Hart'schen Kreise, und die anderen vier Kreise bilden ein Quadrupel 2. Art von Apollonischen Kreisen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieser Satz liegt ziemlich nahe, obwohl er übrigens durchaus nicht als selbstverständlich betrachtet werden darf. Versteckter ist die folgende merkwürdige Eigenschaft der Hart'schen Figur:
+        </p>
+        <!-- page 521 (PDF 525) -->
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-13">
+            <statement>
+                <p>
+                    Die zwölf Punkte, in denen je zwei Kreise des einen Quadrupels einer Hart'schen Kreisfigur einander treffen, zerfallen in zwei Gruppen von je sechs Punkten. Jede Gruppe ist das System aller Schnittpunkte von gewissen drei Kreisen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wir wollen zwei Kreistripel, die auf diese Weise aus einer Hart'schen Kreisfigur abgeleitet sind, <em>supplementäre Tripel</em> nennen. Dann gilt der weitere Satz:
+        </p>
+        <!-- Original: italic paragraphs with no heading. -->
+        <theorem xml:id="study-1897-theorem-14">
+            <statement>
+                <p>
+                    Jeder Kreis des einen von zwei supplementären Tripeln schneidet zwei Kreise des anderen Tripels unter rechtem Winkel.
+                </p>
+                <p>
+                    Die so gekennzeichneten zwölf Schnittpunkte bilden das vollständige Schnittpunktsystem von vier neuen Kreisen.
+                </p>
+                <p>
+                    Construirt man die Orthogonalkreise von je dreien dieser letzten vier Kreise, so erhält man wieder ein Hart'sches Quadrupel, und zwar gerade das Quadrupel, das mit dem gegebenen zusammen eine vollständige Hart'sche Kreisfigur ausmacht.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Von den zu diesen Sätzen gehörigen Formeln führen wir an die <em>Gleichungen der acht Hart'schen Kreise</em>, die den Hart'schen Satz unmittelbar zu verificiren erlauben: Diese Kreise werden dargestellt durch die gleich Null gesetzten irrationalen Covarianten
+            <!-- Original: (42), set against the six lines together. -->
+            <md>
+                <mrow>\bigl(H_0^\pm X\bigr) = {}\amp \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \, . \, (\Phi X) \pm</mrow>
+                <mrow>\amp \pm Y_1 \sqrt{-F_{22}} \sqrt{-F_{33}} \, . \, \Phi_1 \pm Y_2 \sqrt{-F_{33}} \sqrt{-F_{11}} \, . \, \Phi_2 \pm</mrow>
+                <mrow>\amp \pm Y_3 \sqrt{-F_{11}} \sqrt{-F_{22}} \, . \, \Phi_3,</mrow>
+                <mrow xml:id="study-1897-eq-42">\bigl(H_1^\pm X\bigr) = {}\amp \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \, . \, (\Phi X) \pm \tag{42}</mrow>
+                <mrow>\amp \pm Y_0 \sqrt{-F_{22}} \sqrt{-F_{33}} \, . \, \Phi_1 \mp Y_3 \sqrt{-F_{33}} \sqrt{-F_{11}} \, . \, \Phi_2 \mp</mrow>
+                <mrow>\amp \mp Y_2 \sqrt{-F_{11}} \sqrt{-F_{22}} \, . \, \Phi_3,</mrow>
+            </md>
+            u. s. f.; sie gehören der Reihe nach zu den Quadrupeln <m>\mathfrak{Y}_0^-</m>, <m>\mathfrak{Y}_1^+</m>, <m>\mathfrak{Y}_2^+</m>, <m>\mathfrak{Y}_3^+</m>; <m>\mathfrak{Y}_0^+</m>, <m>\mathfrak{Y}_1^-</m>, <m>\mathfrak{Y}_2^-</m>, <m>\mathfrak{Y}_3^-</m> <mdash/> <m>\mathfrak{Y}_0^+</m>, <m>\mathfrak{Y}_1^-</m>, <m>\mathfrak{Y}_2^+</m>, <m>\mathfrak{Y}_3^+</m>; <m>\mathfrak{Y}_0^-</m>, <m>\mathfrak{Y}_1^+</m>, <m>\mathfrak{Y}_2^-</m>, <m>\mathfrak{Y}_3^-</m> <mdash/> u. s. w.
+        </p>
+        <p>
+            Diese Formeln liefern u. A. noch den bereits von R. Lachlan<!-- Original: footnote *) --><fn xml:id="study-1897-fn-25"><pubtitle>Phil. Trans.</pubtitle> 1886, II, p. 511.</fn> angegebenen Satz:
+        </p>
+        <!-- Original: an italic paragraph with no heading, with the table (43). -->
+        <theorem xml:id="study-1897-theorem-15">
+            <statement>
+                <p>
+                    Die Winkel, unter denen die Hart'schen Kreise die drei gegebenen Kreise <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m> schneiden, haben die Werthe
+                    <!-- Original: the label is printed "(43))", with a doubled closing bracket; kept as printed. -->
+                    <md>
+                        <mrow xml:id="study-1897-eq-43">\begin{array}{cccc} \amp \Phi_1 \amp \Phi_2 \amp \Phi_3 \\ H_0^\pm \amp a_2 - a_3 \amp a_3 - a_1 \amp a_1 - a_2 \\ H_1^\pm \amp a_2 - a_3 \amp a_3 + a_1 \amp a_1 + a_2 \\ H_2^\pm \amp a_2 + a_3 \amp a_3 - a_1 \amp a_1 + a_2 \\ H_3^\pm \amp a_2 + a_3 \amp a_3 + a_1 \amp a_1 - a_2 . \end{array} \tag{43)}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 522 (PDF 526) -->
+        <p>
+            Die Winkel, unter denen der Berührungskreis <m>\mathfrak{Y}_0^- = 0</m> die Kreise <m>\mathfrak{Y}_1^+ = 0</m>, <m>\mathfrak{Y}_2^+ = 0</m>, <m>\mathfrak{Y}_3^+ = 0</m> schneidet, sind also auch die Differenzen der Winkel, die diese letzten Kreise unter einander bilden. Es gilt aber auch noch der folgende Satz:
+        </p>
+        <!-- Original: italic paragraphs with no heading; "erster" in the last is letter-spaced. -->
+        <theorem xml:id="study-1897-theorem-16">
+            <statement>
+                <p>
+                    Die zwölf verschiedenen Winkel von je zwei nicht copulirten Apollonischen Berührungskreisen sind identisch mit den entsprechend gebildeten zwölf Winkeln der Nebenfigur.
+                </p>
+                <p>
+                    Diese Winkel sind in beiden Figuren auf verschiedene Weise geordnet.
+                </p>
+                <p>
+                    Es entsprechen nämlich den Winkeln, die drei Kreise der ersten Figur unter einander bilden, solche Winkel der Nebenfigur, die ein Kreis mit drei anderen bildet.
+                </p>
+                <p>
+                    Solche vier Berührungskreise der Nebenkreise bilden ein Quadrupel erster Art.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die letzten Sätze sind der Kürze halber so ausgedrückt, wie sie sich darstellen, wenn Winkel der Form <m>\pm \varphi + 2 \varkappa \pi</m> als nicht verschieden von dem Winkel <m>\varphi</m> angesehen werden.
+        </p>
+    </section>
+
+    <!-- Original: § 10. -->
+    <section xml:id="study-1897-section-10">
+        <title>Supplementäre Kreistripel und Ketten</title>
+        <p>
+            Einer der im vorigen Paragraphen aufgestellten Sätze lässt sich folgendermassen umkehren:
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-17">
+            <statement>
+                <p>
+                    Die acht umschriebenen Kreise eines Kreisbogendreiseits bestehen aus zwei Hart'schen Quadrupeln. Zu jedem Kreisbogendreiseit gehören also zwei andere, deren jedes zu dem ersten supplementär ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die beiden genannten Quadrupel sind die folgenden: <m>\mathfrak{U}_0^+</m>, <m>\mathfrak{U}_1^+</m>, <m>\mathfrak{U}_2^+</m>, <m>\mathfrak{U}_3^+</m>, und <m>\mathfrak{U}_0^-</m>, <m>\mathfrak{U}_1^-</m>, <m>\mathfrak{U}_2^-</m>, <m>\mathfrak{U}_3^-</m> (S. <xref ref="study-1897-eq-41" text="custom">Nr. 41</xref>). Die gemeinsamen Berührungskreise des ersten unter ihnen, die zusammen mit denen der zweiten durch die schon erwähnte Berührungstransformation aus den Hart'schen Kreisen der Nebenfigur <m>\Psi_i = 0</m> hervorgehen, werden dargestellt durch die gleich Null gesetzten Covarianten
+            <!-- Original: (44), its label centred above the display. -->
+            <md>
+                <mrow xml:id="study-1897-eq-44">(\mathfrak{W}_0 X) = Z_0 \sqrt{R_{11}} \sqrt{R_{22}} \sqrt{R_{33}} (\Phi X) + \tag{44}</mrow>
+                <mrow>+ \sqrt{-R} \bigl\{ Z_1 \sqrt{R_{22}} \sqrt{R_{33}} \, \Psi_1 + Z_2 \sqrt{R_{33}} \sqrt{R_{11}} \, \Psi_2 + Z_3 \sqrt{R_{11}} \sqrt{R_{22}} \, \Psi_3 \bigr\},</mrow>
+                <mrow>(\mathfrak{W}_1 X) = Z_1 \sqrt{R_{11}} \sqrt{R_{22}} \sqrt{R_{33}} (\Phi X) +</mrow>
+                <mrow>+ \sqrt{-R} \bigl\{ Z_0 \sqrt{R_{22}} \sqrt{R_{33}} \, \Psi_1 - Z_3 \sqrt{R_{33}} \sqrt{R_{11}} \, \Psi_2 - Z_2 \sqrt{R_{11}} \sqrt{R_{22}} \, \Psi_3 \bigr\},</mrow>
+            </md>
+            u. s. f. Das zugehörige, zu den Kreisen <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>
+            <!-- page 523 (PDF 527) -->
+            supplementäre Tripel aber wird dargestellt durch die gleich Null gesetzten Covarianten
+            <!-- Original: (45), set against the middle line. -->
+            <md>
+                <mrow>(\Phi_1^* X) \amp = R_{23} \sqrt{R_{11}} (\Phi X) + \sqrt{-R} \sqrt{R_{22}} \sqrt{R_{33}} (\Psi_1 X),</mrow>
+                <mrow xml:id="study-1897-eq-45">(\Phi_2^* X) \amp = R_{31} \sqrt{R_{22}} (\Phi X) + \sqrt{-R} \sqrt{R_{33}} \sqrt{R_{11}} (\Psi_2 X), \tag{45}</mrow>
+                <mrow>(\Phi_3^* X) \amp = R_{12} \sqrt{R_{33}} (\Phi X) + \sqrt{-R} \sqrt{R_{11}} \sqrt{R_{22}} (\Psi_3 X).</mrow>
+            </md>
+        </p>
+        <p>
+            Die Kreise des einen Tripels schneiden die ihnen <em>nicht</em> entsprechenden Kreise des anderen unter rechten Winkeln in den zwölf Schnittpunkten der Kreise
+            <!-- Original: (46), set against the four lines together. -->
+            <md>
+                <mrow>- \frac{\mathfrak{U}_0}{Y_0} + \frac{\mathfrak{U}_1}{Y_1} + \frac{\mathfrak{U}_2}{Y_2} + \frac{\mathfrak{U}_3}{Y_3} \amp = 0,</mrow>
+                <mrow>\frac{\mathfrak{U}_0}{Y_0} - \frac{\mathfrak{U}_1}{Y_1} + \frac{\mathfrak{U}_2}{Y_2} + \frac{\mathfrak{U}_3}{Y_3} \amp = 0,</mrow>
+                <mrow>\frac{\mathfrak{U}_0}{Y_0} + \frac{\mathfrak{U}_1}{Y_1} - \frac{\mathfrak{U}_2}{Y_2} + \frac{\mathfrak{U}_3}{Y_3} \amp = 0,</mrow>
+                <mrow xml:id="study-1897-eq-46">\frac{\mathfrak{U}_0}{Y_0} + \frac{\mathfrak{U}_1}{Y_1} + \frac{\mathfrak{U}_2}{Y_2} - \frac{\mathfrak{U}_3}{Y_3} \amp = 0, \tag{46}</mrow>
+            </md>
+            deren jeder Orthogonalkreis von dreien der Kreise <m>(\mathfrak{W}_i X) = 0</m> (<xref ref="study-1897-eq-44" text="custom">Nr. 44</xref>) ist. Ausserdem gilt der Satz:
+        </p>
+        <!-- Original: an italic paragraph with no heading, with the formulas (47). -->
+        <theorem xml:id="study-1897-theorem-18">
+            <statement>
+                <p>
+                    Die in zwei supplementären Tripeln auftretenden Winkel <m>a_i</m>, <m>a_i^*</m> stehen in der involutorischen Beziehung
+                    <!-- Original: (47), set against the middle line. -->
+                    <md>
+                        <mrow>\cos a_\lambda^* = - \cos a_\lambda, \qquad \sin a_\lambda^* = \sin a_\lambda,</mrow>
+                        <mrow xml:id="study-1897-eq-47">\cos \alpha_\lambda + \cos \alpha_\lambda^* = 2 \operatorname{ctg} a_\mu \operatorname{ctg} a_\nu = 2 \operatorname{ctg} a_\mu^* \operatorname{ctg} a_\nu^* \tag{47}</mrow>
+                        <mrow>(\lambda \neq \mu \neq \nu, \quad \lambda, \mu, \nu = 1, 2, 3).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Winkel <m>a_i</m> in dem einen Tripel sind also <em>Supplemente</em> der Winkel <m>a_i^*</m> in dem anderen.
+        </p>
+        <p>
+            Aus dem zu Eingang des Paragraphen aufgestellten Satze ergiebt sich ferner:
+        </p>
+        <!-- Original: italic paragraphs with no heading; the third runs onto page 524. -->
+        <theorem xml:id="study-1897-theorem-19">
+            <statement>
+                <p>
+                    Jede Figur von drei Kreisen, deren Invariante
+                    <md>
+                        R \, . \, R_{11} \, . \, R_{22} \, . \, R_{33} \, . \, (R - 4 F_{23} F_{31} F_{12})
+                    </md>
+                    von Null verschieden ist, ist ein Glied einer durch sie bestimmten, im Allgemeinen in's Unendliche fortlaufenden Kette von Kreistripeln. Je zwei benachbarte Glieder dieser Kette sind supplementär, und also gemeinsam dem einen Quadrupel einer Hart'schen Kreisfigur eingeschrieben.
+                </p>
+                <p>
+                    Die ganze Kette geht in sich selbst über durch die Spiegelung an dem Orthogonalkreis irgend eines ihrer Tripel, und also auch durch alle Transformationen der von diesen Spiegelungen erzeugten Gruppe.
+                </p>
+                <p>
+                    Die nothwendige und hinreichende Bedingung dafür, dass die Kette sich schliesst, besteht darin, dass der Winkel der Orthogonalkreise
+                    <!-- page 524 (PDF 528) -->
+                    benachbarter Tripel <m>= \frac{m}{n} \pi</m> ist, wo <m>m</m> (<m>\neq 0</m>) und <m>n</m> (<m>\gt 2</m>) theilerfremde ganze Zahlen bedeuten. Die Kette besteht dann aus <m>2n</m> Gliedern.<!-- Original: footnote *) --><fn xml:id="study-1897-fn-26">Dabei ist abgesehen von den<!-- As printed: "den" (for "dem"). --> Falle <m>n = 1</m>, also von der ganz speciellen, aus zwei zusammenfallenden Gliedern bestehenden Kette, die von drei einander unter rechten Winkeln schneidenden Kreisen gebildet wird. Dem Werthe <m>n = 2</m> entspricht überhaupt keine geschlossene Kette.</fn>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 11. -->
+    <section xml:id="study-1897-section-11">
+        <title>Begleitende Sechsecke. Erweiterung des Feuerbach'schen Satzes</title>
+        <p>
+            Der in <xref ref="study-1897-section-9" text="custom">§ 9</xref> aufgestellte und in <xref ref="study-1897-section-10" text="custom">§ 10</xref> umgekehrte Satz lässt sich noch auf eine andere Art betrachten. Wir brauchen dazu einen neuen Begriff, den des <q>begleitenden Sechsecks</q> eines Kreisbogendreiseits.
+        </p>
+        <p>
+            Wir denken uns die Schnittpunkte der Kreise <m>\Phi_\mu = 0</m>, <m>\Phi_\nu = 0</m> irgendwie mit <m>\Xi_{\mu\nu}^+</m>, <m>\Xi_{\mu\nu}^-</m> bezeichnet, und construiren hierauf, ausgehend von irgend einem Punkte <m>X_1</m> des Kreises <m>\Phi_1 = 0</m>, eine Reihe neuer Punkte <m>X_2</m>, <m>X_3</m>, <m>X_1'</m>, <m>X_2'</m>, <m>X_3''</m>, <m>X_1''</m><!-- As printed: X_3'' (the display below has X_3'). -->, die der Reihe nach den Kreisen <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, <m>\Phi_1 = 0</m> angehören, und durch die Forderung näher bestimmt sind, zu zweien mit je zweien etwa der Punkte <m>\Xi_{\mu\nu}^+</m> auf einem Kreise zu liegen:
+            <md>
+                <mrow>(X_1 \, X_2 \, \Xi_{31}^+ \Xi_{23}^+) \amp = (X_2 \, X_3 \, \Xi_{12}^+ \Xi_{31}^+) = (X_3 \, X_1' \, \Xi_{23}^+ \Xi_{31}^+) =</mrow>
+                <mrow>\amp = (X_1' X_2' \, \Xi_{31}^+ \Xi_{23}^+) = (X_2' X_3' \, \Xi_{12}^+ \Xi_{31}^+) = (X_3' X_1'' \, \Xi_{23}^+ \Xi_{31}^+) = 0.</mrow>
+            </md>
+            Dann fällt, wie man leicht erkennt, der letzte <m>X_1''</m> dieser Punkte mit dem ersten <m>X_1</m> zusammen. Die so construirte Figur von sechs Punkten <m>X_i</m>, <m>X_i'</m> und sechs Kreisbogen soll nun <q><em>ein die Kreise <m>\Phi_i = 0</m> begleitendes Sechseck</em></q> heissen.
+        </p>
+        <!-- Original: italic paragraphs with no heading. -->
+        <theorem xml:id="study-1897-theorem-20">
+            <statement>
+                <p>
+                    Unter den begleitenden Sechsecken dreier Kreise <m>\Phi_i = 0</m> giebt es sechzehn, die sich auf doppelt zählende Dreiecke reduciren. Diese sechzehn Kreisbogendreiecke sind auf zwei verschiedene Weisen zu Paaren geordnet und demzufolge auf vier Quadrupel vertheilt.
+                </p>
+                <p>
+                    Es gehören nämlich erstens je zwei zusammen, die derselben Schaar begleitender Sechsecke angehören, zweitens je zwei Dreiecke, die durch die Spiegelung an dem Orthogonalkreis <m>\Phi = 0</m> in einander übergehen.
+                </p>
+                <p>
+                    Die sechs Ecken von je zwei solchen Dreiecken nun, die in demselben Quadrupel liegen, aber auf keine der genannten beiden Arten gepaart sind, bilden das Schnittpunktsystem der Kreise <m>\Phi_i = 0</m> mit je einem der acht Hart'schen Kreise.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            So wird z. B. von den beiden Schnittpunkten des Hart'schen Kreises <m>H_0^+ = 0</m> (<xref ref="study-1897-eq-42" text="custom">Nr. 42</xref>) mit dem Kreise <m>\Phi_\mu = 0</m> oder dem Kreise <m>\Phi_\nu = 0</m> der eine ausgeschnittene von dem Kreis
+            <!-- page 525 (PDF 529) -->
+            <!-- Original: (48a) -->
+            <md xml:id="study-1897-eq-48a">
+                \sqrt{-F_{\lambda\lambda}} \, (\mathfrak{U}_\lambda^- X) + 2 Y_0 \, (\Phi_\lambda X) = 0, \tag{48a}
+            </md>
+            der andere von dem Kreis
+            <!-- Original: (48b) -->
+            <md xml:id="study-1897-eq-48b">
+                \sqrt{-F_{\lambda\lambda}} \, (\mathfrak{U}_\lambda^+ X) + 2 Y_0 \, (\Phi_\lambda X) = 0; \tag{48b}
+            </md>
+            und die sechs durch die Formeln <xref ref="study-1897-eq-48a" text="custom">(48)</xref> dargestellten Kreise bilden die zwei supplementären Tripel, die zu dem Hart'schen Quadrupel <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, <m>H_0 = 0</m> gehören.
+        </p>
+        <p>
+            Gehen wir zu dem Grenzfall <m>R = 0</m> über, und verlegen wir den den Kreisen <m>\Phi_i</m> gemeinsamen Punkt in's Unendliche, so erhalten wir ein ebenes geradliniges Dreiseit. Eine Schaar begleitender Sechsecke wird geradlinig, und enthält als doppelt zählendes Dreieck, das dem gegebenen parallel eingeschriebene Dreieck; eine bestimmte zweite Schaar wird von Kreisbogen gebildet, deren jeder zwei Ecken des gegebenen Dreiecks enthält. Das zu dieser Schaar gehörige doppelt zählende Dreieck besteht aus den drei Kreisen, die über den Seiten des gegebenen Dreiecks als Durchmessern beschrieben sind. So erhalten wir im Grenzfall den <em>Feuerbach'schen Satz</em>, dessen in den vorhergehenden Sätzen enthaltene Ausdehnung auf Kreisbogendreiecke schon von Mehreren gesucht worden ist:
+        </p>
+        <p>
+            <q>Die vier Berührungskreise eines ebenen geradlinigen Dreiecks werden von einem Kreise berührt, der die Mitten der Seiten und die Fusspunkte der Höhen des Dreiecks enthält</q>.
+        </p>
+        <p>
+            Ausserdem ergiebt sich: <q>Die vier Orthogonalkreise von je dreien der Berührungskreise des ebenen Dreiecks haben ihre zwölf Schnittpunkte zu vieren auf den Seiten des parallel-eingeschriebenen Dreiecks, und ebenfalls zu vieren auf den Kreisen, die über den Seiten als Durchmessern beschrieben sind</q>.
+        </p>
+        <p>
+            Das von diesen letzten Kreisen gebildete Dreiseit ist ein solches, dessen Invariante <m>R - 4 F_{23} F_{31} F_{12}</m> (S. <xref ref="study-1897-section-10" text="custom">§ 10</xref>) verschwindet. Die diesem Grenzfall entsprechende Kette von Kreistripeln enthält beiderseits nur noch ein anderes Glied und bricht dann ab.
+        </p>
+    </section>
+
+    <!-- Original: § 12. -->
+    <section xml:id="study-1897-section-12">
+        <title>Gepaarte Quadrupel</title>
+        <p>
+            Weit leichter als die Hart'schen Quadrupel sind zu behandeln die gepaarten Quadrupel Apollonischer Berührungskreise.
+        </p>
+        <!-- Original: italic paragraphs with no heading, running onto page 526. -->
+        <theorem xml:id="study-1897-theorem-21">
+            <statement>
+                <p>
+                    Auch die Beziehung zwischen einem gepaarten Quadrupel und seinen vier Berührungskreisen ist gegenseitig.
+                </p>
+                <p>
+                    In einer solchen Figur von zweimal vier Kreisen haben die Kreise eines jeden Quadrupels zu zweien einen gemeinsamen Potenzkreis, der zugleich Orthogonalkreis des anderen Quadrupels ist.
+                </p>
+                <p>
+                    Nach geeigneter Erklärung eines Umlaufssinnes für alle acht Kreise berührt ein Kreispaar in jedem Quadrupel beide Paare des anderen
+                    <!-- page 526 (PDF 530) -->
+                    eigentlich, und eines ein Paar des anderen Quadrupels eigentlich und ein Paar uneigentlich.
+                </p>
+                <p>
+                    Die zwölf Schnittpunkte der Kreise etwa des ersten Quadrupels zerfallen in eine Gruppe von vier und eine Gruppe von acht Punkten.
+                </p>
+                <p>
+                    Die vier Punkte <mdash/> die Schnittpunkte der gepaarten Kreise <mdash/> liegen auf dem Orthogonalkreis des zweiten Quadrupels; die acht Punkte bilden vier Punktepaare der Inversion, die mit diesem Orthogonalkreis verbunden ist, und zerfallen ausserdem noch in zwei Gruppen von vieren.
+                </p>
+                <p>
+                    Die acht Punkte liegen also zu vieren auf sechs Kreisen, deren jeder auf dem genannten Orthogonalkreis senkrecht steht, und von denen überdies zwei auch auf dem Orthogonalkreis des ersten Quadrupels senkrecht sind.
+                </p>
+                <p>
+                    Das vorgelegte Quadrupel ist also ein <q>gepaartes</q> Quadrupel umschriebener Kreise in Bezug auf vier, und im Allgemeinen auch nur in Bezug auf vier Kreisbogendreiecke.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Da unter den Quadrupeln umschriebener Kreise eines Kreisbogendreiseits ausser den beiden Hart'schen Quadrupeln <m>\mathfrak{U}_i^+ = 0</m> und <m>\mathfrak{U}_i^- = 0</m> nur die sechs gepaarten, nämlich die Quadrupel <m>\mathfrak{U}_0^+ = 0</m>, <m>\mathfrak{U}_0^- = 0</m>, <m>\mathfrak{U}_1^+ = 0</m>, <m>\mathfrak{U}_1^- = 0</m> u. s. w. so liegen, dass keine drei von ihnen durch einen Punkt gehen, so folgt weiter:
+        </p>
+        <!-- Original: an italic paragraph with no heading; its last sentence "(Im Besonderen ... erhöhen). —" is upright. -->
+        <theorem xml:id="study-1897-theorem-22">
+            <statement>
+                <p>
+                    Wenn die zwölf Schnittpunkte je zweier von vier Kreisen von einander verschieden sind, und wenn sechs von ihnen das Schnittpunktsystem dreier neuer Kreise bilden, so haben entweder auch die sechs übrigen Schnittpunkte diese Eigenschaft, und die vier Kreise bilden ein Hart'sches Quadrupel; oder die vier Kreise haben zu zweien einen gemeinsamen Potenzkreis. Auch im letzten Falle also werden die vier Kreise von (mindestens) vier weiteren Kreisen berührt. (Im Besonderen kann sich die Zahl auf sechs erhöhen). <mdash/>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Kreis, der ausser den Kreisen <m>\Phi_i = 0</m> z. B. die Apollonischen Kreise <m>\mathfrak{Y}_0^+</m>, <m>\mathfrak{Y}_0^-</m>, <m>\mathfrak{Y}_1^+</m>, <m>\mathfrak{Y}_1^-</m> berührt, hat die Gleichung
+            <!-- Original: (49), set against both lines. -->
+            <md>
+                <mrow>\amp \sqrt{-F_{22}} \sqrt{-F_{33}} \bigl(\sqrt{-F_{22}} \sqrt{-F_{33}} + F_{23}\bigr) (\Phi_1 X) +</mrow>
+                <mrow xml:id="study-1897-eq-49">\amp + \bigl(F_{12} \sqrt{-F_{33}} - F_{31} \sqrt{-F_{22}}\bigr) \bigl(\sqrt{-F_{33}} \, \Phi_2 - \sqrt{-F_{22}} \, \Phi_3\bigr) = 0. \tag{49}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 13. -->
+    <section xml:id="study-1897-section-13">
+        <title>Die unabhängigen Tripel von Lösungen</title>
+        <p>
+            Greifen wir aus den acht Berührungskreisen der Kreise <m>\Phi_i = 0</m> irgend drei heraus, z. B. die Kreise <m>\mathfrak{Y}_1^+ = 0</m>, <m>\mathfrak{Y}_2^+ = 0</m>, <m>\mathfrak{Y}_3^+ = 0</m>, und stellen wir für <em>diese</em> drei Kreise nun die Apollonische Aufgabe, so muss es sich zeigen, dass unter den zugehörigen Berührungskreisen die Kreise <m>H_0 = 0</m>, <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m> vorkommen. Bilden wir
+            <!-- page 527 (PDF 531) -->
+            also die specielle Lösung des auf die drei Kreise <m>\mathfrak{Y}_i = 0</m> bezüglichen Apollonischen Problems, und unterscheiden wir die entsprechenden Covarianten von denen der Kreise <m>\Phi_i = 0</m> durch beigefügte Accente (so dass also <m>\Phi_i' = \mathfrak{Y}_i^+</m>, für <m>i = 1, 2, 3</m>), so müssen vier Gleichungen der folgenden Form bestehen:
+            <!-- Original: (50), set against the four lines together. -->
+            <md>
+                <mrow>(\mathfrak{P}_0' X) - \sqrt{R' + \Delta_0'} \, . \, (\Phi' X) \amp = \tau_0 \, . \, (H_0^+ X),</mrow>
+                <mrow>(\mathfrak{P}_1' X) + \sqrt{R' + \Delta_1'} \, . \, (\Phi' X) \amp = \tau_1 \, . \, (\Phi_1 X),</mrow>
+                <mrow>(\mathfrak{P}_2' X) + \sqrt{R' + \Delta_2'} \, . \, (\Phi' X) \amp = \tau_2 \, . \, (\Phi_2 X),</mrow>
+                <mrow xml:id="study-1897-eq-50">(\mathfrak{P}_3' X) + \sqrt{R' + \Delta_3'} \, . \, (\Phi' X) \amp = \tau_3 \, . \, (\Phi_3 X). \tag{50}</mrow>
+            </md>
+        </p>
+        <p>
+            Die Covarianten <m>(\mathfrak{P}_i' X)</m> sind leicht zu bilden. Schwieriger ist es, brauchbare Ausdrücke für die Wurzelgrössen <m>\sqrt{R' + \Delta_i'}</m> und die Factoren <m>\tau_i</m> zu finden. Es ist klar, dass diese Grössen <em>rational</em> werden müssen im Bereiche der Grössen <m>\sqrt{-F_{ii}}</m>, <m>\sqrt{R + \Delta_i}</m>; es besteht aber auch noch der tiefer liegende Satz, dass sie <em>ganze</em> Functionen in dem genannten Bereiche sind.
+        </p>
+        <p>
+            Man findet, wenn man zur Abkürzung
+            <md>
+                \mathfrak{A}_0 = \sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}}, \quad \mathfrak{A}_\lambda = F_{\mu\nu} \sqrt{-F_{\lambda\lambda}}
+            </md>
+            setzt,
+            <!-- Original: (51), set against the three lines together. -->
+            <md>
+                <mrow>\sqrt{R' + \Delta_0'} \amp = 4 R^2 \, . \, \bigl\{ (- \mathfrak{A}_0 + \mathfrak{A}_1 + \mathfrak{A}_2 + \mathfrak{A}_3) Z_0 +</mrow>
+                <mrow xml:id="study-1897-eq-51">\amp \qquad + (\mathfrak{A}_1 - \mathfrak{A}_0) Z_1 + (\mathfrak{A}_2 - \mathfrak{A}_0) Z_2 + (\mathfrak{A}_3 - \mathfrak{A}_0) Z_3 \bigr\}, \tag{51}</mrow>
+                <mrow>\sqrt{R' + \Delta_\lambda'} \amp = 4 R^2 \, . \, \bigl\{ \mathfrak{A}_0 (Z_\mu + Z_\nu) - \mathfrak{A}_\mu (Z_\lambda + Z_\mu) - \mathfrak{A}_\nu (Z_\lambda + Z_\nu) \bigr\},</mrow>
+            </md>
+            <!-- Original: (52), set against both lines. As printed, the first line opens with a brace and no round bracket before A_0, but closes a round bracket after A_3. -->
+            <md>
+                <mrow xml:id="study-1897-eq-52">\tau_0 \amp = 32 R^4 \bigl\{ \mathfrak{A}_0 - \mathfrak{A}_1 - \mathfrak{A}_2 - \mathfrak{A}_3) X_0 + \Sigma (\mathfrak{A}_0 - \mathfrak{A}_\lambda) Z_\lambda \bigr\}, \tag{52}</mrow>
+                <mrow>\tau_\lambda \amp = Y_0 \sqrt{-F_{\mu\mu}} \sqrt{-F_{\nu\nu}} \, . \, \tau_0 .</mrow>
+            </md>
+            Auch von diesen Formeln mögen wir einige Anwendungen machen.
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-23">
+            <statement>
+                <p>
+                    Die Bedingung dafür, dass die drei Apollonischen Kreise <m>\mathfrak{Y}_1^+ = 0</m>, <m>\mathfrak{Y}_2^+ = 0</m>, <m>\mathfrak{Y}_3^+ = 0</m> durch einen Punkt gehen (ohne dass <m>D = 0</m> würde) ist
+                    <md>
+                        (\mathfrak{A}_0 - \mathfrak{A}_1 - \mathfrak{A}_2 - \mathfrak{A}_3) X_0 + \Sigma (\mathfrak{A}_0 - \mathfrak{A}_\lambda) Z_\lambda = 0.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In diesem Falle haben die beiden zu dem Quadrupel <m>\mathfrak{Y}_0^-</m>, <m>\mathfrak{Y}_1^+</m>, <m>\mathfrak{Y}_2^+</m>, <m>\mathfrak{Y}_3^+</m> gehörigen supplementären Tripel die zu Schluss des <xref ref="study-1897-section-11" text="custom">§ 11</xref> betrachtete besondere Eigenschaft: Bei dem einen verschwindet die Invariante <m>R</m>, bei dem anderen die Invariante <m>R - 4 F_{23} F_{31} F_{12}</m>; das erste Tripel schickt seine Kreise ebenfalls durch jenen Punkt.
+        </p>
+        <p>
+            Wir können ferner die Abhängigkeit untersuchen, in der die Elemente (<m>a_i'</m>, <m>\alpha_i'</m>) des mit den drei Kreisen <m>\mathfrak{Y}_i = 0</m> verbundenen sphärischen Dreiecks (genauer eines der sechzehn zugehörigen Dreiecke)
+            <!-- page 528 (PDF 532) -->
+            zu den Elementen (<m>a_i</m>, <m>\alpha_i</m>) des bereits betrachteten Dreiecks der Kreise <m>\Phi_i = 0</m> stehen.
+        </p>
+        <p>
+            Diese Abhängigkeit ist so beschaffen, dass die Verhältnisse der Parameter, z. B. der Parameter <m>Z_i'</m> des einen sich <em>rational</em> durch die Verhältnisse der Parameter <m>Z_i</m> des anderen Dreiecks ausdrücken lassen. Es findet sich, wenn <m>\tau</m> einen Proportionalitätsfactor bedeutet
+            <!-- Original: (53), set against the four lines together. -->
+            <md>
+                <mrow>\tau \, . \, Z_0' \amp = - (Z_0 + Z_1) (Z_0 + Z_2) (Z_0 + Z_3),</mrow>
+                <mrow>\tau \, . \, Z_1' \amp = \phantom{-} (Z_0 + Z_1) (Z_2 Z_3 + Z_0 Z_1),</mrow>
+                <mrow>\tau \, . \, Z_2' \amp = \phantom{-} (Z_0 + Z_2) (Z_3 Z_1 + Z_0 Z_2),</mrow>
+                <mrow xml:id="study-1897-eq-53">\tau \, . \, Z_3' \amp = \phantom{-} (Z_0 + Z_3) (Z_1 Z_2 + Z_0 Z_3). \tag{53}</mrow>
+            </md>
+        </p>
+        <p>
+            Diese Formeln stellen eine Cremona'sche und überdies involutorische Transformation des Raumes <m>Z_0 : Z_1 : Z_2 : Z_3</m> vor: Ersetzt man den Factor <m>\tau</m> durch die Einheit, und drückt man dann gewisse Grössen <m>Z_i''</m> durch die Grössen <m>Z_i'</m> ebenso aus, wie diese selbst durch die Grössen <m>Z_i</m> ausgedrückt sind, so werden diese Grössen <m>Z_i''</m> gleich den Grössen <m>Z_i</m> selbst, jede multiplicirt mit einem ihnen allen gemeinsamen Factor, der in acht lineare Factoren zerfällt, und den folgenden Werth hat:
+            <!-- Original: (54) -->
+            <md xml:id="study-1897-eq-54">
+                8 Z_0^2 \, . \, (Z_0 + Z_1) \, . \, (Z_0 + Z_2) \, . \, (Z_0 + Z_3) \, . \, Y_1 \, . \, Y_2 \, . \, Y_3 . \tag{54}
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 14. -->
+    <section xml:id="study-1897-section-14">
+        <title>Geometrie der Inversionen: Lineare Constructionen</title>
+        <p>
+            Wir wenden uns nun zu dem zweiten Theil unserer Aufgabe, zu der constructiven Lösung des Apollonischen Problems. Hierzu sind einige Vorbereitungen erforderlich; denn die üblichen Hülfsmittel der elementaren construirenden Geometrie, Lineal und Zirkel, sind durch die in <xref ref="study-1897-section-1" text="custom">§ 1</xref> gestellten Forderungen ausgeschlossen. Die Art von Geometrie, von der hier die Rede sein soll, gleicht der Mascheroni'schen Geometrie des Zirkels insofern, als auch sie ausschliesslich mit Kreisen arbeitet. Sie unterscheidet sich aber von dieser principiell dadurch, dass der Mittelpunkt des Kreises nicht benutzt wird, und von dem derzeitigen Entwicklungszustande der Mascheroni'schen Geometrie ausserdem dadurch, dass ein sorgfältiger Unterschied zwischen linearen und quadratischen Constructionen gemacht wird. Die <em>linearen</em> Kreisconstructionen, von denen wir zunächst zu reden haben, bilden ein Seitenstück zu der Geometrie des Lineals. Sie beruhen auf folgenden Constructionspostulaten:
+        </p>
+        <!-- Original: the two postulates, labelled I. and II., are cited later as "Postulate I und II". -->
+        <p>
+            <dl width="narrow">
+                <li xml:id="study-1897-postulate-I">
+                    <title>I</title>
+                    <p>
+                        <em>Man kann drei vorgelegte (reelle) Punkte durch einen Kreis verbinden.</em>
+                    </p>
+                </li>
+                <li xml:id="study-1897-postulate-II">
+                    <title>II</title>
+                    <p>
+                        <em>Wenn zwei Kreise sich in einem bekannten Punkte schneiden, so ist auch der andere Schnittpunkt dieser Kreise bekannt.</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <!-- page 529 (PDF 533) -->
+        <p>
+            Indem wir weitergehende Darlegungen über die aus diesen Postulaten entspringende <q><em>Geometrie der Inversionen</em></q>, ihre Ausdehnung auf den Raum und die Uebertragung dieser Theorie auf die Lie'sche Kreis- und Kugelgeometrie auf spätere Gelegenheiten verschieben, werden wir hier nur soviel davon anführen, als zum Verständniss unserer Lösung des Apollonischen Problems nothwendig ist.
+        </p>
+        <p>
+            Zunächst wollen wir, um sogleich einen hinreichend allgemeinen Standpunkt zu gewinnen, auf einen wichtigen Umstand aufmerksam machen, der, wie es scheint, von allen Geometern übersehen worden ist, die sich bisher mit der Geometrie der Kreise beschäftigt haben: Man muss scharf unterscheiden zwischen Kreisen, von denen man einzelne Punkte kennt (punktweise bekannten Kreisen, wie wir sagen wollen) und solchen Kreisen, bei denen nur die zugehörige Inversion als bekannt angesehen wird; algebraisch ausgedrückt, zwischen Kreisen, deren Parameterdarstellung als rational bekannt gilt, und Kreisen, von denen man nur die Gleichung kennt. Eine Inversion ist als bestimmt anzusehen, sobald man irgend zwei ihrer Punktepaare <m>Y</m>, <m>Y'</m>; <m>Z</m>, <m>Z'</m> gegeben hat, die ihrerseits auf einem (natürlich punktweise bekannten) Kreise angenommen werden müssen. Denn aus solchen vier Punkten kann man zu einem beliebig angenommenen Punkte <m>X</m> den entsprechenden <m>X'</m> ableiten, auf Grund der Postulate <xref ref="study-1897-postulate-I" text="title"/> und <xref ref="study-1897-postulate-II" text="title"/>, vermöge einer auf der Hand liegenden Construction, die wir durch die Formel
+            <md>
+                X \left\{ \begin{matrix} Y, \amp Y' \\ Z, \amp Z' \end{matrix} \right\} X'
+            </md>
+            bezeichnen wollen<!-- Original: footnote *) --><fn xml:id="study-1897-fn-27">Nach dem Vorgange von H. Wiener drücken wir durch <m>\mathfrak{A} \{ S \} \mathfrak{B}</m> aus, dass das Gebilde <m>\mathfrak{A}</m> durch die Transformation <m>S</m> in das Gebilde <m>\mathfrak{B}</m> übergeführt wird.</fn>. Der so durch zwei Punktepaare eines Kreises definirte, zu der Inversion
+            <md>
+                \left\{ \begin{matrix} Y, \amp Y' \\ Z, \amp Z' \end{matrix} \right\} = \left\{ \begin{matrix} Z, \amp Z' \\ X, \amp X' \end{matrix} \right\} = \left\{ \begin{matrix} X, \amp X' \\ Y, \amp Y' \end{matrix} \right\} = \cdots
+            </md>
+            gehörige Kreis hat nicht nothwendig reelle Punkte, und wenn er solche hat, so sind doch im Allgemeinen keine darunter, die durch lineare Construction, also auf Grund der Postulate <xref ref="study-1897-postulate-I" text="title"/> und <xref ref="study-1897-postulate-II" text="title"/> ermittelt werden könnten. Sobald man aber <em>einen</em> Punkt eines Kreises kennt, kann man auch beliebig viele andere Punkte finden, die eine überall dichte Punktmenge bilden; welche Punkte, das hängt ab von der Beschaffenheit der sonst noch als (rational-) bekannt geltenden Punkte<!-- Original: footnote **) --><fn xml:id="study-1897-fn-28">Eine triviale Ausnahme bildet der Fall, wo der gegebene Kreis ein Punktkreis und der bekannte Punkt sein Doppelpunkt ist.</fn>. Punktweise bekannt ist natürlich insbesondere jeder durch drei seiner Punkte gegebene Kreis.
+        </p>
+        <!-- page 530 (PDF 534) -->
+        <p>
+            Eine <em>Fundamentalaufgabe</em> unserer Geometrie der Inversionen ist natürlich die folgende:
+        </p>
+        <p>
+            <q><em>Die Inversion zu construiren, die mit einem durch drei seiner Punkte gegebenen Kreis verbunden ist</em></q>.
+        </p>
+        <p>
+            Die einfache Lösung enthält einen bemerkenswerthen geometrischen Satz. Man nehme auf dem gegebenen Kreis irgend vier Punkte <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m> an, und setze die drei Inversionen
+            <md>
+                \left\{ \begin{matrix} P, \amp Q \\ R, \amp S \end{matrix} \right\}, \quad \left\{ \begin{matrix} P, \amp R \\ Q, \amp S \end{matrix} \right\}, \quad \left\{ \begin{matrix} P, \amp S \\ Q, \amp R \end{matrix} \right\}
+            </md>
+            in irgend einer Reihenfolge zusammen. Ihr Product ist unabhängig von der Lage der angenommenen Punkte auf dem Kreis, und stellt die gesuchte Inversion dar.
+        </p>
+        <p>
+            Auf Grund dieser Construction lassen sich nun eine Menge von Aufgaben lösen, von denen wir beispielsweise einige der wichtigsten anführen.
+        </p>
+        <p>
+            <q><em>Gegeben sind zwei Kreise durch die zugehörigen Inversionen <m>J_1</m>, <m>J_2</m>. Man soll den Kreis construiren, der durch einen gegebenen Punkt <m>X</m> geht, und entweder (a) auf den beiden gegebenen Kreisen senkrecht steht, oder (b) mit ihnen demselben Büschel angehört</em></q>.
+        </p>
+        <p>
+            Im Falle der Aufgabe (a) hat man einfach den Punkt <m>X</m> mit den durch
+            <md>
+                X \{ J_1 \} X_1, \quad X \{ J_2 \} X_2
+            </md>
+            bestimmten Punkten <m>X_1</m> und <m>X_2</m> durch einen Kreis zu verbinden. Liegt die Aufgabe (b) vor, so verschaffe man sich, auf Grund der Lösung von (a), zwei verschiedene punktweise bekannte Kreise, die zu den Kreisen <m>J_1</m> und <m>J_2</m> orthogonal sind. Man construire dann die zu diesen Kreisen gehörigen Inversionen <m>J'</m> und <m>J''</m>, und verfahre schliesslich wie soeben, indem man <m>J_1</m> und <m>J_2</m> durch <m>J'</m> und <m>J''</m> ersetzt.
+        </p>
+        <p>
+            <q><em>Gegeben sind drei Kreise durch die zugehörigen Inversionen. Man soll den Kreis (d. h. die durch ihn bestimmte Inversion) construiren, der auf allen dreien senkrecht steht</em></q>.
+        </p>
+        <p>
+            Man lege durch irgend einen Punkt <m>X</m> drei Kreise, deren jeder mit zweien der gegebenen in einem Büschel liegt. Diese drei Kreise schneiden sich in dem Punkte <m>X'</m>, der dem Punkt <m>X</m> in der gesuchten Inversion zugeordnet ist.
+        </p>
+        <p>
+            In ähnlicher Weise erledigt man u. A. folgende Aufgaben, deren Lösung dem Leser überlassen bleiben mag:
+        </p>
+        <p>
+            <q>Zu drei Punkten <m>X</m>, <m>Y</m>, <m>Y'</m> eines Kreises den Punkt <m>X'</m> zu fügen, der von <m>X</m> durch <m>Y</m> und <m>Y'</m> harmonisch getrennt ist.</q>
+        </p>
+        <p>
+            <q>Gegeben sind vier Kreise, die einen gemeinsamen Orthogonalkreis haben. Man soll die Kreise (d. h. immer die zugehörigen
+            <!-- page 531 (PDF 535) -->
+            Inversionen) bestimmen, in denen sich je zwei der durch die vier Kreise bestimmten Büschel durchdringen.</q>
+        </p>
+        <p>
+            <q>Zu entscheiden, wann zwei Kreise einander berühren, und den Berührungspunkt zu finden.</q>
+        </p>
+    </section>
+
+    <!-- Original: § 15. -->
+    <section xml:id="study-1897-section-15">
+        <title>Geometrie der Inversionen: Quadratische Constructionen</title>
+        <p>
+            Zu den im vorigen Paragraphen kurz betrachteten linearen Constructionen in der Geometrie der Inversionen sind, zur weiteren Entwickelung dieser Disciplin, successive quadratische Constructionen und solche höheren Grades hinzuzufügen, und zwar bei jeder einzelnen Aufgabe Constructionen von möglichst einfacher Beschaffenheit, und diese in möglichst geringer Anzahl, entsprechend den Forderungen der Galois'schen Theorie. Als äquivalent betrachtet werden dürfen daher nur solche nicht-lineare Constructionen, die sich vermöge linearer auf einander zurückführen lassen; je zwei Constructionen, bei denen das<!-- A speck over the a of "das" looks like an accent; read as "das". --> nicht der Fall ist, stellen zwei verschiedene Postulate dar. Der Inbegriff aller als bekannt geltenden Punkte, Inversionen, und daraus linear construirten Figuren, bildet einen <em>Constructionsbereich</em> in unserer Geometrie, entsprechend dem Rationalitätsbereich der Algebra.
+        </p>
+        <p>
+            Die systematische Entwickelung dieses Gedankens ist natürlich ein sehr umfangreiches und wohl überhaupt auf eigentlich geometrischem Wege nur in sehr beschränktem Umfange durchführbares Unternehmen; namentlich bietet die Theorie des Imaginären dieselben Verwickelungen dar, wie in der projectiven Geometrie. Für unseren Zweck aber reicht es aus, quadratische Constructionen zu betrachten; auch brauchen wir hier die durch solche Constructionen definirten Gebilde nur dann in weitere Constructionen eintreten zu lassen, wenn sie reell sind.
+        </p>
+        <p>
+            Die quadratischen Aufgaben müssen sich, wie die Algebra zeigt, alle in die folgende Form bringen lassen:
+        </p>
+        <p>
+            <q>Zwei Kreise mit einander zum Durchschnitt zu bringen</q>;
+        </p>
+        <p>
+            und diese Aufgabe selbst lässt sich, durch lineare Construction, wiederum auf das folgende Postulat zurückführen:
+        </p>
+        <p>
+            <dl width="narrow">
+                <li xml:id="study-1897-postulate-III">
+                    <title>III</title>
+                    <p>
+                        <em>Man kann die Schnittpunkte zweier zu einander orthogonaler Kreise finden, von denen der eine punktweise bekannt ist.</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+        <p>
+            Man erkennt, dass dieses Postulat äquivalent ist mit der Forderung, die Doppelpunkte einer Involution auf einem punktweise bekannten Kreise zu bestimmen. <mdash/>
+        </p>
+        <p>
+            Beispielsweise führt man die Aufgaben: <q>Die beiden Punktkreise eines Büschels zu ermitteln</q> und <q>die beiden Kreise eines Büschels zu finden, die einen gegebenen Kreis berühren</q> ohne Weiteres auf
+            <!-- page 532 (PDF 536) -->
+            das Postulat <xref ref="study-1897-postulate-III" text="title"/> zurück. Verwickelter ist schon die Lösung des folgenden Problems:
+        </p>
+        <p>
+            <q><em>Die beiden Potenzkreise zweier gegebener Kreise zu finden</em></q>,
+        </p>
+        <p>
+            einer Aufgabe, die wir auch so ausdrücken können:
+        </p>
+        <!-- The quotation spans two displays, which a q cannot hold: its marks are lq and rq. -->
+        <p>
+            <lq/><em>Man soll die beiden Inversionen <m>S</m> und <m>S'</m> bestimmen, die zwei gegebene Inversionen <m>J_1</m> und <m>J_2</m> mit einander vertauschen:</em>
+            <md>
+                J_1 \{ S \} J_2, \qquad J_1 \{ S' \} J_2
+            </md>
+            <em>oder</em>
+            <!-- As printed: "S J_1 = J_2 S'," with a prime on the first right-hand S. -->
+            <md>
+                S J_1 = J_2 S', \qquad S' J_1 = J_2 S'
+            </md>
+            <rq/>.<!-- The closing quotation mark and the full stop are printed inside the display line. -->
+        </p>
+        <p>
+            Man nehme auf einem punktweise bekannten Orthogonalkreis der Kreise <m>J_1</m> und <m>J_2</m> zwei Punkte <m>X</m>, <m>Y</m> an, von denen der eine <m>X</m> als fest, der andere <m>Y</m> als veränderlich angesehen werde. Dann ist durch <m>X \{ \Sigma \} Y</m> eine gewisse Inversion des Büschels (<m>J_1</m>, <m>J_2</m>) linear bestimmt. Construirt man nun weiter zwei Punkte <m>Y_2</m> und <m>Y_1'</m> aus den Forderungen <m>Y \{ J_2 \} Y_2</m> und <m>X \{ J_1 \Sigma \} Y_1'</m>, so sind die Punktreihen <m>Y_1</m>, <m>Y_2</m> und <m>Y_1'</m> projectiv auf einander bezogen. Man kann nun, auf Grund einer bekannten Construction<!-- Original: footnote *) --><fn xml:id="study-1897-fn-29">H. Wiener, <q><pubtitle>Rein geometrische Theorie der Darstellung binärer Formen durch Punktgruppen auf der Geraden</pubtitle></q>, Darmstadt 1885 und <pubtitle>Sächs. Ber.</pubtitle> 1891, S. 646 u. ff.</fn>, die sich ohne Weiteres auf unsere Geometrie der Inversionen übertragen lässt, die Doppelelemente <m>Z'</m> und <m>Z''</m> der Projectivität (<m>Y_2</m>, <m>Y_1'</m>) finden; aus diesen leitet man dann vermöge <m>Z' \{ J_2 \} X'</m> und <m>Z'' \{ J_2 \} X''</m> die beiden Punkte <m>X'</m> und <m>X''</m> ab, die man dem Punkte <m>X</m> zuordnen muss, um <m>\Sigma</m> mit <m>S</m> oder <m>S'</m> zusammenfallen zu lassen.
+        </p>
+        <p>
+            Aus der Lösung der letzten Aufgabe ergiebt sich weiter:
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-24">
+            <statement>
+                <p>
+                    Die Bestimmung der sechs Potenzkreise im System dreier Kreise erfordert i. A. zwei von einander unabhängige quadratische Constructionen; und zwei weitere von den ersten und von einander unabhängige quadratische Constructionen hat man anzuwenden, um auch die sechs Potenzkreise in der Figur der drei Nebenkreise zu finden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Aus dem Zusammenhange genommen erscheint dieser Satz trivial; seine Bedeutung liegt aber darin, dass wir die Natur der anzuwendenden Constructionen genau angegeben haben: Es ist bei beiden Aufgaben ausser linearen Constructionen (den Postulaten <xref ref="study-1897-postulate-I" text="title"/> und <xref ref="study-1897-postulate-II" text="title"/>) nur die unter <xref ref="study-1897-postulate-III" text="title"/> postulirte quadratische Construction zu verwenden, und zwar bei der ersten Aufgabe zweimal, und bei der zweiten insgesammt viermal. In demselben Sinne ist die folgende Aussage zu verstehen:
+        </p>
+        <!-- Original: an italic paragraph with no heading; the parenthesis that follows on page 533 is upright. -->
+        <theorem xml:id="study-1897-theorem-25">
+            <statement>
+                <p>
+                    Um die zu zwei, drei oder vier Kreisen gehörigen Schaaren von Isogonalkreisen (gleichwinklig schneidenden Kreisen) zu finden, hat man im Allgemeinen eine, zwei oder drei von einander unabhängige quadratische Constructionen aufzuwenden.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 533 (PDF 537) -->
+        <p>
+            (In besonderen Fällen können diese Constructionen alle oder zum Theil durch lineare ersetzt werden.) Die Constructionen selbst liegen nach dem in <xref ref="study-1897-section-14" text="custom">§ 14</xref> Gesagten auf der Hand, und sollen dem Leser überlassen bleiben.
+        </p>
+        <p>
+            Nach diesen Vorbereitungen wenden wir uns nun wieder zum Apollonischen Problem. Dieses wird, als eine Aufgabe der construirenden Geometrie, offenbar so zu fassen sein:
+        </p>
+        <!-- Original: indented, in italic. -->
+        <blockquote>
+            <p>
+                <q><em>Gegeben sind drei Kreise durch die mit ihnen verbundenen Inversionen. Man soll durch lineare und möglichst wenige quadratische Constructionen die Kreise finden, die diese drei Kreise berühren</em></q>.
+            </p>
+        </blockquote>
+        <p>
+            Einiges Gewicht möchten wir bei dieser Formulirung darauf legen, dass die gegebenen Kreise <em>nicht</em> als von vorn herein punktweise bekannt gelten; denn diese Annahme, die wohl in allen bis jetzt gelieferten Constructionen gemacht worden ist, enthält eine ungerechtfertigte <em>Specialisirung</em> des Problems. Aber allerdings ist, wenn die Aufgabe überhaupt reelle Lösungen zulassen soll, anzunehmen, dass bei allen drei Kreisen reelle Punkte vorhanden sind (<m>F_{ii} \gt 0</m>)<!-- As printed: "F_ii > 0" (page 505 has "F_ii < 0" for real points). -->, dass also die Punktepaare einer jeden der gegebenen Inversionen einander nicht trennen, und ausserdem noch, dass keiner der drei Kreise die beiden anderen trennt, dass die Invarianten <m>R_{ii}</m> und <m>F_{23} F_{31} F_{12}</m> nicht gleichzeitig negativ sind. Um uns kurz fassen zu können, wollen wir ferner noch voraussetzen, dass die Discriminante <m>D</m> unseres Problems von Null verschieden sei; wir bemerken aber, dass die anzugebende Construction, nach geringer Abänderung, auch auf alle Grenzfälle sich erstreckt.
+        </p>
+        <p>
+            Ausserdem sei hervorgehoben, dass alle reellen Lösungen auch durch wirklich ausführbare Constructionen ermittelt werden<!-- Original: footnote *) --><fn xml:id="study-1897-fn-30">Diese Eigenschaft fehlt einigen der bekannten geometrischen Lösungen, z. B. der nicht uninteressanten Laguerre'schen Construction.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 16. -->
+    <section xml:id="study-1897-section-16">
+        <title>Inversionen eines Büschels</title>
+        <p>
+            Die Lösung des nunmehr in präciser Gestalt vor uns liegenden Constructionsproblems kann in drei Schritte zerlegt werden. Der erste besteht in der Construction der Potenzkreise der gegebenen Kreise. Hiervon haben wir schon im vorigen Paragraphen geredet. Der zweite Schritt ist die Construction der <em>Plücker'schen Kreise</em>, d. h. der Kreise, die aus den gegebenen Kreisen <m>\Phi_i = 0</m> die Berührungspunkte je zweier copulirter Apollonischer Kreise orthogonal ausschneiden, und die sich
+            <!-- page 534 (PDF 538) -->
+            hieraus ergebende Construction dreier Lösungspaare. Der dritte der auszuführenden Schritte endlich besteht in der Bestimmung der Abhängigkeit des vierten Lösungspaares von den drei ersten.
+        </p>
+        <p>
+            Die Lösung des zweiten und dritten Theiles unserer Aufgabe lässt sich nun in eleganter Weise ausführen auf Grund des folgenden, auch sonst für die Geometrie der Inversionen wichtigen Satzes:
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-26">
+            <statement>
+                <p>
+                    Sind <m>J_1</m>, <m>J_2</m>, <m>J_3</m> drei Inversionen eines Büschels (zu Kreisen eines Büschels gehörige Inversionen), so ist die zusammengesetzte Transformation <m>J_3 J_1 J_2</m> nicht verschieden von <m>J_2 J_1 J_3</m>, und stellt eine neue Inversion <m>J_0</m> desselben Büschels dar.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieses Theorem ist eine von zwei möglichen Uebertragungen eines bekannten Satzes der projectiven Geometrie<!-- Original: footnote *) --><fn xml:id="study-1897-fn-31">H. Wiener, <articletitle>Verwandtschaften als Folgen zweier Spiegelungen</articletitle>, <pubtitle>Sächs. Ber.</pubtitle> 1891, S. 669 (Einschub II).</fn> auf die Geometrie der Inversionen.
+        </p>
+        <p>
+            Es wird noch vervollständigt durch den weiteren, im Grunde ebenfalls der Theorie der binären Involutionen angehörigen Satz:
+        </p>
+        <!-- Original: an italic paragraph with no heading, with two displays. -->
+        <theorem xml:id="study-1897-theorem-27">
+            <statement>
+                <p>
+                    Die beiden Paare <m>J_0</m>, <m>J_1</m> und <m>J_2</m>, <m>J_3</m> der genannten Inversionen, die in der Beziehung
+                    <md>
+                        <mrow>J_0 \amp = J_3 J_1 J_2 = J_2 J_1 J_3, \amp J_1 \amp = J_2 J_0 J_3 = J_3 J_0 J_2,</mrow>
+                        <mrow>J_2 \amp = J_1 J_3 J_0 = J_0 J_3 J_1, \amp J_3 \amp = J_0 J_2 J_1 = J_1 J_2 J_0</mrow>
+                    </md>
+                    stehen, werden durch dasselbe Paar von Inversionen <m>\Sigma</m>, <m>\Sigma'</m> mit einander vertauscht:
+                    <md>
+                        <mrow>J_0 \Sigma \amp = \Sigma J_1, \amp J_2 \Sigma \amp = \Sigma J_3,</mrow>
+                        <mrow>J_0 \Sigma' \amp = \Sigma' J_1, \amp J_2 \Sigma' \amp = \Sigma' J_3;</mrow>
+                    </md>
+                    anders ausgedrückt: Die zu <m>J_0</m>, <m>J_1</m> und die zu <m>J_2</m>, <m>J_3</m> gehörigen Kreise haben je dasselbe Paar von Potenzkreisen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Inversionen <m>\Sigma</m>, <m>\Sigma'</m> lassen sich nun linear construiren, sobald man etwa die Schnittpunkte <m>X_2</m>, <m>X_2'</m> und <m>X_3</m>, <m>X_3'</m> der Kreise <m>J_2</m>, <m>J_3</m><!-- Original: footnote **) --><fn xml:id="study-1897-fn-32">Wir bezeichnen die Kreise kurz durch dieselben Buchstaben wie die zugehörigen Inversionen.</fn> mit irgend einem Orthogonalkreis des Büschels (<m>J_1</m>, <m>J_2</m>, <m>J_3</m>) kennt: Man hat offenbar
+            <md>
+                \Sigma = \left\{ \begin{matrix} X_2, \amp X_3 \\ X_2', \amp X_3' \end{matrix} \right\}, \qquad \Sigma' = \left\{ \begin{matrix} X_2, \amp X_3' \\ X_2', \amp X_3 \end{matrix} \right\} .
+            </md>
+            Kennt man nun ausserdem die Schnittpunkte <m>X_1</m> und <m>X_1'</m> von <m>J_1</m> mit dem genannten Orthogonalkreis, so lassen sich die Schnittpunkte <m>X_0</m> und <m>X_0'</m> von <m>J_0</m> mit demselben Kreis linear construiren:
+            <md>
+                X_1 \{ \Sigma \} X_0, \quad X_1' \{ \Sigma \} X_0', \quad X_1 \{ \Sigma' \} X_0', \quad X_1' \{ \Sigma' \} X_0 .
+            </md>
+        </p>
+        <!-- page 535 (PDF 539) -->
+        <p>
+            Also: <em>Kennt man bei dreien unter vier in der genannten Beziehung stehenden Kreisen eines Büschels die Schnittpunkte mit einem Orthogonalkreis des Büschels, so kann man das Schnittpunktpaar des vierten Kreises mit diesem Orthogonalkreis linear construiren.</em>
+        </p>
+        <p>
+            Und zwar gilt Das, wie man leicht erkennt, auch in dem Grenzfall, wo etwa <m>J_2</m> und <m>J_3</m> zusammenfallen.
+        </p>
+    </section>
+
+    <!-- Original: § 17. -->
+    <section xml:id="study-1897-section-17">
+        <title>Geometrische Lösung des Apollonischen Problems</title>
+        <p>
+            Wir identificiren nun die im vorigen Paragraphen betrachteten Inversionen <m>J_1</m>, <m>J_2</m>, <m>J_3</m> mit den Spiegelungen an drei solchen Potenzkreisen der Kreise <m>\Phi_i = 0</m>, die einem Büschel angehören. Nennen wir, entsprechend den Indices 1, 2, 3 drei solche Spiegelungen <m>I_e</m>, <m>II_e</m>, <m>III_e</m>, und die drei übrigen <m>I_u</m>, <m>II_u</m>, <m>III_u</m>, so haben wir insgesammt vier Büschel, nämlich
+            <md>
+                I_e, \; II_e, \; III_e; \quad I_e, \; II_u, \; III_u; \quad I_u, \; II_e, \; III_u; \quad I_u, \; II_u, \; III_e .
+            </md>
+        </p>
+        <!-- Original: an italic paragraph with no heading, with the formulas (55). -->
+        <theorem xml:id="study-1897-theorem-28">
+            <statement>
+                <p>
+                    Führt man nun je drei solche Inversionen, die zu den Potenzkreisen eines Büschels gehören, hinter einander aus, so sind die entstehenden zwölf neuen Inversionen identisch mit denen, die zu den zwölf Plücker'schen Kreisen gehören. D. h., es schneiden z. B. die vier Kreise, die durch die Formeln
+                    <!-- Original: (55), set against the four lines together. -->
+                    <md>
+                        <mrow>J_{01} \amp = III_e \, I_e \, II_e = II_e \, I_e \, III_e,</mrow>
+                        <mrow>J_{11} \amp = III_u \, I_e \, II_u = II_u \, I_e \, III_u,</mrow>
+                        <mrow>J_{21} \amp = III_u \, I_u \, II_e = II_e \, I_u \, III_u,</mrow>
+                        <mrow xml:id="study-1897-eq-55">J_{31} \amp = III_e \, I_u \, II_u = II_u \, I_u \, III_e \tag{55}</mrow>
+                    </md>
+                    definirt sind, den Kreis <m>\Phi_1 = 0</m> unter rechtem Winkel in den Berührungspunkten je eines Paares copulirter Apollonischer Kreise.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es gelten aber noch die weiteren Sätze:
+        </p>
+        <!-- Original: italic paragraphs with no heading, running onto page 536. -->
+        <theorem xml:id="study-1897-theorem-29">
+            <statement>
+                <p>
+                    Die Plücker'schen Kreise können nicht nur zu dreien auf vier Büschel, sondern auch zu vieren auf drei Büschel vertheilt werden. Es gehören nämlich z. B. die vier Kreise <xref ref="study-1897-eq-55" text="custom">(55)</xref>, die zu dem Kreise <m>\Phi_1 = 0</m> orthogonal sind, dem Büschel an, das die Nebenkreise <m>\Psi_2 = 0</m>, <m>\Psi_3 = 0</m> verbindet.
+                </p>
+                <p>
+                    Ueberdies sind diese vier Kreise in bestimmter Weise in Paare <m>J_{01}</m>, <m>J_{11}</m>; <m>J_{21}</m>, <m>J_{31}</m> geordnet, so dass
+                    <!-- Original: (56), set against the three lines together. -->
+                    <md>
+                        <mrow>J_{01} \amp = J_{21} J_{11} J_{31} = J_{31} J_{11} J_{21},</mrow>
+                        <mrow xml:id="study-1897-eq-56">J_{02} \amp = J_{32} J_{22} J_{12} = J_{12} J_{22} J_{32}, \tag{56}</mrow>
+                        <mrow>J_{03} \amp = J_{13} J_{33} J_{23} = J_{23} J_{33} J_{13} .</mrow>
+                    </md>
+                </p>
+                <p>
+                    <!-- page 536 (PDF 540) -->
+                    Die beiden Paare z. B. des ersten Quadrupels, <m>J_{01}</m>, <m>J_{11}</m> und <m>J_{21}</m>, <m>J_{31}</m> haben dasselbe Paar von Potenzkreisen, wie die Nebenkreise <m>\Psi_2 = 0</m> und <m>\Psi_3 = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Hieraus, und aus dem letzten Satze des vorigen Paragraphen ergiebt sich nun ohne Weiteres die gesuchte Construction: Man bestimme zunächst die Schnittpunkte etwa der zu den Inversionen <m>J_{11}</m>, <m>J_{21}</m>, <m>J_{31}</m> gehörigen Plücker'schen Kreise mit dem Kreise <m>\Phi_1 = 0</m>, was <em>drei</em> quadratische Constructionen verlangt. Hierauf kann man durch lineare Construction die der Inversion <m>J_{01}</m> entsprechenden Schnittpunkte finden. Die Berührungspunkte der Apollonischen Kreise mit den Kreisen <m>\Phi_2 = 0</m> und <m>\Phi_3 = 0</m> ergeben sich dann vermöge der bekannten Spiegelungen <m>I</m>, <m>II</m>, <m>III</m>.
+        </p>
+        <p>
+            Eleganter noch ist eine zweite Construction, die aus dem zuletzt hervorgehobenen Satze entspringt: Man bestimme zuerst die Potenzkreise der Kreise <m>\Phi_i = 0</m> und die der Nebenkreise <m>\Psi_i = 0</m> (<xref ref="study-1897-section-15" text="custom">§ 15</xref>), durch insgesammt <em>vier</em> quadratische Constructionen. Hierauf suche man die Schnittpunkte des Plücker'schen Kreises <m>J_{01}</m> mit dem Kreise <m>\Phi_1 = 0</m>, durch <em>eine</em> neue quadratische Construction. Diese Schnittpunkte liefern, wie oben, ein Lösungspaar <m>\mathfrak{Y}_0^+</m>, <m>\mathfrak{Y}_0^-</m>. Unterwirft man nun die auf dem Kreise <m>\Phi_\lambda = 0</m> gelegenen Berührungspunkte der Spiegelung an dem einen oder anderen Potenzkreise der Nebenkreise <m>\Psi_\mu = 0</m>, <m>\Psi_\nu = 0</m>, so erhält man die Berührungspunkte der Kreise <m>\mathfrak{Y}_\lambda^+ = 0</m>, <m>\mathfrak{Y}_\lambda^- = 0</m> mit dem Kreise <m>\Phi_\lambda = 0</m>.
+        </p>
+        <p>
+            Die ersten vier quadratischen Constructionen sind bei dieser Lösung dieselben, mag man nun die Berührungskreise der Kreise <m>\Phi_i = 0</m> oder die der Nebenkreise <m>\Psi_i = 0</m> suchen. Beide Probleme zugleich werden also durch insgesammt <em>sechs</em> quadratische Constructionen erledigt, entsprechend der algebraischen Theorie. <mdash/>
+        </p>
+        <p>
+            Ein Theil vom Inhalte der letzten Sätze lässt sich, in noch etwas vervollständigter Fassung, auch so ausdrücken:
+        </p>
+        <!-- Original: italic paragraphs with no heading, with the formula (57). -->
+        <theorem xml:id="study-1897-theorem-30">
+            <statement>
+                <p>
+                    Leitet man, vermöge der Potenzkreise <m>I</m>, <m>II</m>, <m>III</m> eines Büschels, aus einem beliebig angenommenen Punkte <m>Y_1</m> fünf weitere ab nach Anweisung der Formel
+                    <!-- Original: (57) -->
+                    <md xml:id="study-1897-eq-57">
+                        Y_1 \{ III \} Y_2 \{ I \} Y_3 \{ II \} Y_1' \{ III \} Y_2' \{ I \} Y_3' \{ II \} Y_1, \tag{57}
+                    </md>
+                    so liegen alle diese Punkte auf einem Isogonalkreis der Kreise <m>\Phi_i = 0</m>.
+                </p>
+                <p>
+                    Und zwar entsprechen die gegenüberliegenden Ecken <m>Y_\varkappa</m>, <m>Y_\varkappa'</m> des construirten Sechsecks einander in je einer der drei Inversionen, die mit den drei Plücker'schen Kreisen des Büschels (<m>I</m>, <m>II</m>, <m>III</m>) verbunden sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Hieraus ergiebt sich ohne Schwierigkeit u. A. die Gergonne'sche Construction in einer verallgemeinerten Fassung, in der an Stelle der geraden Linien Kreise durch einen <em>nicht</em> auf dem Orthogonalkreis <m>\Phi = 0</m>, aber sonst beliebig angenommenen Punkt treten. Da man
+            <!-- page 537 (PDF 541) -->
+            auch diese Construction so vervollständigen kann, dass die Abhängigkeit zwischen den einzuführenden Irrationalitäten gehörig berücksichtigt wird, so gelangt man zu einer dritten Lösung des Apollonischen Problems. Diese ist indessen weniger einfach als die beiden oben angeführten.
+        </p>
+    </section>
+
+    <!-- Original: § 18. -->
+    <section xml:id="study-1897-section-18">
+        <title>Construction der Hart'schen Kreise</title>
+        <p>
+            Durch die im vorigen Paragraph angegebenen Sätze ist zwar die gestellte Constructionsaufgabe vollständig gelöst; es bleibt aber noch die Frage nach der Construction der Hart'schen Kreise, oder, was dasselbe ist, die Frage nach der geometrischen Unterscheidung der syzygetischen Quadrupel erster und zweiter Art. Ist in drei Lösungspaaren je ein Berührungskreis bezeichnet: Welcher Kreis des vierten Paares bildet mit den dreien zusammen ein Quadrupel 2. Art? Die Antwort ergiebt sich aus dem folgenden Satz:
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-31">
+            <statement>
+                <p>
+                    Die acht Quadrupel 2. Art Apollonischer Kreise können (auf drei Weisen) in zwei Gruppen von vieren zerlegt werden, deren jede einem Potenzkreis zweier Nebenkreise entspricht. Die Spiegelung an einem Potenzkreis der Kreise <m>\Psi_\mu = 0</m>, <m>\Psi_\nu = 0</m> hat nämlich die Eigenschaft, die Berührungspunkte eines jeden von vier Quadrupeln 2. Art mit dem Kreise <m>\Phi_\lambda = 0</m> unter einander zu vertauschen, während der zweite Potenzkreis dieselbe Beziehung zu den übrigen vier Quadrupeln hat.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Hierauf gründet sich eine Construction der Hart'schen Kreisfigur. Wir bemerken zunächst:
+        </p>
+        <!-- Original: an italic paragraph with no heading. -->
+        <theorem xml:id="study-1897-theorem-32">
+            <statement>
+                <p>
+                    Sind vorgelegt drei Kreise <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, und drei ihnen gemeinsame Berührungskreise, die zu verschiedenen copulirten Paaren gehören (also drei unabhängige Lösungen des Apollonischen Problems), so besteht zwischen beiden Figuren von je drei Kreisen eine bestimmte Zuordnung. Man kann daher die drei Berührungkreise<!-- As printed: "Berührungkreise". -->, auf völlig bestimmte Weise, mit <m>\mathfrak{Y}_1 = 0</m>, <m>\mathfrak{Y}_2 = 0</m>, <m>\mathfrak{Y}_3 = 0</m> bezeichnen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die gemeinte Zuordnung wird geometrisch so ermittelt: Man kann zunächst, durch lineare Construction, die Potenzkreise der Kreise <m>\Phi_i = 0</m> finden. Einer der Potenzkreise (<m>I_u</m>) der Kreise <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m> ist dann orthogonal zu den Kreisen <m>\mathfrak{Y}_2 = 0</m>, <m>\mathfrak{Y}_3 = 0</m>, während der andere (<m>I_e</m>) auf dem Kreise <m>\mathfrak{Y}_1 = 0</m> senkrecht steht.
+        </p>
+        <!-- Original: italic paragraphs with no heading, with the formulas (58) on page 538. -->
+        <theorem xml:id="study-1897-theorem-33">
+            <statement>
+                <p>
+                    Man bezeichne nun den Berührungspunkt der Kreise <m>\mathfrak{Y}_i = 0</m>, <m>\Phi_\varkappa = 0</m> mit <m>Y_{i\varkappa}</m>, und nenne <m>X_{i\varkappa}</m> sein Spiegelbild in Bezug auf den Orthogonalkreis der Kreise <m>\Phi_j = 0</m>, und <m>Z_{i\varkappa}</m> sein Spiegelbild in Bezug auf den Orthogonalkreis der Kreise <m>\mathfrak{Y}_j = 0</m>.
+                </p>
+                <p>
+                    Jetzt construire man sechs weitere Punkte <m>Y_{0i}</m>, <m>Y_{i0}</m> nach Anweisung der Formeln
+                    <!-- page 538 (PDF 542) -->
+                    <!-- Original: (58), set against both lines. As printed, the last bracket of the second line has Y_31 Y_23 over Z_31 Z_21. -->
+                    <md>
+                        <mrow>\amp Y_{11} \left\{ \begin{matrix} Y_{21} \amp Y_{31} \\ X_{21} \amp X_{31} \end{matrix} \right\} Y_{01}, \quad Y_{22} \left\{ \begin{matrix} Y_{32} \amp Y_{12} \\ X_{32} \amp X_{12} \end{matrix} \right\} Y_{02}, \quad Y_{33} \left\{ \begin{matrix} Y_{13} \amp Y_{23} \\ X_{13} \amp X_{23} \end{matrix} \right\} Y_{03},</mrow>
+                        <mrow xml:id="study-1897-eq-58">\amp Y_{11} \left\{ \begin{matrix} Y_{12} \amp Y_{13} \\ Z_{12} \amp Z_{13} \end{matrix} \right\} Y_{10}, \quad Y_{22} \left\{ \begin{matrix} Y_{23} \amp Y_{21} \\ Z_{23} \amp Z_{21} \end{matrix} \right\} Y_{20}, \quad Y_{33} \left\{ \begin{matrix} Y_{31} \amp Y_{23} \\ Z_{31} \amp Z_{21} \end{matrix} \right\} Y_{30} . \tag{58}</mrow>
+                    </md>
+                </p>
+                <p>
+                    Dann sind die Punkte <m>Y_{0i}</m> die Berührungspunkte der Kreise <m>\Phi_i = 0</m> mit einem neuen Kreis <m>\mathfrak{Y}_0 = 0</m>, und ebenso die Punkte <m>Y_{i0}</m> die Berührungspunkte der Kreise <m>\mathfrak{Y}_i = 0</m> mit einem neuen Kreis <m>\Phi_0 = 0</m>. Die beiden Kreise <m>\mathfrak{Y}_0 = 0</m> und <m>\Phi_0 = 0</m> berühren einander wiederum in einem gewissen Punkte <m>Y_{00}</m>. Die Kreise <m>\mathfrak{Y}_i = 0</m> und <m>\Phi_i = 0</m> (<m>i = 0, 1, 2, 3</m>) bilden eine Hart'sche Kreisfigur. Die gegenseitige Beziehung der zweimal vier Kreise und ihrer Berührungspunkte bleibt also ungeändert, wenn man die Indices 0, 1, 2, 3 beliebig vertauscht. <mdash/>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Setzt man <m>\mathfrak{Y}_1 = \mathfrak{Y}_1^+</m>, <m>\mathfrak{Y}_2 = \mathfrak{Y}_2^+</m>, <m>\mathfrak{Y}_3 = \mathfrak{Y}_3^+</m>, so wird <m>\mathfrak{Y}_0 = \mathfrak{Y}_0^-</m> und <m>\Phi_0 = H_0</m> in der früher angewendeten Bezeichnung.
+        </p>
+        <p>
+            Wir kennen also nunmehr aus jedem Paar von Berührungskreisen des Tripels <m>\mathfrak{Y}_1^+ = 0</m>, <m>\mathfrak{Y}_2^+ = 0</m>, <m>\mathfrak{Y}_3^+ = 0</m> einen Kreis. Die vier anderen Berührungskreise dieses Tripels Apollonischer Kreise werden dann durch Spiegelung an dem Orthogonalkreis der Kreise <m>\mathfrak{Y}_1^+ = 0</m>, <m>\mathfrak{Y}_2^+ = 0</m>, <m>\mathfrak{Y}_3^+ = 0</m> gefunden. Unter den acht Berührungskreisen unseres Tripels können wir dann wieder ein Tripel unabhängiger herausgreifen, und dieselbe Construction von Neuem anwenden, u. s. f. Wir haben also hiermit die unendliche Mannigfaltigkeit Apollonischer Aufgaben, von der in <xref ref="study-1897-section-4" text="custom">§ 4</xref> die Rede war, nunmehr auch durch Construction gelöst, und zwar durch <em>lineare</em> Construction im Sinne des <xref ref="study-1897-section-14" text="custom">§ 14</xref>.
+        </p>
+        <p>
+            Hinzufügen wollen wir noch, dass es zur Lösung der ursprünglichen Apollonischen Aufgabe, und also auch der zuletzt besprochenen Probleme, hinreichend ist, wenn man auf irgend einem Wege <em>einen</em> Berührungspunkt je eines der Kreise <m>\mathfrak{Y}_1^+ = 0</m>, <m>\mathfrak{Y}_2^+ = 0</m>, <m>\mathfrak{Y}_3^+ = 0</m> mit einem der Kreise <m>\Phi_i = 0</m>, insgesammt also drei <q>unabhängige</q> von den neun Berührungspunkten gefunden hat; und zwar kann von den Berührungspunkten z. B. des Kreises <m>\mathfrak{Y}_1 = 0</m> mit den Kreisen <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m> jeder beliebige gewählt werden. Ausgeschlossen sind dabei indessen gewisse besondere Fälle, die durch das Verschwinden einer der Invarianten
+            <md>
+                F_{\mu\mu} R_{\mu\mu} - F_{\nu\nu} R_{\nu\nu}
+            </md>
+            gekennzeichnet sind. <mdash/>
+        </p>
+        <p>
+            Mehrere der in den letzten Paragraphen aufgestellte Sätze lassen sich in besonders einfacher Weise auffassen, wenn man das Kreisbogendreieck <m>\Phi_i = 0</m> etwa durch stereographische Projection als sphärisches, von Hauptkreisen gebildetes Dreiseit auf die Oberfläche einer Kugel überträgt. (Vgl. <xref ref="study-1897-section-6" text="custom">§ 6</xref> und <xref ref="study-1897-section-19" text="custom">§ 19</xref>.) Die Potenzkreise der Kreise <m>\Phi_i = 0</m> werden dann die Winkelhalbirenden des entstehenden sphärischen
+            <!-- page 539 (PDF 543) -->
+            Dreiseits, und die zwei Basispunkte der von ihnen gebildeten Büschel werden zu zweien die Mittelpunkte von je einem Paar eingeschriebener Kreise <m>\mathfrak{Y}_i^\pm = 0</m>. Ferner gehen die Potenzkreise der<!-- The r of "der" is broken in the print. --> Nebenkreise über in die Mittelsenkrechten der Seiten, ihre vier Paar Basispunkte also in die Mittelpunkte der Paare umschriebener Kreise <m>\mathfrak{U}_i^\pm = 0</m>. Die Plücker'schen Kreise endlich sind die Hauptkreise, die die Mittelpunkte der eingeschriebenen Kreise mit deren Berührungspunkten verbinden. Spiegelungen an grössten Kreisen sind natürlich zugleich Spiegelungen an den zugehörigen Ebenen, also Spiegelungen im ursprünglichen Sinne des Wortes.
+        </p>
+    </section>
+
+    <!-- Original: § 19. -->
+    <section xml:id="study-1897-section-19">
+        <title>Schlussbetrachtung</title>
+        <p>
+            Wenden wir uns nun noch einmal zurück zu den allgemeinen Ueberlegungen, mit denen wir diese Untersuchung eingeleitet haben. Denken wir uns die Punkte der Ebene, in der wir operiren, durch eine für Punkte allgemeiner Lage eindeutig umkehrbare Transformation den Punkten einer anderen rationalen zweifach ausgedehnten Mannigfaltigkeit zugeordnet, so erhalten wir statt der Gruppen <m>G_6</m> und <m>G_6</m>, <m>H_6</m> zwei neue Gruppen <m>G_6'</m> und <m>G_6'</m>, <m>H_6'</m>; und aus der Mannigfaltigkeit aller Kreise geht eine neue Mannigfaltigkeit von dreifach unendlich vielen Curven hervor, die eben die Gruppen <m>G_6'</m> und <m>G_6'</m>, <m>H_6'</m> definirt. Gleichzeitig verwandelt sich natürlich das Apollonische Problem in eine entsprechende Berührungsaufgabe. Es gehen nun aber auch die zu den Gruppen <m>G_6</m> und <m>G_6</m>, <m>H_6</m> gehörigen invarianten algebraischen Processe und geometrischen Constructionen über in Processe und Constructionen, die gegenüber den neuen Gruppen <m>G_6'</m> und <m>G_6'</m>, <m>H_6'</m> invariant sind<!-- Original: footnote *) --><fn xml:id="study-1897-fn-33">Entsprechendes gilt, wenn man<!-- A speck after "man" looks like an apostrophe; not read as a mark. --> eine eindeutige Berührungstransformation ausführt. (Die Lie'schen Kreistransformationen gehören nicht zu dieser Classe.)</fn>.
+        </p>
+        <p>
+            <em>Es folgt also, dass durch unsere Lösung des Apollonischen Problems <mdash/> nicht aber durch jede beliebige Art der Lösung <mdash/> alle im angegebenen Sinn äquivalenten Aufgaben zugleich erledigt sind</em><!-- Original: footnote **) --><fn xml:id="study-1897-fn-34">Diese Forderung ist also nur der Form nach allgemeiner als die von uns im <xref ref="study-1897-section-1" text="custom">§ 1</xref> au<!-- As printed: "au" (a turned n, for "an"). --> die Spitze gestellte. Sie fliesst aus jenem <em>Princip der Oeconomie des Denkens</em>, worin E. Mach das Wesen aller Wissenschaft überhaupt erblickt.</fn>.
+        </p>
+        <p>
+            Die nächstliegende und wichtigste Aufgabe dieser Art ist das Apollonische Problem bezogen auf Kreise einer Kugelfläche. Um diese Aufgabe zu lösen, haben wir weder in unseren Formeln noch in den Constructionen auch nur die geringste Aenderung anzubringen: Lediglich die Auffassung der Formeln ist ein wenig abzuändern. Man hat nämlich etwa nur die Gleichung <xref ref="study-1897-eq-2"/> als die Gleichung einer Kugel,
+            <!-- page 540 (PDF 544) -->
+            und die Gleichung <xref ref="study-1897-eq-3"/> als die Gleichung einer Ebene anzusehen, die aus der Kugel einen Kreis ausschneidet<!-- Original: footnote *) --><fn xml:id="study-1897-fn-35">Insbesondere kann man die Kreise <m>(\Phi_i X) = 0</m> als Hauptkreise wählen (<m>\mathfrak{C}_{i0} = 0</m>). Der Orthogonalkreis <m>(\Phi X) = 0</m> wird dann ausgeschnitten von der unendlich fernen Ebene (<m>X_0 = 0</m>). Man kommt so zu den bereits betrachteten Beziehungen der Apollonischen Figur zur sphärischen Trigonometrie.</fn>. Alles Weitere ergiebt sich von selbst. Entsprechendes gilt aber offenbar auch noch von der noch etwas umfassenderen Aufgabe:
+        </p>
+        <p>
+            <q><em>Die ebenen Schnitte einer allgemeinen Fläche 2. Grades zu finden, die drei gegebene ebene Schnitte berühren</em></q>,
+        </p>
+        <p>
+            sowie von ihrem dualistischen Gegenstück, wenigstens so lange die Fläche zu den nicht-geradlinigen mit reellen Punkten gehört. Auch bei diesem Problem ist eine Aenderung unserer Formeln und Constructionen nicht nöthig; nur der Begriff der Orthogonalität ist zu ersetzen durch den des Conjugirt-Seins. Vorausgesetzt ist dabei zunächst, dass die Fläche 2. Grades <q>punktweise bekannt</q>, z. B. durch reciproke Bündel erzeugt ist. Doch kann man sich, wie nicht schwer zu sehen, von dieser eine gewisse Beschränkung enthaltenden Annahme befreien; an Stelle der Constructionen auf der Fläche selbst treten dann natürlich solche, die im Raume auszuführen sind. Die anzuwendenden Hülfsmittel gehören dem Gedankenkreise der gewöhnlichen projectiven Geometrie an<!-- Original: footnote **) --><fn xml:id="study-1897-fn-36">Man kann also unsere Geometrie der Inversionen der projectiven Geometrie unterordnen. <em>Aber auch das Umgekehrte ist richtig.</em> Wir hoffen noch zeigen zu können, wie sich die Geometrie der Inversionen selbstständig begründen lässt.</fn>.
+        </p>
+        <p>
+            Sei, in der üblichen symbolischen Bezeichnung, <m>(L X)^2 = 0</m> die Punktgleichung der vorgelegten Fläche 2. Grades, bezogen auf ein <em>beliebiges</em> System projectiver Coordinaten; so ist <m>J = \frac{1}{24} (L L' L'' L''')^2</m> die Discriminante der Fläche. Sie ist nach Voraussetzung eine <em>negative</em> Grösse. Nehmen wir ferner an, dass <m>(L X)^2</m> positiv ist für Punkte im Innern der Fläche 2. Grades, und dass irgend welche ebenen Schnitte der Fläche durch die Pole <m>X_\alpha</m>, <m>X_\beta</m>, <m>X_\gamma</m>, <m>\ldots</m> der zugehörigen Ebenen bestimmt seien, so haben wir, um die in Rede stehende erweiterte Aufgabe auf unser ursprüngliches Problem zurückzuführen, in den entwickelten Formeln einfach die Substitutionen
+            <!-- Original: (59), set against both lines. -->
+            <md>
+                <mrow>(\Phi_\alpha \Phi_\beta) \amp \backcong 2 (L X_\alpha)(L X_\beta),</mrow>
+                <mrow xml:id="study-1897-eq-59">(\Phi_\alpha \Phi_\beta \Phi_\gamma \Phi_\delta) \amp \backcong 2 \sqrt{-J} \cdot (X_\alpha X_\beta X_\gamma X_\delta) \tag{59}</mrow>
+            </md>
+            zu machen. Zu bemerken ist dabei nur, dass die Irrationalität <m>\sqrt{-J}</m> immer in Verbindung mit anderen Quadratwurzeln auftritt, derart, dass die Zahl der zur Lösung erforderlichen irrationalen Operationen sich <em>nicht</em> erhöht.
+        </p>
+        <!-- page 541 (PDF 545) -->
+        <p>
+            Etwas tiefer einschneidende Aenderungen sind zu machen, wenn die vorgelegte Fläche 2. Grades geradlinig ist, sobald man nämlich auch in diesem Falle reelle Figuren vor den anderen auszeichnen will; denn unser gegenwärtiges Problem hängt mit dem Apollonischen nunmehr nur noch durch eine imaginäre Transformation zusammen. Die Discriminante <m>J</m> ist jetzt <em>positiv</em>. An Stelle der Substitutionen <xref ref="study-1897-eq-59" text="custom">(59)</xref> sind die folgenden zu machen:
+            <!-- Original: (60), set against both lines. -->
+            <md>
+                <mrow>(\Phi_\alpha \Phi_\beta) \amp \backcong 2 (L X_\alpha)(L X_\beta),</mrow>
+                <mrow xml:id="study-1897-eq-60">(\Phi_\alpha \Phi_\beta \Phi_\gamma \Phi_\delta) \amp \backcong 2 i \sqrt{J} \cdot (X_\alpha X_\beta X_\gamma X_\delta). \tag{60}</mrow>
+            </md>
+        </p>
+        <p>
+            Es versteht sich, dass die Discussion der Realität der Lösungen bei dem gegenwärtigen Problem besonders auszuführen ist; denn über diesen Punkt giebt das angewendete Uebertragungsprincip keine Auskunft. Demgemäss sind auch die von uns angewendeten Bezeichnungen durch andere zu ersetzen, derart, dass auch hier die Einführung imaginärer Grössen nach Möglichkeit vermieden wird. <mdash/> Erwähnt sei noch, dass die zuletzt besprochene Aufgabe sich auch als ein Problem aus der Theorie der binären bilinearen Formen fassen lässt.
+        </p>
+        <p>
+            Der Grenzfall <m>J = 0</m>, in dem die vorgelegte Fläche 2. Grades ein <em>Kegel</em> wird, ist bei den letzten Betrachtungen nicht inbegriffen. Er bedarf einer besonderen Untersuchung. Er hat übrigens ein geringeres algebraisches Interesse, da die dem Apollonischen Problem entsprechende Aufgabe aus der Geometrie auf einer Kegelfläche 2. O. nicht vom achten, sondern nur vom zweiten Grade ist.
+        </p>
+        <p>
+            Wir glauben durch das Gesagte die Fruchtbarkeit unserer Grundanschauung dargethan zu haben, so weit es in den gesteckten Grenzen thunlich war. Eine weitere Folgerung, der man sich nicht gut wird entziehen können, ist natürlich die, dass noch zahlreiche andere Aufgaben, die man bisher als <q>erledigt</q> angesehen hat (und nicht nur solche aus der Geometrie der Kreise und Kugeln), einer Neubearbeitung bedürftig sind. Wir wollen beispielsweise nur auf das der Apollonischen Aufgabe entsprechende Problem der Raumgeometrie hindeuten. Natürlich lässt sich ein Theil unserer Entwickelungen auf eine Dimension mehr und auch auf eine unbestimmte Dimensionenzahl übertragen; es gilt das aber keineswegs von allen. Eine einigermassen vollständige Theorie auch dieses Problems zu entwerfen, scheint eine umfangreiche und schon recht verwickelte Aufgabe zu sein, namentlich nach der geometrischen Seite hin. Jedenfalls wird durch die bekannten ganz an der Oberfläche liegenden Constructionen die Schwierigkeit der auf vier Kugeln bezüglichen Berührungsaufgabe noch nicht einmal gestreift.
+        </p>
+        <!-- The closing dateline; "Bonn" is letter-spaced. -->
+        <p>
+            Bonn, im December 1896.
+        </p>
+    </section>
+
+    <!-- page 542 (PDF 546) -->
+    <!-- Original: the article's own table of contents, headed "Inhalt", with the page of each § in a column headed "Seite". The page numbers are links to the sections. -->
+    <conclusion xml:id="study-1897-inhalt">
+        <!-- The heading "Inhalt." is printed centred; a conclusion has no title, so it is a paragraph. -->
+        <p>
+            <alert>Inhalt.</alert>
+        </p>
+        <tabular halign="left">
+            <row>
+                <cell/>
+                <cell/>
+                <cell halign="right">Seite</cell>
+            </row>
+            <row>
+                <cell>§ 1.</cell>
+                <cell>Einleitung</cell>
+                <cell halign="right"><xref ref="study-1897-section-1" text="custom">497</xref></cell>
+            </row>
+            <row>
+                <cell>§ 2.</cell>
+                <cell>Inversionsinvarianten von Kreisen</cell>
+                <cell halign="right"><xref ref="study-1897-section-2" text="custom">499</xref></cell>
+            </row>
+            <row>
+                <cell>§ 3.</cell>
+                <cell>Algebraische Lösung des Apollonischen Problems. Paare copulirter Lösungen</cell>
+                <cell halign="right"><xref ref="study-1897-section-3" text="custom">502</xref></cell>
+            </row>
+            <row>
+                <cell>§ 4.</cell>
+                <cell>Fortsetzung: Abhängigkeit der Lösungen von einander. Tripel und Quadrupel</cell>
+                <cell halign="right"><xref ref="study-1897-section-4" text="custom">505</xref></cell>
+            </row>
+            <row>
+                <cell>§ 5.</cell>
+                <cell>Die Nebenkreise</cell>
+                <cell halign="right"><xref ref="study-1897-section-5" text="custom">508</xref></cell>
+            </row>
+            <row>
+                <cell>§ 6.</cell>
+                <cell>Sphärische Dreiecke und Quadrupelinvarianten</cell>
+                <cell halign="right"><xref ref="study-1897-section-6" text="custom">512</xref></cell>
+            </row>
+            <row>
+                <cell>§ 7.</cell>
+                <cell>Einführung elliptischer Functionen</cell>
+                <cell halign="right"><xref ref="study-1897-section-7" text="custom">515</xref></cell>
+            </row>
+            <row>
+                <cell>§ 8.</cell>
+                <cell>Hülfssätze: Isogonalkreise von vier Kreisen</cell>
+                <cell halign="right"><xref ref="study-1897-section-8" text="custom">517</xref></cell>
+            </row>
+            <row>
+                <cell>§ 9.</cell>
+                <cell>Die Quadrupel 2. Art und die Hart'schen Kreise</cell>
+                <cell halign="right"><xref ref="study-1897-section-9" text="custom">519</xref></cell>
+            </row>
+            <row>
+                <cell>§ 10.</cell>
+                <cell>Supplementäre Kreistripel und Ketten</cell>
+                <cell halign="right"><xref ref="study-1897-section-10" text="custom">522</xref></cell>
+            </row>
+            <row>
+                <cell>§ 11.</cell>
+                <cell>Begleitende Sechsecke. Erweiterung des Feuerbach'schen Satzes</cell>
+                <cell halign="right"><xref ref="study-1897-section-11" text="custom">524</xref></cell>
+            </row>
+            <row>
+                <cell>§ 12.</cell>
+                <cell>Gepaarte Quadrupel</cell>
+                <cell halign="right"><xref ref="study-1897-section-12" text="custom">525</xref></cell>
+            </row>
+            <row>
+                <cell>§ 13.</cell>
+                <cell>Die unabhängigen Tripel</cell>
+                <cell halign="right"><xref ref="study-1897-section-13" text="custom">526</xref></cell>
+            </row>
+            <row>
+                <cell>§ 14.</cell>
+                <cell>Geometrie der Inversionen: Lineare Constructionen</cell>
+                <cell halign="right"><xref ref="study-1897-section-14" text="custom">528</xref></cell>
+            </row>
+            <row>
+                <cell>§ 15.</cell>
+                <cell>Geometrie der Inversionen: Quadratische Constructionen</cell>
+                <cell halign="right"><xref ref="study-1897-section-15" text="custom">531</xref></cell>
+            </row>
+            <row>
+                <cell>§ 16.</cell>
+                <cell>Hülfssätze über Inversionen eines Büschels</cell>
+                <cell halign="right"><xref ref="study-1897-section-16" text="custom">533</xref></cell>
+            </row>
+            <row>
+                <cell>§ 17.</cell>
+                <cell>Geometrische Lösung des Apollonischen Problems</cell>
+                <cell halign="right"><xref ref="study-1897-section-17" text="custom">535</xref></cell>
+            </row>
+            <row>
+                <cell>§ 18.</cell>
+                <cell>Construction der Hart'schen Kreise</cell>
+                <cell halign="right"><xref ref="study-1897-section-18" text="custom">537</xref></cell>
+            </row>
+            <row>
+                <cell>§ 19.</cell>
+                <cell>Schlussbetrachtung</cell>
+                <cell halign="right"><xref ref="study-1897-section-19" text="custom">539</xref></cell>
+            </row>
+        </tabular>
+    </conclusion>
 </chapter>
