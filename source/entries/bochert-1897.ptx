@@ -1,9 +1,1170 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Ueber die Zahl der verschiedenen Werthe, die eine Function gegebener Buchstaben durch Vertauschung derselben erlangen kann -->
 <chapter xml:id="bochert-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 113 (PDF 117) -->
     <title>Ueber die Zahl der verschiedenen Werthe, die eine Function gegebener Buchstaben durch Vertauschung derselben erlangen kann</title>
+    <!-- Byline as printed: "Von Alfred Bochert in Breslau." Below it, after a short rule, the part number "III." is printed on a line of its own (the third part of the series begun in Bd. 33 and Bd. 40). -->
     <author>Alfred Bochert</author>
+
     <p>
-        Not yet transcribed (printed pages 113-132).
+        In den früher erschienenen Theilen<!-- Original: footnote *) on page 113 --><fn>Bd. 33, S. 584 ff. und Bd. 40, S. 157 ff.<!-- XREF: Mathematische Annalen Bd. 33 and Bd. 40, not in this book --> Am letzteren Orte S. 164 Z. 8 v. u. statt <q>nicht mehr als</q> lies <q>höchstens</q>; S. 167 Z. 12 v. o. nach <q>Substitutionen</q> einzuschalten <q>zweiter Ordnung</q>; S. 171 Z. 4 v. u. statt <q><m>m</m></q> lies <q><m>m'</m></q>; S. 175 Z. 12 v. o. <q>entweder alternirend oder symmetrisch</q> und Z. 15 v. o. <q><em>d. h. weder symmetrisch noch alternirend</em></q> wegzulassen.<!-- The errata are printed one to a line; PreTeXt's footnote holds no line breaks, so they run on. The last quoted phrase is printed in (bold) italic. --></fn>
+        dieser Arbeit ist zur Erlangung
+        unterer Werthezahlgrenzen das Verfahren angewendet, aus den Buchstaben
+        der betrachteten Function eine möglichst grosse Zusammenstellung
+        von <m>x</m> der Art herauszugreifen, dass ausser der identischen
+        jede der <m>x! = 1 \cdot 2 \ldots x</m> Substitutionen, die nur Buchstaben der
+        Zusammenstellung, und diese also nur unter einander, vertauschen,
+        die Function ändert. Die letztere nimmt dann schon als solche der
+        herausgegriffenen Buchstaben allein <m>x!</m> verschiedene Werthe an, die
+        höchste in <m>x</m> Buchstaben überhaupt mögliche Zahl.
     </p>
+
+    <p>
+        Dieses Verfahren lässt sich verallgemeinern, indem man statt einer
+        einzelnen eine Reihe von Zusammenstellungen ohne gemeinsame Buchstaben
+        sucht, von der Art, dass die gegebene Function (oder genauer
+        gesagt, der gegebene Werth derselben) durch jede Substitution ausser
+        der identischen geändert wird, die nur Buchstaben aus diesen Zusammenstellungen
+        und die Buchstaben jeder einzelnen derselben höchstens
+        unter einander versetzt.
+    </p>
+
+    <p>
+        Die Anzahl aller verschiedenen derartigen Substitutionen ist, wenn
+        <m>x_1, x_2, \ldots x_k</m> die Buchstabenzahlen der gesuchten Zusammenstellungen
+        bezeichnen, offenbar gleich dem Producte <m>x_1!\, x_2! \ldots x_k!</m>, weil eben gleich
+        der Zahl aller verschiedenen Arten, auf die sich die <m>x_1 + x_2 + \cdots + x_k</m>
+        <!-- page 114 (PDF 118) -->
+        Buchstaben in diesen Zusammenstellungen anordnen lassen, wenn die
+        Buchstaben jeder einzelnen derselben nur unter einander umgestellt
+        werden dürfen.
+    </p>
+
+    <!-- Original: (1), printed at the left margin before the paragraph -->
+    <p xml:id="bochert-1897-par-1">
+        (1) Und ebenso gross ist also auch die Zahl der verschiedenen
+        Werthe, welche die Function schon durch diese Substitutionen erlangt.
+    </p>
+
+    <p>
+        In der That, erhielte sie durch irgend zwei derselben den nämlichen
+        andern Werth, so würde sie ja über diesen zum ursprünglichen
+        Werthe zurückgeführt werden, wenn man in ihr auf die eine der zwei
+        Substitutionen die Umkehrung der andern folgen liesse. Eine solche
+        Aufeinanderfolge, obwohl bei der Verschiedenheit der beiden Substitutionen
+        offenbar nicht die identische, d. h. die Aufhebung aller
+        Vertauschungen, ergebend, würde dann also die gegebene Function
+        überhaupt nicht ändern. Das würde aber der über die fraglichen
+        <m>x_1!\, x_2! \ldots x_k!</m> Substitutionen gemachten Voraussetzung widersprechen,
+        da nach dem Begriffe derselben ihre Umkehrungen, wie alle durch
+        irgendwelche Zusammensetzung aus ihnen gebildeten Substitutionen
+        wieder zu ihnen gehören müssen.
+    </p>
+
+    <p>
+        Oder auch: die fraglichen Substitutionen bilden in ihrer Gesammtheit
+        eine Gruppe der Ordnung <m>x_1!\, x_2! \ldots x_k!</m>, aus der nur die identische
+        die gegebene Function ungeändert lässt. Die Zahl aller verschiedenen
+        Werthe aber, die eine Function durch die Substitutionen einer Gruppe
+        annimmt, ist bekanntlich gleich der Ordnung der letzteren getheilt
+        durch die Zahl derjenigen (für sich wieder eine Gruppe zusammensetzenden)
+        unter diesen Substitutionen, welche die Function nicht
+        ändern.
+    </p>
+
+    <p>
+        Nun kann die für die gesuchte Zusammenstellungsreihe gestellte
+        Bedingung, dass eine gegebene Function durch jede von der identischen
+        verschiedene Substitution geändert werden soll, welche nur Buchstaben
+        aus dieser Reihe und jede einzelne Zusammenstellung derselben höchstens
+        in sich vertauscht, auch durch die ersetzt werden, dass keine solche
+        Substitution einer gewissen, auf die Buchstaben der gegebenen Function
+        beschränkten Gruppe angehören darf, nämlich eben derjenigen,
+        welche durch die Gesammtheit der die Function nicht ändernden Substitutionen
+        gebildet wird, der Gruppe der Function.
+    </p>
+
+    <p>
+        In jeder Substitution aber, die in Bezug auf eine Reihe von
+        Zusammenstellungen ohne gemeinsame Buchstaben die angegebenen
+        Eigenschaften hat, steht ja derjenige Theil, der die Buchstaben einer
+        dieser Zusammenstellungen nicht betrifft und also nur die der übrigen
+        durch einander ersetzt, zur Reihe dieser übrigen in der gleichen Beziehung,
+        wie die ganze Substitution zur ganzen Reihe.
+    </p>
+
+    <!-- Original: (2), printed at the left margin before the paragraph -->
+    <p xml:id="bochert-1897-par-2">
+        (2) Und alle verschiedenen Ersetzungen irgendwelcher Buchstaben
+        nur durch einander, die sich mit oder ohne Vertauschung anderer
+        mittels der Substitutionen einer Gruppe ausführen lassen, bilden, als
+        <!-- page 115 (PDF 119) -->
+        Substitutionen für sich betrachtet, zusammen wieder eine Gruppe. Denn
+        alle Zusammensetzungen dieser Ersetzungen mit sich selbst und
+        einander müssen sich ja ebenso wieder unter den letzteren selbst finden,
+        wie die entsprechenden Zusammensetzungen der ganzen sie als Theile
+        enthaltenden Substitutionen der ursprünglichen Gruppe unter diesen.
+    </p>
+
+    <!-- Original: (3), printed at the left margin before the paragraph -->
+    <p xml:id="bochert-1897-par-3">
+        (3) Um also eine Reihe von Zusammenstellungen ohne gemeinsame
+        Buchstaben, die in Bezug auf eine gegebene Gruppe von der gesuchten
+        Art ist, aus gegebenen Buchstaben herauszugreifen, kann man schrittweise
+        verfahren, indem man unter den letzteren zunächst eine einzelne
+        Zusammenstellung so wählt, dass keine auf dieselbe beschränkte
+        Substitution ausser der identischen in der gegebenen Gruppe vorkommt,
+        und das Verfahren dann in der Weise wiederholt, dass man an die
+        Stelle dieser Gruppe und aller gegebenen Buchstaben die noch übrigen
+        derselben und diejenige Gruppe treten lässt, die nach dem eben unter <xref ref="bochert-1897-par-2" text="custom">(2)</xref>
+        Gesagten von der Gesammtheit der verschiedenen mittels der Substitutionen
+        der gegebenen Gruppe ausführbaren Ersetzungen dieser
+        übrigen Buchstaben nur durch einander, mit oder ohne Vertauschung
+        der schon herausgegriffenen, gebildet wird.
+    </p>
+
+    <p>
+        Denn hat eine aus diesen übrigen Buchstaben entnommene Reihe
+        von Zusammenstellungen ohne gemeinsame Buchstaben in Bezug auf
+        die neue Gruppe die gesuchte Eigenschaft, dass sich in der letzteren
+        keine von der identischen verschiedene Substitution findet, die nur
+        Buchstaben aus dieser Reihe und jede einzelne Zusammenstellung
+        höchstens in sich versetzt, so bedeutet dies ja nach dem Begriffe der
+        in Rede stehenden Gruppe zugleich, dass keine Zusammensetzung
+        einer solchen Substitution mit einer auf die herausgegriffene Zusammenstellung
+        beschränkten der ursprünglichen Gruppe angehört; und
+        da in dieser auch keine Substitution der letzteren Eigenschaft für sich
+        allein, ausser der identischen, vorkommen soll, so bildet die gedachte
+        Reihe von Zusammenstellungen mit der herausgegriffenen offenbar eine
+        Reihe der gleichen, d. h. verlangten, Art in Bezug auf alle gegebenen
+        Buchstaben und die ursprüngliche Gruppe.
+    </p>
+
+    <!-- A short horizontal rule is printed here, centred, between the paragraphs (page 115, PDF 119). -->
+
+    <p>
+        Es seien nun irgend <m>n</m> Buchstaben und eine auf dieselben beschränkte
+        Gruppe gegeben, und für den Fall, dass eine erste Zusammenstellung
+        der gesuchten Reihe vortheilhaft aus der besonderen Art der
+        gegebenen Gruppe folgen sollte, bezeichne <m>u_0</m> die nicht näher bestimmte,
+        möglicher Weise auch Null betragende Buchstabenzahl einer solchen
+        Zusammenstellung, die also aus den gegebenen Buchstaben so herausgegriffen
+        sein soll, dass keine Substitution der gegebenen Gruppe
+        ausser der identischen auf sie beschränkt ist.
+    </p>
+
+    <!-- page 116 (PDF 120) -->
+    <p>
+        Dieser Fall kann besonders dann eintreten, wenn die Gruppe
+        ausser der identischen nur Substitutionen von verhältnissmässig grosser
+        Buchstabenzahl enthält. Denn die Eigenschaft, dass sich keine von
+        der identischen verschiedene Substitution einer gegebenen Gruppe auf
+        sie beschränkt, hat ja schon jede Anzahl von Buchstaben, die kleiner
+        ist als die kleinstmögliche Buchstabenzahl einer solchen Substitution
+        (die Classe der Gruppe).
+    </p>
+
+    <p>
+        Für das Weitere treten also nach dem unter <xref ref="bochert-1897-par-3" text="custom">(3)</xref> Gesagten an die
+        Stelle der ursprünglichen Gruppe und aller <m>n</m> gegebenen Buchstaben
+        die noch übrigen <m>n - u_0</m> der letzteren und die Gruppe aller verschiedenen
+        Ersetzungen dieser <m>n - u_0</m> Buchstaben nur durch einander,
+        die mit oder ohne Vertauschung der schon herausgegriffenen <m>u_0</m> von
+        den Substitutionen der gegebenen Gruppe bewirkt werden.
+    </p>
+
+    <p>
+        Es mag jetzt zunächst auf folgende einfache Weise fortgefahren
+        werden.
+    </p>
+
+    <!-- Original: (4), printed at the left margin before the paragraph -->
+    <p xml:id="bochert-1897-par-4">
+        (4) Im ersten Theile dieser Untersuchungen (Bd. 33, S. 588, Satz 2)<!-- XREF: Mathematische Annalen Bd. 33, S. 588, Satz 2, not in this book -->
+        ist nachgewiesen, dass, wenn irgendwelche Buchstaben gegeben sind
+        und eine Gruppe, in der kein auf dieselben beschränkter Cyklus dritter
+        Ordnung vorkommt, es unter diesen Buchstaben immer eine Zusammenstellung
+        von nicht weniger als der Hälfte derselben giebt, auf die überhaupt
+        keine Substitution der gegebenen Gruppe ausser der identischen
+        beschränkt ist.
+    </p>
+
+    <p>
+        Und ist <m>k</m> irgend eine ganze, nicht negative Zahl, so wird die
+        kleinste nicht weniger als <m>\frac{1}{2} k</m> betragende ganze Zahl (wie ebenfalls
+        a. a. O. schon bemerkt) offenbar durch <m>k - \left[\frac{1}{2} k\right]</m> dargestellt, unter <m>[q]</m>
+        wie immer die grösste nicht mehr als <m>q</m> betragende ganze Zahl verstanden.
+    </p>
+
+    <p>
+        Enthält demnach insbesondere die eben erwähnte, auf die noch
+        verfügbaren <m>n - u_0</m> der gegebenen <m>n</m> Buchstaben bezügliche Gruppe
+        keinen Cyklus dritter Ordnung, so lassen sich unter diesen <m>n - u_0</m>
+        Buchstaben <m>n - u_0 - \left[\frac{1}{2}(n - u_0)\right]</m> so wählen, dass sich überhaupt
+        keine darauf beschränkte Substitution ausser der identischen in der
+        Gruppe findet. Eine aus solchen <m>n - u_0 - \left[\frac{1}{2}(n - u_0)\right]</m> Buchstaben
+        bestehende Zusammenstellung bildet aber, wie unter <xref ref="bochert-1897-par-3" text="custom">(3)</xref> gezeigt, mit
+        der zuerst herausgegriffenen von <m>u_0</m> schon ein Paar der gesuchten Art,
+        also der Eigenschaft, dass der ursprünglichen Gruppe, von der
+        identischen abgesehen, keine derjenigen Substitutionen angehört, die
+        nur Buchstaben aus diesen zwei den gegebenen <m>n</m> entnommenen Zusammenstellungen
+        ohne gemeinsame Buchstaben und jede derselben
+        höchstens in sich vertauschen. Schon durch diese Substitutionen muss
+        folglich nach <xref ref="bochert-1897-par-1" text="custom">(1)</xref> eine Function der <m>n</m> Buchstaben, für welche die
+        <!-- page 117 (PDF 121) -->
+        gegebene Gruppe die zugehörige, d. h. die Gesammtheit der den Functionswerth
+        nicht ändernden Substitutionen darstellt,
+        <md>
+            u_0!\left(n - u_0 - \left[\frac{1}{2}(n - u_0)\right]\right)!
+        </md>
+        verschiedene Werthe annehmen, <m>0!</m> dabei eintretenden Falls <m>= 1</m> gesetzt.
+    </p>
+
+    <p>
+        Und was die Bedingung betrifft, dass die betrachtete Gruppe aller
+        verschiedenen von den Substitutionen der ursprünglich gegebenen
+        Gruppe bewirkten Ersetzungen der verfügbaren <m>n - u_0</m> Buchstaben nur
+        durch einander keinen Cyklus dritter Ordnung enthalten soll, so ist
+        diese Bedingung ja wieder gleichbedeutend damit, dass keine Zusammensetzung
+        eines solchen Cyklus mit einer auf die andern, vorher
+        herausgegriffenen, <m>u_0</m> der gegebenen <m>n</m> Buchstaben beschränkten Substitution
+        in der ursprünglichen Gruppe auftritt. Durch eine derartige
+        Zusammensetzung wird aber offenbar eine von der identischen verschiedene
+        Substitution von nicht mehr als <m>u_0 + 3</m> Buchstaben dargestellt.
+        Die in Rede stehende Bedingung ist daher sicher erfüllt,
+        wenn keine solche Substitution in der ursprünglichen Gruppe vorkommt,
+        oder, was dasselbe sagt, eine Function der gegebenen <m>n</m> Buchstaben,
+        die diese Gruppe hat, ungeändert lässt; eine Voraussetzung,
+        die ja auch die vorher gemachte schon einschliesst, dass sich keine
+        auf die zuerst herausgegriffenen <m>u_0</m> Buchstaben beschränkte Substitution
+        ausser der identischen in der gegebenen Gruppe finden soll.
+    </p>
+
+    <p>
+        Mithin:
+    </p>
+
+    <!-- Original: III. (italic statement, numeral at its head) -->
+    <!-- In this and the later italic statements, a few words beginning with a capital (Function, Werthe, Werthezahl, Null, Zahlen) are set in roman type; it follows the initial letters, not the sense, so it is taken for a shortage of italic sorts and not marked as emphasis. -->
+
+    <theorem xml:id="bochert-1897-thm-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Wird eine Function in <m>n</m> Buchstaben durch jede von der
+                identischen verschiedene Substitution geändert, die nicht mehr als <m>u_0 + 3</m>
+                vertauscht, unter <m>u_0</m> eine ganze, nicht negative Zahl verstanden, die
+                auch Null sein darf; oder giebt es auch nur unter den <m>n</m> Buchstaben
+                <m>u_0</m> der Art, dass die Function in den <m>n</m>, ausser der identischen, keine
+                Substitution zulässt, welche die <m>u_0</m> höchstens unter einander und die
+                übrigen <m>n - u_0</m> der <m>n</m> entweder gar nicht, oder nur in einem Cyklus
+                dritter Ordnung versetzt: so lassen sich aus den <m>n</m> Buchstaben zwei
+                Zusammenstellungen von <m>u_0</m> und <m>n - u_0 - \left[\frac{1}{2}(n - u_0)\right]</m> ohne gemeinsame
+                Buchstaben so herausgreifen, dass schon durch Vertauschungen
+                innerhalb dieser Zusammenstellungen die gegebene Function
+                <md>
+                    u_0!\left(n - u_0 - \left[\frac{1}{2}(n - u_0)\right]\right)!
+                </md>
+                verschiedene Werthe erlangt (mit <m>[q]</m> die grösste ganze Zahl <m>\leq q</m> bezeichnet,
+                und <m>0! = 1</m> gesetzt).<!-- The sign before q is printed as an equals sign stacked over "<" (the glyph of U+22DC); in this entry it stands for "not more than" (cf. page 116), and is written \leq. -->
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Schon die hiermit gegebene untere Werthezahlgrenze ist ersichtlich
+        bei genügender Grösse von <m>u</m> im Allgemeinen höher als die in den
+        vorhergehenden Theilen der Arbeit nachgewiesenen, die ja, abgesehen
+        von besonderen Fällen, <m>\left[\frac{1}{2} n + \frac{1}{3} u_0\right]!</m> nicht übersteigen.<!-- "von u" is printed without the subscript 0. -->
+    </p>
+
+    <!-- A short horizontal rule is printed here, centred (page 117, PDF 121). -->
+
+    <!-- page 118 (PDF 122) -->
+    <p>
+        Allgemeiner sei vorausgesetzt, dass die Gruppe der verschiedenen
+        mittels der ursprünglich gegebenen Gruppe ausführbaren Ersetzungen
+        derjenigen <m>n - u_0</m> Buchstaben nur durcheinander, die von den gegebenen
+        <m>n</m> nach Herausgreifung der ersten Zusammenstellung von <m>u_0</m>
+        noch verfügbar sind, keine weniger als <m>h</m> Buchstaben vertauschende
+        Substitution dritter Ordnung enthalte.
+    </p>
+
+    <p>
+        Denkt man sich dann aus den <m>n - u_0</m> Buchstaben irgend eine
+        Anzahl <m>x_1</m> entnommen, die auch wieder <m>= 0</m> sein darf, so kann in derjenigen
+        Gruppe, die zu den noch übrigen <m>n - u_0 - x_1</m> der <m>n - u_0</m>
+        Buchstaben und der eben gedachten in der gleichen Beziehung steht,
+        wie die letztere zu allen <m>n - u_0</m> und der ursprünglichen Gruppe, d. h.
+        also in der aller verschiedenen Ersetzungen der <m>n - u_0 - x_1</m> übrigen
+        Buchstaben nur durch einander, die sich mittels jener auf alle <m>n - u_0</m>
+        bezüglichen Gruppe bewirken lassen, keine Substitution dritter Ordnung
+        vorkommen, die weniger als <m>h - x_1</m> Buchstaben versetzt. Denn
+        sonst würde eben wieder nach dem Begriffe der fraglichen Gruppe
+        in der eben erwähnten, auf alle <m>n - u_0</m> Buchstaben bezüglichen eine
+        Zusammensetzung einer derartigen Substitution mit einer auf die
+        herausgegriffenen <m>x_1</m> beschränkten auftreten müssen, und das wäre
+        offenbar eine Substitution von durch 3 theilbarer Ordnung, weil eine
+        solche als Theil enthaltend, und von weniger als <m>h - x_1 + x_1 = h</m>
+        Buchstaben. Das würde aber der gemachten Voraussetzung widersprechen,
+        da sich ja unter den Potenzen jeder Substitution von durch 3 theilbarer
+        Ordnung, die als solche immer der gleichen Gruppe angehören
+        und keine neuen Buchstaben vertauschen, auch Substitutionen dritter
+        Ordnung selbst finden.
+    </p>
+
+    <p>
+        Ist demnach <m>h - x_1 > 3</m>, so kann der neuen Gruppe insbesondere
+        kein Cyklus dritter Ordnung angehören, und es giebt dann folglich
+        unter den <m>n - u_0 - x_1</m> Buchstaben, auf die sie sich bezieht, nach <xref ref="bochert-1897-par-4" text="custom">(4)</xref>
+        immer eine Zusammenstellung von <m>n - u_0 - x_1 - \left[\frac{1}{2}(n - u_0 - x_1)\right]</m>,
+        auf die keine ihrer Substitutionen ausser der identischen beschränkt
+        ist. Unter derselben Voraussetzung <m>h - x_1 > 3</m>, nach der ja erst
+        recht <m>h</m> selbst <m>> 3</m> ist, findet sich aber auch in der diese Gruppe
+        erzeugenden vorigen, auf alle <m>n - u_0</m> Buchstaben bezüglichen, kein
+        Cyklus dritter Ordnung, da dieselbe eben keine Substitution dieser
+        Ordnung von weniger als <m>h</m> Buchstaben enthalten soll. Unter der
+        Bedingung <m>x_1 \leq n - u_0 - \left[\frac{1}{2}(n - u_0)\right]</m><!-- Printed with the stacked "=" over "<" sign, as throughout the entry; written \leq. --> lassen sich dann also auch nach
+        dem nämlichen Satze <xref ref="bochert-1897-par-4" text="custom">(4)</xref> die den <m>n - u_0</m> beliebig zu entnehmenden <m>x_1</m>
+        Buchstaben so gewählt denken, dass in der letzteren Gruppe keine
+        auf dieselben beschränkte, von der identischen verschiedene Substitution
+        vorkommt. Und in diesem Falle bilden ja nach <xref ref="bochert-1897-par-3" text="custom">(3)</xref> die <m>x_1</m> mit den <m>u_0</m>
+        vorher und den <m>n - u_0 - x_1 - \left[\frac{1}{2}(n - u_0 - x_1)\right]</m> nach ihnen herausgegriffenen
+        <!-- page 119 (PDF 123) -->
+        Buchstaben eine Reihe von drei Zusammenstellungen der
+        verlangten Art; wobei also <m>x_1</m> jede ganze Zahl bedeuten kann, die den
+        Bedingungen:
+        <md>
+            h - x_1 > 3
+        </md>
+        und
+        <md>
+            0 \leq x_1 \leq n - u_0 - \left[\frac{1}{2}(n - u_0)\right]
+        </md>
+        genügt.
+    </p>
+
+    <p>
+        Wird nun ferner die erste dieser zwei Bedingungen auch noch
+        durch <m>x_1 = n - u_0 - \left[\frac{1}{2}(n - u_0)\right]</m> erfüllt, den grössten Werth, den <m>x_1</m>
+        unter der zweiten haben kann, so mag nicht nur <m>x_1</m> diesem Werthe
+        gleich genommen, sondern auch, entsprechend dem unter <xref ref="bochert-1897-par-3" text="custom">(3)</xref> Bemerkten,
+        mit den nach Fortnahme der ersten zwei Zusammenstellungen, von <m>u_0</m>
+        und <m>x_1</m>, noch übrigen
+        <md>
+            n - u_0 - x_1 = n - u_0 - \left(n - u_0 - \left[\frac{1}{2}(n - u_0)\right]\right) = \left[\frac{1}{2}(n - u_0)\right]
+        </md>
+        der gegebenen <m>n</m> Buchstaben und der Gruppe der verschiedenen Ersetzungen
+        dieser <m>\left[\frac{1}{2}(n - u_0)\right]</m> nur durch einander, die sich mittels der
+        vorher betrachteten, auf alle zuerst verbliebenen <m>n - u_0</m> Buchstaben
+        bezüglichen Gruppe ausführen lassen, das soeben auf letztere Buchstaben
+        und Gruppe angewendete Verfahren wiederholt werden. Dadurch
+        ergeben sich offenbar, indem nach dem Gesagten <m>\left[\frac{1}{2}(n - u_0)\right]</m> an die
+        Stelle von <m>n - u_0</m>, <m>h - x_1 = h - (n - u_0) + \left[\frac{1}{2}(n - u_0)\right]</m> an die von
+        <m>h</m> und <m>x_2</m> an die von <m>x_1</m> tritt, unter den Voraussetzungen:
+        <md>
+            h - (n - u_0) + \left[\frac{1}{2}(n - u_0)\right] - x_2 > 3
+        </md>
+        und <m>\left(\text{wegen } \left[\frac{1}{2}\left[\frac{1}{2}(n - u_0)\right]\right] = \left[\frac{1}{2^2}(n - u_0)\right]\right)</m>
+        <md>
+            0 \leq x_2 \leq \left[\frac{1}{2}(n - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right]
+        </md>
+        zwei Zusammenstellungen von bezw.
+        <md>
+            x_2 \quad \text{und} \quad \left[\frac{1}{2}(n - u_0)\right] - x_2 - \left[\frac{1}{2}\left[\frac{1}{2}(n - u_0)\right] - \frac{1}{2} x_2\right]
+        </md>
+        Buchstaben, die nach <xref ref="bochert-1897-par-3" text="custom">(3)</xref> statt der einen vorher erhaltenen dritten als
+        dritte und vierte die gesuchte Reihe fortsetzen können.
+    </p>
+
+    <p>
+        In derselben Weise ersieht man weiter, da
+        <md>
+            \left[\frac{1}{2}(n - u_0)\right] - x_2 = \left[\frac{1}{2^2}(n - u_0)\right],
+        </md>
+        wenn
+        <md>
+            x_2 = \left[\frac{1}{2}(n - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right],
+        </md>
+        <!-- page 120 (PDF 124) -->
+        dass man unter den Bedingungen:
+        <md>
+            h - (n - u_0) + \left[\frac{1}{2}(n - u_0)\right] - \left(\left[\frac{1}{2}(n - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right]\right) - x_3 > 3,
+        </md>
+        d. h.
+        <md>
+            h - (n - u_0) + \left[\frac{1}{2^2}(n - u_0)\right] - x_3 > 3,
+        </md>
+        und
+        <md>
+            0 \leq x_3 \leq \left[\frac{1}{2^2}(n - u_0)\right] - \left[\frac{1}{2^3}(n - u_0)\right]
+        </md>
+        sowohl die Buchstabenzahl <m>x_2</m> durch <m>\left[\frac{1}{2}(n - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right]</m> ersetzen
+        darf, als die zweite der zuletzt gefundenen zwei Zusammenstellungen
+        durch zwei neue von bezw.
+        <md>
+            x_3 \quad \text{und} \quad \left[\frac{1}{2^2}(n - u_0)\right] - x_3 - \left[\frac{1}{2}\left[\frac{1}{2^2}(n - u_0)\right] - \frac{1}{2} x_3\right]
+        </md>
+        Buchstaben, als vierte und fünfte der Reihe; u. s. f.
+    </p>
+
+    <p>
+        Allgemein gelangt man somit, wenn <m>k</m> irgend eine positive ganze
+        Zahl bezeichnet, unter den Voraussetzungen:
+        <md>
+            h - (n - u_0) + \left[\frac{1}{2^{k-1}}(n - u_0)\right] - x_k > 3
+        </md>
+        oder
+        <md>
+            h > n - u_0 - \left[\frac{1}{2^{k-1}}(n - u_0)\right] + x_k + 3,
+        </md>
+        und
+        <md>
+            0 \leq x_k \leq \left[\frac{1}{2^{k-1}}(n - u_0)\right] - \left[\frac{1}{2^k}(n - u_0)\right],
+        </md>
+        in denen ja die entsprechenden bezüglich <m>h</m> für alle kleineren Werthe
+        von <m>k</m> schon enthalten sind, zu einer Reihe von <m>k + 2</m> Zusammenstellungen
+        der gesuchten Art aus den gegebenen <m>n</m> Buchstaben, mit
+        den Buchstabenzahlen
+        <!-- In the third item the page prints (u - u_0), with u for n; kept as printed. -->
+        <md>
+            <mrow>u_0,\ n - u_0 - \left[\frac{1}{2}(n - u_0)\right],\ \left[\frac{1}{2}(u - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right], \cdots</mrow>
+            <mrow>\cdots \left[\frac{1}{2^{k-2}}(n - u_0)\right] - \left[\frac{1}{2^{k-1}}(n - u_0)\right],</mrow>
+            <mrow>x_k \ \text{und}\ \left[\frac{1}{2^{k-1}}(n - u_0)\right] - x_k - \left[\frac{1}{2}\left[\frac{1}{2^{k-1}}(n - u_0)\right] - \frac{1}{2} x_k\right], \quad \text{wenn } k > 1,</mrow>
+        </md>
+        und
+        <md>
+            u_0,\ x_1,\ n - u_0 - x_1 - \left[\frac{1}{2}(n - u_0) - \frac{1}{2} x_1\right], \quad \text{wenn } k = 1;
+        </md>
+        von der Art also, dass keine zwei dieser <m>k + 2</m> Zusammenstellungen
+        einen Buchstaben gemein haben, und keine von der identischen verschiedene
+        Substitution der gegebenen Gruppe sich auf Vertauschungen
+        innerhalb derselben beschränkt.
+    </p>
+
+    <p>
+        Das giebt aber bei der Bedeutung von <m>h</m>, und wenn man wieder
+        <!-- page 121 (PDF 125) -->
+        statt der Gruppe eine Function betrachtet, für welche dieselbe die
+        Gesammtheit der zugelassenen Substitutionen in den gegebenen Buchstaben
+        ist, nach <xref ref="bochert-1897-par-1" text="custom">(1)</xref> den Satz:
+    </p>
+
+    <!-- Original: IV. (italic statement, numeral at its head) -->
+    <theorem xml:id="bochert-1897-thm-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Findet sich unter <m>n</m> Buchstaben einer Function eine Anzahl <m>u_0</m>,
+                die auch Null sein kann, der Art, dass die Function durch jede von
+                der identischen verschiedene Substitution in den <m>n</m> Buchstaben geändert
+                wird, welche diese <m>u_0</m> höchstens unter einander vertauscht und die
+                übrigen <m>n - u_0</m> der <m>n</m> entweder gar nicht oder nur in einer Versetzung
+                dritter Ordnung von nicht mehr als
+                <md>
+                    n - u_0 - \left[\frac{1}{2^{k-1}}(n - u_0)\right] + x_k + 3
+                </md>
+                Buchstaben, unter <m>x_k</m> irgend eine der Bedingung
+                <md>
+                    0 \leq x_k \leq \left[\frac{1}{2^{k-1}}(n - u_0)\right] - \left[\frac{1}{2^k}(n - u_0)\right]
+                </md>
+                genügende ganze Zahl verstanden, unter <m>[q]</m> die grösste <m>\leq q</m> und unter <m>k</m>
+                eine positive ganze Zahl: so lassen sich <m>k + 2</m> Zusammenstellungen ohne
+                gemeinsame Buchstaben, von bezw.
+                <md>
+                    <mrow>u_0,\ n - u_0 - \left[\frac{1}{2}(n - u_0)\right],\ \left[\frac{1}{2}(n - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right], \cdots</mrow>
+                    <mrow>\cdots \left[\frac{1}{2^{k-2}}(n - u_0)\right] - \left[\frac{1}{2^{k-1}}(n - u_0)\right],</mrow>
+                    <mrow>x_k \ \text{und}\ \left[\frac{1}{2^{k-1}}(n - u_0)\right] - x_k - \left[\frac{1}{2}\left[\frac{1}{2^{k-1}}(n - u_0)\right] - \frac{1}{2} x_k\right]</mrow>
+                </md>
+                Buchstaben im Falle <m>k > 1</m> und
+                <md>
+                    u_0,\ x_1,\ n - u_0 - x_1 - \left[\frac{1}{2}(n - u_0) - \frac{1}{2} x_1\right]
+                </md>
+                im Falle <m>k = 1</m>, aus den gegebenen <m>n</m> so herausgreifen, dass schon
+                durch Vertauschungen innerhalb dieser Zusammenstellungen die Function
+                im Falle <m>k > 1</m>:
+                <md>
+                    <mrow>u_0!\left(n - u_0 - \left[\frac{1}{2}(n - u_0)\right]\right)!\ \left(\left[\frac{1}{2}(n - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right]\right)! \ldots</mrow>
+                    <mrow>\cdots \left(\left[\frac{1}{2^{k-2}}(n - u_0)\right] - \left[\frac{1}{2^{k-1}}(n - u_0)\right]\right)!</mrow>
+                    <mrow>\times x_k!\left(\left[\frac{1}{2^{k-1}}(n - u_0)\right] - x_k - \left[\frac{1}{2}\left[\frac{1}{2^{k-1}}(n - u_0)\right] - \frac{1}{2} x_k\right]\right)!</mrow>
+                </md>
+                und im Falle <m>k = 1</m>:
+                <md>
+                    u_0!\, x_1!\, \left(n - u_0 - x_1 - \left[\frac{1}{2}(n - u_0) - \frac{1}{2} x_1\right]\right)!
+                </md>
+                verschiedene Werthe annimmt (<m>0! = 1</m>).
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- page 122 (PDF 126) -->
+    <p>
+        Und als Folgerung daraus, z. B. durch die besonderen Annahmen
+        <md>
+            u_0 = 0 = x_k
+        </md>
+        und
+        <md>
+            n - u_0 - \left[\frac{1}{2^{k-1}}(n - u_0)\right] + x_k + 3 = n - \left[\frac{1}{2^{k-1}} n\right] + 3 \geq n,
+        </md>
+        durch die ja
+        <md>
+            <mrow>x_k! = 0! = 1,</mrow>
+            <mrow>\left[\frac{1}{2^{k-1}}(n - u_0)\right] - x_k - \left[\frac{1}{2}\left[\frac{1}{2^{k-1}}(n - u_0)\right] - \frac{1}{2} x_k\right] = \left[\frac{1}{2^{k-1}} n\right] - \left[\frac{1}{2^k} n\right]</mrow>
+        </md>
+        und <m>\left[\frac{1}{2^{k-1}} n\right] \leq 3</m>, also <m>\left[\frac{1}{2^k} n\right]</m> und um so mehr
+        <md>
+            \left[\frac{1}{2^k} n\right] - \left[\frac{1}{2^{k+1}} n\right] \leq 1
+        </md>
+        wird:
+    </p>
+
+    <!-- Original: IV₁. (italic statement, numeral at its head) -->
+    <theorem xml:id="bochert-1897-thm-IV1">
+        <title>IV<m>{}_1</m></title>
+        <statement>
+            <p>
+                Wird eine Function von <m>n</m> Buchstaben durch jede Substitution
+                dritter Ordnung geändert, so ist ihre Werthezahl nicht kleiner als
+                <md>
+                    \left(n - \left[\frac{1}{2} n\right]\right)!\ \left(\left[\frac{1}{2} n\right] - \left[\frac{1}{2^2} n\right]\right)!\ \left(\left[\frac{1}{2^2} n\right] - \left[\frac{1}{2^3} n\right]\right)! \cdots 1!
+                </md>
+                (<m>[q]</m> die grösste ganze Zahl <m>\leq q</m>).
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- A short horizontal rule is printed here, centred (page 122, PDF 126). -->
+
+    <p>
+        Zu weiteren Ergebnissen führt die Zuhülfenahme einer Folgerung
+        aus einem andern früheren Satze der Arbeit.
+    </p>
+
+    <p>
+        Hat man nämlich, wie hier, irgendwelche Buchstaben und eine
+        auf dieselben beschränkte Gruppe, und ist aus diesen Buchstaben eine
+        Zusammenstellung herausgegriffen, auf die keine von der identischen
+        verschiedene Substitution der gegebenen Gruppe beschränkt, und die
+        ausserdem in keiner andern Zusammenstellung dieser Eigenschaft aus
+        den gegebenen Buchstaben vollständig enthalten ist; wird ferner für
+        irgend eine Substitution der Gruppe durch <m>s</m> bezeichnet, wie viele
+        Buchstaben dieselbe überhaupt vertauscht, durch <m>m</m>, wie viele von den
+        herausgegriffenen, und durch <m>r</m>, wie viele unter den letzteren so, dass
+        sie wieder welche derselben dafür setzt: so müssen nach Satz 5 in
+        Theil II dieser Arbeit<!-- Original: footnote *) on page 122 --><fn>Bd. 40, S. 164.<!-- XREF: Mathematische Annalen Bd. 40, S. 164, Satz 5, not in this book --></fn> von der identischen verschiedene gerade Substitutionen
+        von nicht mehr als <m>3 + 3m - r</m> Buchstaben in der gegebenen
+        Gruppe vorkommen, wenn nicht <m>2m - r = s</m> sein soll.
+    </p>
+
+    <p>
+        Ist nun insbesondere <m>r = m</m>, d. h. ersetzt die fragliche Substitution
+        die <m>m</m> von ihr betroffenen unter den herausgegriffenen Buchstaben
+        überhaupt nur durch einander (oder, was ja dasselbe sagt, stellt sie
+        sich als Zusammensetzung einer auf die herausgegriffenen mit einer
+        auf die etwa noch übrigen unter den gegebenen Buchstaben beschränkten
+        <!-- page 123 (PDF 127) -->
+        Substitution dar), so wird die Beziehung <m>2m - r = s</m> zu <m>m = s</m>, und
+        das Bestehen derselben würde somit bedeuten, dass alle <m>s</m> von der
+        Substitution vertauschten Buchstaben zu den herausgegriffenen gehören,
+        dass also die ganze Substitution auf diese letzteren beschränkt wäre.
+        Das ist ja aber durch die Voraussetzung über dieselben ausgeschlossen,
+        wenn die Substitution nicht mit der identischen einerlei (<m>s = 0</m>) sein
+        soll. Von diesem Falle abgesehen, muss demnach unter der gemachten
+        besonderen Annahme (<m>r = m</m>) die Zahl <m>m</m> der Buchstaben, welche die
+        Substitution unter den herausgegriffenen vertauscht, immer so gross
+        sein, dass eine von der identischen verschiedene gerade Substitution
+        von nicht mehr als <m>3 + 3m - r = 3 + 2m</m> Buchstaben in der gegebenen
+        Gruppe auftreten kann. Und daraus folgt ja weiter, wenn
+        diese Gruppe keine derartige Substitution von weniger als <m>u'</m> Buchstaben
+        enthalten soll, dass dann <m>3 + 2m \geq u'</m>, also <m>m \geq \frac{1}{2} u' - \frac{3}{2}</m>
+        sein muss.
+    </p>
+
+    <p>
+        Es besteht somit der Satz:
+    </p>
+
+    <!-- Original: unnumbered theorem (italic statement, no heading; "der Satz"), page 123 -->
+    <theorem xml:id="bochert-1897-thm-satz-u-prime">
+        <statement>
+            <p>
+                Sind irgendwelche Buchstaben und eine auf dieselben beschränkte
+                Substitutionengruppe gegeben, in der sich keine von der identischen verschiedene
+                gerade Substitution von weniger als <m>u'</m> Buchstaben findet; ist
+                dann aus den gegebenen Buchstaben eine Zusammenstellung herausgegriffen,
+                auf die keine Substitution der gegebenen Gruppe ausser der
+                identischen beschränkt, und die überdies in keiner andern Zusammenstellung
+                derselben Eigenschaft aus diesen Buchstaben vollständig enthalten
+                ist: so muss jede in der Gruppe vorkommende von der identischen
+                verschiedene Substitution, welche die herausgegriffenen Buchstaben höchstens
+                unter einander versetzt, auch mindestens <m>\frac{1}{2} u' - \frac{3}{2}</m> derselben wirklich
+                vertauschen.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Bedeutung hat dieser Satz offenbar nur, wenn <m>\frac{1}{2} u' - \frac{3}{2} > 0</m>, d. h.
+        <m>u' > 3</m> gesetzt werden darf; und das ist ja der Fall, wenn die gegebene
+        Gruppe keinen Cyklus dritter Ordnung enthält, die einzige gerade
+        Substitutionsart von nicht mehr als 3 Buchstaben ausser der identischen.
+        Dann ergiebt sich aus ihm zugleich, dass unter seinen Voraussetzungen
+        auch auf die nicht herausgegriffenen der gegebenen Buchstaben keine
+        von der identischen verschiedene Substitution der gegebenen Gruppe
+        beschränkt ist. Denn eine solche Substitution würde ja von den
+        herausgegriffenen Buchstaben gar keinen vertauschen, also weniger als
+        <m>\frac{1}{2} u' - \frac{3}{2}</m>, wenn <m>u' > 3</m>, obwohl auch von ihr diese Buchstaben höchstens
+        unter einander, weil eben gar nicht, versetzt würden. Und da man
+        auch 0 und 1 als besondere Fälle der Buchstabenzahl einer Zusammenstellung
+        betrachten kann, in denen es ja dann überhaupt keine auf
+        dieselbe beschränkte Substitution ausser der identischen giebt; da also
+        <!-- page 124 (PDF 128) -->
+        eine Zusammenstellung von der im Satze vorausgesetzten Art immer
+        möglich ist, so hat man noch als Folge desselben:
+    </p>
+
+    <!-- Original: (5), printed at the left margin before the italic statement -->
+    <corollary xml:id="bochert-1897-cor-5">
+        <title>(5)</title>
+        <statement>
+            <p>
+                Ist <m>u' > 3</m>, und enthält eine auf gegebene Buchstaben beschränkte
+                Gruppe keine gerade Substitution von weniger als <m>u'</m> ausser der identischen,
+                so lassen sich die gegebenen Buchstaben sämmtlich in zwei Zusammenstellungen
+                ohne gemeinsame Buchstaben vertheilen, auf deren keine irgend
+                eine der von der identischen verschiedenen Substitutionen der gegebenen
+                Gruppe beschränkt ist, und von denen die eine durch keine dieser Substitutionen
+                derart nur in sich versetzt wird, dass weniger als <m>\frac{1}{2} u' - \frac{3}{2}</m>
+                ihrer Buchstaben dabei vertauscht werden.
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        Es werde jetzt wieder die Gruppe aller verschiedenen mittels der
+        ursprünglich gegebenen Gruppe ausführbaren Ersetzungen derjenigen
+        <m>n - u_0</m> Buchstaben nur durch einander betrachtet, die von den gegebenen
+        <m>n</m> nach Herausgreifung der ersten Zusammenstellung von <m>u_0</m>
+        noch übrig sind; und es bezeichne <m>u_0'</m> eine untere Grenze für die
+        Buchstabenzahl jeder von der identischen verschiedenen geraden Substitution
+        dieser Gruppe.
+    </p>
+
+    <p>
+        Da nach dem Begriffe derselben, wie schon bemerkt, das Auftreten
+        irgend einer nicht identischen Substitution in ihr das einer
+        ebensolchen Zusammensetzung dieser Substitution mit einer auf die
+        herausgegriffenen <m>u_0</m> Buchstaben beschränkten in der ursprünglichen
+        Gruppe bedeutet, und eine derartige Zusammensetzung weniger als
+        <m>u_0 + u_0'</m> Buchstaben vertauschen würde, wenn die Buchstabenzahl
+        jener ersteren Substitution kleiner als <m>u_0'</m> wäre, so ist die Bedingung,
+        dass keine gerade Substitution von weniger als <m>u_0'</m> Buchstaben ausser
+        der identischen in der betrachteten Gruppe enthalten sein soll, wieder
+        sicher erfüllt, wenn sich unter den von der identischen verschiedenen
+        Substitutionen der ursprünglichen überhaupt keine von weniger als
+        <m>u_0 + u_0'</m> findet. Und zugleich ist ja in der letzteren Voraussetzung
+        auch schon wieder die früher gemachte eingeschlossen, dass unter
+        diesen Substitutionen keine auf die herausgegriffenen <m>u_0</m> Buchstaben
+        beschränkte vorkommen soll.
+    </p>
+
+    <p>
+        Ist nun <m>u_0' > 3</m>, so müssen sich nach <xref ref="bochert-1897-cor-5" text="custom">(5)</xref> die verfügbaren <m>n - u_0</m>
+        Buchstaben in zwei Zusammenstellungen, etwa von <m>x_1</m> und <m>n - u_0 - x_1</m>,
+        so vertheilen lassen, dass auf keine der beiden irgend eine von der
+        identischen verschiedene Substitution der betrachteten, auf die <m>n - u_0</m>
+        Buchstaben bezüglichen Gruppe beschränkt ist, und dass überdies
+        ausser der identischen keine der verschiedenen Versetzungen der einen
+        Zusammenstellung, etwa der von <m>n - u_0 - x_1</m> Buchstaben, nur in sich,
+        die von dieser Gruppe bewirkt werden, und die ja nach <xref ref="bochert-1897-par-2" text="custom">(2)</xref> für sich
+        wieder eine Gruppe bilden, weniger als <m>\frac{1}{2} u_0' - \frac{3}{2}</m> Buchstaben vertauscht.
+    </p>
+
+    <!-- page 125 (PDF 129) -->
+    <p>
+        Dann setzt aber zunächst nach <xref ref="bochert-1897-par-3" text="custom">(3)</xref> jede der beiden Zusammenstellungen
+        mit der vorher herausgegriffenen von <m>u_0</m> Buchstaben eine
+        Reihe von zweien der gesuchten Art zusammen, d. h. also eine solche
+        von Zusammenstellungen ohne gemeinsame Buchstaben aus den gegebenen
+        <m>n</m> mit der Eigenschaft, dass keine von der identischen verschiedene
+        Substitution der gegebenen Gruppe nur Vertauschungen
+        innerhalb dieser Zusammenstellungen bewirkt. Eine Zusammenstellung
+        von <m>x</m> Buchstaben kurz durch <m>(x)</m> angedeutet, giebt dies somit die
+        beiden Paare solcher Art:
+        <md>
+            (u_0),\ (x_1) \quad \text{und} \quad (u_0),\ (n - u_0 - x_1).
+        </md>
+    </p>
+
+    <p>
+        Und ist ferner auch noch <m>\frac{1}{2} u_0' - \frac{3}{2} > 3</m>, so kann auf die Buchstaben
+        der Zusammenstellung <m>(n - u_0 - x_1)</m> und die vorerwähnte,
+        darauf bezügliche Gruppe, für die eben <m>\frac{1}{2} u_0' - \frac{3}{2}</m> an die Stelle von <m>u_0'</m>
+        tritt, wieder in der nämlichen Weise der Satz <xref ref="bochert-1897-cor-5" text="custom">(5)</xref> angewendet werden,
+        wie soeben auf alle zuerst betrachteten <m>n - u_0</m> Buchstaben und die
+        Gruppe in denselben. Dadurch zerlegen sich diese <m>n - u_0 - x_1</m> Buchstaben,
+        die ja mit denjenigen einerlei sind, welche das vorher erhaltene
+        Paar <m>(u_0), (x_1)</m> von den gegebenen <m>n</m> übrig lässt, in zwei neue Zusammenstellungen
+        <m>(x_2)</m> und <m>(n - u_0 - x_1 - x_2)</m>, deren jede wieder nach <xref ref="bochert-1897-par-3" text="custom">(3)</xref>
+        mit <m>(u_0), (x_1)</m> eine Reihe der verlangten Art bildet; so dass man dann
+        statt dieses Paares die beiden dreigliedrigen Reihen hat:
+        <md>
+            (u_0),\ (x_1),\ (x_2) \quad \text{und} \quad (u_0),\ (x_1),\ (n - u_0 - x_1 - x_2).
+        </md>
+        Und zugleich lässt sich die Zerlegung auch wieder so ausführen, dass
+        man in derselben Weise fortfahrend unter der neuen Voraussetzung:
+        <md>
+            \frac{1}{2}\left(\frac{1}{2} u_0' - \frac{3}{2}\right) - \frac{3}{2} \quad \text{d. h.} \quad \frac{1}{2^2} u_0' - \frac{1}{2^2} 3 - \frac{1}{2} 3 > 3
+        </md>
+        die eine dieser dreigliedrigen Reihen, <m>(u_0), (x_1), (x_2)</m>, in die beiden
+        viergliedrigen der gleichen Art erweitern kann:
+        <md>
+            (u_0),\ (x_1),\ (x_2),\ (x_3) \quad \text{und} \quad (u_0),\ (x_1),\ (x_2),\ (n - u_0 - x_1 - x_2 - x_3);
+        </md>
+        ferner, wenn auch noch
+        <md>
+            \frac{1}{2}\left(\frac{1}{2^2} u_0' - \frac{1}{2^2} 3 - \frac{1}{2} 3\right) - \frac{3}{2} \quad \text{d. h.} \quad \frac{1}{2^3} u_0' - \frac{1}{2^3} 3 - \frac{1}{2^2} 3 - \frac{1}{2} 3 > 3
+        </md>
+        ist, die viergliedrige <m>(u_0), (x_1), (x_2), (x_3)</m> in die fünfgliedrigen:
+        <md>
+            (u_0),\ (x_1),\ (x_2),\ (x_3),\ (x_4)
+        </md>
+        und
+        <md>
+            (u_0),\ (x_1),\ (x_2),\ (x_3),\ (n - u_0 - x_1 - x_2 - x_3 - x_4),
+        </md>
+        u. s. w.
+    </p>
+
+    <!-- page 126 (PDF 130) -->
+    <p>
+        Ueberhaupt also, da die hierbei nach einander auftretenden Bedingungen
+        sämmtlich in der jeweiligen letzten enthalten sind und in
+        die übereinstimmende Gestalt gebracht werden können:
+        <!-- The exponent in the first line is worn; it reads as 1, as the run 2^1, 2^2, 2^3 requires. -->
+        <md>
+            <mrow>u_0' \amp > 3(2^1 - 1) \amp\amp (\text{aus } u_0' > 3),</mrow>
+            <mrow>u_0' \amp > 3(2^2 - 1) \amp\amp \left(\text{aus } \frac{1}{2} u_0' - \frac{3}{2} > 3 \text{ oder } u_0' > 2 \cdot 3 + 3\right),</mrow>
+            <mrow>u_0' \amp > 3(2^3 - 1) \amp\amp \left(\text{aus } \frac{1}{2^2} u_0' - \frac{1}{2^2} 3 - \frac{1}{2} 3 > 3 \text{ oder } u_0' > 2^2 \cdot 3 + 2 \cdot 3 + 3\right)</mrow>
+            <mrow>\amp \amp\amp \text{u. s. f.,}</mrow>
+        </md>
+        ergeben sich, mit <m>h</m> irgend eine positive ganze Zahl bezeichnet, unter
+        der Voraussetzung:
+        <md>
+            u_0' > 3(2^h - 1)
+        </md>
+        die <m>h + 1</m> Zusammenstellungsreihen der gesuchten Art:
+        <md>
+            <mrow>\amp (u_0),\ (n - u_0 - x_1),</mrow>
+            <mrow>\amp (u_0),\ (x_1),\ (n - u_0 - x_1 - x_2),</mrow>
+            <mrow>\amp (u_0),\ (x_1),\ (x_2),\ (n - u_0 - x_1 - x_2 - x_3),</mrow>
+            <mrow>\amp \qquad \vdots</mrow>
+            <mrow>\amp (u_0),\ (x_1),\ (x_2), \ldots (x_{h-1}),\ (n - u_0 - x_1 - x_2 - \cdots - x_h),</mrow>
+            <mrow>\amp (u_0),\ (x_1),\ (x_2), \ldots (x_{h-1}),\ (x_h).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Für keine dieser aus den gegebenen <m>n</m> Buchstaben entnommenen
+        Reihen kann also dann, wie gesagt, irgend eine von der identischen
+        verschiedene Substitution, die sich auf Vertauschungen innerhalb der
+        einzelnen die Reihe bildenden, keinen Buchstaben mit einander gemein
+        habenden Zusammenstellungen beschränkt, der gegebenen Gruppe
+        angehören, oder, was dasselbe sagt, eine Function ungeändert lassen,
+        die diese Gruppe in den gegebenen <m>n</m> Buchstaben zur Gesammtheit
+        der zugelassenen Substitutionen hat. Und so erhält man bei dem, was
+        vorher über <m>u_0'</m> festgestellt worden ist, nach <xref ref="bochert-1897-par-1" text="custom">(1)</xref> den Satz:
+    </p>
+
+    <!-- Original: V. (italic statement, numeral at its head) -->
+    <theorem xml:id="bochert-1897-thm-V">
+        <title>V</title>
+        <statement>
+            <p>
+                Wird eine Function in <m>n</m> Buchstaben durch jede Substitution
+                von nicht mehr als <m>u_0 + 3(2^h - 1)</m> ausser der identischen geändert,
+                unter <m>u_0</m> und <m>h</m> ganze Zahlen verstanden, von denen die erste <m>\leq n</m> und
+                <m>\geq 0</m>, die zweite <m>> 0</m> ist; oder finden sich auch nur solche <m>u_0</m> unter den
+                gegebenen <m>n</m> Buchstaben, dass die Function keine auf die letzteren beschränkte,
+                von der identischen verschiedene Substitution zulässt, welche
+                die <m>u_0</m> höchstens unter einander vertauscht und die übrigen <m>n - u_0</m> der
+                gegebenen <m>n</m> gar nicht oder nur in einer geraden Substitution von nicht
+                mehr als <m>3(2^h - 1)</m> Buchstaben: so giebt es <m>h</m> ganze Zahlen <m>x_1, x_2, \ldots x_h</m>,
+                jede <m>\geq 0</m> und zusammen nicht grösser als <m>n - u_0</m>, der Art, dass für
+                die Werthezahl<!-- A hairline bar is printed above this word; a mark of the print, not transcribed. --> der Function in den <m>n</m> Buchstaben jede der <m>h + 1</m>
+                unteren Grenzen besteht (<m>0! = 1</m>):
+                <!-- page 127 (PDF 131) -->
+                <md>
+                    <mrow>\amp u_0!\ (n - u_0 - x_1)!,</mrow>
+                    <mrow>\amp u_0!\ x_1!\ (n - u_0 - x_1 - x_2)!,</mrow>
+                    <mrow>\amp u_0!\ x_1!\ x_2!\ (n - u_0 - x_1 - x_2 - x_3)!,</mrow>
+                    <mrow>\amp \qquad \vdots</mrow>
+                    <mrow>\amp u_0!\ x_1!\ x_2! \ldots x_{h-1}!\ (n - u_0 - x_1 - x_2 - \cdots - x_h)!,</mrow>
+                    <mrow>\amp u_0!\ x_1!\ x_2! \ldots x_{h-1}!\ x_h!.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Bestimmtere Schlüsse lassen sich aus diesem Ergebnisse mit Hülfe
+        der folgenden einfachen Bemerkungen ziehen.
+    </p>
+
+    <p>
+        So lange der absolute Unterschied der beiden ganzen, nicht
+        negativen Zahlen <m>z_1</m> und <m>z_2</m> grösser als 1 ist, lässt sich der Werth des
+        Factoriellenproductes <m>z_1!\, z_2!</m> ohne Aenderung der Grundzahlensumme
+        <m>z_1 + z_2</m> verkleinern, indem man gleichzeitig die kleinere um 1 vergrössert,
+        die grössere um 1 verkleinert (also den Unterschied verringert):
+    </p>
+
+    <p>
+        Denn ist <m>z_1 - z_2 > 1</m> und <m>z_2 \geq 0</m>, also <m>z_1 > z_2 + 1 > 0</m>, so ist ja
+        <m>(z_1 - 1)!\, (z_2 + 1)! \lt z_1!\, z_2!</m>, weil <m>= z_1!\, z_2!\, \frac{z_2 + 1}{z_1}</m>.
+    </p>
+
+    <p>
+        Daraus folgt offenbar, dass allgemein der kleinste Werth, den
+        das Factoriellenproduct <m>z_1!\, z_2! \ldots z_k!</m> durch Aenderung seiner ganzen,
+        nicht negativen Grundzahlen <m>z_1, z_2, \ldots z_k</m> bei gleichbleibender Summe <m>s</m>
+        und Anzahl <m>k</m> derselben erlangen kann, nur für solche Werthe dieser
+        Grundzahlen eintritt, von denen keine zwei sich um mehr als 1
+        unterscheiden.
+    </p>
+
+    <p>
+        In diesem Falle können aber unter den <m>k</m> Zahlen <m>z_1, z_2, \ldots z_k</m>,
+        wenn <m>z</m> die geringste unter denselben vorkommende Grösse bezeichnet,
+        ausser solchen dieser Grösse höchstens noch welche auftreten, die
+        <m>= z + 1</m> sind. Ist also dann <m>k'</m> die Anzahl der letzteren, so sind alle
+        übrigen <m>k - k'</m> von der Grösse <m>z</m>, mithin
+        <md>
+            s = k'(z + 1) + (k - k')z = kz + k',
+        </md>
+        und da nach dem eben Gesagten <m>k' \lt k</m> ist,
+        <md>
+            z = \left[\frac{1}{k} s\right], \quad \text{weil } = \frac{1}{k} s - \frac{k'}{k}, \quad \text{und } k' = s - k\left[\frac{1}{k} s\right],
+        </md>
+        unter <m>[q]</m> wie immer die grösste ganze Zahl <m>\leq q</m> verstanden. <m>z</m> und <m>k'</m>
+        sind hiernach durch <m>s</m> und <m>k</m> eindeutig bestimmt und damit auch der
+        entsprechende Werth des Factoriellenproductes
+        <md>
+            (z + 1)!^{k'}\, z!^{k - k'} = \left(\left[\frac{1}{k} s\right] + 1\right)!^{\,s - k\left[\frac{1}{k} s\right]} \cdot \left[\frac{1}{k} s\right]!^{\,k\left(\left[\frac{1}{k} s\right] + 1\right) - s}.
+        </md>
+    </p>
+
+    <p>
+        Als allein dafür in Betracht kommend kann folglich dieser Werth,
+        der ja jedenfalls <m>\geq \left[\frac{1}{k} s\right]!^k</m>, weil <m>\geq z!^k</m>, ist, auch nur der fragliche
+        kleinstmögliche von <m>z_1!\, z_2! \ldots z_k!</m> selbst sein.
+    </p>
+
+    <!-- page 128 (PDF 132) -->
+    <p>
+        Und da sich der Werth eines Factoriellenproductes nicht ändert,
+        wenn die Factorielle <m>1! = 1</m> eine beliebige Zahl <m>k_0</m> mal als Factor
+        hinzutritt, während sich dadurch sowohl die Summe als die Anzahl
+        der Grundzahlen um <m>k_0</m> vergrössert, so folgt aus
+        <md>
+            z_1!\, z_2! \ldots z_k! \geq \left[\frac{1}{k} s\right]!^k
+        </md>
+        auch noch:
+        <!-- In the last exponent the first k is broken in the print and looks like an l; read as k, as in the exponent before it. -->
+        <md>
+            z_1!\, z_2! \ldots z_k! \geq \left[\frac{s + k_0}{k + k_0}\right]!^{k + k_0} \geq \left[\frac{s}{k + k_0}\right]!^{k + k_0}
+        </md>
+        (weil eben <m>= z_1!\, z_2! \ldots z_k!\, (1!)^{k_0}</m>), mit <m>s</m> immer <m>z_1 + z_2 + \cdots + z_k</m>
+        bezeichnet.
+    </p>
+
+    <p>
+        Also, wenn noch <m>k_1</m> für <m>k + k_0</m> gesetzt wird, so dass nun <m>k_1</m> irgend
+        eine ganze Zahl <m>\geq k</m> bedeutet:
+    </p>
+
+    <!-- Original: (6), printed at the left margin before the italic statement -->
+    <theorem xml:id="bochert-1897-thm-6">
+        <title>(6)</title>
+        <statement>
+            <p>
+                Sind <m>z_1, z_2, \ldots z_k</m> irgend <m>k</m> ganze, nicht negative Zahlen, <m>s</m> die
+                Summe derselben und <m>k_1</m> eine beliebige ganze Zahl <m>\geq k</m>, so ist das
+                Factoriellenproduct
+                <md>
+                    <mrow>z_1!\, z_2! \ldots z_k! \geq \left[\frac{1}{k_1} s\right]!^{k_1}</mrow>
+                    <mrow>\left(\text{und } \geq \left(\left[\frac{1}{k} s\right] + 1\right)!^{\,s - k\left[\frac{1}{k} s\right]} \cdot \left[\frac{1}{k} s\right]!^{\,k\left(\left[\frac{1}{k} s\right] + 1\right) - s}\right)</mrow>
+                </md>
+                (<m>[q]</m> die grösste ganze Zahl <m>\leq q</m>, und <m>0! = 1</m>).
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Um dies zur Entfernung der Unbekannten <m>x_1, x_2, \ldots x_h</m> in den
+        <m>h + 1</m> Factoriellenproducten benützen zu können, die der Satz <xref ref="bochert-1897-thm-V" text="custom">V</xref> als
+        untere Grenzen für die Werthezahl einer und derselben Function giebt,
+        braucht man diese Grenzen offenbar nur so zu verbinden, dass
+        Factoriellenproducte von bekannten Grundzahlensummen entstehen.
+    </p>
+
+    <p>
+        Nun haben die von <m>x_1, x_2, \ldots x_h</m> abhängigen Theile jener <m>h + 1</m>
+        Producte, also die bei Weglassung von <m>u_0!</m> verbleibenden, bezw. die
+        Grundzahlensummen
+        <md>
+            <mrow>\amp \phantom{{}={}} n - u_0 - x_1,</mrow>
+            <mrow>x_1 + n - u_0 - x_1 - x_2 \amp = n - u_0 - x_2,</mrow>
+            <mrow>x_1 + x_2 + n - u_0 - x_1 - x_2 - x_3 \amp = n - u_0 - x_3,</mrow>
+            <mrow>\amp \phantom{{}={}} \qquad \vdots</mrow>
+            <mrow>x_1 + x_2 + \cdots + x_{h-1} + n - u_0 - x_1 - x_2 - \cdots - x_h \amp = n - u_0 - x_h</mrow>
+        </md>
+        und
+        <md>
+            x_1 + x_2 + \cdots + x_h,
+        </md>
+        die zusammen den von <m>x_1, x_2, \ldots x_h</m> freien Betrag <m>h(n - u_0)</m> geben.
+    </p>
+
+    <p>
+        Ein Factoriellenproduct mit einer von diesen Unbekannten unabhängigen
+        Grundzahlensumme erhält man also einfach dadurch, dass
+        man die betrachteten <m>h + 1</m> Producte aus Satz <xref ref="bochert-1897-thm-V" text="custom">V</xref> sämmtlich mit einander
+        multiplicirt, wobei sich ja die Grundzahlensummen addiren. Das
+        <!-- page 129 (PDF 133) -->
+        Gesammtproduct ist dann als solches von <m>h + 1</m> unteren Grenzen für
+        dieselbe Werthezahl, von denen keine negativ ist, seinerseits eine
+        untere Grenze für die <m>(h + 1)^{\text{te}}</m> Potenz dieser Werthezahl; und man
+        hat somit, wenn die letztere mit <m>v</m> und das Product aller von
+        <m>x_1, x_2, \ldots x_h</m> abhängigen Factoriellen in den multiplicirten <m>h + 1</m>
+        Ausdrücken mit <m>P</m> bezeichnet wird
+        <!-- Original: (7), printed at the left of the display -->
+        <md xml:id="bochert-1897-eq-7">
+            v^{h+1} \geq (u_0!)^{h+1} \cdot P, \tag{7}
+        </md>
+        wo jetzt also nach dem zuvor Gesagten <m>P</m> ein Factoriellenproduct von
+        der Grundzahlensumme <m>h(n - u_0)</m> darstellt.
+    </p>
+
+    <p>
+        Nach <xref ref="bochert-1897-thm-6" text="custom">(6)</xref> ist daher zunächst, wenn <m>k_1</m> irgend eine ganze Zahl bedeutet,
+        die nicht kleiner als die Anzahl der Factoriellen in <m>P</m> ist,
+        <md>
+            P \geq \left[\frac{h(n - u_0)}{k_1}\right]!^{k_1},
+        </md>
+        und also nach <xref ref="bochert-1897-eq-7" text="custom">(7)</xref>:
+        <md>
+            v^{h+1} \geq u_0!^{h+1} \left[\frac{h(n - u_0)}{k_1}\right]!^{k_1},
+        </md>
+        oder, da weder die rechte Seite dieser Beziehung, noch <m>v</m> und <m>h</m>
+        negativ sind,
+        <!-- Original: (8), printed at the left of the display -->
+        <md xml:id="bochert-1897-eq-8">
+            v \geq u_0!\left(\left[\frac{h}{k_1}(n - u_0)\right]!\right)^{\frac{k_1}{h+1}}. \tag{8}
+        </md>
+        Die fragliche Factoriellenzahl ist nun als solche aller von <m>x_1, x_2, \ldots x_h</m>
+        nicht freien Factoriellen in den betrachteten <m>h + 1</m> Producten (<xref ref="bochert-1897-thm-V" text="custom">V.</xref>), die
+        deren bezw. <m>1, 2, \ldots h - 1, h, h</m> enthalten,
+        <md>
+            = 1 + 2 + \cdots + h - 1 + h + h = \frac{1}{2} h(h + 1) + h = \frac{1}{2} h(h + 3),
+        </md>
+        und folglich:
+        <md>
+            k_1 \geq \frac{1}{2} h(h + 3).
+        </md>
+    </p>
+
+    <p>
+        Insbesondere ist demnach, dem kleinsten Werthe von <m>k_1</m> entsprechend,
+        <md>
+            v \geq u_0!\left(\left[\frac{2(n - u_0)}{h + 3}\right]!\right)^{\frac{h(h+3)}{2(h+1)}}.
+        </md>
+    </p>
+
+    <p>
+        Von einfacherer Gestalt, wenn auch im Allgemeinen etwas niedriger,
+        wird indessen die aus <xref ref="bochert-1897-eq-8" text="custom">(8)</xref> folgende untere Grenze von <m>v</m>, wenn für <m>k_1</m>
+        die sowohl durch <m>h</m> als <m>h + 1</m> theilbare Zahl <m>h(h + 1)</m> gesetzt wird;
+        was ja gestattet ist, da <m>h(h + 1)</m><!-- A speck stands between "+" and "1" here; not a sign. --> nicht nur wie <m>h</m> selbst eine ganze Zahl,
+        sondern auch keinesfalls <m>\lt \frac{1}{2} h(h + 3)</m> ist. Es ergiebt sich dadurch:
+        <md>
+            v \geq u_0!\, \left(\left[\frac{n - u_0}{h + 1}\right]!\right)^h.
+        </md>
+    </p>
+
+    <p>
+        Man kann aber die Factoriellen in <m>P</m> (s. <xref ref="bochert-1897-eq-7" text="custom">(7)</xref>) auch zu kleineren
+        <!-- page 130 (PDF 134) -->
+        Gruppen von bekannten Grundzahlensummen zusammenfassen, nämlich,
+        wie man sofort sieht, wenn man sie in der durch die ursprünglichen
+        <m>h + 1</m> Producte (<xref ref="bochert-1897-thm-V" text="custom">V.</xref>) gegebenen Ordnung auf einander folgen lässt, in
+        der Art:
+        <md>
+            <mrow>P \amp = (n - u_0 - x_1)!\, x_1!</mrow>
+            <mrow>\amp \times (n - u_0 - x_1 - x_2)!\, x_1!\, x_2!</mrow>
+            <mrow>\amp \times (n - u_0 - x_1 - x_2 - x_3)!\, x_1!\, x_2!\, x_3!</mrow>
+            <mrow>\amp \qquad \vdots</mrow>
+            <mrow>\amp \times (n - u_0 - x_1 - x_2 - \cdots - x_h)!\ x_1!\, x_2! \ldots x_h!;</mrow>
+        </md>
+        wobei also <m>h</m> Theilproducte mit der jedesmal gleichen Grundzahlensumme
+        <m>n - u_0</m> und den bezüglichen Factoriellenzahlen <m>2, 3, 4, \ldots h + 1</m>
+        entstehen. Indem man auf jedes einzelne dieser Theilproducte den
+        Satz <xref ref="bochert-1897-thm-6" text="custom">(6)</xref> anwendet, und dabei <m>k_1</m> jedesmal der Factoriellenzahl selbst
+        gleich wählt, erhält man:
+        <md>
+            P \geq \left[\frac{n - u_0}{2}\right]!^2 \left[\frac{n - u_0}{3}\right]!^3 \cdots \left[\frac{n - u_0}{h + 1}\right]!^{h+1}
+        </md>
+        und damit nach <xref ref="bochert-1897-eq-7" text="custom">(7)</xref>:
+        <!-- The last factor is closed with a round parenthesis after an opening square bracket, as printed. -->
+        <md>
+            v^{h+1} \geq u_0!^{h+1} \left[\frac{n - u_0}{2}\right]!^2 \left[\frac{n - u_0}{3}\right]!^3 \cdots \left[\frac{n - u_0}{h + 1}\right)!^{h+1},
+        </md>
+        eine Beziehung, die noch etwas höhere untere Grenzen für <m>v</m> giebt,
+        als die vorher gefundenen.
+    </p>
+
+    <p>
+        Man hat demnach schliesslich das Ergebniss:
+    </p>
+
+    <!-- Original: V₁. (italic statement, numeral at its head) -->
+    <theorem xml:id="bochert-1897-thm-V1">
+        <title>V<m>{}_1</m></title>
+        <statement>
+            <p>
+                Unter den Voraussetzungen des Satzes <xref ref="bochert-1897-thm-V" text="custom">V</xref> (insbesondere also,
+                wenn eine Function in <m>n</m> Buchstaben durch jede von der identischen
+                verschiedene Substitution von nicht mehr als <m>u_0 + 3(2^h - 1)</m> Buchstaben
+                geändert wird, unter <m>u_0</m> und <m>h</m> ganze, den Bedingungen <m>0 \leq u_0 \leq n</m>
+                und <m>h > 0</m> genügende Zahlen verstanden) gelten für die Werthezahl <m>v</m>
+                der Function in den <m>n</m> Buchstaben die Beziehungen:
+                <md>
+                    v \geq u_0!\, \left(\left[\frac{n - u_0}{h + 1}\right]!\right)^h,
+                </md>
+                und
+                <md>
+                    v^{h+1} \geq u_0!^{h+1} \left[\frac{n - u_0}{2}\right]!^2 \left[\frac{n - u_0}{3}\right]!^3 \cdots \left[\frac{n - u_0}{h + 1}\right]!^{h+1}.
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Und durch <m>u_0 = 0</m> (s. <xref ref="bochert-1897-thm-V" text="custom">V.</xref>):
+    </p>
+
+    <!-- Original: V₂. (italic statement, numeral at its head) -->
+    <theorem xml:id="bochert-1897-thm-V2">
+        <title>V<m>{}_2</m></title>
+        <statement>
+            <p>
+                Wird eine Function in <m>n</m> Buchstaben durch jede von der
+                identischen verschiedene gerade Substitution geändert, die nicht mehr als
+                <m>3(2^h - 1)</m> vertauscht, unter <m>h</m> eine positive ganze Zahl verstanden, so
+                ist, wenn <m>v</m> die Werthezahl der Function in den <m>n</m> Buchstaben bezeichnet,
+                und <m>[q]</m> die grösste ganze Zahl <m>\leq q</m>,
+                <!-- In the first inequality the exponent h stands before the "!", as printed. -->
+                <md>
+                    v \geq \left[\frac{n}{h + 1}\right]^h!, \quad \text{und} \quad v^{h+1} \geq \left[\frac{n}{2}\right]!^2 \left[\frac{n}{3}\right]!^3 \cdots \left[\frac{n}{h + 1}\right]!^{h+1}.
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- page 131 (PDF 135) -->
+    <p>
+        Hiernach ist die Werthezahl <m>v</m> einer Function von <m>n</m> Buchstaben
+        z. B.
+        <md>
+            \geq \left[\frac{n}{3}\right]!^2, \quad \text{und} \quad v^3 \geq \left[\frac{n}{2}\right]!^2 \left[\frac{n}{3}\right]!^3,
+        </md>
+        wenn die Function durch jede von der identischen verschiedene gerade
+        Substitution von nicht mehr als <m>3(2^2 - 1) = 9</m> Buchstaben geändert
+        wird (<m>h = 2</m>);
+        <md>
+            \geq \left[\frac{n}{4}\right]!^3, \quad \text{und} \quad v^4 \geq \left[\frac{n}{2}\right]!^2 \left[\frac{n}{3}\right]!^3 \left[\frac{n}{4}\right]!^4,
+        </md>
+        wenn durch jede solche von nicht mehr als <m>3(2^3 - 1) = 21</m> Buchstaben
+        (<m>h = 3</m>), u. s. w.
+    </p>
+
+    <p>
+        Allgemein: Es lasse eine Function von <m>n</m> Buchstaben keine von
+        der identischen verschiedene gerade Substitution zu, die nicht mehr
+        als <m>u_1'</m> Buchstaben vertauscht. Dann wird sie sicher durch jede solche
+        Substitution von nicht mehr als <m>3(2^h - 1)</m> geändert, wenn <m>3(2^h - 1) \leq u_1'</m>
+        ist, d. h. <m>2^h \leq \frac{1}{3} u_1' + 1</m>. Und der grösste unter den ganzzahligen Werthen
+        von <m>h</m>, die dieser Bedingung entsprechen, wenn auch nicht im Allgemeinen
+        derjenige unter ihnen, durch den die Werthezahlgrenzen in
+        <xref ref="bochert-1897-thm-V2" text="custom">V<m>{}_2</m></xref> ganz die grösste Höhe erlangen, ist, <m>u_1' \geq 0</m> vorausgesetzt,
+        <md>
+            h = \left[\log_2\left(\frac{1}{3} u_1' + 1\right)\right],
+        </md>
+        wenn <m>\log_2</m> den nach 2 als Grundzahl zu nehmenden Logarithmus bedeutet.
+        Verbindet man dies mit <xref ref="bochert-1897-thm-V2" text="custom">V<m>{}_2</m></xref>, so ergiebt sich als eine Folgerung
+        dieses Satzes, da die Grenze <m>\left[\frac{n}{h + 1}\right]!^h</m> offenbar auch noch für <m>h = 0</m>
+        besteht, wenn auch dann ohne Belang, und <m>\left[\log_2\left(\frac{1}{3} u_1' + 1\right)\right] \geq 0</m> ist,
+        sobald dasselbe von <m>u_1'</m> gilt, ferner <m>> 0</m><!-- The ">" has a speck at its lower end; read as ">". -->, sobald <m>u_1' \geq 3</m>:
+    </p>
+
+    <!-- Original: V₃. (italic statement, numeral at its head) -->
+    <theorem xml:id="bochert-1897-thm-V3">
+        <title>V<m>{}_3</m></title>
+        <statement>
+            <p>
+                Wird eine Function<!-- An ink blot stands before "Function"; not a sign. --> von <m>n</m> Buchstaben durch jede gerade
+                Substitution von nicht mehr als <m>u_1'</m>, ausser der identischen, geändert, so
+                ist, unter <m>v</m> ihre Werthezahl verstanden, unter <m>\log_2</m> den (reellen) Logarithmus
+                nach der Grundzahl 2, und unter <m>[q]</m> die grösste ganze Zahl <m>\leq q</m>,<!-- Here the sign is printed as an ordinary "less than or equal" with the bar below. -->
+                <md>
+                    v \geq \left[\frac{n}{\left[\log_2\left(\frac{1}{3} u_1' + 1\right)\right] + 1}\right]!^{\left[\log_2\left(\frac{1}{3} u_1' + 1\right)\right]}, \quad \text{wenn } u_1' \geq 0,
+                </md>
+                und
+                <md>
+                    <mrow>v^{\left[\log_2\left(\frac{1}{3} u_1' + 1\right)\right] + 1} \geq \left[\frac{n}{2}\right]!^2 \left[\frac{n}{3}\right]!^3 \cdots</mrow>
+                    <mrow>\qquad \cdots \left[\frac{n}{\left[\log_2\left(\frac{1}{3} u_1' + 1\right)\right] + 1}\right]!^{\left[\log_2\left(\frac{1}{3} u_1' + 1\right)\right] + 1}</mrow>
+                </md>
+                <!-- The second inequality is printed on one line; it is broken here into two so that it fits the page. -->
+                wenn
+                <md>
+                    u_1' \geq 3.
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- A short horizontal rule is printed here, centred (page 131, PDF 135). -->
+
+    <!-- page 132 (PDF 136) -->
+    <p>
+        Eine Anwendung hiervon lässt sich z. B. mit Benützung des in
+        der <xref ref="bochert-1897-2" text="custom">folgenden Untersuchung über die Classe der transitiven Gruppen</xref><!-- XREF: bochert-1897-2, probably its theorem that every non-identical substitution of a more than simply transitive group of degree n not containing the alternating group moves more than n/3 - sqrt(n) letters --><!-- A speck between "Classe" and "der"; not a hyphen. -->
+        nachgewiesenen Satzes machen, dass jede von der identischen verschiedene
+        Substitution einer mehr als einfach transitiven Gruppe von
+        <m>n</m> Buchstaben, welche die alternirende ihres Grades nicht enthält, mehr
+        als <m>\frac{1}{3} n - \sqrt{n}</m> Buchstaben vertauscht. Dieser Satz besagt, auf Functionen
+        übertragen, offenbar, dass eine mehr als einfach transitive und
+        dabei mehr als zweiwerthige Function von <m>n</m> Buchstaben durch jede
+        Substitution von nicht mehr als <m>\frac{1}{3} n - \sqrt{n}</m>, ausser der identischen, geändert
+        wird. Es kann demnach in diesem Falle <m>u_1' = \frac{1}{3} n - \sqrt{n}</m> gesetzt
+        werden, und damit ergiebt sich aus <xref ref="bochert-1897-thm-V3" text="custom">V<m>{}_3</m></xref>, dass unter der Voraussetzung
+        <m>\frac{1}{3} n - \sqrt{n} \geq 0</m>, d. h. <m>n \geq 9</m>, keine solche Function weniger als
+        <md>
+            \left[\frac{n}{\left[\log_2\left(\frac{1}{9} n - \frac{1}{3}\sqrt{n} + 1\right)\right] + 1}\right]!^{\left[\log_2\left(\frac{1}{9} n - \frac{1}{3}\sqrt{n} + 1\right)\right]}
+        </md>
+        verschiedene Werthe haben kann.
+    </p>
+
+    <p>
+        (Im Uebrigen besteht ja daneben, was für die kleineren Werthe
+        von <m>n</m> in Betracht kommt, für jede derartige Function, als solche, die
+        keinen Cyklus dritter Ordnung zulässt, schon auf Grund des Satzes <xref ref="bochert-1897-par-4" text="custom">(4)</xref>
+        auch die untere Werthezahlgrenze <m>\left(n - \left[\frac{1}{2} n\right]\right)!</m>. Aus dem gleichen
+        Grunde, und im Falle <m>n = 3</m> als selbstverständliche Folge aus der Art
+        der Function, gilt die letztere Grenze auch noch für diejenigen einfach
+        transitiven Functionen von <m>n</m> Buchstaben, deren Gruppe primitiv ist.)
+    </p>
+
+    <!-- A short horizontal rule closes the article (page 132, PDF 136). -->
 </chapter>
