@@ -1,0 +1,31 @@
+entry: beke-1897
+decisions:
+  - pdf_page: 577
+    where: "§ 1, first paragraph, '(also als Function von x)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the word looks like 'aiso': the l is broken type, with only a short stroke and a dot left. The reading 'also' is kept, and a comment now records what the page shows."
+  - pdf_page: 579
+    where: "§ 2, 'Differentialfunction' (also PDF 581)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page plainly prints 'Differentialfunction'. 'Differentialfunetion' is the OCR misreading c as e."
+  - pdf_page: 580
+    where: "§ 3, display (10), last argument of A_{iϱ}"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The subscript is the bold x/ϰ shape. Latin x is ruled out because x is the independent variable. The count of parameters is k either way. The file already writes \\varkappa as the conventions' context rule directs, with a comment flagging it."
+  - pdf_page: 583
+    where: "§ 5, unnumbered display 'B_i - B_i = ν_{i1}(A_1 - A_1) + ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page shows the heavy ν, the next letter in the run λ, μ used for the coefficients in (18). The file already reads ν and comments on it."
+summary: "Four findings were checked on the scan. A comment now records the broken l in 'also' (PDF 577). The other three were already right: 'Differentialfunction' is as printed, and the ϰ in (10) and the ν on PDF 583 stand as transcribed, each with its comment. No questions remain."
