@@ -1,0 +1,39 @@
+entry: horn-1897-2
+decisions:
+  - pdf_page: 478
+    where: "whole entry: every ν (sum indices, x^ν, K_ν, A_ν, ω_ν, δ_{μν}, ...)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The index letter is the heavy v-shape with a curved right stroke that conventions.md describes for ν (e.g. PDF 481, display (6)). It stands in Greek company (ω_ν, δ_{μν}) and no Latin v occurs as an index in the entry, so \\nu is right. The book-wide v/ν rule is still open in conventions.md for a person to settle; this entry's reading does not depend on it."
+  - pdf_page: 479
+    where: "whole entry: every ϰ (remainders ϰ_n on PDF 479-487; ϰ_1, ϰ_2, ϰ_ν on PDF 495)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the open kappa (e.g. 'ϰ_n durch Null', PDF 481) is heavier and differently shaped than the italic x in Φ_k(x) just below it. It is also the remainder that goes with K_1 ... K_n. \\varkappa is right, and the introduction comment records this. The book-wide x/ϰ rule is still open in conventions.md for a person to settle."
+  - pdf_page: 493
+    where: "§ 3, last paragraph, 'Riemann'schen Function ζ(s)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed, the glyph is a smooth ζ: a small top hook and one curve, with no notched middle tier. The ξ in footnote **) on PDF 494 and ξ' on PDF 481 both have that tier. Hadamard's ζ(s) here and Riemann's ξ(t) in the footnote are two different functions, and both are printed correctly."
+  - pdf_page: 494
+    where: "§ 3, the quoted theorems of Poincaré and Hadamard"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "Each quotation runs across a display, and the first one closes inside the display ('= 0.“'). PreTeXt's q cannot hold an md, so the quotations cannot be wrapped in q. blockquote is PreTeXt's element for a displayed quotation, and an XML comment records where the printed „ and “ stand."
+  - pdf_page: 499
+    where: "§ 4, display after 'und nach Einsetzung dieser Reihe', the remainder and its limit"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\zeta", "\\xi"]
+    note: "Zoomed, the remainder letter has the notched, three-tiered form of this font's ξ (compare ξ' on PDF 481). It is unlike the smooth ζ of ζ(s) on PDF 493, and the OCR also reads ξ. Changed both occurrences to \\xi_n and added a comment. The letter is a local remainder name, so the mathematics is unaffected."
+summary: "One fix: the remainder on PDF 499 is ξ_n, not ζ_n. The other four findings are rejected: ζ(s) on PDF 493 is correct, the blockquotes are PreTeXt's only way to set quotations that contain displays, and the ν and ϰ readings are confirmed on the page, although the book-wide v/ν and x/ϰ rules in conventions.md are still open for a person to settle."

@@ -985,9 +985,10 @@
                 \frac{1}{x_k'} = \frac{1}{c' + k\pi} (1 + \mu z + \cdots) = t + \mu t z + \cdots
             </md>
             und nach Einsetzung dieser Reihe
+            <!-- The remainder letter (PDF 499) has the notched, three-tiered form of this font's xi (as in xi' on PDF 481), unlike the smooth zeta of zeta(s) on PDF 493. -->
             <md>
                 <mrow>\amp A_0 + \frac{A_1}{x_k'} + \cdots + \frac{A_n}{{x_k'}^n} + \frac{\alpha_n}{{x_k'}^n}</mrow>
-                <mrow>\amp \quad = A_0 + \sum_{(0 \lt p + q \leq n)} C_{pq} t^p z^q + \zeta_n t^n, \qquad \lim_{k = \infty} \zeta_n = 0;</mrow>
+                <mrow>\amp \quad = A_0 + \sum_{(0 \lt p + q \leq n)} C_{pq} t^p z^q + \xi_n t^n, \qquad \lim_{k = \infty} \xi_n = 0;</mrow>
             </md>
             also haben wir eine Entwickelung von der Form
             <md>
