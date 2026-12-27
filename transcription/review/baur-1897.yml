@@ -1,0 +1,38 @@
+entry: baur-1897
+decisions:
+  - pdf_page: 78
+    where: "§ I, determinant before display (2)"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "On the page image the symbol in |r_ik - ϑ_ik y| has the script-theta shape, with an open curl at the top. It differs plainly from the δ_ik and δ_kk on the two lines below. The misprint is kept as printed, with its existing comment. (Checked on the 150 dpi page; ./scan zoom could not be run in this session.)"
+  - pdf_page: 80
+    where: "§ I, opening display, row of u_{s+1}"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints x^{r_s+1-ρ}, with the +1 at exponent level and not in the subscript of r. The transcription had quietly corrected it to r_{s+1}. It is now kept as printed, with a comment."
+  - pdf_page: 84
+    where: "§ IV, footnote **) to display (18)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The index is the same heavy v-shape as the ν of (19), and it is a running index; ν is right. conventions.md's open v/ν rule is left for a book-wide decision."
+  - pdf_page: 85
+    where: "§ IV, display (19)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The index runs ν = 1, 2, ..., n and the shape matches the ν elsewhere in the entry; ν is right."
+  - pdf_page: 85
+    where: "§ IV, the word Discriminanten"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'Discriminanten' with a capital D, three times. It is not OCR damage."
+summary: "One real error was fixed: the misprinted exponent r_s+1-ρ on PDF 80 had been silently corrected and is now kept as printed, with a comment. The ϑ/δ finding and the other findings were rejected. The ν readings are confirmed, but conventions.md still lists v/ν as an open rule. Bash was not available, so all checks were made on the 150 dpi page images without zooming."
