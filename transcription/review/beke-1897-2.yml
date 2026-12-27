@@ -1,0 +1,10 @@
+entry: beke-1897-2
+decisions:
+  - pdf_page: 585
+    where: "first paragraph, 'diejenigen Subsitutionen der Gruppe J'"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints the misprint 'Subsitutionen'. The text already kept it as printed but had no comment saying so; I added the XML comment the conventions require. The text itself is unchanged."
+summary: "The single reviewer reported no findings, and my own check of PDF 585–586 against the transcription agrees. The only change is a missing misprint comment on 'Subsitutionen' (PDF 585), now added."
