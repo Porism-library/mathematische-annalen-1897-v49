@@ -1,8 +1,375 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="ahrens-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!-- The article is in German: xml:lang sets PreTeXt's own words (Satz, Korollar) in German. -->
+<chapter xml:id="ahrens-1897" xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 311 (PDF 315) -->
     <title>Ueber das Gleichungssystem einer Kirchhoff'schen galvanischen Stromverzweigung</title>
+    <!-- The running head of the odd pages, "Gleichungssystem einer Kirchhoff'schen Stromverzweigung." -->
+    <shorttitle>Gleichungssystem einer Kirchhoff'schen Stromverzweigung</shorttitle>
+    <!-- Byline as printed: "Von W. Ahrens in Leipzig." -->
     <author>W. Ahrens</author>
-    <p>
-        Not yet transcribed (printed pages 311-324).
-    </p>
+
+    <introduction>
+        <!-- Letter-spaced names (Kirchhoff, Lippich, Listing, Durège, Hierholzer, Cayley, Polignac, Lucas) are typography: plain text. -->
+        <p>
+            Für eine beliebige galvanische Stromverzweigung in lineären Leitern liefern bekanntlich die beiden Kirchhoff'schen Gesetze ein Gleichungssystem, aus dem sich die Stromintensitäten der verschiedenen Drähte des Systems als eindeutige Functionen aller elektromotorischen Kräfte und Widerstände des Systems ergeben. Das Bildungsgesetz der sich so für die Intensitäten ergebenden mathematischen Ausdrücke ist bekanntlich von Kirchhoff<!-- Original: footnote *) --><fn xml:id="ahrens-1897-fn-kirchhoff"><q>Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird</q>, <pubtitle>Poggendorff's Annal.</pubtitle> Bd. 72, 1847, pag. 497 ff.; <pubtitle>Ges. Abhandl.</pubtitle> pag. 22.</fn> vollständig angegeben und zwar gelangt er zu seinen Resultaten im Wesentlichen auf Grund eines physikalischen Postulats, nämlich des folgenden:
+        </p>
+        <p>
+            Es ist einerlei, ob man einen Draht zerschneidet resp. entfernt oder den Widerstand desselben unendlich gross macht.
+        </p>
+        <p>
+            <!-- "nicht": the c is broken on the page. -->
+            Da die ganze Frage jedoch rein mathematischer Natur ist, so dürfte es nicht unangebracht sein, die Kirchhoff'schen Resultate auf rein mathematischem Wege abzuleiten, wobei wir ausgehen von gewissen allgemeinen Betrachtungen, welche überhaupt für jedes <q>Liniensystem</q> gelten und zum Theil implicite auch bei Kirchhoff vorkommen, und diese dann für das Kirchhoff'sche Gleichungssystem verwenden.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="ahrens-1897-section-1">
+        <title/>
+        <p>
+            Als ein <q>Liniensystem</q><!-- Original: footnote **) --><fn xml:id="ahrens-1897-fn-liniensystem">Diese Bezeichnung entnehme ich Lippich, <q>Bemerkungen zu einem Satze aus Riemann's Theorie der Functionen einer veränderlichen complexen Grösse</q>, <pubtitle>Wiener Sitzungsber.</pubtitle> Bd. LXIX, Abth. II, 1874, pag. 91 ff., während Listing, <q>Vorstudien zur Topologie</q> in <pubtitle>Göttinger Studien</pubtitle>, Bd. I, 1847, pag. 867 den Ausdruck <q>Linearcomplexionen</q> gebraucht.</fn> sei definirt eine Mannigfaltigkeit von beliebig geformten Linien im Raume von der Beschaffenheit, dass es möglich ist, von jedem Punkte einer Linie des Systems zu irgend
+            <!-- page 312 (PDF 316) -->
+            einem andern solchen Punkte zu gelangen auf einem Wege, welcher ausschliesslich aus Linien des Systems besteht. Während man im Allgemeinen von einem Punkte in dem System in zwei verschiedenen Richtungen ausgehen kann, sind diejenigen Punkte ausgezeichnet, von denen aus dies nur in einer oder andererseits in 3 resp. mehr Richtungen möglich ist. Diejenigen Punkte, welche man nur in einer Richtung verlassen kann, nennen wir Endpunkte, diejenigen, von welchen man in 3 oder mehr Richtungen ausgehen kann, Kreuzungspunkte. Ein System ohne Endpunkte wollen wir ein <q>geschlossenes</q> nennen. Genetisch können wir ein System offenbar auch definiren als eine Mannigfaltigkeit von Punkten, welche durch beliebig geformte Linien mit einander verbunden sind, so zwar, dass von jedem dieser Punkte mindestens 3 Linien oder aber nur eine ausgehen und man von einem beliebigen Punkte des Systems durch die Linien des Systems zu jedem andern Punkte des Systems gelangen kann. Wir verstehen alsdann unter einer <q>Linie</q> immer nur das Stück von einem Punkte des Systems bis zum nächsten und bezeichnen einen Punkt, in dem <m>n \geqq 3</m> Linien münden, als einen Kreuzungspunkt <m>(n - 2)^{\text{ter}}</m> Ordnung und einen solchen, von dem nur eine Linie ausgeht, als einen Endpunkt. Besteht ein System nun aus <m>e</m> Endpunkten, <m>k_3</m> Kreuzungspunkten erster Ordnung, <m>k_4</m> solchen zweiter Ordnung <m>\ldots k_l</m> von der <m>(l - 2)^{\text{ten}}</m> Ordnung, so ist offenbar die Anzahl <m>n</m> der Linien des Systems gegeben durch die Formel:
+            <!-- Original: (1) -->
+            <!-- The summation letter is printed small at the upper right of the sign, the limits above and below; the comma stands at the end of the numerator. -->
+            <md xml:id="ahrens-1897-eq-1" number="yes">
+                n = \frac{e + \sum_{3}^{l}{}^{i}\, i k_i,}{2}
+            </md>
+            während
+            <!-- Original: (2) -->
+            <md xml:id="ahrens-1897-eq-2" number="yes">
+                m = e + \sum_{3}^{l}{}^{i}\, k_i
+            </md>
+            die Gesammtanzahl der Punkte (End- und Kreuzungspunkte) angiebt.
+        </p>
+        <p>
+            Die Formel <xref ref="ahrens-1897-eq-1" text="custom">(1)</xref> involvirt die bekannte Eigenschaft eines Liniensystems, dass die Anzahl der Endpunkte und der Kreuzungspunkte ungerader Ordnung in einem Liniensystem stets gerade ist<!-- Original: footnote *) --><fn xml:id="ahrens-1897-fn-lippich-98">Lippich, l. c. pag. 98; vgl. a. Durège, <q>Elemente der Theorie der Functionen einer complexen veränderlichen Grösse</q>, Dritte Aufl. 1882, pag. 193.</fn>. Für geschlossene Systeme, mit denen wir es in erster Linie hier zu thun haben, lauten also diese Formeln:
+            <!-- Original: (1ᵃ) and (2ᵃ) -->
+            <md>
+                <mrow xml:id="ahrens-1897-eq-1a">n = \frac{1}{2} \sum_{3}^{l}{}^{i}\, i k_i, \tag{$1^{\mathrm{a}}$}</mrow>
+                <mrow xml:id="ahrens-1897-eq-2a">m = \sum_{3}^{l}{}^{i}\, k_i. \tag{$2^{\mathrm{a}}$}</mrow>
+            </md>
+        </p>
+        <!-- page 313 (PDF 317) -->
+        <p>
+            Sind die Ordnungszahlen der <m>m</m> Punkte des geschlossenen Systems bezw. <m>r_1, r_2 \ldots r_m</m>, wo dann unter diesen <m>r</m> gleiche Zahlen vorkommen können, so ist offenbar:
+            <!-- Original: (1ᵇ) -->
+            <md xml:id="ahrens-1897-eq-1b">
+                n = \sum_{1}^{m}{}^{p}\, \frac{(r_p + 2)}{2} = \frac{1}{2} \sum_{1}^{m}{}^{p}\, r_p + m, \tag{$1^{\mathrm{b}}$}
+            </md>
+            eine Formel, welche unter Umständen bequemer ist als die obige.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="ahrens-1897-section-2">
+        <title/>
+        <p>
+            Geht man von einem Kreuzungspunkte des Systems aus und kehrt, nachdem man mehrere andere Punkte des Systems, jeden jedoch nur einmal, passirt hat, wieder zu dem Ausgangspunkte zurück, so nennt man den so beschriebenen Weg einen geschlossenen Kreis. Besondere Bedeutung besitzen diejenigen geschlossenen Kreise, welche alle Kreuzungspunkte des Systems enthalten. Die Frage nach der Existenz eines solchen lässt sich jedoch noch nicht beantworten, wenn nur die Ordnungszahlen der einzelnen Kreuzungspunkte gegeben sind, sondern hängt vielmehr stets von der inneren Structur des Systems ab<!-- Original: footnote *) --><fn xml:id="ahrens-1897-fn-hierholzer">Die dualistisch verwandte Frage nach der Existenz eines Linienzuges, welcher jede Linie des Systems gerade einmal enthält, ist von C. Hierholzer, <pubtitle>Math. Annal.</pubtitle> Bd. 6 erledigt worden.</fn>. Dasselbe gilt auch hinsichtlich der Anzahl aller geschlossenen Kreise eines Systems, für welche sich aus den Ordnungszahlen der Punkte allgemein nur eine Maximalzahl angeben lässt, worauf wir unten zurückkommen werden.
+        </p>
+        <p>
+            Haben wir nun 2 geschlossene Kreise mit bestimmten Durchlaufungsrichtungen, so wollen wir unter der Composition der beiden diejenige Bahn verstehen, welche sich aus den einzelnen Linien der beiden, jede Linie mit der zugehörigen Durchlaufungsrichtung versehen, ergiebt, wobei eine zweimal und zwar mit entgegengesetzten Richtungen vorkommende Linie als ausgeschieden gilt. Besitzen die beiden ursprünglichen Kreise keine gemeinschaftliche Linie, so besteht die Composition derselben auch nur wieder aus diesen beiden. Besitzen dieselben jedoch eine oder mehrere Linien gemeinsam, so scheiden bei entsprechender Festsetzung der Durchlaufungsrichtungen eine oder mehrere dieser Linien aus und die Composition besteht aus einem oder mehreren von den ursprünglichen verschiedenen, geschlossenen Kreisen, wobei jedoch eine Mehrdeutigkeit möglich ist, insofern als die übrigbleibenden Linien der beiden Kreise auf verschiedene Art zu geschlossenen Kreisen eventuell zusammengesetzt werden können. Hiernach stellen wir folgende Sätze auf:
+        </p>
+        <!-- page 314 (PDF 318) -->
+        <!-- Original: I. -->
+        <theorem xml:id="ahrens-1897-theorem-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Die Composition zweier geschlossener Kreise besteht aus einem oder mehreren geschlossenen Kreisen; ist die Composition nur ein Kreis, so enthält dieser keine der Linien mehr, welche den beiden ursprünglichen Kreisen gemein waren. Die Durchlaufungsrichtungen der beiden ursprünglichen Kreise lassen sich stets so wählen, dass eine bestimmte, ihnen beiden gemeinsame Linie in der Composition nicht mehr vorkommt.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: II. -->
+        <theorem xml:id="ahrens-1897-theorem-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Ergeben zwei Kreise <m>R</m> und <m>S</m> die Composition <m>T</m>, so ist <m>S</m> auch die Composition von <m>R</m> und <m>T</m> und <m>R</m> auch die von <m>T</m> und <m>S</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="ahrens-1897-section-3">
+        <title/>
+        <p>
+            Wenn es möglich ist, durch Fortnahme einer Linie ein Liniensystem so zu verändern, dass man nicht mehr von jedem Punkte des Systems zu jedem andern gelangen kann, so sagen wir: <q>das System zerfällt durch Fortnahme dieser Linie</q> und nennen diese Linie dann eine <q>Brücke</q> des Systems. Wir erhalten durch Fortnahme einer solchen Brücke 2, aber auch nicht mehr getrennte Theile, welche, jedes für sich, wieder Liniensysteme sind; allgemein kann durch Fortnahme von <m>a</m> Linien ein Liniensystem höchstens in <m>a</m> getrennte Theile zerfallen, welche dann, jedes für sich, Liniensysteme sind. Besitzt ein Liniensystem auch nur eine Brücke, so lässt sich in demselben jedenfalls kein alle Punkte des Systems umfassender, geschlossener Kreis angeben. Wir wollen nun, beginnend in einem beliebigen Punkte des Systems, von den von diesem Punkte ausgehenden Linien so viele als möglich entfernen, ohne dass das System zerfällt, d. h. also z. B., wenn von diesem Punkte keine Brücke ausgeht, alle Linien bis auf eine. Alsdann gehen wir längs der übrig bleibenden Linien zu den Nachbarpunkten und machen hier dasselbe u. s. w. Schliesslich wird das System den, wie wir sagen wollen <q>baumförmigen Typus</q><!-- Original: footnote *) --><fn xml:id="ahrens-1897-fn-trees">Diese geometrischen Gebilde sind vor allem behandelt von Cayley, welcher sie <q>Trees</q> nennt (<pubtitle>Phil. Mag.</pubtitle> XIII, 1857; XVIII, 1859; XLVII, 1874 u. <pubtitle>British Association Report</pubtitle> 1875), dann von Polignac (<pubtitle>Bulletin de la société mathématique de France</pubtitle> 1880, wiedergegeben in Lucas, <pubtitle>Récréations mathématiques</pubtitle> t. I. pag. 51), welcher sie mit den Namen <q>ramification, arbre, arborescence</q> belegt. Das Hauptresultat dieser Polignac'schen Arbeit findet sich übrigens schon bei Lippich, l. c. pag. 93.</fn> angenommen haben, d. h. eine Form, bei der das System noch zusammenhängt, so dass man nach wie vor von einem Punkte des Systems zu jedem andern gelangen kann, bei der es aber unmöglich ist, auch nur einen geschlossenen Kreis zu beschreiben. Es ist nun leicht ersichtlich, dass zwischen <m>m</m> Punkten höchstens <m>m - 1</m> Verbindungslinien existiren dürfen, ohne dass eine geschlossene Bahn besteht,
+            <!-- page 315 (PDF 319) -->
+            dass aber in dem Falle des baumförmigen Typus, wo das System eben noch nicht zerfällt, auch gerade diese Maximalzahl erreicht wird, mithin, um diese Form aus dem ursprünglichen System herbeizuführen, <m>n - m + 1</m> Linien fortgenommen werden müssen, eine für das Liniensystem besonders charakteristische Constante, welche wir im Folgenden immer mit <m>\mu</m> bezeichnen wollen und welche nach <xref ref="ahrens-1897-section-1" text="custom">§ 1</xref> <xref ref="ahrens-1897-eq-1b" text="custom">(1<m>^{\mathrm{b}}</m>)</xref> zweckmässig nach der Formel
+            <md>
+                <mrow>\frac{1}{2} \sum_{1}^{m}{}^{p}\, r_p + 1</mrow>
+            </md>
+            berechnet wird.
+        </p>
+        <p>
+            Die Operation der Ueberführung eines beliebigen Liniensystems in den baumförmigen Typus kann natürlich auf sehr viele verschiedene Arten bewerkstelligt werden. Die Grösse <m>\mu</m> jedoch, welche die Anzahl der hierfür zu entfernenden Linien angiebt, ist für jedes System eine bestimmte Constante; <m>\mu</m> solche zusammengehörige Linien, welche die Eigenschaft besitzen, dass nach ihrer Fortnahme das Liniensystem in den baumförmigen Typus übergeht, wollen wir eine <q>Gruppe von <m>\mu</m> Linien</q> nennen.
+        </p>
+        <p>
+            Hiernach sagen wir:
+        </p>
+        <!-- Original: III. -->
+        <theorem xml:id="ahrens-1897-theorem-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    Um ein Liniensystem in den baumförmigen Typus überzuführen, müssen <m>\mu = n - m + 1</m> Linien desselben entfernt werden.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: IV. -->
+        <theorem xml:id="ahrens-1897-theorem-4">
+            <title>IV</title>
+            <statement>
+                <p>
+                    Entfernt man aus einem System <m>\mu</m> Linien, ohne dass dasselbe zerfällt, so liegt der baumförmige Typus vor.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: V. -->
+        <theorem xml:id="ahrens-1897-theorem-5">
+            <title>V</title>
+            <statement>
+                <p>
+                    Jeder geschlossene Kreis eines Liniensystems enthält stets mindestens eine der <m>\mu</m> Linien einer beliebigen Gruppe.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: VI. -->
+        <theorem xml:id="ahrens-1897-theorem-6">
+            <title>VI</title>
+            <statement>
+                <p>
+                    Nimmt man in einem Liniensystem <m>\mu - 1</m> zu einer Gruppe gehörige Linien fort, so bleibt gerade noch ein geschlossener Kreis übrig.
+                </p>
+            </statement>
+        </theorem>
+        <!-- No "Beweis" is printed: the argument is a plain paragraph. -->
+        <p>
+            Wäre nämlich kein geschlossener Kreis mehr vorhanden, so wäre dies ein Widerspruch mit <xref ref="ahrens-1897-theorem-3" text="custom">III</xref>., und blieben noch mehrere geschlossene Kreise übrig, so müssten diese zu gleicher Zeit durch Entfernung der <m>\mu^{\text{ten}}</m> Linie der Gruppe zerstört werden, also jedenfalls diese Linie enthalten. Nach <xref ref="ahrens-1897-theorem-1" text="custom">I</xref>. liesse sich dann aber eine Composition aus 2 dieser geschlossenen Kreise so bilden, dass jene Linie darin nicht vorkäme, und der oder die geschlossenen Kreise dieser Composition würden also nach Fortnahme jener Linie bestehen bleiben, was mit der Definition der Gruppe widerstreitet.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="ahrens-1897-section-4">
+        <title/>
+        <p>
+            <!-- "könuen": the page prints u for the second n (zoomed at 600 dpi). -->
+            Nach <xref ref="ahrens-1897-theorem-6" text="custom">VI</xref>. könuen wir zu jeder Gruppe <m>G_l</m> von <m>\mu</m> Linien <m>l_1, l_2 \ldots l_\mu</m> <m>\mu</m> geschlossene Kreise <m>K_1, K_2 \ldots K_\mu</m> so finden, dass der Kreis <m>K_i</m> von den Linien der Gruppe nur <m>l_i</m> enthält, indem wir eben in dem
+            <!-- page 316 (PDF 320) -->
+            ursprünglichen Liniensystem die Linien <m>l_1, l_2 \ldots l_{i-1}, l_{i+1} \ldots l_\mu</m> entfernen und den einzigen dann übrig bleibenden geschlossenen Kreis aufsuchen. Haben wir nun irgend einen geschlossenen Kreis <m>K</m> des Liniensystems, so enthält dieser nach <xref ref="ahrens-1897-theorem-5" text="custom">V</xref>. wenigstens eine Linie der Gruppe <m>G_l</m>, etwa <m>l_1</m>. Alsdann können wir aus <m>K</m> und <m>K_1</m> eine Composition <m>K'</m> derart bilden (vergl. <xref ref="ahrens-1897-theorem-1" text="custom">I</xref>.), dass in dieser Composition <m>l_1</m> nicht mehr vorkommt. Da <m>K_1</m> von den Linien der Gruppe nur <m>l_1</m> enthält, so enthält also <m>K'</m> von den Linien dieser Gruppe nur die in <m>K</m> bereits vorkommenden ausser <m>l_1</m>. Umgekehrt lässt sich nach <xref ref="ahrens-1897-theorem-2" text="custom">II</xref>. aus <m>K'</m> und <m>K_1</m> auch <m>K</m> durch Composition erhalten. <m>K'</m>, welches jedenfalls <m>l_1</m> nicht enthält, enthalte nun noch <m>l_2</m>. Alsdann bilden wir diejenige Composition <m>K''</m> von <m>K'</m> und <m>K_2</m>, welche <m>l_2</m> nicht mehr, also nur noch die in <m>K</m> vorkommenden Linien der Gruppe ausser <m>l_1</m> und <m>l_2</m> enthält. Da sich nun <m>K'</m> umgekehrt durch Composition aus <m>K_2</m> und <m>K''</m> erhalten lässt, so lässt sich <m>K</m> durch Composition aus <m>K_1</m>, <m>K_2</m> uud <m>K''</m> erhalten. In derselben Weise geht dies fort, und wir erhalten schliesslich das Resultat, dass sich <m>K</m> durch Composition herstellen lässt aus <m>K_1, K_2 \ldots</m> und einem Kreis <m>\overline{K}</m>, welcher nur noch eine Linie der Gruppe enthält. Dann muss aber <m>\overline{K}</m> mit einem der Kreise <m>K_1, K_2 \ldots, K_\mu</m> identisch sein, denn wenn <m>\overline{K}</m> von der Gruppe nur noch <m>l_i</m> enthält, so lässt sich aus <m>\overline{K}</m> und <m>K_i</m> nach <xref ref="ahrens-1897-theorem-1" text="custom">I</xref>. eine Composition bilden, welche <m>l_i</m> nicht mehr, also überhaupt keine Linie der Gruppe mehr enthält, was nach <xref ref="ahrens-1897-theorem-5" text="custom">V</xref>. unmöglich ist; es muss daher <m>\overline{K}</m> mit <m>K_i</m> identisch sein, d. h. jeder geschlossene Kreis <m>K</m> lässt sich durch Composition jedenfalls aus den <m>K_1, K_2 \ldots K_\mu</m> herstellen. Ein solches System von <m>\mu</m> Kreisen, welche die Eigenschaft haben, dass sich jeder geschlossene Kreis durch Composition aus ihnen herstellen lässt, wollen wir ein <q>Fundamentalsystem von Kreisen</q> nennen und zwar bezeichnen wir das System der Kreise <m>K_1, K_2 \ldots K_\mu</m> als das zu der Gruppe <m>G_l</m> zugehörige Fundamentalsystem.
+        </p>
+        <!-- "uud" above: printed so (zoomed at 600 dpi). "K_1, K_2 .., K_mu": the page prints two dots before the comma. -->
+        <p>
+            Diese so erhaltenen Resultate sprechen wir folgendermassen aus:
+        </p>
+        <!-- Original: VII. -->
+        <theorem xml:id="ahrens-1897-theorem-7">
+            <title>VII</title>
+            <statement>
+                <!-- "l_1, l_2, .. l_mu": the page prints two dots after the comma. -->
+                <p>
+                    Ist <m>K_1, K_2 \ldots K_\mu</m> das zu der Gruppe <m>l_1, l_2, \ldots l_\mu</m> in der oben angegebenen Weise gebildete zugehörige Fundamentalsystem von Kreisen, so ist <m>K_i</m> der einzige geschlossene Kreis in dem Liniensystem, welcher von den Linien der Gruppe <m>G_l</m> nur die Linie <m>l_i</m> enthält.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: VIII. -->
+        <theorem xml:id="ahrens-1897-theorem-8">
+            <title>VIII</title>
+            <statement>
+                <p>
+                    Ein beliebiger geschlossener Kreis <m>K</m> lässt sich aus den Kreisen des Fundamentalsystems durch Composition herleiten und zwar, wenn <m>K</m> von den Linien der Gruppe <m>G_l</m> etwa <m>l_{i_1}, l_{i_2}, l_{i_3} \ldots l_{i_r}</m> enthält, aus <m>K_{i_1}, K_{i_2}, K_{i_3} \ldots K_{i_r}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Hierzu fügen wir noch den ohne Weiteres evidenten Satz:
+        </p>
+        <!-- Original: IX. -->
+        <theorem xml:id="ahrens-1897-theorem-9">
+            <title>IX</title>
+            <statement>
+                <p>
+                    Leitet man aus gewissen Kreisen <m>K_{i_1}, K_{i_2} \ldots K_{i_r}</m> eines Fundamentalsystems durch Composition <m>K</m> her, so erhält man, wenn
+                    <!-- page 317 (PDF 321) -->
+                    man einen der hierbei wesentlichen Kreise durch <m>K</m> ersetzt, wieder ein Fundamentalsystem von Kreisen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Als Corollar hierzu ergiebt sich:
+        </p>
+        <!-- Original: unnumbered corollary to IX, page 317 (PDF 321), printed without a heading -->
+        <corollary xml:id="ahrens-1897-corollary-9">
+            <statement>
+                <p>
+                    Es lassen sich stets zu einem beliebigen Kreis <m>K</m> oder auch zu zweien <m>K</m> und <m>K'</m> <m>\mu - 1</m> resp. <m>\mu - 2</m> andere so hinzufügen, dass ein Fundamentalsystem entsteht.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Sodann fügen wir noch folgenden weiterhin zu gebrauchenden Satz hinzu:
+        </p>
+        <!-- Original: X. -->
+        <theorem xml:id="ahrens-1897-theorem-10">
+            <title>X</title>
+            <statement>
+                <p>
+                    Bilden die Linien <m>k_1, k_2 \ldots k_\mu</m> und <m>l_1, l_2 \ldots l_\mu</m> je eine Gruppe <m>G_k</m> und <m>G_l</m>, so kann man zu beliebigen und beliebig vielen <m>(r)</m> Linien der ersten <m>\mu - r</m> der zweiten so adjungiren, dass wieder eine Gruppe entsteht.
+                </p>
+            </statement>
+        </theorem>
+        <!-- No "Beweis" heading is printed: the proof is a plain paragraph. -->
+        <p>
+            Der Beweis hierfür ergiebt sich leicht: Es seien <m>k_1, k_2 \ldots k_r</m> diejenigen Linien von <m>G_k</m>, welche beibehalten werden sollen. Die Linie <m>k_1</m> muss nothwendig in einem Kreise des zu der Gruppe <m>G_l</m> zugehörigen Fundamentalsystems vorkommen, sagen wir in demjenigen, welcher <m>l_1</m> enthält. Alsdann erhalten wir offenbar, wenn wir in der Gruppe <m>G_l</m> <m>l_1</m> durch <m>k_1</m> ersetzen, wieder eine Gruppe: <m>k_1, l_2, l_3 \ldots l_\mu</m>. In derselben Weise kommen wir dann etwa zu der Gruppe <m>k_1, k_2, l_3, l_4, \ldots l_\mu</m> und erhalten so fortschreitend offenbar die gewünschte Gruppe.
+        </p>
+        <p>
+            Schliesslich bemerken wir noch, indem wir auf eine oben (<xref ref="ahrens-1897-section-2" text="custom">§ 2</xref>) aufgeworfene Frage zurückgehen, dass die Maximalzahl aller geschlossenen Kreise in einem Liniensystem auf Grund von <xref ref="ahrens-1897-theorem-8" text="custom">VIII</xref>. offenbar
+            <md>
+                <mrow>= \binom{\mu}{1} + \binom{\mu}{2} + \cdots + \binom{\mu}{\mu} = 2^\mu - 1 = 2^{n-m+1} - 1</mrow>
+            </md>
+            ist.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="ahrens-1897-section-5">
+        <title/>
+        <p>
+            Nach diesen allgemeinen Betrachtungen über Liniensysteme wenden wir uns dem Kirchhoff'schen Problem zu, nämlich zu zeigen, dass die bekannten beiden Kirchhoff'schen Gesetze ein für die Berechnung der Stromintensitäten ausreichendes Gleichungssystem liefern und nach welchem Bildungsgesetz die aus diesen Gleichungen resultirenden Ausdrücke zusammengesetzt sind.
+        </p>
+        <p>
+            Wir nehmen an, dass eine Stromverzweigung von <m>m</m> Kreuzungspunkten und <m>n</m> Drähten vorliegt.
+        </p>
+        <p>
+            Das zweite Kirchhoff'sche Gesetz besagt bekanntlich, dass wenn die Drähte <m>\lambda_1, \lambda_2 \ldots</m> in einem Punkte zusammenstossen und <m>J_{\lambda_1}, J_{\lambda_2} \ldots</m> die zu diesen Drähten zugehörigen Stromintensitäten sind,
+            <md>
+                <mrow>\sum{}^{i}\, \varepsilon_i J_{\lambda_i} = 0</mrow>
+            </md>
+            ist, wo <m>\varepsilon_i = \pm 1</m> ist je nach der Richtung des Stroms in dem betreffenden Draht. Von den <m>m</m> Gleichungen, welche die Anwendung
+            <!-- page 318 (PDF 322) -->
+            dieses Satzes auf die <m>m</m> Kreuzungspunkte liefert, sind nun, wie Kirchhoff zeigt<!-- Original: footnote *) --><fn xml:id="ahrens-1897-fn-abhdl-31"><pubtitle>Ges. Abhdl.</pubtitle> pag. 31.</fn>, <m>m - 1</m> von einander unabhängig, während die <m>m^{\text{te}}</m> die Folge der übrigen ist, da alle <m>m</m> als algebraische Summe die Identität <m>0 = 0</m> ergeben.
+        </p>
+        <p>
+            Das erste Kirchhoff'sche Gesetz besagt, dass wenn die Drähte <m>k_1, k_2 \ldots</m> eine geschlossene Figur bilden und <m>J_k</m> die Stromintensität und <m>w_k</m> den Widerstand des Drahtes <m>k</m> bezeichnet und <m>E_k</m> die elektromotorische Kraft, die in demselben ihren Sitz hat, nach derselben Richtung positiv gerechnet wie <m>J_k</m>, dann:
+            <md>
+                <mrow>\varepsilon_1 w_{k_1} J_{k_1} + \varepsilon_2 w_{k_2} J_{k_2} + \cdots = \varepsilon_1 E_{k_1} + \varepsilon_2 E_{k_2} + \cdots</mrow>
+            </md>
+            ist, wo die <m>\varepsilon</m> je nach den Stromrichtungen <m>\pm 1</m> sind.
+        </p>
+        <p>
+            <!-- "Kirchhoff'schen": the page divides it at the line end as "Kirchhoff-" / "schen". -->
+            Dieses erste Gesetz denken wir uns auf ein zu irgend einer Gruppe von Linien zugehöriges Fundamentalsystem von Kreisen des Liniensystems angewandt und erhalten so <m>\mu = n - m + 1</m> Gleichungen. Da jeder Kreis dieses Fundamentalsystems dann (vergl. <xref ref="ahrens-1897-section-4" text="custom">§ 4</xref>) eine Linie enthält, welche in den übrigen nicht vorkommt, so kommt in jeder dieser Gleichungen eine in den übrigen nicht vorkommende Grösse <m>J</m> vor, so dass eine Abhängigkeit zwischen diesen Gleichungen nicht bestehen kann. Da ferner jeder geschlossene Kreis aus denen des Fundamentalsystems sich durch Composition herleiten lässt, eine Operation, welche algebraisch der Addition resp. Subtraction der betreffenden Gleichungen entspricht, so ist ersichtlich, dass für jede geschlossene Figur sich die zugehörige Gleichung des ersten Kirchhoff'schen Gesetzes aus jenen <m>\mu</m> Gleichungen herleiten lässt, mithin die Leistungsfähigkeit dieses Gesetzes damit auch erschöpft ist. Das erste Gesetz liefert also <m>n - m + 1</m>, das zweite <m>m - 1</m>, zusammen also <m>n</m> von einander unabhängige Gleichungen, wie es erforderlich ist. Einen directen Nachweis hierfür giebt Kirchhoff nicht, vielmehr erscheint bei ihm als physikalisches Postulat, dass die beiden Gesetze ein zur Berechnung aller Stromintensitäten ausreichendes Gleichungssystem liefern, und dient ihm dieses Postulat, nachdem er gezeigt hat, dass das zweite Gesetz gerade <m>m - 1</m> von einander unabhängige Gleichungen liefert<!-- Original: footnote **) --><fn xml:id="ahrens-1897-fn-lc-31-a">l. c. pag. 31.</fn>, das erste jedoch so viele, als in dem System mindestens Drähte fortgenommen werden müssen, um alle geschlossenen Figuren zu zerstören<!-- Original: footnote ***) --><fn xml:id="ahrens-1897-fn-lc-23">l. c. pag. 23, 24.</fn>, zur Berechnung dieser Minimalzahl <m>\mu</m> von Drähten<!-- Original: footnote †) --><fn xml:id="ahrens-1897-fn-lc-31-b">l. c. pag. 31.</fn>, welche er direct nicht bestimmt.
+        </p>
+    </section>
+
+    <!-- page 319 (PDF 323) -->
+    <!-- Original: § 6. -->
+    <section xml:id="ahrens-1897-section-6">
+        <title/>
+        <p>
+            Bei der Aufstellung des Gleichungssystems verfahren wir nun folgendermassen: Wir wählen eine beliebige Gruppe von Linien des Liniensystems aus, bestimmen das zugehörige Fundamentalsystem von Kreisen und stellen für die Kreise desselben die Gleichung des ersten Kirchhoff'schen Gesetzes auf, so zwar, dass die Stromintensitäten, welche zu den Linien der ausgezeichneten Gruppe gehören, an den <m>\mu</m> ersten Stellen, und zwar die in der <m>i^{\text{ten}}</m> Gleichung vorkommende an <m>i^{\text{ter}}</m> Stelle, steht. Der Uebersichtlichkeit halber denken wir uns in der Determinante <m>D</m> dieses Gleichungssystems die <m>\mu</m> ersten Horizontalreihen und ebenso die <m>\mu</m> ersten Verticalreihen durch eine Horizontal- bezw. Verticallinie von den übrigen abgetrennt, so dass wir eine Vierteilung der Determinante, wie in der nachstehenden Figur erhalten:
+        </p>
+        <!-- Original: unnumbered, uncaptioned figure, page 319 (PDF 323) -->
+        <figure xml:id="ahrens-1897-figure-1">
+            <caption/>
+            <image source="ahrens-1897-figure-1" width="45%">
+                <description><p>A square framed in heavy rules, preceded by <q>D =</q>, divided by a dotted vertical and a dotted horizontal line into four regions: I at upper left, II at upper right, III at lower left, IV at lower right. The rows of I and II are marked <m>\mu</m> at the left, the rows of III and IV <m>m - 1</m>; the columns of I are marked <m>\mu</m>, those of II <m>m - 1</m>, just above the horizontal line.</p></description>
+            </image>
+        </figure>
+        <p>
+            Alsdann entsprechen die Gebiete I und II den Gleichungen des ersten, die Gebiete III und IV denen des zweiten Gesetzes und enthalten I und III die von den <m>\mu</m> Linien der ausgewählten Gruppe, II und IV die von den übrigen, d. h. den Linien des nach Fortnahme jener <m>\mu</m> übrigbleibenden baumförmigen Typus herrührenden Elemente. In I und II kommen nur die Widerstände <m>w</m> der verschiedenen Drähte und Nullen, in III und IV nur die Grössen <m>0, +1, -1</m> vor. Man ersieht hieraus, dass die Determinante eine homogene Function <m>\mu^{\text{ten}}</m> Grades der Grössen <m>w</m> ist und zwar kommen nur Combinationen von solchen Grössen <m>w</m> vor, deren zugehörige Linien (Drähte) eine Gruppe bilden. Denken wir uns nämlich eine Combination von <m>\mu</m> Linien, welche keine Gruppe bilden, so bleibt nach deren Fortnahme jedenfalls mindestens ein geschlossener Kreis übrig. Durch diesen Kreis nun können wir nach <xref ref="ahrens-1897-section-4" text="custom">§ 4</xref>, <xref ref="ahrens-1897-theorem-9" text="custom">IX</xref> einen der Kreise des Fundamentalsystems ersetzen und erhalten dann ein neues Fundamentalsystem; denken wir uns dann mit Bezug auf dieses das Gleichungssystem aufgestellt, so kommt in einer der <m>\mu</m> ersten Horizontalreihen der Determinante keine jener <m>\mu</m> Grössen vor, d. h. ihre Combination kann auch
+            <!-- page 320 (PDF 324) -->
+            in der Determinante nicht vorkommen. In dem Theil I unserer Determinante enthält offenbar nur die Diagonalreihe von 0 verschiedene Grössen, so dass also I als selbständige Determinante betrachtet, den absoluten Werth <m>w_1 w_2 \ldots w_\mu</m> besitzt, wenn <m>w_1 w_2 \ldots w_\mu</m> die zu den Linien der Gruppe gehörenden Widerstände sind.
+        </p>
+        <p>
+            Um jedoch zu ermitteln, ob dieses Glied in der Determinante <m>D</m> auch wirklich mit einem von 0 verschiedenen Coefficienten vorkommt, müssen wir das Gebiet IV näher in's Auge fassen. Wenn die <m>\mu</m> Drähte der Gruppe entfernt sind, bleibt nur noch ein baumförmiger Typus übrig. Wir wollen uns nun die <m>m - 1</m> Gleichungen des zweiten Gesetzes in folgender Weise aufgestellt denken: Wir gehen von einem beliebigen Punkte aus, den wir mit I bezeichnen, gehen dann von I zu einem Nachbarpunkte II längs einer Linie, die wir mit 1 bezeichnen, von II wieder zu einem Nachbarpunkte III längs einer mit 2 zu bezeichnenden Linie u. s. f., bis wir schliesslich nicht mehr weiter gehen können; alsdann gehen wir zu einem der bereits passirten Punkte zurück, von dem noch andere, nicht passirte Linien ausgehen, und setzen hier die Numerirung in derselben Weise fort u. s. f., bis alle Punkte und Linien des baumförmigen Typus numerirt sind. Sodann stellen wir für die <m>m - 1</m> ersten Punkte ihrer Nummer nach die Gleichungen des zweiten Kirchhoff'schen Gesetzes auf, wobei wir nur die von den Linien des baumförmigen Typus, nicht aber die von den <m>\mu</m> Linien der Gruppe herrührenden Elemente zu berücksichtigen haben, da es uns ja nur auf das Gebiet IV jetzt ankommt. In den einzelnen Gleichungen, also auch in der Determinante ordnen wir nach den Nummern der Linien; alsdann hat die Determinante IV folgende Eigenschaften: In jeder Verticallinie <mdash/> ausgenommen die letzte, wo nur ein von 0 verschiedenes Element <m>= \pm 1</m> vorkommt <mdash/> stehen gerade 2 von 0 verschiedene Glieder, von denen das eine <m>= +1</m>, das andere <m>= -1</m> ist, so zwar, dass in der <m>i^{\text{ten}}</m> Verticalen eins derselben an der <m>(i + 1)^{\text{ten}}</m> Stelle von oben und das andere oberhalb desselben steht. Addirt man alsdann zu jeder Zeile die Summe der vorhergehenden, so bleiben auf der linken Seite der Diagonale nur Nullen, während die Glieder der Diagonale alle den Werth <m>\pm 1</m> haben, so dass die Determinante IV den absoluten Werth 1 hat, also das Glied <m>w_1 w_2 \ldots w_\mu</m> in der Determinante <m>D</m>, vom Vorzeichen abgesehen, mit dem Coefficienten 1 behaftet ist.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="ahrens-1897-section-7">
+        <title/>
+        <p>
+            <!-- "1, 2 .., mu": the page prints two dots before the comma. -->
+            Es ist daher jetzt nur noch die Frage des Vorzeichens zu erledigen. Bilden die Linien <m>1, 2 \ldots, \mu</m> eine Gruppe und ist <m>\mu + 1</m> eine Linie, welche dem nach Fortnahme von <m>1, 2 \ldots \mu - 1</m> allein
+            <!-- page 321 (PDF 325) -->
+            noch übrig bleibenden geschlossenen Kreise angehört und <m>\mu</m> benachbart ist, so bilden also auch <m>1, 2 \ldots \mu - 1</m>, <m>\mu + 1</m> eine Gruppe, d. h. es muss in der Determinante neben <m>w_1 w_2 \ldots w_{\mu-1} w_\mu</m> auch das Glied <m>w_1 w_2 \ldots w_{\mu-1} w_{\mu+1}</m> vorkommen nnd man kann der Determinante alsdann folgende Form geben:
+            <!-- "nnd": printed so (zoomed at 600 dpi). -->
+            <!-- The determinant is printed in a frame of heavy rules, its four regions parted by dotted lines; here the frame and the partitions are solid rules. Empty places are blank on the page. -->
+            <md>
+                <mrow>\begin{array}{|cccc|cccc|}
+                    \hline
+                    \delta_1 w_1 \amp 0 \amp 0 \ldots \amp \amp \amp \amp \amp \\
+                    0 \amp \delta_2 w_2 \amp 0 \ldots \amp \amp \amp \amp \amp \\
+                    \vdots \amp \amp \amp \amp \amp \amp \amp \\
+                    0 \amp 0 \amp 0 \ldots \amp \delta_\mu w_\mu \amp \delta_{\mu+1} w_{\mu+1} \amp \amp \amp \\
+                    \hline
+                    \amp \amp \amp \varepsilon \amp \varepsilon_1 \amp \amp \amp \\
+                    \amp \amp \amp \amp 0 \amp \varepsilon_2 \amp \amp \\
+                    \amp \amp \amp \amp 0 \amp 0 \amp \varepsilon_3 \amp \\
+                    \amp \amp \amp \amp 0 \amp 0 \amp 0 \amp \\
+                    \amp \amp \amp \amp \vdots \amp \amp \amp \\
+                    \amp \amp \amp \amp 0 \amp 0 \ldots \amp \amp \varepsilon_{m-1} \\
+                    \hline
+                    \end{array}</mrow>
+            </md>
+            wo die Grössen <m>\varepsilon</m> und <m>\delta = \pm 1</m> sind. Da nun <m>w_1, w_2 \ldots w_{\mu-1}</m> nur je einmal vorkommen und <m>w_{\mu+1}</m> in der <m>\mu^{\text{ten}}</m> Reihe jedenfalls auch nur einmal, so ergiebt sich das Product <m>w_1 w_2 \ldots w_{\mu-1} w_{\mu+1}</m> bei der Auswerthung der Determinante nur einmal. Vertauschen wir nun die <m>\mu^{\text{te}}</m> und <m>(\mu + 1)^{\text{te}}</m> Verticalreihe, so sehen wir, dass in der neuen Determinante <m>w_1 w_2 \ldots w_{\mu-1} w_{\mu+1}</m> den Coefficienten
+            <md>
+                <mrow>\delta_1 \delta_2 \ldots \delta_{\mu-1} \delta_{\mu+1} \varepsilon \varepsilon_2 \ldots \varepsilon_{m-1}</mrow>
+            </md>
+            haben würde, also in der alten den Coefficienten
+            <md>
+                <mrow>- \delta_1 \delta_2 \ldots \delta_{\mu-1} \delta_{\mu+1} \varepsilon \varepsilon_2 \ldots \varepsilon_{m-1}</mrow>
+            </md>
+            hat<!-- Original: footnote *) --><fn xml:id="ahrens-1897-fn-weiteres-glied">Ein weiteres Glied kann bei der Auswerthung der Determinante nicht auftreten, auch wenn in der <m>\mu^{\text{ten}}</m> Colonne des Gebietes III noch ausser <m>\varepsilon</m> ein von 0 verschiedenes Glied vorkommt, wie es gewöhnlich der Fall sein wird, <mdash/> da ja dann der Coefficient von <m>w_1 w_2 \ldots w_{\mu-1} w_{\mu+1} = 0</m> oder <m>\pm 2</m> würde, während er nach <xref ref="ahrens-1897-section-6" text="custom">§ 6</xref> <m>= \pm 1</m> sein muss.</fn>, während der des Gliedes <m>w_1 w_2 \ldots w_{\mu-1} w_\mu</m>
+            <md>
+                <mrow>\delta_1 \delta_2 \ldots \delta_{\mu-1} \delta_\mu \varepsilon_1 \varepsilon_2 \ldots \varepsilon_{m-1}</mrow>
+            </md>
+            ist. Der Quotient dieser beiden Coefficienten ist nun
+            <md>
+                <mrow>- \frac{\delta_{\mu+1} \cdot \varepsilon}{\delta_\mu \cdot \varepsilon_1} = +1</mrow>
+            </md>
+            da, wenn <m>\delta_\mu</m> und <m>\delta_{\mu+1}</m> gleiches Vorzeichen, <m>\varepsilon</m> und <m>\varepsilon_1</m> ungleiches haben und umgekehrt. Damit ist zunächst Folgendes bewiesen: Zwei Producte, welche <m>\mu - 1</m> Factoren gemein haben und deren <m>\mu^{\text{te}}</m> Factoren einander
+            <!-- page 322 (PDF 326) -->
+            benachbarten Linien entsprechen<!-- Original: footnote *) --><fn xml:id="ahrens-1897-fn-annahme">In der Annahme, dass die Linie <m>\mu + 1</m> in dem betreffenden geschlossenen Kreise mit <m>\mu</m> liegt, ist keine Beschränkung enthalten, da ja eine andere Linie mit den übrigen <m>\mu - 1</m> keine Gruppe bilden würde.</fn>, haben gleiches Vorzeichen. Indem wir nun von dem Product <m>w_1 w_2 \ldots w_{\mu-1} w_{\mu+1}</m> zu <m>w_1 w_2 \ldots w_{\mu-1} w_{\mu+2}</m> übergehen, wo <m>\mu + 2</m> wieder eine <m>\mu + 1</m> benachbarte Linie sein mag u. s. w., so erhalten wir offenbar das Resultat, dass 2 beliebige in <m>\mu - 1</m> Factoren übereinstimmende Glieder der Determinante mit gleichen Vorzeichen vorkommen.
+        </p>
+        <p>
+            Nun wissen wir nach dem zum Beweise von <xref ref="ahrens-1897-theorem-10" text="custom">X</xref>, <xref ref="ahrens-1897-section-4" text="custom">§ 4</xref> angewandten Verfahren, dass sich zwischen 2 beliebige Gruppen von Linien stets eine Reihe von Gruppen derart einschalten lässt, dass je 2 auf einander folgende in <m>\mu - 1</m> Gliedern übereinstimmen. Für 2 benachbarte Glieder dieser Reihe gilt also nach dem eben Bewiesenen, dass die entsprechenden Glieder der Determinante dasselbe Vorzeichen haben, mithin überhaupt für alle Glieder. Wir können daher ohne Beschränkung alle Glieder der Determinante als positiv annehmen und zusammenfassend sagen:
+        </p>
+        <!-- Original: unnumbered statement in quotation marks, page 322 (PDF 326), printed without a heading -->
+        <theorem xml:id="ahrens-1897-theorem-determinant">
+            <statement>
+                <p>
+                    <q>Die Determinante <m>D</m> ist eine ganze homogene Function <m>\mu^{\text{ten}}</m> Grades der Widerstände, wobei jedoch nur solche Widerstände mit einander combinirt vorkommen, deren zugehörige Linien eine Gruppe bilden, und wo jedes Glied den Coefficienten <m>+1</m> besitzt</q>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="ahrens-1897-section-8">
+        <title/>
+        <p>
+            Nachdem wir so das Bildungsgesetz der Determinante, des gemeinsamen Nenners aller Functionen, welche sich für die Stromintensitäten ergeben, erkannt haben, wenden wir uns den Zählern dieser Quotienten zu, und denken uns etwa beispielsweise den zu der Intensität <m>J_1</m> gehörigen als zu bestimmen. Bilden nun die Linien <m>2, 3 \ldots \mu</m> mit 1 eine Gruppe, so können wir mit Bezug auf diese als ausgezeichnete Gruppe das Gleichungssystem aufstellen; alsdann sind für die Berechnung der Zählerfunction die Elemente der ersten Verticalreihe zu ersetzen durch die auf der rechten Seite der Gleichungen stehenden algebraischen Summen der elektromotorischen Kräfte. Die Verbindung <m>w_2 w_3 \ldots w_\mu</m> kommt alsdann gerade einmal in der Determinante des Zählers vor und zwar multiplicirt mit der Summe derjenigen elektromotorischen Kräfte, welche sich auf derjenigen geschlossenen Figur befinden, welche nach Fortnahme von <m>2, 3 \ldots \mu</m> allein übrig bleibt, wo als positive Richtung der elektromotorischen Kräfte, wie leicht ersichtlich, die positive Richtung von <m>J_1</m> zu nehmen ist.
+        </p>
+        <p>
+            Dabei haben wir also nur noch nachzuweisen, dass die angegebenen Glieder auch die einzigsten sind. Sind nämlich <m>2', 3' \ldots \mu'</m> Linien,
+            <!-- page 323 (PDF 327) -->
+            welche nicht in einer Gruppe zusammen vorkommen können, so bleiben nach ihrer Fortnahme mindestens noch 2 geschlossene Kreise übrig, welche wir dann nach <xref ref="ahrens-1897-section-4" text="custom">§ 4</xref>, <xref ref="ahrens-1897-theorem-9" text="custom">IX</xref> zu einem Fundamentalsystem ergänzen können. Legt man dann dieses Fundamentalsystem für die Aufstellung der Gleichungen zu Grunde, so kommt in zweien derselben keine der Grössen <m>w_{2'}, w_{3'} \ldots w_{\mu'}</m> mehr vor, also kann die Combination derselben auch nicht in der Determinante vorkommen. Nun wäre es ja aber noch möglich, dass eine Combination <m>w_{2'} w_{3'} \ldots w_{\mu'}</m> vorkäme, wenn <m>2', 3' \ldots \mu'</m> zwar unter sich, nicht aber mit 1 in einer Gruppe zusammen vorkommen. Alsdann bleibt nach Fortnahme der Linien <m>2', 3' \ldots \mu'</m> noch ein geschlossener Kreis übrig, welcher die Linie 1 nicht enthält, dagegen etwa eine Linie <m>1'</m>. Legen wir alsdann die Gruppe <m>1', 2', 3' \ldots \mu'</m> als ausgezeichnete für die Aufstellung des Gleichungssystems zu Grunde, so kommen die Grössen <m>w_{2'} w_{3'} \ldots w_{\mu'}</m> nur je einmal in <m>D</m> vor; d. h. für die betreffende fragliche Combination kann also nichts mehr aus der <m>2, 3 \ldots \mu^{\text{ten}}</m> Horizontalreihe von <m>D</m> vorkommen, also bleibt von I der Determinante <m>D</m> nur noch die erste Horizontale zu berücksichtigen. In dieser ist nun das Glied der der Linie 1 entsprechenden Verticalen, welches hier 0 ist, durch die betreffende algebraische Summe der rechten Seite der ersten Gleichung zu ersetzen, um die Zählerdeterminante zu erhalten, und mit diesem Gliede allein kann <m>w_{2'} w_{3'} \ldots w_{\mu'}</m> zusammen vorkommen, wobei dann nur noch der aus dem übrigen Theil der Determinante sich ergebende numerische Factor zu bestimmen ist. Es kommen hierfür nur noch die erste Verticale von III und das Gebiet IV ausser der der Linie 1 entsprechenden Verticalen in Betracht; ersetzen wir letztere durch die erste Verticale von III, so ist es also die so resultirende Determinante, welche bestimmt werden muss. Um den Werth hiervon zu bestimmen, verfahren wir folgendermassen: Bei dem in <xref ref="ahrens-1897-section-6" text="custom">§ 6</xref> (Ende) angegebenen Numerirungsverfahren denken wir uns hier als mit den ersten Nummern diejenigen Linien belegt, welche mit <m>1'</m> einen geschlossenen Kreis des Fundamentalsystems bilden, und zwar mag an dem einen Endpunkt von <m>1'</m> der Anfang gemacht sein; da die Linie 1 in diesem Kreise nicht liegt, so erhält sie also eine spätere Nummer. In der der Linie <m>1'</m> entsprechenden Verticalen, der ersten der Determinante <m>D</m>, wird also, da die Endpunkte von <m>1'</m> bei dieser Numerirung jedenfalls früher als der letzte der Endpunkte von 1 kommt, das zweite von Null verschiedene Glied höher stehen als in der 1 entsprechenden Verticalen, d. h. es wird also nach Vertauschung dieser beiden und nach Ausführung der in <xref ref="ahrens-1897-section-6" text="custom">§ 6</xref> angegebenen Additionen unter den Zeilen von IV in dieser Verticalen das Diagonalglied <m>= 0</m> werden. Die Determinante IV, welche jetzt nach der Vertauschung nicht mehr einem baumförmigen Typus zugeordnet ist, (für welchen das Nichtverschwinden der
+            <!-- page 324 (PDF 328) -->
+            nach diesem Bildungsgesetz gebildeten Determinanten charakteristisch ist), hat also jetzt den Werth 0, das hypothetische Glied kommt also in der Zählerdeterminante nicht vor.
+        </p>
+        <p>
+            Hiernach können wir also sagen:
+        </p>
+        <!-- Original: unnumbered statement in quotation marks, page 324 (PDF 328), printed without a heading -->
+        <theorem xml:id="ahrens-1897-theorem-numerator">
+            <statement>
+                <p>
+                    <q>Die Determinante des Zählers in dem für <m>J_1</m> resultirenden Quotienten ist eine homogene ganze Function <m>(\mu - 1)^{\text{ten}}</m> Grades der Grössen <m>w</m> ausser <m>w_1</m> und zwar kommen nur die <m>w</m> derjenigen Linien mit einander combinirt vor, welche mit 1 eine Gruppe bilden, jede Combination mit der algebraischen Summe derjenigen elektromotorischen Kräfte multiplicirt, welche in dem nach Fortnahme jener <m>\mu - 1</m> Linien allein übrig bleibenden Kreise vorkommen, alle in der Richtung als positiv gerechnet, in der <m>J_1</m> positiv ist</q>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
 </chapter>
