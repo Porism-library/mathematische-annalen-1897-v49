@@ -13,4 +13,9 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **x / ϰ**: Cantor's κ (the open ϰ form, introduced in words as a finite number) looks almost exactly like italic x, especially as a subscript; the scan does not show the difference reliably. Decide by context (Cantor § 19 uses ϰ) Write: `x, \varkappa`. (see PDF 245) **Not settled: a reviewer decides; until then, flag each occurrence.**
 - **v / ν**: ν appears in Greek company (μ und ν) as a heavy v-shape with a curved right stroke; no Latin italic v was found close by to compare, so the difference is unconfirmed Write: `v, \nu`. (see PDF 245, 212) **Not settled: a reviewer decides; until then, flag each occurrence.**
 - **z (tailed form)**: italic z is set with a descender, looking like ʒ; it is ordinary z Write: `z`. (see PDF 345)
+- **≥ / ≤**: the inequality signs are printed with a single bar under the angle (not ≧ ≦) Write: `\geq, \leq`. (see PDF 11, 22)
 - **overlined capitals**: H. Weber writes groups as italic capitals with a bar: Ō, Ē Write: `\overline{O}, \overline{E}`. (see PDF 87)
+
+## Structure
+
+- **Byline**: the entry's `author` holds the author's name only; the printed byline in full, with its place ("Di ... a Bologna", "Von ... in Göttingen"), is kept in an XML comment just above it. (see PDF 5)
