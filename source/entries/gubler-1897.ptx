@@ -1,8 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="gubler-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 583 (PDF 587) -->
     <title>Beweis einer Formel des Herrn Sonine</title>
+    <!-- Byline as printed: "Von E. Gubler in Zürich." -->
     <author>E. Gubler</author>
+
+    <!-- Letter-spaced "Zürich" in the dateline is typography: plain text. -->
+    <!-- The superscript n over J (Bessel function of order n) is written \overset{n}{J}, as printed. -->
     <p>
-        Not yet transcribed (printed pages 583-584).
+        In seiner trefflichen Arbeit <articletitle>Recherches sur les fonctions cylindriques</articletitle> <pubtitle>Math. Annalen</pubtitle> Band XVI gelangt Sonine auf pag. 18<!-- XREF: Sonine, Recherches sur les fonctions cylindriques, Math. Annalen XVI, p. 18; not in this book --> zu folgender Gleichung
+        <md>
+            <!-- As printed: "cos" (upright) with the exponent c cos φ, where the second line and the next display have e (PDF 587). -->
+            <mrow>\overset{n}{J}(-ic) = \frac{(-i)^n}{\pi} \int_0^{\pi} \cos^{c \cos \varphi} \cos n \varphi \, d\varphi</mrow>
+            <mrow>= \frac{(-i)^n}{\pi} \left\{ \int_0^{\frac{\pi}{2}} e^{c \cos \varphi} \cos n \varphi \, d\varphi + \int_1^{\infty} \sin \left[ \frac{c}{2} \left( s - \frac{1}{s} \right) - \frac{n\pi}{2} \right] s^{-n-1} \, ds \right\},</mrow>
+        </md>
+        woraus sich ergiebt
+        <md>
+            <mrow>\int_{\frac{\pi}{2}}^{\pi} e^{c \cos \varphi} \cos n \varphi \, d\varphi = (-1)^n \int_0^{\frac{\pi}{2}} e^{-c \cos \varphi} \cos n \varphi \, d\varphi</mrow>
+            <mrow>= \int_1^{\infty} \sin \left[ \frac{c}{2} \left( s - \frac{1}{s} \right) - \frac{n\pi}{2} \right] s^{-n-1} \, ds.</mrow>
+        </md>
+    </p>
+    <p>
+        Er fügt hinzu: <q><foreign xml:lang="fr">La démonstration directe de cette égalité singulière de deux intégrales définies paraît presque impossible.</foreign></q> Einen solchen Beweis will ich hier mittheilen.
+    </p>
+    <p>
+        Es sei
+        <md>
+            <mrow>A = \int_1^{\infty} \sin \left[ \frac{c}{2} \left( s - \frac{1}{s} \right) - \frac{n\pi}{2} \right] s^{-n-1} \, ds, \qquad u = \frac{c}{2} \left( s - \frac{1}{s} \right) - \frac{n\pi}{2}.</mrow>
+        </md>
+        Da <m>\sin u = \frac{1}{2i} e^{+iu} - \frac{1}{2i} e^{-iu}</m>, so zerlege ich dieser Trennung entsprechend das Integral <m>A</m> in zwei Theile
+        <md>
+            <mrow>A = I + II.</mrow>
+        </md>
+    </p>
+    <!-- page 584 (PDF 588) -->
+    <p>
+        In <m>I</m> setze ich <m>is = t</m>, <m>\log s = \log t - \frac{i\pi}{2}</m>; <m>\log t</m> soll reell sein, wenn <m>t</m> in der positiven Axe liegt. Da
+        <md>
+            <mrow>s^{-n-1} = e^{i(n+1) \frac{\pi}{2}} t^{-n-1}, \quad ds = e^{-\frac{i\pi}{2}} \, dt,</mrow>
+        </md>
+        so folgt
+        <md>
+            <mrow>I = \frac{1}{2i} \int_i^{i\infty} e^{\frac{c}{2} \left( t + \frac{1}{t} \right)} t^{-n-1} \, dt,</mrow>
+        </md>
+    </p>
+    <p>
+        Am westlichen Horizont verschwindet das Integral; man kann daher einen Integrationsweg von <m>i\infty</m> bis <m>-\infty</m> zulegen und dann geradlinig von <m>i</m> nach <m>-\infty</m> integriren. Das Integral wird dadurch convergenter. Man hat also
+        <md>
+            <mrow>I = \frac{1}{2i} \int_i^{-\infty} e^{\frac{c}{2} \left( t + \frac{1}{t} \right)} t^{-n-1} \, dt;</mrow>
+        </md>
+    </p>
+    <p>
+        <m>II</m> ist conjugirt, somit
+        <md>
+            <!-- The 1 of the first exponent t^{-n-1} is broken in the print (it looks like a colon); read as 1, as in the second integral (PDF 588). -->
+            <mrow>II = -\frac{1}{2i} \int_{-i}^{-\infty} e^{\frac{c}{2} \left( t + \frac{1}{t} \right)} t^{-n-1} \, dt = \frac{1}{2i} \int_{-\infty}^{-i} e^{\frac{c}{2} \left( t + \frac{1}{t} \right)} t^{-n-1} \, dt.</mrow>
+        </md>
+    </p>
+    <p>
+        Zur Verbindung beider Wege dient ein rechtläufiger Halbkreis um 0, der von <m>-i</m> durch 1 nach <m>i</m> geht. Setzt man auf diesem Halbkreis <m>t = e^{i\varphi}</m>, so ist das noch fehlende Integral
+        <md>
+            <mrow>\frac{1}{2} \int_{-\frac{\pi}{2}}^{\frac{\pi}{2}} e^{c \cos \varphi - in\varphi} \, d\varphi = \int_0^{\frac{\pi}{2}} e^{c \cos \varphi} \cos n \varphi \, d\varphi</mrow>
+        </md>
+    </p>
+    <p>
+        Man bekommt somit
+        <md>
+            <!-- Under the second integral sign the original prints "−∞" followed by a small drawn loop round 0 (the path of integration); the loop is the figure that follows this paragraph (PDF 588). -->
+            <mrow>A + \int_0^{\frac{\pi}{2}} e^{c \cos \varphi} \cos n \varphi \, d\varphi = \frac{1}{2i} \int_{-\infty} e^{\frac{c}{2} \left( t + \frac{1}{t} \right)} t^{-n-1} \, dt = \pi e^{-i \frac{n\pi}{2}} \overset{n}{J}(ic),</mrow>
+        </md>
+        wodurch die angeführten Gleichungen Sonine's bewiesen sind.
+    </p>
+    <!-- Original: unnumbered, uncaptioned drawing set under the integral sign of the last display, page 584 (PDF 588); moved here, after the paragraph. -->
+    <figure xml:id="gubler-1897-figure-1">
+        <caption/>
+        <image source="gubler-1897-figure-1" width="15%">
+            <description><p>The path of integration of the integral in the last display: a closed loop that starts and ends at the left, at <m>-\infty</m>, and runs round the point <m>0</m>, marked inside it. An arrowhead on the upper branch points back toward <m>-\infty</m>, so the loop is traversed anticlockwise round <m>0</m>.</p></description>
+        </image>
+    </figure>
+    <p>
+        Zürich, December 1896.
     </p>
 </chapter>
