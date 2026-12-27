@@ -92,7 +92,8 @@
             The introduction of the additional term <xref ref="basset-1897-eq-3"/> into the electrokinetic energy must necessarily produce some modification in Maxwell's general equations of the electromagnetic field. We must therefore enquire, which of the different sets of equations are modified? What is the nature of the modifications? Can any evidence, experimental or otherwise, be adduced in support of these modifications? But to all these <!-- The page prints "interestiug", the n broken. -->interesting and important questions Mr. Larmor maintains an impenetrable silence, and not a single hint is any where given with regard to their solution.
         </p>
         <p>
-            For a non-conducting medium, Maxwell's equations are
+            <!-- Misprint kept as printed: the page prints "non-couducting". -->
+            For a non-couducting medium, Maxwell's equations are
             <!-- Original: (7), (8), (9), (10) -->
             <md>
                 <mrow xml:id="basset-1897-eq-7" number="yes">P \amp= -dF/dt - d\psi/dx,</mrow>
