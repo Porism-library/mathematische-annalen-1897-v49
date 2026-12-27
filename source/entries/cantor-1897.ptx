@@ -392,9 +392,9 @@
         <theorem xml:id="cantor-1897-s13-F">
             <title>F</title>
             <statement>
-                <!-- "höchstens" is spaced (Sperrsatz) for emphasis. -->
+                <!-- "höchstens einen" is spaced (Sperrsatz) for emphasis. -->
                 <p>
-                    <q>Sind <m>F</m> und <m>G</m> zwei wohlgeordnete Mengen, so kann ein Abschnitt <m>A</m> von <m>F</m> <em>höchstens</em> einen ihm ähnlichen Abschnitt <m>B</m> in <m>G</m> haben.</q>
+                    <q>Sind <m>F</m> und <m>G</m> zwei wohlgeordnete Mengen, so kann ein Abschnitt <m>A</m> von <m>F</m> <em>höchstens einen</em> ihm ähnlichen Abschnitt <m>B</m> in <m>G</m> haben.</q>
                 </p>
             </statement>
         </theorem>
@@ -1670,7 +1670,7 @@
                 <mrow>\varphi + \psi = \amp \omega^\mu \nu_0 + \omega^{\mu-1} \nu_1 + \cdots + \omega^{\lambda+1} \nu_{\mu-\lambda-1} + \omega^\lambda (\nu_{\mu-\lambda} + \varrho_0)</mrow>
                 <mrow>\amp + \omega^{\lambda-1} \varrho_1 + \cdots + \varrho_\lambda.</mrow>
             </md>
-            Um die <em>Multiplication</em> von <m>\varphi</m> und <m>\psi</m> auszuführen, bemerken wir, dass, wenn <m>\varrho</m> eine endliche von Null verschiedene Zahl ist, die Formel besteht:
+            Um die Multiplication von <m>\varphi</m> und <m>\psi</m> auszuführen, bemerken wir, dass, wenn <m>\varrho</m> eine endliche von Null verschiedene Zahl ist, die Formel besteht:
             <!-- Original: (5) -->
             <md xml:id="cantor-1897-s17-eq-5">
                 \varphi \varrho = \omega^\mu \nu_0 \varrho + \omega^{\mu-1} \nu_1 + \cdots + \nu_\mu. \tag{5}
