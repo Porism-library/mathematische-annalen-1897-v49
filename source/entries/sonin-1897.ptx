@@ -805,7 +805,7 @@
             demnach ergeben die Gleichungen <xref ref="sonin-1897-eq-40" text="custom">(40)</xref>:
             <!-- Original: (α) -->
             <md xml:id="sonin-1897-eq-alpha">
-                \frac{\partial F}{\partial z''} = -\nu R, \quad \frac{\partial F}{\partial z'_{\prime}} = -\nu S, \quad \frac{\partial F}{\partial z_{\prime\prime}} = -\nu T; \tag{\alpha}
+                \frac{\partial F}{\partial z''} = -\nu R, \quad \frac{\partial F}{\partial z'_{\prime}} = -\nu S, \quad \frac{\partial F}{\partial z_{\prime\prime}} = -\nu T; \tag{$\alpha$}
             </md>
             diese drei Gleichungen aber zeigen, dass die zweiten Ableitungen von <m>z</m> in die Function <m>F</m> nur in der Verbindung <m>f</m> eingehen, sodass für:
             <!-- page 435 (PDF 439) -->
