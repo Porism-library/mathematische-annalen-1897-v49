@@ -1,0 +1,17 @@
+entry: staeckel-1897
+decisions:
+  - pdf_page: 149
+    where: "first paragraph, display of the line element ds^2 = (ϰ(q_1) + λ(q_2))(dq_1^2 + dq_2^2)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page shows the open curled ϰ form, set as a Greek function letter paired with λ(q_2) in the Liouville line element of the cited 1889 paper; context settles it as \\varkappa, which the file already has. The book-wide x/ϰ rule stays open in conventions.md; this occurrence needs no change."
+  - pdf_page: 149
+    where: "opening paragraph, cited article title after 'In der Abhandlung:'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The cited title runs across a displayed formula (… ds durch [display] gegeben wird). articletitle cannot hold an md, and splitting it into two articletitle elements would mark one title as two. The em pieces match the italics on the page and are the right markup here."
+summary: "Both findings rejected after checking the page images of PDF 149–151: the ϰ in the first display is right in context, and the cited title cannot be set as an articletitle because it runs across a display. A read-through of all three pages found no unreported errors, so the transcription is unchanged."
