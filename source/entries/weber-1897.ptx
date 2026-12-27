@@ -1,8 +1,1287 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="weber-1897" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 83 (PDF 87) -->
+    <!-- The heading is printed in two lines: "Ueber Zahlengruppen in algebraischen Körpern." and "(Zweite Abhandlung.)*)". The footnote on the second line hangs on the first words of the introduction, since a title cannot hold a footnote. -->
     <title>Ueber Zahlengruppen in algebraischen Körpern (Zweite Abhandlung)</title>
+    <!-- Byline as printed: "Von H. Weber in Strassburg." (the name in small capitals) -->
     <author>H. Weber</author>
-    <p>
-        Not yet transcribed (printed pages 83-100).
-    </p>
+
+    <introduction>
+        <p>
+            In der vorliegenden zweiten Abhandlung<!-- Original: footnote *) on the heading "(Zweite Abhandlung.)", page 83 --><fn xml:id="weber-1897-fn-1">S. diese Annalen Bd. 48, S. 433.</fn> über algebraische Zahlengruppen
+            soll ein Theil der Anwendungen gegeben werden, die in der
+            Einleitung zur ersten Abhandlung erwähnt sind. Ich glaube das Verständniss
+            zu erleichtern, wenn ich den Gang der Darstellung in der
+            Weise anordne, dass ich zuerst die Voraussetzungen und Ziele möglichst
+            allgemein darlege, und dann erst zur Betrachtung besonderer Gruppen
+            übergehe, von denen dann nur noch zu zeigen ist, dass sie den gemachten
+            Voraussetzungen entsprechen.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="weber-1897-sec-1">
+        <title>Primideale ersten Grades in den Idealclassen</title>
+
+        <p>
+            Ich nehme in einem algebraischen Körper <m>\Omega</m> vom Grade <m>n</m> eine
+            <em>Idealgruppe</em> <m>\overline{O}</m> an, von der ich voraussetze
+        </p>
+
+        <!-- Original: 1. (indented italic hypothesis, numeral at its head) -->
+        <assumption xml:id="weber-1897-hyp-1">
+            <title>1</title>
+            <statement>
+                <p>
+                    Die Gruppe <m>\overline{O}</m> soll alle Primideale des Körpers <m>\Omega</m>
+                    enthalten mit etwaiger Ausnahme einer endlichen Anzahl.
+                </p>
+            </statement>
+        </assumption>
+
+        <p>
+            Es sei <m>\overline{E}</m> die Gruppe der (functionalen) Einheiten des Körpers <m>\Omega</m>.
+        </p>
+
+        <p>
+            Es sei <m>O'</m> eine Zahlengruppe von der Art, dass <m>\overline{E}\, O'</m> eine in <m>\overline{O}</m>
+            enthaltene Gruppe von Hauptidealen ist. Ich nehme an
+        </p>
+
+        <!-- Original: 2. (indented italic hypothesis; "(von Null verschieden)" is set upright) -->
+        <assumption xml:id="weber-1897-hyp-2">
+            <title>2</title>
+            <statement>
+                <p>
+                    Die Anzahl der Nebengruppen oder die Classenzahl
+                    <!-- The page prints h here, without the prime that h' has everywhere after (from page 84 on). Kept as printed. -->
+                    <md>
+                        (\overline{O},\ \overline{E}\, O') = h
+                    </md>
+                    ist endlich (von Null verschieden).
+                </p>
+            </statement>
+        </assumption>
+
+        <p>
+            Die nächste Voraussetzung die zu machen ist, ist weniger einfacher
+            Natur. Sie ist die Verallgemeinerung von bekannten Sätzen,
+            die bei der Bestimmung von Classenzahlen mit den Dirichlet'schen
+            <!-- page 84 (PDF 88) -->
+            Methoden gebraucht werden, und rechtfertigt sich durch den Erfolg
+            bei Anwendung auf besondere Fälle. Diese Voraussetzung besteht
+            im Folgenden:
+        </p>
+
+        <!-- Original: 3. (indented italic hypothesis, with displays (1) and (2)) -->
+        <assumption xml:id="weber-1897-hyp-3">
+            <title>3</title>
+            <statement>
+                <p>
+                    <!-- The bar over this O is very faint on the scan (PDF 88); read as \overline{O}, the group of the hypotheses. -->
+                    Es sei <m>\mathfrak{m}</m> irgend ein ganzes Ideal in <m>\overline{O}</m>, und <m>T</m> oder
+                    <m>T(t)</m> die Anzahl der in <m>\overline{E}\, O'</m> enthaltenen durch <m>\mathfrak{m}</m> theilbaren
+                    ganzen Hauptideale, deren Norm nicht grösser als die positive
+                    Zahl <m>t</m> ist. Dann soll
+                    <!-- Original: (1) -->
+                    <md xml:id="weber-1897-eq-1-1">
+                        T = \frac{g' t}{N(\mathfrak{m})} + M t^{1 - \frac{1}{n}} \tag{1}
+                    </md>
+                    und folglich
+                    <!-- Original: (2) -->
+                    <md xml:id="weber-1897-eq-1-2">
+                        \mathop{\mathrm{Lim}}\limits_{t = \infty} \frac{T}{t} = \frac{g'}{N(\mathfrak{m})} \tag{2}
+                    </md>
+                    <!-- "unabhägig" below is printed so (checked on the image); kept as printed. -->
+                    sein, worin <m>g'</m> eine endliche von Null verschiedene positive
+                    Grösse ist, die nur von der Natur der Gruppen <m>\overline{O}</m>, <m>O'</m> abhängt,
+                    aber von <m>t</m> und von dem besonderen Ideal <m>\mathfrak{m}</m> unabhägig,
+                    während <m>M</m> eine Function von <m>t</m> ist, von der nur vorausgesetzt
+                    sein soll, dass sie mit unendlich wachsendem <m>t</m> nicht
+                    unendlich wird.
+                </p>
+            </statement>
+        </assumption>
+
+        <p>
+            Aus den Voraussetzungen lassen sich zunächst einige Schlüsse ziehen.
+        </p>
+
+        <!-- Letter-spaced names (Abel, and the like) are typography: plain text. -->
+        <p>
+            Die Nebengruppen von <m>\overline{O}</m> zu <m>\overline{E}\, O'</m> oder die Classen von <m>\overline{O}</m> nach
+            <m>O'</m> bilden eine Abel'sche Gruppe vom Grade <m>h'</m>. Die Charaktere
+            dieser Gruppe seien mit <m>\chi</m> bezeichnet, und wenn <m>A</m> eine dieser Nebengruppen
+            ist, so seien <m>\chi(A)</m> ihre Charaktere. Ist <m>\mathfrak{a}</m> irgend ein ganzes
+            Ideal der Classe <m>A</m>, so setzen wir
+            <!-- Original: (3) -->
+            <md xml:id="weber-1897-eq-1-3">
+                \chi(\mathfrak{a}) = \chi(A) \tag{3}
+            </md>
+            so dass <m>\chi(\mathfrak{a})</m> eine Einheitswurzel vom Grade <m>h'</m> ist, die für alle Ideale
+            einer Classe <m>A</m> dieselbe bleibt.
+        </p>
+
+        <p>
+            Wir betrachten nun für ein variables <m>s > 1</m> die unendliche Reihe
+            <!-- Original: (4) -->
+            <md xml:id="weber-1897-eq-1-4">
+                A(s) = \sum \frac{1}{N(\mathfrak{a})^s} = a_1 + \frac{a_2}{2^s} + \frac{a_3}{3^s} + \cdots, \tag{4}
+            </md>
+            worin <m>\mathfrak{a}</m> die sämmtlichen ganzen Ideale der Classe <m>A</m> durchläuft, und
+            worin <m>a_t</m> die Anzahl unter diesen Idealen ist, deren Norm gleich <m>t</m> ist.
+        </p>
+
+        <p>
+            Hiernach ist, wenn wir die Anzahl der Ideale <m>\mathfrak{a}</m>, deren Norm
+            nicht grösser als <m>t</m> ist, mit <m>T(t)</m> bezeichnen
+            <!-- Original: (5) -->
+            <md xml:id="weber-1897-eq-1-5">
+                a_t = T(t) - T(t - 1). \tag{5}
+            </md>
+            Nehmen wir jetzt ein festes ganzes Ideal <m>\mathfrak{m}</m> der zu <m>A</m> reciproken Classe
+            <m>A^{-1}</m>, so ist nach der Bedeutung der Aequivalenz jedes <m>\mathfrak{m}\mathfrak{a}</m> ein Hauptideal
+            der Gruppe <m>\overline{E}\, O'</m> und wenn wir <m>\mathfrak{m}\mathfrak{a}</m> alle durch <m>\mathfrak{m}</m> theilbaren
+            Hauptideale aus <m>\overline{E}\, O'</m> durchlaufen lassen, so durchläuft <m>\mathfrak{a}</m> alle ganzen
+            Ideale der Classe <m>A</m>.
+        </p>
+
+        <!-- page 85 (PDF 89) -->
+        <p>
+            Es ist also <m>T(t)</m> zugleich die Anzahl aller durch <m>\mathfrak{m}</m> theilbaren
+            ganzen Ideale aus <m>\overline{E}\, O'</m>, deren Norm nicht grösser als <m>N(\mathfrak{m})t</m> ist.
+            Demnach ergiebt sich aus <xref ref="weber-1897-eq-1-1" text="custom">(1)</xref>
+            <md>
+                T(t) = g' t - M_t t^{1 - \frac{1}{n}},
+            </md>
+            worin <m>M_t</m> bei unendlich wachsendem <m>t</m> endlich bleibt. Hiernach ist
+            wegen <xref ref="weber-1897-eq-1-5" text="custom">(5)</xref>
+            <md>
+                a_t = g' + m_t t^{-\frac{1}{n}}
+            </md>
+            worin
+            <md>
+                m_t = M_t t \left(1 - \left(1 - \tfrac{1}{t}\right)^{1 - \frac{1}{n}}\right)
+            </md>
+            mit unendlich wachsendem <m>t</m> gleichfalls endlich bleibt.
+        </p>
+
+        <p>
+            Daraus folgt
+            <!-- Original: (6) -->
+            <md xml:id="weber-1897-eq-1-6">
+                A(s) = g' \sum_{1, \infty}^{t} \frac{1}{t^s} + \sum_{1, \infty}^{t} \frac{m_t}{t^{s + \frac{1}{n}}}. \tag{6}
+            </md>
+            Hier durchläuft <m>t</m> die Reihe der natürlichen Zahlen, und so lange also
+            <m>s > 1</m> ist, sind die beiden auf der rechten Seite vorkommenden unendlichen
+            Reihen unbedingt convergente und stetige Functionen von <m>s</m>.
+            Die zweite Reihe
+            <md>
+                \sum \frac{m_t}{t^{s + \frac{1}{n}}}
+            </md>
+            geht für <m>s = 1</m> stetig in den endlichen Werth
+            <md>
+                \sum \frac{m_t}{t^{1 + \frac{1}{n}}}
+            </md>
+            über, für die erste aber gilt der Satz
+            <!-- The footnote mark *) is printed inside this display, after "Γ(1)". The page prints Γ(1), with no prime. -->
+            <md>
+                \mathop{\mathrm{Lim}}\limits_{s = 1} \left(\sum_{1, \infty}^{t} \frac{1}{t^s} - \frac{1}{s - 1}\right) = -\Gamma(1),
+            </md><!-- Original: footnote *) on page 85 --><fn xml:id="weber-1897-fn-2">Vgl. des Verfassers <pubtitle>Lehrbuch der Algebra</pubtitle>, Bd. II, § 191.</fn>
+            und demnach ist
+            <!-- Original: (7) -->
+            <md xml:id="weber-1897-eq-1-7">
+                A(s) = \frac{g'}{s - 1} + G, \tag{7}
+            </md>
+            worin <m>G</m> für <m>s = 1</m> in einen <em>endlichen Werth übergeht.</em>
+        </p>
+
+        <p>
+            Nehmen wir die Summe der Gleichungen <xref ref="weber-1897-eq-1-7" text="custom">(7)</xref> für alle Classen <m>A</m>,
+            so ergiebt sich die Dirichlet'sche Classenzahlformel
+            <!-- Original: (8) -->
+            <md xml:id="weber-1897-eq-1-8">
+                \mathop{\mathrm{Lim}}\limits_{s = 1} \sum \frac{s - 1}{N(\mathfrak{a})^s} = g' h', \tag{8}
+            </md>
+            wenn wir die Summe über alle ganzen Ideale der Gruppe <m>\overline{O}</m> erstrecken.
+        </p>
+
+        <!-- page 86 (PDF 90) -->
+        <p>
+            Wir bilden ausserdem die allgemeineren Summen
+            <!-- Original: (9) -->
+            <md xml:id="weber-1897-eq-1-9">
+                Q(s) = \sum^{A} \chi(A)\, A(s) = \sum^{\mathfrak{a}} \frac{\chi(\mathfrak{a})}{N(\mathfrak{a})^s}, \tag{9}
+            </md>
+            worin <m>\chi</m> einen der Charaktere bedeutet, und im ersten Ausdruck sich
+            die Summe auf alle Classen <m>A</m>, im zweiten auf alle ganzen Ideale <m>\mathfrak{a}</m>
+            von <m>\overline{O}</m> erstreckt.
+        </p>
+
+        <p>
+            Ist <m>\chi</m> der Hauptcharakter, so gilt für <m>Q(s)</m> die Formel <xref ref="weber-1897-eq-1-8" text="custom">(8)</xref> d. h.
+            <m>(s - 1)\, Q(s)</m> erhält für <m>s = 1</m> einen von Null verschiedenen endlichen
+            Grenzwerth; wenn aber <m>\chi</m> ein anderer Charakter ist, so ist nach <xref ref="weber-1897-eq-1-7" text="custom">(7)</xref>
+            und nach einem bekannten Satz über die Charaktere<!-- Original: footnote *) on page 86 --><fn xml:id="weber-1897-fn-3"><pubtitle>Algebra</pubtitle> Bd. II, § 11.</fn>
+            <!-- Original: (10) -->
+            <md xml:id="weber-1897-eq-1-10">
+                Q(s) = \sum \chi(A)\, G \tag{10}
+            </md>
+            <em>also für <m>s = 1</m> endlich.</em>
+        </p>
+
+        <p>
+            Die Reihen <m>Q(s)</m>, die, so lange <m>s > 1</m> ist, unbedingt convergiren,
+            lassen sich in bekannter Weise in unendliche Producte umwandeln.
+            Man erhält, wenn <m>\mathfrak{p}</m> die sämmtlichen Primideale der Gruppe <m>\overline{O}</m> durchläuft<!-- Original: footnote **) on page 86 --><fn xml:id="weber-1897-fn-4"><pubtitle>Algebra</pubtitle> Bd. II, § 192 und II<m>^{\text{ter}}</m> Nachtrag.</fn>
+            <!-- Original: (11) -->
+            <md xml:id="weber-1897-eq-1-11">
+                Q(s) = \prod^{\mathfrak{p}} \frac{1}{1 - \chi(\mathfrak{p})\, N(\mathfrak{p})^{-s}}. \tag{11}
+            </md>
+            Wir wollen die <m>h'</m> Charaktere <m>\chi</m> mit
+            <!-- A stray point stands well to the right of this display; not transcribed. -->
+            <md>
+                \chi_1,\ \chi_2,\ \ldots,\ \chi_{h'}
+            </md>
+            bezeichnen, und unter <m>\chi_1</m> den Hauptcharakter verstehen. Die entsprechenden
+            Summen <m>Q</m>, sollen mit
+            <md>
+                Q_1,\ Q_2,\ \ldots,\ Q_{h'}
+            </md>
+            bezeichnet werden, so dass die Functionen
+            <!-- Original: (12) -->
+            <md xml:id="weber-1897-eq-1-12">
+                (s - 1)\, Q_1,\ Q_2,\ \ldots,\ Q_{h'} \tag{12}
+            </md>
+            für <m>s = 1</m> endliche Werthe haben.
+        </p>
+
+        <p>
+            Ist <m>A</m> eine unserer Classen, so giebt es einen gewissen kleinsten
+            Exponenten <m>f</m>, so dass <m>A^f</m> die Hauptclasse <m>\overline{E}\, O'</m> ist. Wir setzen, da
+            <m>f</m> ein Theiler von <m>h'</m> ist,
+            <md>
+                h' = e f.
+            </md>
+            Wenn <m>\mathfrak{p}</m> in der Classe <m>A</m> enthalten ist, so sind alle <m>\chi_i(\mathfrak{p})</m> Einheitswurzeln
+            vom Grade <m>f</m>, und jede <m>f^{\text{te}}</m> Einheitswurzel kommt darunter
+            gleich oft, nämlich <m>e</m> mal vor<!-- Original: footnote ***) on page 86 --><fn xml:id="weber-1897-fn-5"><pubtitle>Algebra</pubtitle> Bd. II, Nachtrag II, Satz 1.</fn>.
+        </p>
+
+        <p>
+            Bilden wir also nach <xref ref="weber-1897-eq-1-11" text="custom">(11)</xref> das Product aller Functionen <xref ref="weber-1897-eq-1-12" text="custom">(12)</xref>, so
+            erhalten wir
+            <!-- Original: (13). The last factor is printed Q_h, without the prime of Q_{h'} in (12) and (15); kept as printed, here and in (16) and in theorem II. -->
+            <md xml:id="weber-1897-eq-1-13">
+                (s - 1)\, Q_1 Q_2 \cdots Q_h = \prod^{\mathfrak{p}} \frac{s - 1}{\left(1 - N(\mathfrak{p})^{-fs}\right)^e}. \tag{13}
+            </md>
+        </p>
+
+        <!-- page 87 (PDF 91) -->
+        <p>
+            Wir unterscheiden nun unter den Primidealen zwei Arten, nämlich
+            solche <m>\mathfrak{p}_1</m>, bei denen <m>N(\mathfrak{p})^f</m> eine natürliche Primzahl <m>p</m> ist, also <m>N(\mathfrak{p}) = p</m>,
+            <m>f = 1</m>, <m>e = h'</m>, und solche <m>\mathfrak{p}_2</m>, bei denen <m>N(\mathfrak{p})^f</m> eine höhere als die
+            erste Potenz einer Primzahl ist; mit anderen Worten:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, indented, page 87; no heading -->
+        <definition xml:id="weber-1897-def-p1-p2">
+            <statement>
+                <p>
+                    Wir verstehen unter <m>\mathfrak{p}_1</m> die in der Gruppe <m>\overline{E}\, O'</m> vorkommenden
+                    Hauptideale ersten Grades, unter <m>\mathfrak{p}_2</m> die übrigen
+                    Primideale der Gruppe <m>\overline{O}</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Dabei wollen wir uns jedoch die Freiheit offen lassen, von den Primidealen
+            ersten Grades der Gruppe <m>\overline{E}\, O'</m> <em>eine beliebige aber endliche Anzahl
+            zu <m>\mathfrak{p}_2</m> zu rechnen.</em>
+        </p>
+
+        <p>
+            Diese Annahme hat zur Folge, dass das Product
+            <!-- Original: (14) -->
+            <md xml:id="weber-1897-eq-1-14">
+                S = \prod^{\mathfrak{p}_2} \left(1 - N(\mathfrak{p}_2)^{-fs}\right)^{-e} \tag{14}
+            </md>
+            für <m>s = 1</m> einen <em>endlichen von Null verschiedenen Werth</em> hat (<pubtitle>Algebra</pubtitle>,
+            Bd. II, § 192), und es wird
+            <!-- Original: (15) -->
+            <md xml:id="weber-1897-eq-1-15">
+                (s - 1)\, Q_1 Q_2 \ldots Q_{h'} = S \prod^{\mathfrak{p}_1} \frac{s - 1}{\left(1 - N(\mathfrak{p}_1)^{-s}\right)^{h'}}, \tag{15}
+            </md>
+            was nach <xref ref="weber-1897-eq-1-12" text="custom">(12)</xref> für <m>s = 1</m> einen endlichen Werth hat. Es kommt darauf
+            an, ob dieser Werth auch von Null verschieden ist. Hierzu machen
+            wir eine weitere Voraussetzung.
+        </p>
+
+        <!-- Original: 4. (indented italic hypothesis, numeral at its head) -->
+        <!-- The relative degree is read as Greek nu, as in "genau ν Factoren" and "ν mal" below and in I (conventions: v / ν not settled; flagged in the notes). -->
+        <assumption xml:id="weber-1897-hyp-4">
+            <title>4</title>
+            <statement>
+                <p>
+                    Es soll ein Körper <m>K'</m> über <m>\Omega</m> existiren, dessen
+                    relativer Grad <m>\nu</m> in Bezug auf <m>\Omega</m> nicht grösser als <m>h'</m> ist,
+                    so dass jedes Primideal <m>\mathfrak{p}_1</m> in <m>K'</m> in lauter Primideale ersten
+                    Grades zerfällt, während die Primideale <m>\mathfrak{p}_2</m> in <m>\Omega</m> bei der
+                    Zerlegung in <m>K'</m> keine, oder nur eine endliche Anzahl von
+                    Primidealen ersten Grades enthalten.
+                </p>
+            </statement>
+        </assumption>
+
+        <p>
+            Wenn wir unter dieser Voraussetzung <m>\mathfrak{P}</m> die Primfactoren der <m>\mathfrak{p}_1</m>
+            im Körper <m>K'</m> durchlaufen lassen, so hat nach dem Satze I in § 192
+            des zweiten Bandes der <pubtitle>Algebra</pubtitle>
+            <md>
+                P = \prod \frac{s - 1}{1 - N_1(\mathfrak{P})^{-s}},
+            </md>
+            worin die Norm <m>N_1</m> in Bezug auf den Körper <m>K'</m> genommen ist, für
+            <m>s = 1</m> einen endlichen von Null verschiedenen Werth.
+        </p>
+
+        <p>
+            Ist nun <m>N(\mathfrak{p}_1) = p</m>, so ist <m>N_1(\mathfrak{p}_1) = p^{\nu}</m>, und wenn <m>\mathfrak{P}</m> ein Theiler
+            von <m>\mathfrak{p}_1</m> ist, so ist <m>N_1(\mathfrak{P}) = p</m>. Es enthält also <m>\mathfrak{p}_1</m> genau <m>\nu</m> Factoren <m>\mathfrak{P}</m>,
+            und unter den <m>N_1(\mathfrak{P})</m> kommt <m>\nu</m> mal <m>N(\mathfrak{p}_1)</m> vor. Und nach der Voraussetzung
+            <xref ref="weber-1897-hyp-1" text="custom">1.</xref> kommen unter den Factoren von <m>\mathfrak{p}</m> alle Primideale des
+            Körpers <m>K'</m> vor (vielleicht mit einer endlichen Anzahl von Ausnahmen).
+            <!-- page 88 (PDF 92) -->
+            Demnach ist
+            <md>
+                P = \prod \frac{s - 1}{\left(1 - N(\mathfrak{p}_1)^{-s}\right)^{\nu}}.
+            </md>
+            Dies ist für <m>s = 1</m> endlich und von Null verschieden, und aus <xref ref="weber-1897-eq-1-15" text="custom">(15)</xref> ergiebt sich
+            <!-- Original: (16) -->
+            <md xml:id="weber-1897-eq-1-16">
+                \left((s - 1)\, Q_1 Q_2 \ldots Q_h\right)^{\nu} = (s - 1)^{\nu - h'} S^{\nu} P^{h'}. \tag{16}
+            </md>
+            Da nun <m>S^{\nu} P^{h'}</m> für <m>s = 1</m> endlich und von Null verschieden ist, und
+            das Product <m>(s - 1)\, Q_1 Q_2 \ldots Q_h</m> wenigstens endlich, so ergiebt sich
+            hieraus zweierlei
+        </p>
+
+        <!-- Original: I. (indented italic statement, numeral at its head) -->
+        <theorem xml:id="weber-1897-thm-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    <!-- The page prints "n − h'" (checked at 600 dpi), where the argument has ν − h' (the exponent in (16)). Kept as printed. -->
+                    Der Exponent <m>n - h'</m> kann nicht negativ sein, und
+                    da <m>\nu</m> nicht grösser als <m>h'</m> vorausgesetzt ist, so folgt <m>\nu = h'</m>,
+                    d. h. der Grad der Körper <m>K'</m> ist <m>= h'</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: II. (indented italic statement, numeral at its head) -->
+        <theorem xml:id="weber-1897-thm-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    Die Functionen
+                    <md>
+                        (s - 1)\, Q_1,\ Q_2,\ \ldots.\ Q_h
+                    </md>
+                    haben für <m>s = 1</m> endliche und von Null verschiedene Werthe.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Wenn nun wieder <m>Q(s)</m> eine beliebige der Summen <m>Q_i</m> ist, so definiren
+            wir nach <xref ref="weber-1897-eq-1-11" text="custom">(11)</xref> die Function <m>\log Q(s)</m> durch die für jedes <m>s > 1</m> unbedingt
+            convergente Reihe
+            <!-- Original: (17), one label for both lines -->
+            <md>
+                <mrow xml:id="weber-1897-eq-1-17">\log Q(s) \amp = -\sum^{\mathfrak{p}} \log\left(1 - \chi(\mathfrak{p})\, N(\mathfrak{p})^{-s}\right) \tag{17}</mrow>
+                <mrow>\amp = \sum^{\mathfrak{p}} \frac{\chi(\mathfrak{p})}{N(\mathfrak{p})^s} + \frac{1}{2} \sum^{\mathfrak{p}} \frac{\chi(\mathfrak{p})^2}{N(\mathfrak{p})^{2s}} + \frac{1}{3} \sum^{\mathfrak{p}} \frac{\chi(\mathfrak{p})^3}{N(\mathfrak{p})^{3s}} + \cdots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Wenn <m>\chi</m> der Hauptcharakter ist, so ist nach dieser Definition
+            <m>\log Q_1(s)</m> reell, und es hat also nach <xref ref="weber-1897-thm-II" text="custom">II</xref>
+            <md>
+                \log (s - 1)\, Q_1(s) = \log (s - 1) + \log Q_1(s)
+            </md>
+            für <m>s = 1</m> einen endlichen Grenzwerth.
+        </p>
+
+        <p>
+            Ist <m>\chi</m> einer der anderen Charaktere, so hat <m>Q(s)</m> nach <xref ref="weber-1897-thm-II" text="custom">II</xref> einen
+            endlichen von Null verschiedenen Grenzwerth, und wenn also
+            <md>
+                Q(s) = e^{\sigma} Q(1)
+            </md>
+            gesetzt wird, so kann <m>s</m> so nahe an 1 angenommen werden, dass der
+            absolute Werth von <m>\sigma</m> eine vorgeschriebene Grenze nicht mehr überschreitet.
+            Verstehen wir dann unter <m>\log Q(1)</m> irgend einen der endlichen
+            Werthe des Logarithmus von <m>Q(1)</m> und unter <m>N</m> eine ganze
+            rationale Zahl, so ist
+            <md>
+                \log Q(s) = \log Q(1) + \sigma + 2 N_s \pi i,
+            </md>
+            Hieraus folgt aber, dass die ganze Zahl <m>N_s</m> mit der Annäherung von <m>s</m>
+            an den Werth 1 nicht ins Unendliche wachsen kann, denn sonst
+            müsste sich <m>\log Q(s)</m> unstetig ändern, was nach der Definition <xref ref="weber-1897-eq-1-17" text="custom">(17)</xref>
+            nicht der Fall ist. Es hat also <m>\log Q(s)</m> auch für <m>s = 1</m> einen <em>endlichen
+            Grenzwerth.</em>
+        </p>
+
+        <!-- page 89 (PDF 93) -->
+        <p>
+            Bezeichnen wir, wie oben, mit <m>A</m> eine beliebige Classe oder
+            Nebengruppe von <m>\overline{O}</m> der Zerlegung nach <m>\overline{E}\, O'</m>, multipliciren <xref ref="weber-1897-eq-1-17" text="custom">(17)</xref> mit
+            <m>\chi(A^{-1})</m> und bilden die Summe, so folgt nach einem bekannten Satz
+            über die Charaktere einer Abel'schen Gruppe (<pubtitle>Algebra</pubtitle>, Bd. II, § 11. 6.)
+            <!-- Original: (18), one label for both lines -->
+            <md>
+                <mrow xml:id="weber-1897-eq-1-18">\frac{1}{h'} \sum^{\chi} \chi(A^{-1}) \log Q(s) = \sum \frac{1}{N(\mathfrak{p})^s} + \frac{1}{2} \sum \frac{1}{N(\mathfrak{p})^{2s}} \tag{18}</mrow>
+                <mrow>+ \frac{1}{3} \sum \frac{1}{N(\mathfrak{p})^{3s}} + \cdots,</mrow>
+            </md>
+            worin sich die Summe links auf alle Charaktere <m>\chi</m> bezieht, und auf
+            der rechten Seite die <em>erste, zweite, dritte ... Summe sich auch auf
+            alle Primideale <m>\mathfrak{p}</m> erstreckt, deren erste, zweite, dritte ... Potenz in <m>A</m>
+            enthalten ist.</em>
+        </p>
+
+        <p>
+            Nun hat nach dem, was soeben bewiesen ist,
+            <md>
+                \log (s - 1)\, Q_1 + \chi_2(A^{-1}) \log Q_2 + \cdots + \chi_{h'}(A^{-1}) \log Q_{h'}
+            </md>
+            für <m>s = 1</m> einen endlichen Werth. Ebenso ergeben alle Glieder der
+            rechten Seite von <xref ref="weber-1897-eq-1-18" text="custom">(18)</xref> in deren Nenner eine höhere als die <m>s^{\text{te}}</m> Potenz
+            einer natürlichen Primzahl vorkommt, für <m>s = 1</m> eine endliche Summe
+            (<pubtitle>Algebra</pubtitle>, Bd. II, Seite 783), und wir erhalten also, wenn wir alle
+            diese Glieder, deren Summe für <m>s = 1</m> endlich bleibt, in dem Zeichen <m>R</m>
+            zusammenfassen
+            <!-- Original: (19) -->
+            <md xml:id="weber-1897-eq-1-19">
+                \sum \frac{1}{N(\mathfrak{p})^s} = \frac{1}{h'} \log \frac{1}{s - 1} + R, \tag{19}
+            </md>
+            worin sich die Summe links auf alle <em>Primideale ersten Grades</em> der
+            Classe <m>A</m> bezieht.
+        </p>
+
+        <p>
+            Da die rechte Seite von <xref ref="weber-1897-eq-1-19" text="custom">(19)</xref> für <m>s = 1</m> unendlich wird, so muss
+            es auch die linke werden, und es ergiebt sich aus unseren Voraussetzungen
+            der Satz:
+        </p>
+
+        <!-- Original: III. (indented italic statement, numeral at its head) -->
+        <theorem xml:id="weber-1897-thm-III">
+            <title>III</title>
+            <statement>
+                <p>
+                    In jeder Classe <m>A</m> von <m>\overline{O}</m> nach <m>\overline{E}\, O'</m> kommen unendlich
+                    viele Primideale ersten Grades vor.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="weber-1897-sec-2">
+        <title>Prüfung der gemachten Voraussetzungen</title>
+
+        <!-- "dem Voraussetzungen" is printed so; kept as printed. -->
+        <p>
+            Es kommt nun darauf an, solche Gruppen <m>\overline{O}</m>, <m>O'</m> aufzufinden, die
+            dem Voraussetzungen <xref ref="weber-1897-hyp-1" text="custom">1)</xref> bis <xref ref="weber-1897-hyp-4" text="custom">4)</xref> des vorigen Paragraphen genügen.
+            Was zunächst die Forderungen <xref ref="weber-1897-hyp-1" text="custom">1)</xref> bis <xref ref="weber-1897-hyp-3" text="custom">3)</xref> betrifft, so kann man diesen,
+            ohne die Wahl des Körpers <m>\Omega</m> irgend zu beschränken durch sehr allgemeine
+            Annahmen genügen.
+        </p>
+
+        <p>
+            Wir lassen also zunächst den Körper <m>\Omega</m> vom <m>n^{\text{ten}}</m> Grade ganz
+            willkürlich, und nehmen eine natürliche Zahl <m>k</m> an. Unter <m>\overline{O}</m> verstehen
+            <!-- page 90 (PDF 94) -->
+            <!-- "Gesaammtheit" is printed so (checked on the image); kept as printed. -->
+            wir die Gesaammtheit aller Ideale des Körpers <m>\Omega</m> die <em>zu <m>k</m> relativ prim
+            sind.</em> Dann ist die Voraussetzung <xref ref="weber-1897-hyp-1" text="custom">1)</xref> erfüllt.
+        </p>
+
+        <p>
+            Nun sei <m>O'</m> so gewählt, dass es nicht nur einzelne Zahlen aus <m>\Omega</m>,
+            sondern ganze <em>Zahlclassen</em> nach dem Modul <m>k</m> enthält, oder mit andern
+            Worten so, dass, <em>wenn <m>\alpha</m> eine Zahl aus <m>O'</m> ist, auch jede mit <m>\alpha</m> nach
+            dem Modul <m>k</m> congruente Zahl in <m>O'</m> enthalten ist.</em>
+        </p>
+
+        <p>
+            Eine solche Gruppe will ich hier eine <em>harmonische Zahlengruppe</em>
+            nennen, und <m>k</m> ihren Modul. Hierbei ist aber zu bemerken, dass jedes
+            Vielfache von <m>k</m> gleichfalls als Modul genommen werden kann.
+        </p>
+
+        <p>
+            Um die Annahme über <m>O'</m> noch etwas zu erweitern, werde in dem
+            Falle, dass <m>O'</m> auch Zahlen mit negativer Norm enthält, <m>O'</m> noch in
+            die zwei Nebengruppen <m>O'_{+}</m>, <m>O'_{-}</m> gespalten, so dass <m>O'_{+}</m> die Zahlen aus
+            <m>O'</m> mit positiver Norm umfasst. Giebt es dann in <m>\Omega</m> Einheiten mit
+            negativer Norm, dann ist <m>\overline{E}\, O' = \overline{E}\, O'_{+}</m>; giebt es aber keine solche
+            Einheiten, so ist <m>\overline{E}\, O'_{+}</m> ein echter Theiler von <m>\overline{E}\, O'</m>, und <m>(\overline{E}\, O, \overline{E}\, O'_{+}) = 2</m>.
+        </p>
+
+        <p>
+            Das System <m>O</m> aller Zahlen in <m>\overline{O}</m> umfasst nur eine endliche Anzahl
+            von Zahlclassen nach dem Modul <m>k</m> und folglich ist auch <m>(O, O')</m> und
+            <m>(O, O'_{+})</m> endlich.
+        </p>
+
+        <p>
+            Sind ferner <m>E</m> und <m>E'</m> die Gruppen der in <m>O</m> und <m>O'</m> enthaltenen
+            numerischen Einheiten, so ist <m>(E, E')</m> endlich und <m>(\overline{O}, \overline{E}\, O)</m> ist die
+            Classenzahl des Körpers <m>\Omega</m>, mithin auch endlich. Demnach ist auch
+            <!-- The commas inside (O, O') and (E, E') print like points (worn); read as commas. -->
+            <md>
+                h' = (\overline{O}, \overline{E}\, O') = (\overline{O}, \overline{E}\, O)\, \frac{(O, O')}{(E, E')}
+            </md>
+            endlich, und dasselbe ergiebt sich für <m>(\overline{O}, \overline{E}\, O'_{+})</m> (Abhandlung I, § 3. (12)<!-- XREF: first Abhandlung, Mathematische Annalen Bd. 48, § 3, (12); not in this book -->).
+        </p>
+
+        <p>
+            Die Forderung <xref ref="weber-1897-hyp-2" text="custom">2)</xref> ist also für diese Gruppen erfüllt.
+        </p>
+
+        <p>
+            Um die Voraussetzung <xref ref="weber-1897-hyp-3" text="custom">3)</xref> zu prüfen, haben wir die Anzahl <m>T</m> der
+            ganzen Ideale der Gruppe <m>\overline{E}\, O'</m> aufzusuchen, die durch ein beliebiges
+            in <m>\overline{O}</m> enthaltenes, also zu <m>k</m> theilerfremdes ganzes Ideal <m>\mathfrak{m}</m> theilbar sind,
+            deren Norm den Werth <m>t</m> nicht übersteigt.
+        </p>
+
+        <p>
+            Die ganzen Zahlen der Gruppe <m>O'</m> zerfallen in eine endliche Anzahl
+            von Zahlclassen nach dem Modul <m>k</m>. Diese Anzahl soll mit <m>\psi(k)</m>
+            bezeichnet sein. In jeder dieser Zahlclassen giebt es nun, da <m>\mathfrak{m}</m> relativ
+            prim zu <m>k</m> ist, einen durch <m>\mathfrak{m}</m> theilbaren Repräsentanten
+            <!-- Original: (1) -->
+            <md xml:id="weber-1897-eq-2-1">
+                \alpha = a_1 \mu_1 + a_2 \mu_2 + \cdots + a_n \mu_n, \tag{1}
+            </md>
+            worin <m>\mu_1, \mu_2, \ldots, \mu_n</m> eine Basis von <m>\mathfrak{m}</m>, und <m>a_1, a_2, \ldots, a_n</m> ein System
+            ganzer rationaler Zahlen bedeutet. Wenn wir daher in dem Ausdruck
+            <!-- Original: (2), one label for both lines -->
+            <md>
+                <mrow xml:id="weber-1897-eq-2-2">\mu \amp = \alpha + k(z_1 \mu_1 + z_2 \mu_2 + \cdots + z_n \mu_n) \tag{2}</mrow>
+                <mrow>\amp = (a_1 + k z_1)\, \mu_1 + (a_2 + k z_2)\, \mu_2 + \cdots + (a_n + k z_n)\, \mu_n</mrow>
+            </md>
+            <m>\alpha</m> ein volles Repräsentantensystem der Classen von <m>O'</m> nach dem
+            <!-- page 91 (PDF 95) -->
+            Modul <m>k</m> und <m>z_1, z_2, \ldots, z_n</m> die Gesammtheit der ganzen rationalen
+            Zahlen durchlaufen lassen, so stellt <m>\mu</m> alle durch <m>\mathfrak{m}</m> theilbaren ganzen
+            Zahlen der Gruppe <m>O'</m>, und nichts anderes, dar.
+        </p>
+
+        <p>
+            Ich bezeichne nun mit <m>n - \nu</m> die Anzahl der conjugirt imaginären
+            Paare unter den <m>n</m> mit <m>\Omega</m> conjugirten Körpern und mit <m>2\nu - n</m> die
+            Anzahl der reellen unter diesen Körpern, so dass nach dem Dirichlet'schen
+            Satze <m>E'</m> zusammengesetzt ist aus einer Potenzgruppe der Ordnung
+            <m>\nu - 1</m> und den in <m>O'</m> vorkommenden Einheitswurzeln, deren
+            Anzahl <m>w'</m> sei.
+        </p>
+
+        <p>
+            Unter den Permutationen, durch die <m>\Omega</m> in die conjugirten Körper
+            übergeht, behalten wir die reellen und von einem conjugirten Paar
+            nur die eine bei.
+        </p>
+
+        <p>
+            So ergeben sich aus jeder Zahl <m>\alpha</m> in <m>O'</m> <m>\nu</m> Zahlen
+            <md>
+                \alpha_1,\ \alpha_2,\ \ldots,\ \alpha_{\nu}
+            </md>
+            die den Körpern
+            <md>
+                \Omega_1,\ \Omega_2,\ \ldots,\ \Omega_{\nu}
+            </md>
+            angehören. Diesen Permutationen ordnen wir ein System von Zahlen
+            <md>
+                \delta_1,\ \delta_2,\ \ldots,\ \delta_{\nu}
+            </md>
+            zu, so dass <m>\delta_s = 1</m> oder <m>= 2</m> ist, je nachdem <m>\Omega_s</m> reell oder imaginär ist.
+        </p>
+
+        <p>
+            Dann sind
+            <!-- Original: (3) -->
+            <md xml:id="weber-1897-eq-2-3">
+                \lambda_s = \delta_s \log |\alpha_s| \qquad s = 1, 2, \ldots, \nu \tag{3}
+            </md>
+            die conjugirten Logarithmen der Zahl <m>\alpha</m>.
+        </p>
+
+        <p>
+            Wir nehmen eine Basis <m>\varepsilon_1', \varepsilon_2', \ldots, \varepsilon_{\nu-1}'</m> der in <m>E'</m> enthaltenen
+            Potenzgruppe und bezeichnen die Logarithmen von <m>\varepsilon_i'</m> mit
+            <md>
+                l'_{i,1},\ l'_{i,2},\ \ldots,\ l'_{i,\nu},
+            </md>
+            so dass
+            <!-- Original: (4) -->
+            <md xml:id="weber-1897-eq-2-4">
+                l'_{i,1} + l'_{i,2} + \cdots + l'_{i,\nu} = 0 \tag{4}
+            </md>
+            und die Determinante
+            <!-- Original: (5) -->
+            <md xml:id="weber-1897-eq-2-5">
+                L'_{\nu-1} = \sum \pm l'_{1,1}\, l'_{2,2} \ldots l'_{\nu-1,\nu-1} \tag{5}
+            </md>
+            von Null verschieden ist<!-- Original: footnote *) on page 91 --><fn xml:id="weber-1897-fn-6"><pubtitle>Algebra</pubtitle> Bd. II, § 185.</fn>.
+        </p>
+
+        <p>
+            Den absoluten Werth <m>L'</m> dieser Determinante nennen wir den
+            Regulator von <m>O'</m>.
+        </p>
+
+        <p>
+            Aus einer Zahl <m>\alpha</m> erhalten wir nun das ganze System der associirten
+            Zahlen in <m>O'</m> in der Form
+            <!-- Original: (6) -->
+            <md xml:id="weber-1897-eq-2-6">
+                \varrho'\, \varepsilon_1'^{\,s_1}\, \varepsilon_2'^{\,s_2} \ldots \varepsilon_{\nu-1}'^{\,s_{\nu-1}}\, \alpha = \beta \tag{6}
+            </md>
+            wenn die Exponenten <m>s_1, s_2, \ldots, s_{\nu-1}</m> ganze Zahlen sind, und <m>\varrho'</m> das
+            System der Einheitswurzeln in <m>O'</m> durchläuft.
+        </p>
+
+        <!-- page 92 (PDF 96) -->
+        <p>
+            Aus dem System linearer Gleichungen
+            <!-- Original: (7), one label for the whole system -->
+            <md>
+                <mrow xml:id="weber-1897-eq-2-7">\xi_1 l'_{1,1} + \cdots + \xi_{\nu-1} l'_{\nu-1,1} + \delta_1 \xi_{\nu} = \lambda_1, \tag{7}</mrow>
+                <mrow>\cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot</mrow>
+                <mrow>\xi_1 l'_{1,\nu} + \cdots + \xi_{\nu-1} l'_{\nu-1,\nu} + \delta_{\nu} \xi_{\nu} = \lambda_{\nu},</mrow>
+            </md>
+            dessen Determinante vom Zeichen abgesehen gleich <m>n L'</m>, und folglich
+            von Null verschieden ist, können die Unbekannten <m>\xi_1, \xi_2, \ldots, \xi_{\nu-1}, \xi_{\nu}</m>
+            eindeutig bestimmt werden. Es ergiebt sich nach <xref ref="weber-1897-eq-2-3" text="custom">(3)</xref> und <xref ref="weber-1897-eq-2-4" text="custom">(4)</xref>
+            <!-- Original: (8) -->
+            <md xml:id="weber-1897-eq-2-8">
+                n \xi_{\nu} = \log N_a(\alpha), \tag{8}
+            </md>
+            wenn <m>N_a</m> die absolute Norm der Zahl <m>\alpha</m> oder die Norm der Hauptideale
+            <m>\overline{E}\, \alpha</m> bedeutet. Die Grössen <m>\xi_1, \xi_2, \ldots, \xi_{\nu-1}</m> heissen die <em>Exponenten
+            der Zahl <m>\alpha</m>.</em>
+        </p>
+
+        <p>
+            Ersetzt man <m>\alpha</m> durch die associirte Zahl <m>\beta</m>, so ändern sich die
+            Exponenten um die ganzen Zahlen <m>s_1, s_2, \ldots, s_{\nu-1}</m> und man kann
+            diese letzteren also nur auf eine Weise so bestimmen, dass die neuen
+            Exponenten nicht negative echte Brüche werden. Da die Einheitswurzel
+            <m>\varrho'</m> noch willkürlich bleibt, so folgt:
+        </p>
+
+        <!-- Original: 1. (indented italic statement, numeral at its head; the only statement so numbered in § 2) -->
+        <theorem xml:id="weber-1897-thm-associirte">
+            <title>1</title>
+            <statement>
+                <p>
+                    Unter einem System associirter Zahlen in <m>O'</m> kann
+                    man immer <m>w'</m> und nicht mehr finden, deren Exponenten
+                    den Bedingungen
+                    <!-- Original: (9). The signs ≦ are printed with a double bar; written \leq as everywhere in the book. -->
+                    <md xml:id="weber-1897-eq-2-9">
+                        0 \leq \xi_1 \lt 1, \ldots, 0 \leq \xi_{\nu-1} \lt 1 \tag{9}
+                    </md>
+                    genügen.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Man erhält daher alle durch <m>\mathfrak{m}</m> theilbaren Ideale in <m>\overline{E}\, O'</m>, und
+            jedes von ihnen <m>w'</m> mal, wenn man in den Ausdruck
+            <!-- Original: (10) -->
+            <md xml:id="weber-1897-eq-2-10">
+                y = x_1 \mu_1 + x_2 \mu_2 + \cdots + x_n \mu_n \tag{10}
+            </md>
+            für <m>x_i</m> alle Ausdrücke der Form
+            <!-- Original: (11) -->
+            <md xml:id="weber-1897-eq-2-11">
+                x_i = a_i + k z_i \tag{11}
+            </md>
+            setzt, indem man für <m>a_1, a_2, \ldots, a_n</m> die <m>\psi(k)</m> durch <xref ref="weber-1897-eq-2-1" text="custom">(1)</xref> definirten
+            verschiedenen Zahlensysteme setzt, und für die <m>z_i</m> alle ganzen rationalen
+            Zahlen, für die die Exponenten von <xref ref="weber-1897-eq-2-10" text="custom">(10)</xref> den Bedingungen <xref ref="weber-1897-eq-2-9" text="custom">(9)</xref> genügen.
+        </p>
+
+        <p>
+            Soll nun die Norm einer so entstandenen Zahl <m>\mu</m> dem absoluten
+            Werthe nach nicht grösser als <m>t</m> sein, so kommt noch die Bedingung
+            hinzu
+            <!-- Original: (12) -->
+            <md xml:id="weber-1897-eq-2-12">
+                \pm \mu' \mu'' \ldots \mu^{(n)} \leq t, \tag{12}
+            </md>
+            wenn <m>\mu', \mu'', \ldots, \mu^{(n)}</m> die <m>n</m> conjugirten Werthe von <m>\mu</m> sind.
+        </p>
+
+        <p>
+            Um die Zahl <m>T</m> der so erhaltenen Werthe zu bestimmen, fassen
+            wir <m>x_1, x_2, \ldots, x_n</m> als Coordinaten in einem Raum von <m>n</m> Dimensionen
+            auf.
+        </p>
+
+        <p>
+            Wir betrachten die linearen Functionen
+            <!-- page 93 (PDF 97) -->
+            <!-- Original: (13), one label for the whole system -->
+            <md>
+                <mrow xml:id="weber-1897-eq-2-13">y' \amp = x_1 \mu_1' + \cdots + x_n \mu_n', \tag{13}</mrow>
+                <mrow>\amp \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot\ \ \cdot</mrow>
+                <mrow>y^{(n)} \amp = x_1 \mu_1^{(n)} + \cdots + x_n \mu_n^{(n)}</mrow>
+            </md>
+            und theilen unsern Raum in <m>2^{2\nu - n}</m> Abtheilungen, so dass in jeder
+            dieser Abtheilungen die reellen unter den Functionen einerlei Vorzeichencombination
+            haben. Es genügt, wenn wir uns auf den Theil
+            des Raumes beschränken, in dem diese Zeichen alle positiv sind, da
+            die andern Theile ganz dasselbe Resultat ergeben, und den aus dem
+            einen Theil abgeleitete Werth der Zahl <m>T</m> schliesslich nur noch mit
+            <m>2^{2\nu - n}</m> multipliciren.
+        </p>
+
+        <p>
+            Wir beschränken uns überdies auf die Betrachtung <em>eines einzigen
+            Systems</em> <m>a_1, a_2, \ldots, a_n</m>. Auch hier zeigt sich, dass das Resultat von
+            diesen <m>a</m> unabhängig ist, und die Endformel ist daher schliesslich noch
+            mit <m>\psi(k)</m> zu multipliciren.
+        </p>
+
+        <p>
+            Wir nehmen also ein Raumgitter mit der Maschenweite
+            <!-- Original: (14) -->
+            <md xml:id="weber-1897-eq-2-14">
+                \Delta = k t^{-\frac{1}{n}} \tag{14}
+            </md>
+            an, in dem die Coordinaten der Gitterpunkte den Ausdruck haben
+            <!-- Original: (15) -->
+            <md xml:id="weber-1897-eq-2-15">
+                x_i = (a_i + k z_i)\, t^{-\frac{1}{n}}, \tag{15}
+            </md>
+            und haben die Anzahl der Gitterpunkte, <m>T_1</m>, zu bestimmen, die in
+            einem folgendermassen bestimmten Volumen <m>V</m> liegen.
+        </p>
+
+        <p>
+            1) Die reellen unter den linearen Functionen <m>y', y'', \ldots, y^{(n)}</m> sollen
+            in <m>V</m> nicht negativ werden.
+        </p>
+
+        <!-- The page prints "3)" for this second condition and again for the third (checked on the image); kept as printed. -->
+        <p>
+            3) Es soll innerhalb <m>V</m>
+            <!-- Original: (16). The page prints y^n, not y^{(n)}; kept as printed. -->
+            <md xml:id="weber-1897-eq-2-16">
+                0 \leq y' y'' \ldots y^n \leq 1 \tag{16}
+            </md>
+            sein.
+        </p>
+
+        <p>
+            3) Werden dann die Grössen <m>\lambda_1, \lambda_2, \ldots, \lambda_n</m> als die mit den entsprechenden
+            <m>\delta</m> multiplicirten Logarithmen der absoluten Werthe der <m>y</m>
+            definirt, und <m>\xi_1, \xi_2, \ldots, \xi_{\nu}</m> aus den Gleichungen <xref ref="weber-1897-eq-2-7" text="custom">(7)</xref> bestimmt, so soll
+            <!-- Original: (17). Printed "1 . . . ," with no comma after the first 1. -->
+            <md xml:id="weber-1897-eq-2-17">
+                0 \leq \xi_1 \leq 1 \ldots, 0 \leq \xi_{\nu-1} \leq 1 \tag{17}
+            </md>
+            sein.
+        </p>
+
+        <p>
+            Für das Volumen des so bestimmten Raumtheiles erhält man
+            nun den Werth
+            <!-- Original: (18) -->
+            <md xml:id="weber-1897-eq-2-18">
+                V = \frac{(2\pi)^{n - \nu} L'}{N(\mathfrak{m}) \sqrt{\pm D}} \tag{18}
+            </md>
+            worin <m>\pm D</m> der absolute Werth der Körperdiscriminante ist<!-- Original: footnote *) on page 93 --><fn xml:id="weber-1897-fn-7">Vgl. hierüber Dedekind <articletitle>Ueber die Anzahl der Idealclassen in den verschiedenen Ordnungen eines endlichen Körpers</articletitle>. <pubtitle>Festschrift zur Säcularfeier von Gauss Geburtstag</pubtitle>. (1877) § 12. Dirichlet-Dedekind <articletitle>Vorlesungen über Zahlentheorie</articletitle><!-- printed in quotation marks, so set as articletitle, which PreTeXt quotes -->, 4. Aufl. § 184. Weber, <pubtitle>Algebra</pubtitle> Bd. II, § 189f.</fn>.
+        </p>
+
+        <!-- page 94 (PDF 98) -->
+        <p>
+            Ist nun <m>T_1</m> die Anzahl der in dem Volumen <m>V</m> gelegenen Gitterpunkte,
+            so ist nach dem von mir in den <pubtitle>Nachrichten der Gesellschaft
+            der Wissenschaften zu Göttingen</pubtitle> von 1896 bewiesenen Satze
+            <md>
+                V = T_1 \Delta^n + M_1 \Delta,
+            </md>
+            worin <m>M_1</m> für unendlich kleine <m>\Delta</m> endlich bleibt, und
+            <md>
+                w' T = 2^{2\nu - n}\, \psi(k)\, T_1
+            </md>
+            folglich nach <xref ref="weber-1897-eq-2-14" text="custom">(14)</xref> und <xref ref="weber-1897-eq-2-18" text="custom">(18)</xref>
+            <!-- Original: (19) -->
+            <md xml:id="weber-1897-eq-2-19">
+                T = \frac{g' t}{N(\mathfrak{m})} + M t^{1 - \frac{1}{n}} \tag{19}
+            </md>
+            wenn
+            <md>
+                <mrow>g' \amp = \frac{2^{\nu} \pi^{n - \nu}\, \psi(k)\, L'}{k^n w' \sqrt{\pm D}},</mrow>
+                <mrow>M \amp = -\frac{2^{2\nu - n}\, \psi(k)\, M_1}{k^{n-1} w'}</mrow>
+            </md>
+            gesetzt ist. Dies ist aber die Voraussetzung <xref ref="weber-1897-hyp-3" text="custom">3)</xref> im vorigen Paragraphen,
+            die demnach hier erfüllt ist.
+        </p>
+
+        <p>
+            Wird <m>O'_{+}</m> an Stelle von <m>O'</m> gesetzt, so sind, wenn es in <m>O'</m> Zahlen
+            mit negativer Norm giebt, die Ausdrücke für <m>g'</m> und <m>M</m> noch durch 2
+            zu theilen. Dieser Fall tritt nämlich dann und nur dann ein, wenn
+            <m>2\nu - n > 0</m> ist, und dann fällt von den <m>2^{2\nu - n}</m> Abtheilungen unseres
+            Raumes die Hälfte weg.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="weber-1897-sec-3">
+        <title>Specielle harmonische Gruppen</title>
+
+        <p>
+            Ich betrachte hier besonders dreierlei harmonische Gruppen.
+        </p>
+
+        <!-- Original: a), an indented paragraph set upright (with a second indented paragraph "Ist f = 1 ..."), page 94 -->
+        <p xml:id="weber-1897-group-a">
+            a) Es bestehe <m>O'</m> aus allen Zahlen des Körpers <m>\Omega</m>, die
+            nach irgend einen Idealmodul <m>\mathfrak{f}</m> mit einer zu <m>\mathfrak{f}</m> theilerfremden
+            <em>rationalen Zahl</em> congruent sind. Diese Gruppen
+            sind harmonische Gruppen als deren Modul jede durch <m>\mathfrak{f}</m>
+            theilbare natürliche Zahl genommen werden kann. Aus
+            ihnen entspringen wie in der Abhandlung I, § 4<!-- XREF: first Abhandlung, Mathematische Annalen Bd. 48, § 4; not in this book --> gezeigt
+            ist, gewisse <em>Ordnungen</em> <m>\mathfrak{o}'</m> und ich will daher der Kürze
+            wegen diese Gruppen hier <em>Ordnungsgruppen</em> nennen.
+        </p>
+
+        <p>
+            Ist <m>\mathfrak{f} = 1</m>, so ist <m>O</m> das System aller Zahlen in <m>\Omega</m> (mit
+            Ausnahme der Null) <m>\mathfrak{o}'</m> ist das System aller ganzen Zahlen
+            <m>\mathfrak{o}</m> in <m>\Omega</m>.
+        </p>
+
+        <p>
+            <!-- The page prints "entprechen" (without the s); kept as printed. -->
+            Die Classen von <m>\overline{O}</m> nach <m>\overline{E}\, O'</m> entprechen hier den Idealen der
+            Ordnung <m>\mathfrak{o}'</m>, und
+            <!-- Original: (1) -->
+            <md xml:id="weber-1897-eq-3-1">
+                h' = (\overline{O}, \overline{E}\, O') \tag{1}
+            </md>
+            ist die Anzahl der Idealclassen in dieser Ordnung (Abh. I, § 4<!-- XREF: first Abhandlung, Mathematische Annalen Bd. 48, § 4; not in this book -->). Der
+            Satz <xref ref="weber-1897-thm-III" text="custom">III</xref> lehrt also, wenn er gilt, für diesen Fall, dass es in jeder
+            <!-- page 95 (PDF 99) -->
+            Idealclasse der Ordnung <m>\mathfrak{o}'</m> unendlich viele Primideale ersten Grades
+            giebt.
+        </p>
+
+        <p>
+            Ist <m>\Omega</m> ein quadratischer Körper mit der Grundzahl <m>\Delta</m>, und ist <m>Q</m>
+            der Führer von <m>\mathfrak{o}'</m>, so entspricht jedem Ideal in <m>\mathfrak{o}'</m> eine Basisform
+            <md>
+                \varphi = c(t_1 + t_2 \omega),
+            </md>
+            wenn <m>\omega</m> eine Irrationalzahl zweiten Grades mit der Discriminante <m>Q^2 \Delta</m>
+            ist, so dass also eine ganzzahlige quadratische Gleichung
+            <md>
+                c \omega^2 = a + b \omega, \qquad b^2 + 4ac = Q^2 \Delta
+            </md>
+            besteht (Vgl. § 5 der ersten Abhandlung<!-- XREF: first Abhandlung, Mathematische Annalen Bd. 48, § 5; not in this book -->).
+        </p>
+
+        <p>
+            Nun ist <m>c</m> die absolute Norm von <m>\varphi</m>, also ist <m>\varphi</m> ein Primfunctional
+            ersten Grades, wenn <m>c</m> eine natürliche Primzahl ist, und da <m>c</m> darstellbar
+            ist durch die mit <m>-ax^2 - bxy + cy^2</m> äquivalenten quadratischen
+            Formen, so folgt, <em>dass durch jede primitive quadratische Form der
+            <!-- The page prints Q^2 D here, against Q^2 Δ above; kept as printed. -->
+            Discriminante <m>Q^2 D</m> unendlich viele Primzahlen darstellbar sind.</em>
+        </p>
+
+        <!-- Original: b), an indented paragraph set upright, page 95 -->
+        <p xml:id="weber-1897-group-b">
+            b) Eine zweite Art harmonischer Gruppen <m>O''</m> erhalten
+            wir, wenn <m>O'</m> eine Ordnungsgruppe ist, und <m>O''</m> aus allen
+            Zahlen <m>\omega</m> in <m>O'</m> besteht, die in Bezug auf irgend einen
+            ganzen rationalen Modul <m>m</m> der Bedingung
+            <!-- Original: (2). The page prints "=" here, not "≡" as in (3) and (4); kept as printed. -->
+            <md xml:id="weber-1897-eq-3-2">
+                N(\omega) = 1 \ (\text{mod.}\ m) \tag{2}
+            </md>
+            genügen.
+        </p>
+
+        <p>
+            Ist <m>\mathfrak{f}</m> der Führer von <m>\mathfrak{o}'</m>, so kann als Modul der Gruppe <m>O''</m> jede
+            durch <m>\mathfrak{f}</m> und durch <m>m</m> theilbare Zahl genommen werden. Die Ideale
+            von <m>\overline{O}</m> und also auch die Zahlen in <m>O'</m> sind hier relativ prim zu <m>\mathfrak{f}</m>
+            und zu <m>m</m>.
+        </p>
+
+        <p>
+            Es sei <m>M</m> die Gruppe der nach dem Modul <m>m</m> genommenen zu <m>m</m>
+            theilerfremden rationalen Zahlen, und <m>\varphi(m)</m> der Grad von <m>M</m>. In <m>M</m>
+            ist eine Gruppe <m>M'</m> enthalten, deren Grad wir mit <m>\mu'</m> bezeichnen, deren
+            Zahlen <m>a</m> dadurch charakterisirt sind, dass
+            <!-- Original: (3) -->
+            <md xml:id="weber-1897-eq-3-3">
+                N(\omega) \equiv a \ (\text{mod.}\ m) \tag{3}
+            </md>
+            durch eine Zahl <m>\omega</m> in <m>O'</m> befriedigt werden kann. Ausserdem ist eine
+            Gruppe <m>M''</m> vom Grade <m>\mu''</m> in <m>M</m> enthalten, die ihrerseits <m>M'</m> als
+            Theiler enthält, deren Zahlen <m>b</m> dadurch charakterisirt sind, dass die
+            Congruenz
+            <!-- Original: (4) -->
+            <md xml:id="weber-1897-eq-3-4">
+                N(\mathfrak{a}) \equiv b \ (\text{mod.}\ m) \tag{4}
+            </md>
+            durch ein Ideal <m>\mathfrak{a}</m> in <m>\overline{O}</m> befriedigt werden kann. (Erste Abhandlg. § 6.<!-- XREF: first Abhandlung, Mathematische Annalen Bd. 48, § 6; not in this book -->)
+        </p>
+
+        <p>
+            Die Gruppe <m>M''</m> zerfällt nach <m>M'</m> in ein System von Nebengruppen
+            <!-- Original: (5) -->
+            <md xml:id="weber-1897-eq-3-5">
+                M'' = M_1' + M_2' + \cdots + M_{k_m}', \quad \mu'' = k_m \mu' \tag{5}
+            </md>
+            und wenn <m>b</m> die Zahlen einer dieser Nebengruppen durchläuft, so bilden
+            die Ideale <m>\mathfrak{a}</m> die der Bedingung <xref ref="weber-1897-eq-3-4" text="custom">(4)</xref> genügen, ein <em>Geschlecht</em> für den
+            Modul <m>m</m>. Es ist also
+            <!-- page 96 (PDF 100) -->
+            <md>
+                (M'', M') = k_m = \frac{\mu''}{\mu'}
+            </md>
+            die Anzahl der Geschlechter. Die Eintheilung in Geschlechter hängt
+            im Allgemeinen von <m>m</m> ab, man kann aber, wie in § 6 der ersten
+            Abhandlung<!-- XREF: first Abhandlung, Mathematische Annalen Bd. 48, § 6; not in this book --> bewiesen ist, <m>m</m> so annehmen, dass die Hinzufügung
+            beliebiger Factoren zu <m>m</m> keinen Einfluss mehr auf die Eintheilung
+            in Geschlechter hat; dann hat man die <em>absoluten Geschlechter</em>.
+        </p>
+
+        <p>
+            Aequivalente Ideale kommen in demselben Geschlechte vor, so
+            dass nicht nur die Ideale, sondern die Idealclassen in die Geschlechter
+            vertheilt sind.
+        </p>
+
+        <p>
+            Die Zahlen <m>b</m> aus einer der Nebengruppen <m>M_i'</m> will ich <em>mit dem
+            Charakter des entsprechenden Geschlechtes <m>G</m>, oder auch einer seiner
+            Idealclassen verträglich nennen.</em> Diese Zahlen <m>b</m> sind alle in einer
+            endlichen Anzahl von Linearformen <m>mx + b</m> enthalten, die gleichfalls
+            mit dem <em>Charakter des Geschlechtes <m>G</m> verträglich</em> heissen sollen.
+        </p>
+
+        <p>
+            Für den Fall der Gruppe <m>O''</m> ist
+            <!-- Original: (7). There is no (6) in § 3. -->
+            <md xml:id="weber-1897-eq-3-7">
+                h'' = (\overline{O}, \overline{E}\, O'') = (\overline{O}, \overline{E}\, O')\, (\overline{E}\, O', \overline{E}\, O'') = h' (O', O''), \tag{7}
+            </md>
+            <!-- Original: (8) -->
+            <md xml:id="weber-1897-eq-3-8">
+                (O', O'') = \mu'', \tag{8}
+            </md>
+            also
+            <!-- Original: (9). The middle term is printed h' μ' (single prime on μ, checked at 600 dpi); kept as printed. -->
+            <md xml:id="weber-1897-eq-3-9">
+                h'' = h' \mu' = h_g' \mu'', \tag{9}
+            </md>
+            wenn mit <m>h_g'</m> die Anzahl der in jedem Geschlecht enthaltenen Idealclassen
+            in <m>\mathfrak{o}'</m> bezeichnet wird.
+        </p>
+
+        <p>
+            <!-- A stray vertical mark follows "Die" on the page; not transcribed. -->
+            Die Nebengruppe von <m>\overline{O}</m> nach <m>\overline{E}\, O''</m> besteht nun aus allen
+            Idealen einer Idealclasse in <m>\mathfrak{o}'</m>, die einer Congruenz <xref ref="weber-1897-eq-3-4" text="custom">(4)</xref> für ein bestimmtes
+            <m>b</m> genügen, und unser Satz <xref ref="weber-1897-thm-III" text="custom">III</xref> besagt also, <em>dass es in jeder solchen
+            Idealclasse unendlich viele Primideale ersten Grades giebt, deren Norm
+            in einer beliebigen mit dem Charakter der Classe verträglichen Linearform
+            enthalten ist.</em>
+        </p>
+
+        <p>
+            Im Falle eines quadratischen Körpers <m>\Omega</m> giebt dies den Dirichlet'schen
+            Satz:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, indented, page 96; no heading, begins "dass" -->
+        <theorem xml:id="weber-1897-thm-dirichlet">
+            <statement>
+                <p>
+                    dass durch jede primitive quadratische Form unendlich viele Primzahlen
+                    darstellbar sind, die zugleich in einer mit dem Charakter der
+                    Form verträglichen Linearform enthalten sind.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- An indented sentence set in italics, introducing c). -->
+        <p>
+            <em>Eine dritte Art harmonischer Gruppen <m>O'''</m> die ich Congruenzgruppen
+            nennen will, erhält man auf folgende Weise.</em>
+        </p>
+
+        <p>
+            Ich nehme eine Ordnungsgruppe <m>O'</m> mit dem Führer <m>\mathfrak{f}</m> und einen
+            beliebigen Idealmodul <m>\mathfrak{m}</m>. Es werden in <m>\overline{O}</m> nur Ideale aufgenommen,
+            die zu <m>\mathfrak{f}</m> und zu <m>\mathfrak{m}</m> relativ prim sind.
+        </p>
+
+        <!-- Original: c), an indented paragraph set in italics, page 96 -->
+        <p xml:id="weber-1897-group-c">
+            c) <em>Die Congruenzgruppe <m>O'''</m>, soll aus allen Zahlen bestehen,
+            die nach dem Modul <m>\mathfrak{m}</m> mit einer Einheit <m>\varepsilon'</m> aus <m>O'</m>
+            congruent sind, die also der Bedingung</em>
+            <!-- page 97 (PDF 101) -->
+            <!-- Original: (10). The page prints "=" here; kept as printed. -->
+            <md xml:id="weber-1897-eq-3-10">
+                \omega = \varepsilon' \ (\text{mod.}\ \mathfrak{m}) \tag{10}
+            </md>
+            <em>genügen.</em>
+        </p>
+
+        <p>
+            Diese Gruppe ist auch harmonisch, und ihr Modul kann jede
+            durch <m>\mathfrak{f}</m> und durch <m>\mathfrak{m}</m> theilbare Zahl sein.
+        </p>
+
+        <p>
+            Die Gruppe der Einheiten <m>E'</m> ist hier in <m>O'''</m> enthalten.
+        </p>
+
+        <p>
+            Die Gruppe <m>O'</m> zerfällt nach dem Modul <m>\mathfrak{m}</m> in eine gewisse Anzahl
+            von Zahlclassen, die mit <m>\psi'(\mathfrak{m})</m> bezeichnet sein mag. Unter diesen
+            Zahlclassen werden sich gewisse finden, die eine Einheit aus <m>O'</m> enthalten;
+            diese bilden wieder eine Gruppe, deren Grad mit <m>e'(\mathfrak{m})</m> bezeichnet
+            sein soll. Es ist dann
+            <md>
+                (O', O''') = \frac{\psi'(\mathfrak{m})}{e'(\mathfrak{m})}
+            </md>
+            und
+            <!-- Original: (11), one label for both lines. The comma in (E O', E O''') prints as a point (worn); read as a comma. -->
+            <md>
+                <mrow xml:id="weber-1897-eq-3-11">h''' \amp = (\overline{O}, \overline{E}\, O''') = (\overline{O}, \overline{E}\, O')\, (\overline{E}\, O', \overline{E}\, O''') \tag{11}</mrow>
+                <mrow>\amp = h' \frac{\psi'(\mathfrak{m})}{e'(\mathfrak{m})}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hier nimmt nun der Satz <xref ref="weber-1897-thm-III" text="custom">III</xref> die folgende Gestalt an:
+        </p>
+
+        <p>
+            Ist <m>\mathfrak{a}</m> ein Repräsentant irgend einer Idealclasse in <m>\mathfrak{o}'</m>, so giebt es
+            in dieser Classe unendlich viele Primideale ersten Grades, <m>\mathfrak{p}</m>, so dass
+            <md>
+                \mathfrak{p} = \alpha \mathfrak{a}
+            </md>
+            und <m>\alpha</m> eine (gebrochene) Zahl in <m>O'</m>, die mit einer beliebig gegebenen
+            zu <m>\mathfrak{m}</m> theilerfremden Zahl in <m>O'</m> nach dem Modul <m>\mathfrak{m}</m> congruent ist.
+        </p>
+
+        <p>
+            Macht man die Anwendung auf die Hauptclasse, so ergiebt sich
+            die folgende schöne Verallgemeinerung des Satzes von den arithmetischen
+            Progressionen:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, page 97; no heading -->
+        <theorem xml:id="weber-1897-thm-progressionen">
+            <statement>
+                <p>
+                    Es giebt in <m>\mathfrak{o}'</m> unendlich viele ganze Zahlen <m>\pi</m>, deren Norm eine
+                    natürliche Primzahl ist (die also im Körper <m>\Omega</m> Primideale ersten Grades
+                    sind) die zugleich mit einer beliebig gegebenen Zahl aus <m>O'</m> nach dem
+                    Modul <m>\mathfrak{m}</m> congruent sind.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Z. B. stellt, wenn <m>\alpha</m>, <m>\beta</m> Gauss'sche complexe Zahlen (von der
+            Form <m>x + yi</m>) ohne gemeinschaftlichen Theiler sind, die Linearform
+            <m>\alpha \xi + \beta</m> für unendlich viele complexe Zahlen <m>\xi</m> eine complexe Primzahl
+            dar.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="weber-1897-sec-4">
+        <title>Der Classenkörper</title>
+
+        <p>
+            Alle diese Beweise sind aber nur unter der Voraussetzung <xref ref="weber-1897-sec-1" text="custom">§ 1</xref>, <xref ref="weber-1897-hyp-4" text="custom">4)</xref>
+            d. h. unter der Voraussetzung der Existenz des Körpers <m>K'</m> erbracht.
+            Das eigentliche Ziel der Untersuchung sind weniger die im Vorhergehenden
+            aufgeführten Sätze über die Vertheilung der Primzahlen, als
+            vielmehr die Untersuchung des Körpers <m>K'</m>, und besonders die in dem
+            <!-- "Theorem I" is taken to be statement I of § 1 (the degree of K' is h'), probably; it may instead mean a theorem of the first Abhandlung. -->
+            Theorem <xref ref="weber-1897-thm-I" text="custom">I</xref> enthaltenen Irreducibilitätssätze.
+        </p>
+
+        <!-- page 98 (PDF 102) -->
+        <p>
+            Solche Körper <m>K'</m> sind aber bis jetzt nur in dem Falle bekannt,
+            wo <m>\Omega</m> ein <em>imaginärer quadratischer Körper</em>, also ein quadratischer
+            Körper mit negativer Discriminante ist, und in diesem Falle giebt uns
+            die Theorie der <em>elliptischen Functionen</em> solche Körper.
+        </p>
+
+        <p>
+            Zu den Classen der quadratischen Formen einer Ordnung einer
+            negativen Discriminante <m>D</m> gehört eine <em>Classengleichung</em> mit rationalen
+            Coefficienten, deren Grad gleich der Classenzahl <m>h'</m> in dieser Ordnung
+            ist. Die Wurzeln dieser Gleichung sind die <em>Classeninvarianten.</em> Der
+            durch Adjunction einer Wurzel dieser Gleichung zu <m>\Omega</m> entstehende
+            Körper, der in Bezug auf <m>\Omega</m> relativ Abel'sch ist, heisst der <em>Classenkörper
+            der Ordnung <m>\mathfrak{o}'</m>.</em>
+        </p>
+
+        <p>
+            Um nun nachzuweisen, dass wir diesen Classenkörper in dem
+            Falle <xref ref="weber-1897-group-a" text="custom">a)</xref>, wo <m>O'</m> eine Ordnungsgruppe ist, für den Körper <m>K'</m> nehmen
+            können, haben wir noch zu zeigen, dass, von Ausnahmen abgesehen,
+            jedes Primideal <m>\mathfrak{p}</m> des Körpers <m>\Omega</m> vom ersten Grad, das der Hauptclasse
+            angehört, und nur diese, auch im Classenkörper in Primideale
+            ersten Grades, <m>\mathfrak{P}</m>, zerfallen. Damit ein Primideal <m>\mathfrak{P}</m> vom ersten
+            Grade sei, ist nothwendig und hinreichend, dass für jede ganze Zahl <m>\omega</m>
+            des Körpers
+            <!-- Original: (1) -->
+            <md xml:id="weber-1897-eq-4-1">
+                \omega^p \equiv \omega \ (\text{mod.}\ \mathfrak{P}) \tag{1}
+            </md>
+            sei, wenn <m>\mathfrak{P}</m> in der natürlichen Primzahl <m>p</m> aufgeht.
+        </p>
+
+        <p>
+            Wenn nun <m>(k)</m> eine zu der Classe <m>k</m> gehörige Classeninvariante
+            ist, so kann jede ganze Zahl <m>\omega</m> des Classenkörpers in der Form dargestellt
+            werden
+            <!-- Original: (2) -->
+            <md xml:id="weber-1897-eq-4-2">
+                \omega = a_0 + a_1 (k) + a_2 (k)^2 + \cdots = f(k) \tag{2}
+            </md>
+            worin <m>a_0, a_1, \ldots</m> Zahlen des Körpers <m>\Omega</m> sind, die zwar gebrochen sein
+            können, aber nur so, dass der Nenner eine feste natürliche Zahl ist,
+            deren Primfactoren wir zu den Ausnahmen rechnen. Da nun, wenn
+            <m>p</m> in <m>\Omega</m> in Primfactoren <m>\mathfrak{p}</m> vom ersten Grade zerfällt,
+            <md>
+                a_i^p \equiv a_i \ (\text{mod.}\ \mathfrak{p})
+            </md>
+            ist, so reducirt sich <xref ref="weber-1897-eq-4-1" text="custom">(1)</xref> nach <xref ref="weber-1897-eq-4-2" text="custom">(2)</xref> auf die eine Congruenz
+            <!-- Original: (3) -->
+            <md xml:id="weber-1897-eq-4-3">
+                (k)^p \equiv (k) \ (\text{mod.}\ \mathfrak{P}). \tag{3}
+            </md>
+            Nun ist aber, wenn <m>p</m> durch die Formen der Classe <m>l</m> darstellbar ist
+            <md>
+                (k)^p \equiv (lk) \ (\text{mod.}\ \mathfrak{P}),
+            </md>
+            und es ergiebt sich also aus <xref ref="weber-1897-eq-4-3" text="custom">(3)</xref> die Bedingung
+            <!-- Original: (4) -->
+            <md xml:id="weber-1897-eq-4-4">
+                (k) \equiv (lk) \ (\text{mod.}\ \mathfrak{P}). \tag{4}
+            </md>
+            Rechnen wir aber noch die Primzahlen, die in der Discriminante der
+            Classengleichung aufgehen, zu den Ausnahmen, so ist <xref ref="weber-1897-eq-4-4" text="custom">(4)</xref> nur möglich,
+            wenn <m>l</m> die Hauptclasse der Ordnung <m>\mathfrak{o}'</m> ist.
+        </p>
+
+        <!-- page 99 (PDF 103) -->
+        <p>
+            Da die Primzahlen, die schon im Körper <m>\Omega</m> nicht in Primfactoren
+            ersten Grades zerfallen, auch nicht im Classenkörper in Primfactoren
+            ersten Grades zerfallen können, so ist damit für den Fall der Ordnungsgruppen
+            die Frage erledigt.<!-- Original: footnote *) on page 99 --><fn xml:id="weber-1897-fn-8">Ueber die hier benutzten Sätze vergl. mein Buch <articletitle>Elliptische Functionen und algebraische Zahlen</articletitle><!-- printed in quotation marks, so set as articletitle, which PreTeXt quotes --> Braunschweig 1890. §§ 88, 109, 110f. Die dort auf anderem Wege bewiesene Irreductibilität der Classengleichung ist hier aufs neue bewiesen.</fn>
+        </p>
+
+        <p>
+            Die Classengleichung zerfällt durch Adjunction einer gewissen Anzahl
+            reeller Quadratwurzeln in Factoren, deren jeder einem Geschlechte
+            entspricht, und deren Grad <m>h_g</m> gleich der Anzahl der in einem Geschlechte
+            enthaltenen Idealclassen ist<!-- Original: footnote **) on page 99; the mark is printed *) here, but the note it belongs to is **) --><fn xml:id="weber-1897-fn-9"><pubtitle>Ellipt. F.</pubtitle> § 106.</fn>. Wenn wir nun dem Classenkörper
+            <m>K'</m> noch die <m>m^{\text{ten}}</m> Einheitswurzeln <m>\varrho</m> adjungiren, wobei <m>m</m> so
+            gewählt sein soll, dass alle jene zur Zerfällung der Classengleichung
+            gebrauchten Quadratwurzeln und auch <m>\sqrt{\Delta}</m> rational durch <m>\varrho</m> ausdrückbar
+            sind, so entsteht ein Körper <m>K''</m>, dessen Grad höchstens gleich
+            <m>\varphi(m)\, h_g</m> ist, und dessen relativer Grad in Bezug auf <m>\Omega</m> nur halb so
+            gross ist.
+        </p>
+
+        <p>
+            Im Falle des quadratischen Körpers ist nun nach den Sätzen von
+            Gauss und Dirichlet<!-- Original: footnote ***) on page 99 --><fn xml:id="weber-1897-fn-10">Dirichlet-Dedekind, <pubtitle>Zahlentheorie</pubtitle> § 125, § 155f.</fn> der Grad <m>\mu''</m> der Gruppe <m>M''</m> (<xref ref="weber-1897-sec-3" text="custom">§ 3</xref>) gleich
+            <m>\frac{1}{2} \varphi(m)</m> und folglich ist der relative Grad von <m>K''</m> in Bezug auf <m>\Omega</m>
+            höchstens gleich <m>h''</m>. (<xref ref="weber-1897-sec-3" text="custom">§ 3</xref>, <xref ref="weber-1897-eq-3-9" text="custom">(9)</xref>.)
+        </p>
+
+        <p>
+            Ist <m>\mathfrak{P}</m> ein in <m>p</m> aufgehendes Primideal des Körpers <m>K''</m>, so ist
+            <m>\mathfrak{P}</m> dann und nur dann vom ersten Grade, wenn für jede Zahl <m>\omega</m> aus
+            <m>K''</m> die Bedingung <xref ref="weber-1897-eq-4-1" text="custom">(1)</xref> erfüllt ist. Diese Bedingung aber lässt sich,
+            von Ausnahmen für <m>p</m> abgesehen, durch die beiden Bedingungen
+            <!-- Original: (4), the label printed a second time in § 4 (first on page 98) -->
+            <md xml:id="weber-1897-eq-4-4b">
+                (k)^p \equiv (k), \qquad \varrho^p \equiv \varrho \ (\text{mod.}\ \mathfrak{P}) \tag{4}
+            </md>
+            ersetzen, und diese beiden Bedingungen sind nur dann beide erfüllt,
+            wenn <m>p</m> durch die Hauptclasse der Ordnung <m>\mathfrak{o}'</m> darstellbar und zugleich
+            congruent mit 1 nach den Modul <m>m</m> ist, d. h. wenn die Primfactoren
+            <m>\mathfrak{p}</m> von <m>p</m> in <m>\Omega</m> in der Gruppe <m>\overline{E}\, O''</m> enthalten sind. Der Körper <m>K''</m>
+            ist also auch für den Fall <xref ref="weber-1897-group-b" text="custom">b)</xref> nachgewiesen.
+        </p>
+
+        <p>
+            <!-- The page prints "anf" (a turned u, checked at 600 dpi); kept as printed. -->
+            Es ergiebt sich daraus, dass der Grad dieses Körpers in Bezug
+            auf <m>\Omega</m> wirklich gleich <m>h''</m> ist, und wir schliessen hieraus das bis jetzt
+            noch nicht anf andere Weise bewiesene Resultat:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, page 99; no heading -->
+        <theorem xml:id="weber-1897-thm-classengleichung">
+            <statement>
+                <p>
+                    Die Classengleichung ist auch in dem Körper, der alle Einheitswurzeln
+                    enthält, nicht weiter zerlegbar als in die den Geschlechtern
+                    entsprechenden Factoren.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 100 (PDF 104) -->
+        <p>
+            Die bisherigen Sätze (mit Ausnahme des letzten) sind schon auf
+            anderem Wege bewiesen und geben uns also ausser der Methode und
+            einem tieferen Einblick in ihren Zusammenhang, keine eigentlich neuen
+            Resultate. Anders verhält es sich aber, wenn wir die Gruppe <m>O'''</m>, die
+            in <xref ref="weber-1897-sec-3" text="custom">§ 3</xref> unter <xref ref="weber-1897-group-c" text="custom">c)</xref> näher beschrieben ist, in ähnlicher Weise betrachten.
+            Dazu ist es erforderlich, noch höhere Körper heranzuziehen, nämlich
+            die aus der Theilung der elliptischen Functionen mit singulären Moduln
+            entspringenden, deren Untersuchung im letzten Abschnitt meines
+            citirten Buches zwar angebahnt, aber noch nicht weit genug geführt
+            ist. Dies aber erfordert umständlichere Erörterungen aus der Theorie
+            der elliptischen Functionen, die einer folgenden Abhandlung vorbehalten
+            bleiben müssen.
+        </p>
+    </section>
 </chapter>

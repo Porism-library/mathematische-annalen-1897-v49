@@ -1,0 +1,45 @@
+entry: pincherle-1897
+decisions:
+  - pdf_page: 329
+    pdf_pages: [329, 344]
+    where: "Introduction, \"deux parties distinctes\", \"deux voies bien distinctes\" (also PDF 344)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints the French word \"distinctes\". The \"distinetes\" counted elsewhere is OCR damage (c read as e), so the transcription is right."
+  - pdf_page: 330
+    pdf_pages: [330, 335, 353]
+    where: "\"sous certaines restrictions\" (also PDF 335, 353)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The word is the ordinary French \"restrictions\". The OCR form \"restrietions\" is the damaged one (c read as e), and the transcription is right."
+  - pdf_page: 360
+    where: "§ 66, \"μ, ν sont deux fonctions arbitraires, μA + νB\""
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "Full-size photograph (zooms p360-mu-nu-2, p360-nu-close-2, p360-nuB-close): both letters, in \"μ, ν\" and in \"νB\", are the same sign. It enters with a curled stroke at the top left, has a rounded bottom, and its thin right stroke hooks back to the left at the top. The Latin italic v on PDF 373 (zooms p373-binom-v, p373-Dv-kv-2: the v in the binomial and in 2kv!) has the same shape at the same size. These pages carry no certain Greek ν to compare, so the print does not separate v from ν here. The text keeps \\nu, but only by the author's notation (functions are Greek letters, § 3, and the letter stands beside μ), not by anything the photograph shows. A person must still settle the book-wide v / ν rule in conventions.md. The mathematics is the same under either reading."
+  - pdf_page: 367
+    where: "§ 80, the display after \"on devra prendre\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"x| ≤ (r−1)/2\" with no left bar. The display is now as printed, and an XML comment marks the misprint and gives the intended |x|."
+  - pdf_page: 373
+    where: "§ 92, the summation index v in the double series for A(φψ) and all its later uses on the page"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "Full-size photograph (zooms p373-sum-index-2, p373-binom-v, p373-Dv-kv-2): the index in the double sum, the binomial, the exponents and 2kv! is everywhere the same sign. It is the old-style italic v, with a curled entry stroke at the top left, a rounded bottom and a small hook at the top right. The letter on PDF 360 that the text reads as ν, beside μ (zoom p360-nu-close-2), has the same shape, and these pages carry no certain Greek ν to compare. So the print does not separate v from ν here. The text keeps Latin v, but only by the author's notation (numbers are Latin letters, § 3, and the index is a whole number, as in v!), not by anything the photograph shows. A person must still settle the book-wide v / ν rule in conventions.md. The mathematics is the same under either reading."
+  - pdf_page: 374
+    where: "§ 93, after the determinant multiplied by n!"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page has a semicolon after the closing bar of the n! determinant. It is now added after \\end{vmatrix}."
+summary: "Two real faults are fixed: the supplied left bar on PDF 367 is gone, so the display matches the page with the misprint marked in a comment, and the dropped semicolon on PDF 374 is restored. Both checks findings are rejected because \"distinctes\" and \"restrictions\" are the right readings. The two v / ν findings stay open as minor questions. The full-size photographs of PDF 360 and 373 show the same letter shape in both places, so the print cannot separate v from ν, and the conventions leave that letter unsettled."
