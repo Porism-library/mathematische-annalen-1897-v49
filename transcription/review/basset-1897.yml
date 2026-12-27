@@ -1,0 +1,45 @@
+entry: basset-1897
+decisions:
+  - pdf_page: 253
+    where: "§ 4, line introducing equations (7)-(10)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"non-couducting\" (the OCR agrees). The transcription had quietly corrected it to \"non-conducting\". It is now kept as printed, with a comment, like the entry's other misprints."
+  - pdf_page: 254
+    where: "§ 4, \"as Mr. Larmor assumes this relation in his expression\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The article is in English and the page prints \"his\". The word \"bis\" belongs to the German articles in the volume."
+  - pdf_page: 256
+    where: "§ 6, footnote to Calculus of Variations"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Both the page and the OCR read \"indeterminante\". It is a misprint on the page, and the transcription already keeps it."
+  - pdf_page: 257
+    where: "§ 6, display (24), last variation"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "Under zoom, the last variation in (24) is clearly a different glyph from the first δξ: a ζ with one top stroke and a curl, not the stacked strokes of ξ. The cyclic form (mP − lQ)δζ also needs ζ."
+  - pdf_page: 257
+    where: "§ 6, unnumbered display following (24)"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "Under zoom, the page prints Qδζ, the same ζ glyph as the end of (24)."
+  - pdf_page: 257
+    where: "§ 6, paragraph beginning Now Newton's third Law of Motion"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "Under zoom, \"δη and δζ\" shows ζ, which matches the display just above it."
+summary: "One real error was fixed: the misprint \"non-couducting\" on PDF 253 had been quietly corrected and is now kept as printed, with a comment. The other five findings were rejected. On zoom, the ξ/ζ readings on PDF 257 are ζ, \"indeterminante\" is already kept as printed, and \"his\" is right in this English article."
