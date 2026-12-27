@@ -1789,9 +1789,9 @@
                         \sum_{n=0}^{\infty} (-1)^n \frac{(x + 1)^n}{n!} D^n \varphi.
                     </md>
                     Celui-ci n'est plus, comme le précédent, valable pour toute fonction <m>\varphi</m>: il faudra que <m>\varphi</m> appartienne à un cercle <m>(r)</m> où <m>r</m> est supérieur à l'unité; on devra prendre
-                    <!-- The left bar of |x| is not printed (600 dpi). -->
+                    <!-- Misprint kept as printed: the left bar of |x| is not printed (600 dpi); read |x|. -->
                     <md>
-                        |x| \leq \frac{r - 1}{2}
+                        x| \leq \frac{r - 1}{2}
                     </md>
                     et le développement aura pour valeur <m>\varphi(-1)</m>.
                 </p>
@@ -2134,7 +2134,7 @@
                         (h+3)(h+4) \ldots (h+n+1) \amp (h+4) \quad \ldots (h+n+1) \amp \ldots h+n+1 \amp 1 \\
                         \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \\
                         (h+n+1) \quad \ldots (h+2n-1) \amp (h+n+2) \ldots (h+2n-1) \amp \ldots h+2n-1 \amp 1
-                        \end{vmatrix}
+                        \end{vmatrix};
                     </md>
                     en répétant sur ce déterminant, qui a la même forme du précédent, la même réduction, on arrive enfin à un produit de factorielles par le déterminant
                     <md>
