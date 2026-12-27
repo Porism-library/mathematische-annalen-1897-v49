@@ -1,0 +1,17 @@
+entry: hoyer-1897
+decisions:
+  - pdf_page: 52
+    where: "§ 5, last paragraph, the group (1, (x_1 x_2)(x_3 x_4), (x_1 x_3)(x_2 x_4), (x_1 x_4)(x_2 x_3)) before 'Für alle übrigen transitiven Gruppen'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Settled on the archive's 400 dpi photograph (zooms p52-x3x4-sub2-photo, p52-x1x4-sub2-photo). Both subscripts show a thin diagonal running down to the left into a heavy stem, the shape of the clear 4 of (x_2 x_4) in the same line (p52-x2x4-sub2-photo). Only the crossbar is faint. They have neither the top flag nor the foot serif of the clear 1 of x_1 beside them (p52-x1sub-photo). The page prints x_4 in both places, as transcribed. This rests on the print, not on the mathematics. The entry's comment, which said the 4s looked like 1s, was corrected to say what the photograph shows. No READING mark or reader note existed for this decision."
+  - pdf_page: 52
+    where: "§ 5, last paragraph: S_α^{m-2} S_β = S_γ^ν, S_α = S_γ^{μ-ν}"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The exponent is the book's heavy v-shape, printed next to μ (μ − ν). That is Greek company, so it reads as ν. It is an arbitrary exponent name, so the reading does not change the mathematics. The conventions' open v/ν rule is about cases like this, and this one has no doubt."
+summary: "Two findings, both on PDF 52, both rejected. The ν exponent is right as transcribed. The 400 dpi photograph shows that the worn subscripts in the closing four-group are 4s with a faint crossbar, as transcribed. The only change to the entry is the wording of the XML comment at that place."
