@@ -98,6 +98,7 @@
 
         <p>
             Gegeben sei die <m>p</m>-fach unendliche Thetareihe:
+            <!-- Print defect: the page shows a_μ, a gap and a lone prime; the second μ of the subscript did not print. Read a_{μμ'} as in the next display. -->
             <md>
                 \sum_{m_1,\cdots,m_p}^{-\infty,\cdots,+\infty} e^{\sum\limits_{\mu}\sum\limits_{\mu'} a_{\mu\mu'} m_\mu m_{\mu'} + 2\sum\limits_{\mu} m_\mu w_\mu}.
             </md>
@@ -522,7 +523,7 @@
             </p>
 
             <p>
-                Von ähnlichen Gesichtspunkten geht endlich der folgende Beweis des Herrn v. <em>Dalwigk</em><!-- Original: footnote ***) --><fn>v. <em>Dalwigk</em>, <articletitle>Beiträge zur Theorie der Thetafunctionen von <m>p</m> Variabeln</articletitle>. <pubtitle>Nova Acta der Ksl. Leop.-Carol. D. Akademie der Naturf.</pubtitle> Bd. 57, pag. 232.</fn> aus.
+                Von ähnlichen Gesichtspunkten geht endlich der folgende Beweis des Herrn v. <em>Dalwigk</em><!-- Original: footnote ***) --><fn>v. Dalwigk, <articletitle>Beiträge zur Theorie der Thetafunctionen von <m>p</m> Variabeln</articletitle>. <pubtitle>Nova Acta der Ksl. Leop.-Carol. D. Akademie der Naturf.</pubtitle> Bd. 57, pag. 232.</fn> aus.
                 Man construire die Parallelotope <m>P_1, P_2, \ldots, P_n, \ldots</m>, von denen allgemein <m>P_n</m><!-- The subscript is worn (it could be taken for r or ν); read as n, as in P_n just before and after. --> die <m>2^p</m> Eckpunkte:
                 <md>
                     x_1 = \varepsilon_1 n, \ldots, x_p = \varepsilon_p n
