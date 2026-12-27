@@ -1,8 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="beke-1897-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 581 (PDF 585) -->
     <title>Ueber die Einfachheit der alternirenden Gruppe</title>
+    <!-- Byline as printed: "Von Emanuel Beke in Budapest." -->
     <author>Emanuel Beke</author>
+
+    <!-- Letter-spaced words ("Klein", "Budapest" in the dateline) are typography: plain text. -->
     <p>
-        Not yet transcribed (printed pages 581-582).
+        Die Wichtigkeit, welche die Einfachheit der alternirenden Gruppe in der Theorie der algebraischen Gleichungen besitzt, wird es wohl rechtfertigen, dass ich mir erlaube in den folgenden Zeilen einen neuen, einfachen Beweis dieses Satzes zu geben. Der Beweis geht von dem, von Herrn F. Klein<!-- Original: footnote *) on page 581 --><fn xml:id="beke-1897-2-fn-1"><pubtitle>Vorlesungen über das Ikosaeder</pubtitle> p. 18.</fn>, durch eine directe Abzählung gegebenen Satz aus, dass die alternirende Gruppe von 5 Elementen einfach ist. Nehmen wir an, der Satz sei für <m>n</m> Elemente bewiesen. Seien nun die <m>n + 1</m> gegebenen Elemente:
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="beke-1897-2-eq-1" number="yes">x_1, x_2, \ldots, x_n, x_{n+1},</mrow>
+        </md>
+        dann beweisen wir zuerst, dass, wenn die alternirende Gruppe dieser Elemente, welche wir mit <m>\Gamma_{n+1}</m> bezeichnen wollen, eine invariante Untergruppe <m>J</m> besitzt, <m>J</m> nur solche Substitutionen enthalten kann, welche sämmtliche Elemente <xref ref="beke-1897-2-eq-1"/> umsetzen. <mdash/> Denn wenn <m>s</m> und <m>t</m> solche Substitutionen sind, welche z. B. <m>x_{n+1}</m> nicht umsetzen, dann lässt auch <m>st</m> das Element <m>x_{n+1}</m> am Platze. Daraus folgt, dass diejenigen Subsitutionen der Gruppe <m>J</m>, welche <m>x_{n+1}</m> nicht umsetzen, eine Gruppe <m>G</m> bilden. Diese Gruppe wäre aber in der alternirenden Gruppe <m>\Gamma_n</m> der <m>n</m> ersten Elemente als invariante Untergruppe enthalten; denn wenn <m>\sigma</m> eine Substitution von <m>\Gamma_n</m> bedeutet, dann enthielte die transformirte Gruppe
+        <md>
+            <mrow>\sigma G \sigma^{-1}</mrow>
+        </md>
+        ebenfalls nur solche Substitutionen von <m>J</m>, welche <m>x_{n+1}</m> nicht umsetzen, folglich wäre
+        <md>
+            <mrow>\sigma G \sigma^{-1} = G</mrow>
+        </md>
+        bei einer jeden Substitution <m>\sigma</m>, also wirklich <m>G</m> eine invariante Untergruppe von <m>\Gamma_n</m>. <m>G</m> könnte also nach unserer Voraussetzung entweder <m>1</m> oder <m>\Gamma_n</m> selbst sein. Wenn aber <m>G</m> mit <m>\Gamma_n</m> identisch wäre, dann würde <m>J</m> die sämmtlichen Circularsubstitutionen dritter Ordnung der
+        <!-- page 582 (PDF 586) -->
+        <m>n</m> ersten Elemente enthalten, folglich würde auch <m>J</m> die Circularsubstitution <m>(x_1 x_2 x_{n+1})</m> enthalten, welche z. B. aus <m>(x_1 x_i x_k)</m> durch Transformation mit
+        <md>
+            <mrow>\sigma = (x_i x_2) (x_k x_{n+1})</mrow>
+        </md>
+        entsteht, welche in <m>\Gamma_{n+1}</m> enthalten ist, wenn <m>n + 1 \geq 5</m>. Die Gruppe <m>J</m> wäre also <m>\Gamma_{n+1}</m> selbst. <mdash/> Dadurch ist also bewiesen, dass die angebliche invariante Untergruppe <m>J</m>, wenn sie nicht die Identität ist, nur solche Substitutionen enthalten kann, welche sämmtliche Elemente umsetzen. Es sei nebenbei bemerkt, dass die Substitutionen von <m>J</m> gleichcyklisch sein müssten; denn wenn in den Cyklen von <m>s</m> nicht die gleiche Anzahl von Elementen vorhanden wäre, dann würde eine Potenz von <m>s</m> weniger als <m>n + 1</m> Elemente umsetzen, ohne der Identität gleich zu sein.
+    </p>
+    <p>
+        Wir müssen nun zeigen, dass man aus einer jeden Substitution <m>s</m> von <m>J</m> durch Transformation und Multiplication eine Substitution herstellen kann, welche weniger als <m>n + 1</m> Elemente umsetzt. Sei eine Substitution von <m>J</m>:
+        <md>
+            <mrow>s = (x_1 x_{\alpha_1} \cdots) (\cdots) \cdots</mrow>
+        </md>
+        Wenn wir <m>s</m> durch die in <m>\Gamma_{n+1}</m> enthaltene Substitution:
+        <md>
+            <!-- The k of x_k is partly broken on the page (it looks like an r); read as k, as in (x_1 x_i x_k) above (PDF 586). -->
+            <mrow>\sigma = (x_1 x_{\alpha_1}) (x_i x_k)</mrow>
+        </md>
+        transformiren, dann erhalten wir die, ebenfalls in <m>J</m> enthaltene Substitution
+        <md>
+            <mrow>t = (x_{\alpha_1} x_1 \cdots) (\cdots) \cdots,</mrow>
+        </md>
+        welche von <m>s</m> immer verschieden ist, ausgenommen den Fall, wo
+        <md>
+            <!-- As printed: the second letter is a Greek alpha (no hook, open bowl), not x, and its subscript's subscript looks like 2, not 1 (PDF 586). The sense suggests (x_1 x_{\alpha_1}); kept as printed. -->
+            <mrow>s = (x_1 \alpha_{\alpha_2}) (x_i x_k)</mrow>
+        </md>
+        ist und die Anzahl der Elemente nicht grösser ist als 4.
+    </p>
+    <p>
+        Das Product <m>st</m> lässt <m>x_1</m> an Ort und Stelle, ohne sich auf die Identität zu reduciren. Die Gruppe <m>J</m> würde also eine Substitution enthalten, welche nicht alle <m>n + 1</m> Elemente umsetzt, folglich muss <m>J</m> entweder die Identität, oder die Gruppe <m>\Gamma_{n+1}</m> selbst sein. Dadurch ist also die Einfachheit der alternirenden Gruppe bei mehr als 5 Elementen bewiesen. <mdash/>
+    </p>
+    <!-- Closing dateline, "Budapest" letter-spaced. -->
+    <p>
+        Budapest im März 1897.
     </p>
 </chapter>
