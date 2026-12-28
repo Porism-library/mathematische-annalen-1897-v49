@@ -891,13 +891,12 @@
     <section xml:id="sonin-1897-section-20">
         <title/>
         <p>
-            Wenn wir neben: <m>f = 0</m>, <m>F = a</m> unter <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> verstehen, so haben wir:
+            Wenn wir neben: <m>f = 0</m>, <m>F = a</m> unter <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> verstehen, so haben wir:<fn xml:id="sonin-1897-corrected-1">The original prints <m>z'_{\prime}</m> in the third term of the first line, an apparent misprint. Equations (36) and (37) have it.</fn>
             <!-- page 437 (PDF 441) -->
             <!-- Original: (51) -->
-            <!-- First line, second term: the page prints z'_{,} (one accent) where (36) and (37) have z''_{,}; kept as printed. -->
             <md xml:id="sonin-1897-eq-51" number="yes">
                 \left\{\begin{aligned}
-                \amp \Phi' + \frac{\partial \Phi}{\partial z''} z''' + \frac{\partial \Phi}{\partial z'_{\prime}} z'_{\prime} + \frac{\partial \Phi}{\partial z_{\prime\prime}} z'_{\prime\prime} = 0,\\
+                \amp \Phi' + \frac{\partial \Phi}{\partial z''} z''' + \frac{\partial \Phi}{\partial z'_{\prime}} z''_{\prime} + \frac{\partial \Phi}{\partial z_{\prime\prime}} z'_{\prime\prime} = 0,\\
                 \amp \Phi_{\prime} + \frac{\partial \Phi}{\partial z''} z''_{\prime} + \frac{\partial \Phi}{\partial z'_{\prime}} z'_{\prime\prime} + \frac{\partial \Phi}{\partial z_{\prime\prime}} z_{\prime\prime\prime} = 0.
                 \end{aligned}\right.
             </md>
@@ -961,7 +960,7 @@
             </md>
         </p>
         <p>
-            Wir haben auf diese Weise <em>zwei</em> Gleichungen bekommen, denen die Function <m>\Phi</m> genügen muss. Aber gleichzeitig wissen wir von vornherein, dass, wenn: <m>F = a</m> ein Integral erster Classe ist, nur eine derartige Gleichung bestehen kann. Damit demnach: <m>F = a</m> ein Integral erster Classe sei, müssen die zwei vorhergehenden Gleichungen nothwendig identisch sein, das heisst, bei Benutzung zweier Multiplicatoren <m>\lambda</m> und <m>\mu</m> müssen wir erhalten:
+            Wir haben auf diese Weise <em>zwei</em> Gleichungen bekommen, denen die Function <m>\Phi</m> genügen muss. Aber gleichzeitig wissen wir von vornherein, dass, wenn: <m>F = a</m> ein Integral erster Classe ist, nur eine derartige Gleichung bestehen kann. Damit demnach: <m>F = a</m> ein Integral erster Classe sei, müssen die zwei vorhergehenden Gleichungen nothwendig identisch sein, das heisst, bei Benutzung zweier Multiplicatoren <m>\lambda</m> und <m>\mu</m> müssen wir erhalten:<fn xml:id="sonin-1897-corrected-2">The original prints one closing parenthesis too many in the last line, an apparent typo.</fn>
             <!-- Original: (54) -->
             <!-- Last line: the page prints two closing parentheses, "(TR_1 - RT_1))"; kept as printed. -->
             <md xml:id="sonin-1897-eq-54" number="yes">
@@ -970,7 +969,7 @@
                 \amp \mu(TF_{\prime} - T_1 f_{\prime}) + \lambda(RF' - R_1 f') = 0,\\
                 \amp \mu(R_1 f' - RF' + S_1 f_{\prime} - SF_{\prime}) + \lambda(RF_{\prime} - R_1 f_{\prime}) = 0,\\
                 \amp \mu(RT_1 - TR_1) + \lambda(SR_1 - RS_1) = 0,\\
-                \amp \mu(ST_1 - TS_1) + \lambda(TR_1 - RT_1)) = 0.
+                \amp \mu(ST_1 - TS_1) + \lambda(TR_1 - RT_1) = 0.
                 \end{aligned}\right.
             </md>
             Indem wir die beiden letzten Gleichungen der Reihe nach mit <m>\mu T</m> und <m>\lambda R</m> multipliciren und die eine von der andern abziehen, andrerseits sie mit <m>\lambda</m> und <m>\mu</m> multipliciren und addiren, erhalten<!-- the n of "erhalten" is broken on the page and looks like u --> wir:
@@ -1056,10 +1055,9 @@
         </p>
         <!-- page 441 (PDF 445) -->
         <p>
-            Betrachten wir allgemein Integrale <m>n^{\text{ter}}</m> Ordnung:
-            <!-- The right-hand side is printed alpha here (open bowl with a tail), not the italic a of the earlier integrals. -->
+            Betrachten wir allgemein Integrale <m>n^{\text{ter}}</m> Ordnung:<fn xml:id="sonin-1897-corrected-3">The original prints <m>\alpha</m> in the right side, an apparent misprint. The other integrals have a Latin <m>a</m>.</fn>
             <md>
-                F(x, y, z, z', z_{\prime}, z'', \ldots, z^n, z_{\prime}^{n-1}, z_{\prime\prime}^{n-2}, \ldots, z''_{n-2}, z'_{n-1}, z_n) = \alpha.
+                F(x, y, z, z', z_{\prime}, z'', \ldots, z^n, z_{\prime}^{n-1}, z_{\prime\prime}^{n-2}, \ldots, z''_{n-2}, z'_{n-1}, z_n) = a.
             </md>
             Die Frage nach der Integration von: <m>f = 0</m> erscheint hierbei in der folgenden Gestalt:
         </p>
@@ -1124,13 +1122,13 @@
     <section xml:id="sonin-1897-section-23">
         <title/>
         <p>
-            Indem wir uns zur Betrachtung der Integrale <m>n^{\text{ter}}</m> Ordnung: <m>F = a</m> wenden, bekommen wir zwei Gleichungen:
+            Indem wir uns zur Betrachtung der Integrale <m>n^{\text{ter}}</m> Ordnung: <m>F = a</m> wenden, bekommen wir zwei Gleichungen:<fn xml:id="sonin-1897-corrected-4">The original prints <m>F_1</m> in the second line, an apparent misprint.</fn>
             <!-- Original: (58) -->
             <!-- Second line: the page prints F_1 (subscript one), where F with the lower stroke would be expected; kept as printed. -->
             <md xml:id="sonin-1897-eq-58" number="yes">
                 \left\{\begin{aligned}
                 \amp F' + \frac{\partial F}{\partial z^n} z^{n+1} + \frac{\partial F}{\partial z_{\prime}^{n-1}} z_{\prime}^n + \cdots + \frac{\partial F}{\partial z'_{n-1}} z''_{n-1} + \frac{\partial F}{\partial z_n} z'_n = 0,\\
-                \amp F_1 + \frac{\partial F}{\partial z^n} z_{\prime}^n + \frac{\partial F}{\partial z_{\prime}^{n-1}} z_{\prime\prime}^{n-1} + \cdots + \frac{\partial F}{\partial z'_{n-1}} z'_n + \frac{\partial F}{\partial z_n} z_{n+1} = 0,
+                \amp F_{\prime} + \frac{\partial F}{\partial z^n} z_{\prime}^n + \frac{\partial F}{\partial z_{\prime}^{n-1}} z_{\prime\prime}^{n-1} + \cdots + \frac{\partial F}{\partial z'_{n-1}} z'_n + \frac{\partial F}{\partial z_n} z_{n+1} = 0,
                 \end{aligned}\right.
             </md>
             <!-- Russian original p. 313 -->
@@ -1285,13 +1283,13 @@
             Auf diese Weise können wir uns entweder überzeugen, dass es unmöglich ist <m>\varphi</m> zu finden und dass also keine Integrale <m>n^{\text{ter}}</m> Ordnung und erster Classe vorhanden sind, oder wir können einen Ausdruck für <m>\varphi</m> und folglich auch für das Integral <m>n^{\text{ter}}</m> Ordnung finden, der eine willkürliche Constante oder eine willkürliche Function enthält.
         </p>
         <p>
-            Sobald ein Integral erster Classe bekannt ist, bietet die fernere Lösung der Aufgabe keine Schwierigkeiten. Wenn wir mit: <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> bezeichnen, so ist es nicht schwer, eine lineare partielle Differentialgleichung erster Ordnung zu finden, der die Function <m>\Phi</m> genügt. Entsprechend den Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref> haben wir:
+            Sobald ein Integral erster Classe bekannt ist, bietet die fernere Lösung der Aufgabe keine Schwierigkeiten. Wenn wir mit: <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> bezeichnen, so ist es nicht schwer, eine lineare partielle Differentialgleichung erster Ordnung zu finden, der die Function <m>\Phi</m> genügt. Entsprechend den Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref> haben wir:<fn xml:id="sonin-1897-corrected-5">The original prints <m>z_{\prime}^{n-1}</m> in the third term of the second line, an apparent misprint. Equation (58) has it.</fn>
             <!-- Original: (67) -->
             <!-- Second line, second term: the page prints z^{n-1} with one lower stroke, where the second line of (58) has two; kept as printed. A speck before the last "+" of that line, not transcribed. -->
             <md xml:id="sonin-1897-eq-67" number="yes">
                 \left\{\begin{aligned}
                 \amp \Phi' + \frac{\partial \Phi}{\partial z^n} z^{n+1} + \frac{\partial \Phi}{\partial z_{\prime}^{n-1}} z_{\prime}^n + \cdots + \frac{\partial \Phi}{\partial z_n} z'_n = 0,\\
-                \amp \Phi_{\prime} + \frac{\partial \Phi}{\partial z^n} z_{\prime}^n + \frac{\partial \Phi}{\partial z_{\prime}^{n-1}} z_{\prime}^{n-1} + \cdots + \frac{\partial \Phi}{\partial z_n} z_{n+1} = 0.
+                \amp \Phi_{\prime} + \frac{\partial \Phi}{\partial z^n} z_{\prime}^n + \frac{\partial \Phi}{\partial z_{\prime}^{n-1}} z_{\prime\prime}^{n-1} + \cdots + \frac{\partial \Phi}{\partial z_n} z_{n+1} = 0.
                 \end{aligned}\right.
             </md>
             Die erste dieser Gleichungen in Verbindung mit der ersten der Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref> und mit den Gleichungen <xref ref="sonin-1897-eq-57" text="custom">(57)</xref>, nach Ausschluss der letzten, liefert die Werthe von <m>z^{n+1}, z_{\prime}^n, \ldots z'_n</m>. Sodann liefert die zweite der Gleichungen <xref ref="sonin-1897-eq-67" text="custom">(67)</xref> in Verbindung mit der zweiten der Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref> und mit allen Gleichungen <xref ref="sonin-1897-eq-57" text="custom">(57)</xref> nach Ausschluss der ersten ihrerseits die Werthe von <m>z_{\prime}^n, z_{\prime\prime}^{n-1}, \ldots, z_{n+1}</m>. Indem wir die auf dem einen und auf dem andern Wege gefundenen Werthe von <m>z_{\prime}^n, z_{\prime\prime}^{n-1}, \ldots z'_n</m> einander gleichsetzen, entstehen <m>n</m> Gleichungen, die in Bezug auf die Ableitungen der Function <m>\Phi</m> linear sind und die in eine einzige Gleichung übergehen, die noch zu integriren ist.

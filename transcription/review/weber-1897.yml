@@ -49,4 +49,158 @@ decisions:
     verdict: fixed
     cause: markup
     note: "Printed in quotation marks (roman); changed pubtitle to articletitle, which PreTeXt quotes, with a comment."
+  - pdf_page: 87
+    where: 'p. 83'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overline{E}\, O'') = h'
+    corrected: '\overline{E}\, O'') = h'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 84'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'unabhägig'
+    corrected: 'unabhängig'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 89
+    where: 'p. 85'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= -\Gamma(1),'
+    corrected: '= -\Gamma''(1),'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 90
+    where: 'p. 86, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Q_2 \cdots Q_h = \prod'
+    corrected: 'Q_2 \cdots Q_{h''} = \prod'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 92
+    where: 'p. 88, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Q_2 \ldots Q_h\right)'
+    corrected: 'Q_2 \ldots Q_{h''}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 92
+    where: 'p. 88'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Q_2 \ldots Q_h</m> wenigstens'
+    corrected: 'Q_2 \ldots Q_{h''}</m> wenigstens'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 92
+    where: 'p. 88, the last one'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots.\ Q_h'
+    corrected: '\ldots.\ Q_{h''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 92
+    where: 'p. 88'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Exponent <m>n - h''</m>'
+    corrected: 'Exponent <m>\nu - h''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 93
+    where: 'p. 89'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dem Voraussetzungen'
+    corrected: 'den Voraussetzungen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 94
+    where: 'p. 90'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Gesaammtheit'
+    corrected: 'Gesammtheit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 97
+    where: 'p. 93'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '3) Es soll innerhalb'
+    corrected: '2) Es soll innerhalb'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 97
+    where: 'p. 93, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y'' y'''' \ldots y^n \leq 1'
+    corrected: 'y'' y'''' \ldots y^{(n)} \leq 1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 98
+    where: 'p. 94'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'entprechen'
+    corrected: 'entsprechen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 99
+    where: 'p. 95'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'N(\omega) = 1 \ (\text{mod.}\ m) \tag{2}'
+    corrected: 'N(\omega) \equiv 1 \ (\text{mod.}\ m) \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 101
+    where: 'p. 97'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\omega = \varepsilon'' \ (\text{mod.}\ \mathfrak{m}) \tag{10}'
+    corrected: '\omega \equiv \varepsilon'' \ (\text{mod.}\ \mathfrak{m}) \tag{10}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 103
+    where: 'p. 99'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'nach den Modul <m>m</m> ist'
+    corrected: 'nach dem Modul <m>m</m> ist'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 103
+    where: 'p. 99'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'noch nicht anf'
+    corrected: 'noch nicht auf'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two book titles printed in quotation marks were changed from pubtitle to articletitle so they render quoted; the OCR-suspect words and Dedekind's article title were already right. The v / ν letter stays ν pending the book-wide rule, left as a minor question."
+corrections: "2026-12-28: 17 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -35,4 +35,131 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The (3) is already an xref to display (3) of Nr. 6. That display is on printed page 548, the 6th page of the article (543 = 1), so 'pag. 6' is the article's own page count and points to the same place. A second link would repeat the first, so the printed words stay as plain text."
+  - pdf_page: 548
+    where: 'p. 544, the third column of the first row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-p_\mu^1 + p_\mu^1 = 0'
+    corrected: '-p_\mu^1 + \varphi_\mu^1 = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 548
+    where: 'p. 544, the third column of the second row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-p_\mu^2 + p_\mu^2 = 0'
+    corrected: '-p_\mu^2 + \varphi_\mu^2 = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 548
+    where: 'p. 544, the third column of the last row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-p_\mu^n + p_\mu^n = 0'
+    corrected: '-p_\mu^n + \varphi_\mu^n = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 549
+    where: 'p. 545'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>p_g^n</m>.'
+    corrected: '<m>p_g^h</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 553
+    where: 'p. 549, the last fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_{jh}^{ik} \frac{\partial u_j}{\partial x_k}'
+    corrected: 'a_{jh}^{ik} \frac{\partial u_j}{\partial x_h}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 553
+    where: 'p. 549, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\partial x_k \, \partial u_l}</m>'
+    corrected: '\partial x_k \, \partial x_l}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 554
+    where: 'p. 550'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in den Ausdrücken <m>\varphi_{ij}^k</m> endlich'
+    corrected: 'in den Ausdrücken <m>\psi_{ij}^k</m> endlich'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 556
+    where: 'p. 552, the last argument'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\zeta^k(x_{\mu+1} \dots x_\omega)'
+    corrected: '\zeta^k(x_{\mu+1} \dots x_m)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 557
+    where: 'p. 553, the first superscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\psi_1^t +y_2'
+    corrected: '\psi_1^b +y_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 559
+    where: 'p. 555, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P_{as}^{lh}, \quad h'
+    corrected: 'P_{as}^{bh}, \quad h'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 564
+    where: 'p. 560'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'der Nr. 22 in <m>'
+    corrected: 'der Nr. 12 in <m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 564
+    where: 'p. 560'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lambda_{\mu+2} \dots \lambda_\mu</m> ve'
+    corrected: '\lambda_{\mu+2} \dots \lambda_m</m> ve'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 564
+    where: 'p. 560, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Lambda_3^{(\varkappa)} \lambda_2 +'
+    corrected: '\Lambda_3^{(\varkappa)} \lambda_3 +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 570
+    where: 'p. 566'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'dann in <m>n - 1</m> Linearfactoren'
+    corrected: 'dann in <m>n - \nu</m> Linearfactoren'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of the five findings, two are fixed. The misprints \\psi_1^t in (A'') and p_g^n at the end of Nr. 2 had been set right silently; both are now kept as printed, with comments. The full-size photograph of PDF 549 settled the second one. The \\nu, \\varkappa and 'pag. 6' flags are rejected because the context settles them. No question remains open."
+corrections: "2026-12-28: 14 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

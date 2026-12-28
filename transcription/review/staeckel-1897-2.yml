@@ -60,4 +60,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Latin 'eum' (it, the limit λ) is printed and right; 'cum' would make no sense."
+  - pdf_page: 176
+    where: 'p. 172'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'porro tum et <m>\bly{dcA} \gt</m>'
+    corrected: 'porro tum et <m>\bly{deA} \gt</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 184
+    where: 'p. 180'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bly{DG} = \bly{d\gamma}</m>'
+    corrected: '\bly{DG} = \bly{\delta\gamma}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 186
+    where: 'p. 182'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Sie duas parallelas'
+    corrected: 'Si duas parallelas'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 192
+    where: 'p. 188'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'extremum n crure'
+    corrected: 'extremum in crure'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 198
+    where: 'p. 194'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'duo puncto habebunt'
+    corrected: 'duo puncta habebunt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 202
+    where: 'p. 198'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Cum atera <m>'
+    corrected: 'Cum latera <m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 181
+    where: 'p. 177'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Fällt jedoch <m>\bly{f}</m> zwischen'
+    corrected: 'Fällt jedoch <m>\bly{f''}</m> zwischen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed the a/α misreading in Supplementum XII 2) in both the Latin (PDF 198) and German (PDF 199). The κ reading in Fig. 14 and all six word checks (Latin hinc, sic, eum; German bat, übergeben) were already right."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

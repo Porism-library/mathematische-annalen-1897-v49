@@ -21,4 +21,32 @@ decisions:
     verdict: fixed
     cause: markup
     note: "'Dalwigk' is in plain type in the footnote, though it is letterspaced in the running text above it; removed the em in the footnote."
+  - pdf_page: 404
+    where: 'p. 400'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Zuzammenstellung'
+    corrected: 'Zusammenstellung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 412
+    where: 'p. 408'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'vor Null verschieden'
+    corrected: 'von Null verschieden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 414
+    where: 'p. 410'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'premièe'
+    corrected: 'première'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two of the three findings were real and are now fixed: a comment now records the print defect in the § 2 subscript, and the em on an unspaced name in a footnote is gone. The lq/rq quotation markup is rejected because q cannot hold a display."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

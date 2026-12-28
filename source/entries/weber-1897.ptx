@@ -53,10 +53,9 @@
             <title>2</title>
             <statement>
                 <p>
-                    Die Anzahl der Nebengruppen oder die Classenzahl
-                    <!-- The page prints h here, without the prime that h' has everywhere after (from page 84 on). Kept as printed. -->
+                    Die Anzahl der Nebengruppen oder die Classenzahl<fn xml:id="weber-1897-corrected-1">The original prints <m>h</m> without a prime, an apparent misprint.</fn>
                     <md>
-                        (\overline{O},\ \overline{E}\, O') = h
+                        (\overline{O},\ \overline{E}\, O') = h'
                     </md>
                     ist endlich (von Null verschieden).
                 </p>
@@ -92,10 +91,9 @@
                     <md xml:id="weber-1897-eq-1-2">
                         \mathop{\mathrm{Lim}}\limits_{t = \infty} \frac{T}{t} = \frac{g'}{N(\mathfrak{m})} \tag{2}
                     </md>
-                    <!-- "unabhägig" below is printed so (checked on the image); kept as printed. -->
                     sein, worin <m>g'</m> eine endliche von Null verschiedene positive
                     Grösse ist, die nur von der Natur der Gruppen <m>\overline{O}</m>, <m>O'</m> abhängt,
-                    aber von <m>t</m> und von dem besonderen Ideal <m>\mathfrak{m}</m> unabhägig,
+                    aber von <m>t</m> und von dem besonderen Ideal <m>\mathfrak{m}</m> unabhängig<fn xml:id="weber-1897-corrected-2">The original prints <q>unabhägig</q>, an apparent typo.</fn>,
                     während <m>M</m> eine Function von <m>t</m> ist, von der nur vorausgesetzt
                     sein soll, dass sie mit unendlich wachsendem <m>t</m> nicht
                     unendlich wird.
@@ -183,10 +181,10 @@
             <md>
                 \sum \frac{m_t}{t^{1 + \frac{1}{n}}}
             </md>
-            über, für die erste aber gilt der Satz
+            über, für die erste aber gilt der Satz<fn xml:id="weber-1897-corrected-3">The original prints <m>\Gamma</m> without a prime, an apparent misprint.</fn>
             <!-- The footnote mark *) is printed inside this display, after "Γ(1)". The page prints Γ(1), with no prime. -->
             <md>
-                \mathop{\mathrm{Lim}}\limits_{s = 1} \left(\sum_{1, \infty}^{t} \frac{1}{t^s} - \frac{1}{s - 1}\right) = -\Gamma(1),
+                \mathop{\mathrm{Lim}}\limits_{s = 1} \left(\sum_{1, \infty}^{t} \frac{1}{t^s} - \frac{1}{s - 1}\right) = -\Gamma'(1),
             </md><!-- Original: footnote *) on page 85 --><fn xml:id="weber-1897-fn-2">Vgl. des Verfassers <pubtitle>Lehrbuch der Algebra</pubtitle>, Bd. II, § 191.</fn>
             und demnach ist
             <!-- Original: (7) -->
@@ -270,10 +268,10 @@
 
         <p>
             Bilden wir also nach <xref ref="weber-1897-eq-1-11" text="custom">(11)</xref> das Product aller Functionen <xref ref="weber-1897-eq-1-12" text="custom">(12)</xref>, so
-            erhalten wir
+            erhalten wir<fn xml:id="weber-1897-corrected-4">The original prints <m>Q_h</m> in the last factor, an apparent misprint.</fn>
             <!-- Original: (13). The last factor is printed Q_h, without the prime of Q_{h'} in (12) and (15); kept as printed, here and in (16) and in theorem II. -->
             <md xml:id="weber-1897-eq-1-13">
-                (s - 1)\, Q_1 Q_2 \cdots Q_h = \prod^{\mathfrak{p}} \frac{s - 1}{\left(1 - N(\mathfrak{p})^{-fs}\right)^e}. \tag{13}
+                (s - 1)\, Q_1 Q_2 \cdots Q_{h'} = \prod^{\mathfrak{p}} \frac{s - 1}{\left(1 - N(\mathfrak{p})^{-fs}\right)^e}. \tag{13}
             </md>
         </p>
 
@@ -357,13 +355,13 @@
             <md>
                 P = \prod \frac{s - 1}{\left(1 - N(\mathfrak{p}_1)^{-s}\right)^{\nu}}.
             </md>
-            Dies ist für <m>s = 1</m> endlich und von Null verschieden, und aus <xref ref="weber-1897-eq-1-15" text="custom">(15)</xref> ergiebt sich
+            Dies ist für <m>s = 1</m> endlich und von Null verschieden, und aus <xref ref="weber-1897-eq-1-15" text="custom">(15)</xref> ergiebt sich<fn xml:id="weber-1897-corrected-5">The original prints <m>Q_h</m> in the last factor, an apparent misprint.</fn>
             <!-- Original: (16) -->
             <md xml:id="weber-1897-eq-1-16">
-                \left((s - 1)\, Q_1 Q_2 \ldots Q_h\right)^{\nu} = (s - 1)^{\nu - h'} S^{\nu} P^{h'}. \tag{16}
+                \left((s - 1)\, Q_1 Q_2 \ldots Q_{h'}\right)^{\nu} = (s - 1)^{\nu - h'} S^{\nu} P^{h'}. \tag{16}
             </md>
             Da nun <m>S^{\nu} P^{h'}</m> für <m>s = 1</m> endlich und von Null verschieden ist, und
-            das Product <m>(s - 1)\, Q_1 Q_2 \ldots Q_h</m> wenigstens endlich, so ergiebt sich
+            das Product <m>(s - 1)\, Q_1 Q_2 \ldots Q_{h'}</m> wenigstens<fn xml:id="weber-1897-corrected-6">The original prints <m>Q_h</m>, an apparent misprint.</fn> endlich, so ergiebt sich
             hieraus zweierlei
         </p>
 
@@ -372,8 +370,7 @@
             <title>I</title>
             <statement>
                 <p>
-                    <!-- The page prints "n − h'" (checked at 600 dpi), where the argument has ν − h' (the exponent in (16)). Kept as printed. -->
-                    Der Exponent <m>n - h'</m> kann nicht negativ sein, und
+                    Der Exponent <m>\nu - h'</m><fn xml:id="weber-1897-corrected-7">The original prints <m>n</m>, an apparent misprint. It is the exponent in (16).</fn> kann nicht negativ sein, und
                     da <m>\nu</m> nicht grösser als <m>h'</m> vorausgesetzt ist, so folgt <m>\nu = h'</m>,
                     d. h. der Grad der Körper <m>K'</m> ist <m>= h'</m>.
                 </p>
@@ -385,9 +382,9 @@
             <title>II</title>
             <statement>
                 <p>
-                    Die Functionen
+                    Die Functionen<fn xml:id="weber-1897-corrected-8">The original prints <m>Q_h</m> in the last one, an apparent misprint.</fn>
                     <md>
-                        (s - 1)\, Q_1,\ Q_2,\ \ldots.\ Q_h
+                        (s - 1)\, Q_1,\ Q_2,\ \ldots.\ Q_{h'}
                     </md>
                     haben für <m>s = 1</m> endliche und von Null verschiedene Werthe.
                 </p>
@@ -493,10 +490,9 @@
     <section xml:id="weber-1897-sec-2">
         <title>Prüfung der gemachten Voraussetzungen</title>
 
-        <!-- "dem Voraussetzungen" is printed so; kept as printed. -->
         <p>
             Es kommt nun darauf an, solche Gruppen <m>\overline{O}</m>, <m>O'</m> aufzufinden, die
-            dem Voraussetzungen <xref ref="weber-1897-hyp-1" text="custom">1)</xref> bis <xref ref="weber-1897-hyp-4" text="custom">4)</xref> des vorigen Paragraphen genügen.
+            den Voraussetzungen<fn xml:id="weber-1897-corrected-9">The original prints <q>dem Voraussetzungen</q>, an apparent typo.</fn> <xref ref="weber-1897-hyp-1" text="custom">1)</xref> bis <xref ref="weber-1897-hyp-4" text="custom">4)</xref> des vorigen Paragraphen genügen.
             Was zunächst die Forderungen <xref ref="weber-1897-hyp-1" text="custom">1)</xref> bis <xref ref="weber-1897-hyp-3" text="custom">3)</xref> betrifft, so kann man diesen,
             ohne die Wahl des Körpers <m>\Omega</m> irgend zu beschränken durch sehr allgemeine
             Annahmen genügen.
@@ -506,8 +502,7 @@
             Wir lassen also zunächst den Körper <m>\Omega</m> vom <m>n^{\text{ten}}</m> Grade ganz
             willkürlich, und nehmen eine natürliche Zahl <m>k</m> an. Unter <m>\overline{O}</m> verstehen
             <!-- page 90 (PDF 94) -->
-            <!-- "Gesaammtheit" is printed so (checked on the image); kept as printed. -->
-            wir die Gesaammtheit aller Ideale des Körpers <m>\Omega</m> die <em>zu <m>k</m> relativ prim
+            wir die Gesammtheit<fn xml:id="weber-1897-corrected-10">The original prints <q>Gesaammtheit</q>, an apparent typo.</fn> aller Ideale des Körpers <m>\Omega</m> die <em>zu <m>k</m> relativ prim
             sind.</em> Dann ist die Voraussetzung <xref ref="weber-1897-hyp-1" text="custom">1)</xref> erfüllt.
         </p>
 
@@ -784,12 +779,11 @@
             in <m>V</m> nicht negativ werden.
         </p>
 
-        <!-- The page prints "3)" for this second condition and again for the third (checked on the image); kept as printed. -->
         <p>
-            3) Es soll innerhalb <m>V</m>
+            2) Es soll innerhalb<fn xml:id="weber-1897-corrected-11">The original prints <q>3)</q>, an apparent typo.</fn> <m>V</m><fn xml:id="weber-1897-corrected-12">The original prints <m>y^n</m> in the last factor, an apparent misprint.</fn>
             <!-- Original: (16). The page prints y^n, not y^{(n)}; kept as printed. -->
             <md xml:id="weber-1897-eq-2-16">
-                0 \leq y' y'' \ldots y^n \leq 1 \tag{16}
+                0 \leq y' y'' \ldots y^{(n)} \leq 1 \tag{16}
             </md>
             sein.
         </p>
@@ -877,8 +871,7 @@
         </p>
 
         <p>
-            <!-- The page prints "entprechen" (without the s); kept as printed. -->
-            Die Classen von <m>\overline{O}</m> nach <m>\overline{E}\, O'</m> entprechen hier den Idealen der
+            Die Classen von <m>\overline{O}</m> nach <m>\overline{E}\, O'</m> entsprechen<fn xml:id="weber-1897-corrected-13">The original prints <q>entprechen</q>, an apparent typo.</fn> hier den Idealen der
             Ordnung <m>\mathfrak{o}'</m>, und
             <!-- Original: (1) -->
             <md xml:id="weber-1897-eq-3-1">
@@ -919,10 +912,10 @@
             b) Eine zweite Art harmonischer Gruppen <m>O''</m> erhalten
             wir, wenn <m>O'</m> eine Ordnungsgruppe ist, und <m>O''</m> aus allen
             Zahlen <m>\omega</m> in <m>O'</m> besteht, die in Bezug auf irgend einen
-            ganzen rationalen Modul <m>m</m> der Bedingung
+            ganzen rationalen Modul <m>m</m> der Bedingung<fn xml:id="weber-1897-corrected-14">The original prints the sign <m>=</m>, an apparent misprint. It is a congruence.</fn>
             <!-- Original: (2). The page prints "=" here, not "≡" as in (3) and (4); kept as printed. -->
             <md xml:id="weber-1897-eq-3-2">
-                N(\omega) = 1 \ (\text{mod.}\ m) \tag{2}
+                N(\omega) \equiv 1 \ (\text{mod.}\ m) \tag{2}
             </md>
             genügen.
         </p>
@@ -1049,11 +1042,11 @@
         <p xml:id="weber-1897-group-c">
             c) <em>Die Congruenzgruppe <m>O'''</m>, soll aus allen Zahlen bestehen,
             die nach dem Modul <m>\mathfrak{m}</m> mit einer Einheit <m>\varepsilon'</m> aus <m>O'</m>
-            congruent sind, die also der Bedingung</em>
+            congruent sind, die also der Bedingung</em><fn xml:id="weber-1897-corrected-15">The original prints the sign <m>=</m>, an apparent misprint. It is a congruence.</fn>
             <!-- page 97 (PDF 101) -->
             <!-- Original: (10). The page prints "=" here; kept as printed. -->
             <md xml:id="weber-1897-eq-3-10">
-                \omega = \varepsilon' \ (\text{mod.}\ \mathfrak{m}) \tag{10}
+                \omega \equiv \varepsilon' \ (\text{mod.}\ \mathfrak{m}) \tag{10}
             </md>
             <em>genügen.</em>
         </p>
@@ -1245,16 +1238,15 @@
             </md>
             ersetzen, und diese beiden Bedingungen sind nur dann beide erfüllt,
             wenn <m>p</m> durch die Hauptclasse der Ordnung <m>\mathfrak{o}'</m> darstellbar und zugleich
-            congruent mit 1 nach den Modul <m>m</m> ist, d. h. wenn die Primfactoren
+            congruent mit 1 nach dem Modul <m>m</m> ist<fn xml:id="weber-1897-corrected-16">The original prints <q>den Modul</q>, an apparent typo.</fn>, d. h. wenn die Primfactoren
             <m>\mathfrak{p}</m> von <m>p</m> in <m>\Omega</m> in der Gruppe <m>\overline{E}\, O''</m> enthalten sind. Der Körper <m>K''</m>
             ist also auch für den Fall <xref ref="weber-1897-group-b" text="custom">b)</xref> nachgewiesen.
         </p>
 
         <p>
-            <!-- The page prints "anf" (a turned u, checked at 600 dpi); kept as printed. -->
             Es ergiebt sich daraus, dass der Grad dieses Körpers in Bezug
             auf <m>\Omega</m> wirklich gleich <m>h''</m> ist, und wir schliessen hieraus das bis jetzt
-            noch nicht anf andere Weise bewiesene Resultat:
+            noch nicht auf<fn xml:id="weber-1897-corrected-17">The original prints <q>anf</q>, an apparent typo.</fn> andere Weise bewiesene Resultat:
         </p>
 
         <!-- Original: unnumbered statement in italics, page 99; no heading -->

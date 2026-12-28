@@ -28,4 +28,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page shows the heavy ν, the next letter in the run λ, μ used for the coefficients in (18). The file already reads ν and comments on it."
+  - pdf_page: 584
+    where: 'p. 580'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in welcher <m>S^{(l)}</m> nur im ersten'
+    corrected: 'in welcher <m>\overline{S}^{(l)}</m> nur im ersten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four findings were checked on the scan. A comment now records the broken l in 'also' (PDF 577). The other three were already right: 'Differentialfunction' is as printed, and the ϰ in (10) and the ν on PDF 583 stand as transcribed, each with its comment. No questions remain."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

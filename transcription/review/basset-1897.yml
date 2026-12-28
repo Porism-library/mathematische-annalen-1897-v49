@@ -42,4 +42,104 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Under zoom, \"δη and δζ\" shows ζ, which matches the display just above it."
+  - pdf_page: 252
+    where: 'p. 248, the second fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d\eta}{\delta z}\right)^2 + \left(\frac{d\xi}{dz}'
+    corrected: '\frac{d\eta}{dz}\right)^2 + \left(\frac{d\xi}{dz}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 253
+    where: 'p. 249'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'now consider there objections'
+    corrected: 'now consider these objections'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 253
+    where: 'p. 249'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'the two theories an identical'
+    corrected: 'the two theories are identical'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 254
+    where: 'p. 250'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'will respect to <m>y</m>'
+    corrected: 'with respect to <m>y</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 254
+    where: 'p. 250, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d\dot{h}}{d\varpi} + \frac{d}{dx}\left(\Phi'
+    corrected: '\frac{d\dot{h}}{d\varpi} + \frac{d}{dz}\left(\Phi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 255
+    where: 'p. 251'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'so for from being'
+    corrected: 'so far from being'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 255
+    where: 'p. 251'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'an interfaces'
+    corrected: 'an interface'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 255
+    where: 'p. 251'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'modified to as to'
+    corrected: 'modified so as to'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 255
+    where: 'p. 251'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'According of Maxwell'
+    corrected: 'According to Maxwell'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 256
+    where: 'p. 252'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'indeterminante'
+    corrected: 'indeterminate'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 251
+    where: 'p. 247'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'through out'
+    corrected: 'throughout'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error was fixed: the misprint \"non-couducting\" on PDF 253 had been quietly corrected and is now kept as printed, with a comment. The other five findings were rejected. On zoom, the ξ/ζ readings on PDF 257 are ζ, \"indeterminante\" is already kept as printed, and \"his\" is right in this English article."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

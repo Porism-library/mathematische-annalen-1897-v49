@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page clearly prints \"geometric meaning\". This article is in English, so \"geometric\" is the right word; the 51 \"Geometrie\" hits come from the volume's German articles."
+  - pdf_page: 600
+    where: 'p. 596'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'four the five'
+    corrected: 'four of the five'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Neither reviewer reported anything. The checks' one flag ('geometric' on PDF 603) is the English word the page prints, so it is rejected and the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

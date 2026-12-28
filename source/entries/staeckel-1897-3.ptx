@@ -41,11 +41,10 @@
                     </md>
                     so werden dadurch zwei neue Flächen <m>\Sigma_1</m> und <m>\Sigma_2</m> bestimmt, wenn die Functionen <m>P</m> und <m>Q</m> von <m>p</m> und <m>q</m> so gewählt werden können, dass
                     <!-- page 257 (PDF 261) -->
-                    die Integrabilitätsbedingungen erfüllt sind. Ist das aber möglich, so folgt aus <xref ref="staeckel-1897-3-eq-2"/> sofort das Bestehen der Gleichungen:
+                    die Integrabilitätsbedingungen erfüllt sind. Ist das aber möglich, so folgt aus <xref ref="staeckel-1897-3-eq-2"/> sofort das Bestehen der Gleichungen:<fn xml:id="staeckel-1897-3-corrected-1">The original prints <m>dp^2</m> in the last term, an apparent misprint.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-3" number="yes">d\sigma_1^2 = d\sigma_2^2 = P^2E\,dp^2 + 2PQF\,dp\,dq + Q^2G\,dp^2,</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-3" number="yes">d\sigma_1^2 = d\sigma_2^2 = P^2E\,dp^2 + 2PQF\,dp\,dq + Q^2G\,dq^2,</mrow>
                     </md>
-                    <!-- The last term of (3) ends "dp^2", not "dq^2": as printed (PDF 261). -->
                     <em>es sind also auch <m>\Sigma_1</m> und <m>\Sigma_2</m> Biegungsflächen.</em>
                 </p>
             </paragraphs>
@@ -313,11 +312,10 @@
                         <mrow xml:id="staeckel-1897-3-eq-13" number="yes">\Chr{11}{2} = 0, \qquad \Chr{22}{1} = 0, \qquad M = 0</mrow>
                     </md>
                     <!-- page 265 (PDF 269) -->
-                    charakterisirt ist. Ausserdem müssen die Fundamentalgrössen erster und zweiter Ordnung den drei Fundamentalgleichungen genügen, die allgemein so lauten:
+                    charakterisirt ist. Ausserdem müssen die Fundamentalgrössen erster und zweiter Ordnung den drei Fundamentalgleichungen genügen, die allgemein so lauten:<fn xml:id="staeckel-1897-3-corrected-2">The original prints <m>\Chr{11}{2}</m> in the last term of the third line, an apparent misprint. The formulas are repeated so in § 15.</fn><fn xml:id="staeckel-1897-3-corrected-3">The original prints a closing parenthesis after <m>EG</m> as well in the first line, an apparent misprint.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-F">\left\{\begin{aligned} \amp LN - M^2 = K(EG) - F^2),\\ \amp \frac{\partial L}{\partial q} + \Chr{11}{1}M + \Chr{11}{2}N = \frac{\partial M}{\partial p} + \Chr{12}{1}L + \Chr{12}{2}M,\\ \amp \frac{\partial N}{\partial p} + \Chr{22}{1}L + \Chr{22}{2}M = \frac{\partial M}{\partial q} + \Chr{12}{1}M + \Chr{11}{2}N, \end{aligned}\right. \tag{F.}</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-F">\left\{\begin{aligned} \amp LN - M^2 = K(EG - F^2),\\ \amp \frac{\partial L}{\partial q} + \Chr{11}{1}M + \Chr{11}{2}N = \frac{\partial M}{\partial p} + \Chr{12}{1}L + \Chr{12}{2}M,\\ \amp \frac{\partial N}{\partial p} + \Chr{22}{1}L + \Chr{22}{2}M = \frac{\partial M}{\partial q} + \Chr{12}{1}M + \Chr{12}{2}N, \end{aligned}\right. \tag{F.}</mrow>
                     </md>
-                    <!-- First line of (F.): "K(EG) - F^2)", with the bracket closed after G and again after F^2, as printed (PDF 269). -->
                     und für den vorliegenden Fall übergehen in:
                     <md>
                         <mrow xml:id="staeckel-1897-3-eq-14" number="yes">\left\{\begin{aligned} \amp LN = K(EG - F^2),\\ \amp \frac{\partial \log L}{\partial q} = \Chr{12}{1},\\ \amp \frac{\partial \log N}{\partial p} = \Chr{12}{2}. \end{aligned}\right.</mrow>
@@ -579,11 +577,10 @@
                     Bildet man zwei Flächenstücke <m>S_1</m> und <m>S_2</m> auf einander ab, so giebt es, wie schon in Nr. <xref ref="staeckel-1897-3-n3" text="custom">3</xref> bemerkt wurde, auf <m>S_1</m> stets ein conjugirtes System <m>p = \text{const.}</m> und <m>q = \text{const.}</m>, dessen Bild auf <m>S_2</m> wieder ein conjugirtes System ist. Wird eine dritte Fläche <m>S_3</m> auf <m>S_1</m> abgebildet, so besitzen auch <m>S_1</m> und <m>S_3</m> ein gemeinschaftliches conjugirtes System <m>p' = \text{const.}</m> und <m>q' = \text{const.}</m>, das im Allgemeinen verschieden von dem Systeme <m>p = \text{const.}</m> und <m>q = \text{const.}</m> ausfällt. Nur in besonderen Fällen wird es eintreten, dass ein und dasselbe conjugirte System allen drei Flächen <m>S_1</m>, <m>S_2</m> und <m>S_3</m> gemeinsam ist.
                 </p>
                 <p>
-                    Die Gleichungen <xref ref="staeckel-1897-3-eq-Ib" text="custom">(I<m>^{\text{b}}</m>)</xref> erlauben, die nothwendigen und hinreichenden Bedingungen hierfür aufzustellen. Es muss nach ihnen gleichzeitig:
+                    Die Gleichungen <xref ref="staeckel-1897-3-eq-Ib" text="custom">(I<m>^{\text{b}}</m>)</xref> erlauben, die nothwendigen und hinreichenden Bedingungen hierfür aufzustellen. Es muss nach ihnen gleichzeitig:<fn xml:id="staeckel-1897-3-corrected-4">The original prints an upright <m>dq</m> in the second line, an apparent misprint.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-27" number="yes">\left\{\begin{aligned} \amp L_1\frac{\partial u}{\partial p}\frac{\partial u}{\partial q} + M_1\Big(\frac{\partial u}{\partial p}\frac{\partial v}{\partial q} + \frac{\partial u}{\partial q}\frac{\partial v}{\partial p}\Big) + N_1\frac{\partial v}{\partial p}\frac{\partial v}{\partial q} = 0,\\ \amp L_2\frac{\partial u}{\partial p}\frac{\partial u}{\partial q} + M_2\Big(\frac{\partial u}{\partial p}\frac{\partial v}{\partial q} + \frac{\partial u}{dq}\frac{\partial v}{\partial p}\Big) + N_2\frac{\partial v}{\partial p}\frac{\partial v}{\partial q} = 0,\\ \amp L_3\frac{\partial u}{\partial p}\frac{\partial u}{\partial q} + M_3\Big(\frac{\partial u}{\partial p}\frac{\partial v}{\partial q} + \frac{\partial u}{\partial q}\frac{\partial v}{\partial p}\Big) + N_3\frac{\partial v}{\partial p}\frac{\partial v}{\partial q} = 0 \end{aligned}\right.</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-27" number="yes">\left\{\begin{aligned} \amp L_1\frac{\partial u}{\partial p}\frac{\partial u}{\partial q} + M_1\Big(\frac{\partial u}{\partial p}\frac{\partial v}{\partial q} + \frac{\partial u}{\partial q}\frac{\partial v}{\partial p}\Big) + N_1\frac{\partial v}{\partial p}\frac{\partial v}{\partial q} = 0,\\ \amp L_2\frac{\partial u}{\partial p}\frac{\partial u}{\partial q} + M_2\Big(\frac{\partial u}{\partial p}\frac{\partial v}{\partial q} + \frac{\partial u}{\partial q}\frac{\partial v}{\partial p}\Big) + N_2\frac{\partial v}{\partial p}\frac{\partial v}{\partial q} = 0,\\ \amp L_3\frac{\partial u}{\partial p}\frac{\partial u}{\partial q} + M_3\Big(\frac{\partial u}{\partial p}\frac{\partial v}{\partial q} + \frac{\partial u}{\partial q}\frac{\partial v}{\partial p}\Big) + N_3\frac{\partial v}{\partial p}\frac{\partial v}{\partial q} = 0 \end{aligned}\right.</mrow>
                     </md>
-                    <!-- Second line of (27): the denominator "dq" (roman d, not a round d) under the second ∂u, as printed (PDF 274). -->
                     sein<!-- Original: footnote *) --><fn xml:id="staeckel-1897-3-fn-uv-nr14">Die Fundamentalgrössen <m>L, M, N</m> beziehen sich in dieser Nummer auf die Coordinaten <m>u</m> und <m>v</m>.</fn>. Das ist aber, wie man ohne Mühe beweist, nur dann möglich, wenn die Determinante
                     <md>
                         <mrow xml:id="staeckel-1897-3-eq-A">\begin{vmatrix} L_1 \amp M_1 \amp N_1\\ L_2 \amp M_2 \amp N_2\\ L_3 \amp M_3 \amp N_3 \end{vmatrix} = 0 \tag{A.}</mrow>
@@ -645,7 +642,7 @@
                 <p>
                     Man wird so auf die interessante Aufgabe geführt, alle Flächen <m>S_1</m> zu bestimmen, die sich in stetiger Weise so biegen lassen, dass ein
                     <!-- page 273 (PDF 277) -->
-                    conjugirtes System während des ganzen Verlaufes der Biegung stets conjugirt bleibt<!-- Original: footnote *) --><fn xml:id="staeckel-1897-3-fn-polyeder">Eine entsprechende Aufgabe gilt für die Biegung von <em>ungeschlossenen</em> Polyedern mit starren ebenen Seitenflächen. Es dürfte hier für die Theorie der Polyeder, die in neuester Zeit durch Eberhardt eine so bedeutsame Förderung erfahren hat, sich ein neues Feld eröffnen. Dass ein convexes, geschlossenes Polyeder starr ist, war schon Euklid bekannt, es ist aber erst 1812 von Cauchy bewiesen worden. Wie Cauchy in den <pubtitle>Comptes rendus</pubtitle>, t. 21. 1845. S. 564 berichtet, hatte Lagrange, dem er 1812 seinen Beweis mitgetheilt hatte, daraus geschlossen, dass eine geschlossene, convexe Fläche als Ganzes nicht biegsam ist; man vergl. auch Minding, <pubtitle>Journal für Mathematik</pubtitle>. Bd. 18, 1838, S. 368.</fn>. Die allgemeine Lösung dieser Aufgabe, auf die Peterson zuerst hingewiesen hat, scheint erhebliche Schwierigkeiten zu bieten<!-- Original: footnote **), printed in three paragraphs with a display, joined here and the display set inline, since a footnote holds neither paragraphs nor displays --><fn xml:id="staeckel-1897-3-fn-cosserat-problem">E. Cosserat hat diese Aufgabe auf folgendes Problem reducirt: Gestattet eine Fläche <m>S</m> eine stetige Biegung mit Erhaltung eines conjugirten Systems, so genügen bei Einführung dieses conjugirten Systems als Parametercurven die Fundamentalgrössen erster und zweiter Ordnung <m>E, F, G;\; L, 0, N</m> ausser den drei Fundamentalgleichungen auch den Gleichungen: <m>\frac{\partial}{\partial p}\Chr{12}{1}' = \frac{\partial}{\partial q}\Chr{12}{2}' = 2\Chr{12}{1}'\Chr{12}{2}'</m>; hierbei beziehen sich die Christoffel'schen Zeichen, die oben mit einem Strich versehen sind, auf die quadratische Differentialform <m>dX^2 + dY^2 + dZ^2 = \mathfrak{E}\,dp^2 + \mathfrak{F}\,dp\,dq + \mathfrak{G}\,dq^2</m>, wo <m>X, Y, Z</m> die Richtungscosinus der Flächennormale im Punkte <m>p, q</m> bedeuten; siehe seine Abhandlung: Sur les systèmes cycliques et sur la déformation des surfaces, <pubtitle>Comptes rendus</pubtitle>, t. 113, 1891, S. 461. Bald darauf hat E. Bianchi diesen Satz in eleganter Weise bewiesen und auch gezeigt, dass alle Voss'schen Flächen die verlangte Eigenschaft besitzen (vergl. die in Nr. <xref ref="staeckel-1897-3-n7" text="custom">7</xref> angeführten Schriften). Es fehlt jedoch noch eine eingehende Discussion der Gleichungen die Cosserat aufgestellt hat. Eine weitere, sehr interessante Aufgabe wäre, zu ermitteln, welche Flächen mehr als ein conjugirtes System besitzen, unter dessen Erhaltung sie stetig gebogen werden können.</fn>. Wohl aber wird bei den folgenden Untersuchungen eine Reihe von Flächentypen auftreten, die der soeben charakterisirten Classe angehören. Wendet man nämlich das Verfahren von Peterson an, um aus einem Paare von Biegungsflächen <m>S_1</m> und <m>S_2</m> ein neues Paar von Biegungsflächen <m>\Sigma_1</m> und <m>\Sigma_2</m> zu erhalten, so sind die Linien <m>p = \text{const.}</m> und <m>q = \text{const.}</m> die Biegungslinien sowohl von <m>S_1</m> und <m>S_2</m> als auch von <m>\Sigma_1</m> und <m>\Sigma_2</m>. Kennt man also eine Fläche <m>S_1</m>, die sich auf stetige Art in Flächen <m>S_2</m> so biegen lässt, dass ein conjugirtes System von <m>S_1</m> im ganzen Verlaufe der Biegung conjugirt bleibt, so erhält man eine Fläche <m>\Sigma_1</m>, der die gleiche Eigenschaft zukommt, und gleichzeitig sind die Flächen <m>\Sigma_2</m> die betreffenden Biegungsflächen von <m>\Sigma_1</m>. Aus jeder Lösung der betrachteten Aufgabe entspringt auf diese Weise eine neue Lösung und so fort, vorausgesetzt, dass nicht etwa
+                    conjugirtes System während des ganzen Verlaufes der Biegung stets conjugirt bleibt<!-- Original: footnote *) --><fn xml:id="staeckel-1897-3-fn-polyeder">Eine entsprechende Aufgabe gilt für die Biegung von <em>ungeschlossenen</em> Polyedern mit starren ebenen Seitenflächen. Es dürfte hier für die Theorie der Polyeder, die in neuester Zeit durch Eberhardt eine so bedeutsame Förderung erfahren hat, sich ein neues Feld eröffnen. Dass ein convexes, geschlossenes Polyeder starr ist, war schon Euklid bekannt, es ist aber erst 1812 von Cauchy bewiesen worden. Wie Cauchy in den <pubtitle>Comptes rendus</pubtitle>, t. 21. 1845. S. 564 berichtet, hatte Lagrange, dem er 1812 seinen Beweis mitgetheilt hatte, daraus geschlossen, dass eine geschlossene, convexe Fläche als Ganzes nicht biegsam ist; man vergl. auch Minding, <pubtitle>Journal für Mathematik</pubtitle>. Bd. 18, 1838, S. 368.</fn>. Die allgemeine Lösung dieser Aufgabe, auf die Peterson zuerst hingewiesen hat, scheint erhebliche Schwierigkeiten zu bieten<!-- Original: footnote **), printed in three paragraphs with a display, joined here and the display set inline, since a footnote holds neither paragraphs nor displays --><fn xml:id="staeckel-1897-3-fn-cosserat-problem">E. Cosserat hat diese Aufgabe auf folgendes Problem reducirt: Gestattet eine Fläche <m>S</m> eine stetige Biegung mit Erhaltung eines conjugirten Systems, so genügen bei Einführung dieses conjugirten Systems als Parametercurven die Fundamentalgrössen erster und zweiter Ordnung <m>E, F, G;\; L, 0, N</m> ausser den drei Fundamentalgleichungen auch den Gleichungen: <m>\frac{\partial}{\partial p}\Chr{12}{1}' = \frac{\partial}{\partial q}\Chr{12}{2}' = 2\Chr{12}{1}'\Chr{12}{2}'</m>; hierbei beziehen sich die Christoffel'schen Zeichen, die oben mit einem Strich versehen sind, auf die quadratische Differentialform <m>dX^2 + dY^2 + dZ^2 = \mathfrak{E}\,dp^2 + \mathfrak{F}\,dp\,dq + \mathfrak{G}\,dq^2</m>, wo <m>X, Y, Z</m> die Richtungscosinus der Flächennormale im Punkte <m>p, q</m> bedeuten; siehe seine Abhandlung: Sur les systèmes cycliques et sur la déformation des surfaces, <pubtitle>Comptes rendus</pubtitle>, t. 113, 1891, S. 461. Bald darauf hat L. Bianchi diesen Satz in eleganter Weise bewiesen und auch gezeigt, dass alle Voss'schen Flächen die verlangte Eigenschaft besitzen (vergl. die in Nr. <xref ref="staeckel-1897-3-n7" text="custom">7</xref> angeführten Schriften). Es fehlt jedoch noch eine eingehende Discussion der Gleichungen die Cosserat aufgestellt hat. Eine weitere, sehr interessante Aufgabe wäre, zu ermitteln, welche Flächen mehr als ein conjugirtes System besitzen, unter dessen Erhaltung sie stetig gebogen werden können.</fn><fn xml:id="staeckel-1897-3-corrected-5">The original prints <q>E. Bianchi</q>, an apparent typo.</fn>. Wohl aber wird bei den folgenden Untersuchungen eine Reihe von Flächentypen auftreten, die der soeben charakterisirten Classe angehören. Wendet man nämlich das Verfahren von Peterson an, um aus einem Paare von Biegungsflächen <m>S_1</m> und <m>S_2</m> ein neues Paar von Biegungsflächen <m>\Sigma_1</m> und <m>\Sigma_2</m> zu erhalten, so sind die Linien <m>p = \text{const.}</m> und <m>q = \text{const.}</m> die Biegungslinien sowohl von <m>S_1</m> und <m>S_2</m> als auch von <m>\Sigma_1</m> und <m>\Sigma_2</m>. Kennt man also eine Fläche <m>S_1</m>, die sich auf stetige Art in Flächen <m>S_2</m> so biegen lässt, dass ein conjugirtes System von <m>S_1</m> im ganzen Verlaufe der Biegung conjugirt bleibt, so erhält man eine Fläche <m>\Sigma_1</m>, der die gleiche Eigenschaft zukommt, und gleichzeitig sind die Flächen <m>\Sigma_2</m> die betreffenden Biegungsflächen von <m>\Sigma_1</m>. Aus jeder Lösung der betrachteten Aufgabe entspringt auf diese Weise eine neue Lösung und so fort, vorausgesetzt, dass nicht etwa
                     <!-- page 274 (PDF 278) -->
                     die Fläche <m>\Sigma_1</m> mit <m>S_1</m> oder einer der zugehörigen Biegungsflächen <m>S_2</m> zusammenfällt, ein Fall, der, wie sich bald herausstellen wird, wirklich eintreten kann.
                 </p>
@@ -1016,11 +1013,10 @@
                     </md>
                 </p>
                 <p>
-                    Geht man bei der Durchführung des Verfahrens von Peterson von der Form <xref ref="staeckel-1897-3-eq-37"/> für <m>ds^2</m> aus, so gewinnen die Gleichungen der Bour'schen Biegungsflächen eine sehr elegante Gestalt. Es wird
+                    Geht man bei der Durchführung des Verfahrens von Peterson von der Form <xref ref="staeckel-1897-3-eq-37"/> für <m>ds^2</m> aus, so gewinnen die Gleichungen der Bour'schen Biegungsflächen eine sehr elegante Gestalt. Es wird<fn xml:id="staeckel-1897-3-corrected-6">The original prints <m>\cos</m> in the second line, an apparent misprint.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-Sab-p">\left\{\begin{aligned} x \amp = a\sqrt{\mathfrak{U}^2 - b^2}\cdot\cos\frac{\mathfrak{V} + p - q}{a},\\ y \amp = a\sqrt{\mathfrak{U}^2 - b^2}\cdot\cos\frac{\mathfrak{V} + p - q}{a},\\ z \amp = \mathfrak{W} + b(p - q), \end{aligned}\right. \tag{S$'_{a,b}$.}</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-Sab-p">\left\{\begin{aligned} x \amp = a\sqrt{\mathfrak{U}^2 - b^2}\cdot\cos\frac{\mathfrak{V} + p - q}{a},\\ y \amp = a\sqrt{\mathfrak{U}^2 - b^2}\cdot\sin\frac{\mathfrak{V} + p - q}{a},\\ z \amp = \mathfrak{W} + b(p - q), \end{aligned}\right. \tag{S$'_{a,b}$.}</mrow>
                     </md>
-                    <!-- The second line of (S'_{a,b}.) has "cos", not "sin", as printed (PDF 285). The label prints marks over "a,b" that look like a second prime or dots; read as S'_{a,b}. -->
                     <!-- page 282 (PDF 286) -->
                     wo die Functionen <m>\mathfrak{U}</m>, <m>\mathfrak{V}</m>, <m>\mathfrak{W}</m> von <m>p + q = \sigma</m> den Gleichungen genügen müssen:
                     <md>
@@ -1118,11 +1114,10 @@
                     <md>
                         <mrow>\begin{vmatrix} L \amp M \amp N\\ L_1 \amp M_1 \amp N_1\\ L_2 \amp M_2 \amp N_2 \end{vmatrix} = 0 \tag{A.}</mrow>
                     </md>
-                    genügen. Setzt man hierin aus <xref ref="staeckel-1897-3-eq-32"/> die Werthe der Fundamentalgrössen zweiter Ordnung ein, so ergiebt sich nach leichten Umformungen die Bedingungsgleichung:
+                    genügen. Setzt man hierin aus <xref ref="staeckel-1897-3-eq-32"/> die Werthe der Fundamentalgrössen zweiter Ordnung ein, so ergiebt sich nach leichten Umformungen die Bedingungsgleichung:<fn xml:id="staeckel-1897-3-corrected-7">The original prints <m>a_2^3</m> in the last entry, an apparent misprint.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-B">\begin{vmatrix} b\sqrt{U^2 - b^2 - a^2U^2U'^2} \amp U^2 - b^2 - a^2U^2U'^2 \amp b^2 - a^2U^3U''\\ b_1\sqrt{U^2 - b_1^2 - a_1^2U^2U'^2} \amp U^2 - b_1^2 - a_1^2U^2U'^2 \amp b_1^2 - a_1^2U^3U''\\ b_2\sqrt{U^2 - b_2^2 - a_2^2U^2U'^2} \amp U^2 - b_2^2 - a_2^2U^2U'^2 \amp b_2^2 - a_2^3U^3U'' \end{vmatrix} = 0, \tag{B.}</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-B">\begin{vmatrix} b\sqrt{U^2 - b^2 - a^2U^2U'^2} \amp U^2 - b^2 - a^2U^2U'^2 \amp b^2 - a^2U^3U''\\ b_1\sqrt{U^2 - b_1^2 - a_1^2U^2U'^2} \amp U^2 - b_1^2 - a_1^2U^2U'^2 \amp b_1^2 - a_1^2U^3U''\\ b_2\sqrt{U^2 - b_2^2 - a_2^2U^2U'^2} \amp U^2 - b_2^2 - a_2^2U^2U'^2 \amp b_2^2 - a_2^2U^3U'' \end{vmatrix} = 0, \tag{B.}</mrow>
                     </md>
-                    <!-- The last entry of (B.) has a_2^3, not a_2^2, as printed (PDF 287). -->
                     <!-- page 284 (PDF 288) -->
                     die augenscheinlich die triviale Lösung
                     <md>
@@ -1150,15 +1145,13 @@
                     <md>
                         <mrow>a^2 = \alpha, \quad b^2 = \beta,</mrow>
                     </md>
-                    so ergiebt sich an Stelle von <xref ref="staeckel-1897-3-eq-Bp" text="custom">(B'.)</xref> die Gleichung:
+                    so ergiebt sich an Stelle von <xref ref="staeckel-1897-3-eq-Bp" text="custom">(B'.)</xref> die Gleichung:<fn xml:id="staeckel-1897-3-corrected-8">The original prints a Latin <m>a</m> in the third line, an apparent misprint.</fn><fn xml:id="staeckel-1897-3-corrected-9">The original prints <m>UU''</m> in the third line, an apparent misprint. The other lines have it.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-C">\left\{\begin{aligned} 0 = {} \amp \mu^2U^4 - 2\mu U^4(\mu U'^2 + \nu UU'')\alpha - U^2\big(\lambda^2 + 2\mu(\mu - \nu)\big)\beta\\ \amp + U^4(\mu U'^2 + \nu UU'')^2\alpha^2\\ \amp + U^2\big(\lambda^2U'^2 + 2(\mu - \nu)(\mu U'^2 + UU'')\big)a\beta + \big(\lambda^2 + (\mu - \nu)^2\big)\beta^2. \end{aligned}\right. \tag{C.}</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-C">\left\{\begin{aligned} 0 = {} \amp \mu^2U^4 - 2\mu U^4(\mu U'^2 + \nu UU'')\alpha - U^2\big(\lambda^2 + 2\mu(\mu - \nu)\big)\beta\\ \amp + U^4(\mu U'^2 + \nu UU'')^2\alpha^2\\ \amp + U^2\big(\lambda^2U'^2 + 2(\mu - \nu)(\mu U'^2 + \nu UU'')\big)\alpha\beta + \big(\lambda^2 + (\mu - \nu)^2\big)\beta^2. \end{aligned}\right. \tag{C.}</mrow>
                     </md>
-                    <!-- Third line of (C.): "(\mu U'^2 + UU'')", without \nu, as printed (PDF 288). -->
-                    <!-- Third line of (C.): "a\beta" with a Latin italic a, as printed (PDF 288); misprint for \alpha\beta, cf. (D.) and (C'.). -->
                 </p>
                 <p>
-                    Soll <xref ref="staeckel-1897-3-eq-C" text="custom">(C.)</xref> bestehen, indem <m>\alpha</m> und <m>\beta</m> unabhängig von einander variiren, so müsen alle sechs Coefficienten identisch verschwinden. Es ist mithin zuerst <m>\mu = 0</m>, dann <m>\lambda = 0</m> und schliesslich <m>\nu = 0</m>. Das bedeutet aber, dass die Fundamentalgrössen zweiter Ordnung von <m>S_{a_1,b_1}</m> den entsprechenden Grössen von <m>S_{a_2,b_2}</m> proportional sind, was nur möglich ist, wenn diese Flächen durch eine Bewegung oder durch eine Bewegung und eine Spiegelung in einander übergeführt werden können<!-- Original: footnote *) --><fn xml:id="staeckel-1897-3-fn-bonnet-beweis">Einen einfachen Beweis dieses Satzes, den zuerst wohl Ossian Bonnet (1861) ausgesprochen hat, findet man in meiner Abhandlung: Ueber Abbildungen, diese Annalen Bd. 44, S. 562.</fn>.
+                    Soll <xref ref="staeckel-1897-3-eq-C" text="custom">(C.)</xref> bestehen, indem <m>\alpha</m> und <m>\beta</m> unabhängig von einander variiren, so müssen<fn xml:id="staeckel-1897-3-corrected-10">The original prints <q>müsen</q>, an apparent typo.</fn> alle sechs Coefficienten identisch verschwinden. Es ist mithin zuerst <m>\mu = 0</m>, dann <m>\lambda = 0</m> und schliesslich <m>\nu = 0</m>. Das bedeutet aber, dass die Fundamentalgrössen zweiter Ordnung von <m>S_{a_1,b_1}</m> den entsprechenden Grössen von <m>S_{a_2,b_2}</m> proportional sind, was nur möglich ist, wenn diese Flächen durch eine Bewegung oder durch eine Bewegung und eine Spiegelung in einander übergeführt werden können<!-- Original: footnote *) --><fn xml:id="staeckel-1897-3-fn-bonnet-beweis">Einen einfachen Beweis dieses Satzes, den zuerst wohl Ossian Bonnet (1861) ausgesprochen hat, findet man in meiner Abhandlung: Ueber Abbildungen, diese Annalen Bd. 44, S. 562.</fn>.
                 </p>
                 <!-- page 285 (PDF 289) -->
                 <p>
@@ -1184,7 +1177,7 @@
                     <md>
                         <mrow xml:id="staeckel-1897-3-eq-Bpp">U^2(\mu U'^2 + \nu UU'')\,\alpha + (\mu - \nu)\,\beta - \mu U^2 = 0, \tag{B''.}</mrow>
                     </md>
-                    und es ist daher, vorausgesetzt dass <m>\mu U'^2 + UU'</m> nicht identisch verschwindet:
+                    und es ist daher, vorausgesetzt dass <m>\mu U'^2 + \nu UU''</m> nicht<fn xml:id="staeckel-1897-3-corrected-11">The original prints <m>UU'</m>, an apparent misprint. It is the factor of <m>\alpha</m> just above.</fn> identisch verschwindet:
                     <md>
                         <mrow>\alpha = \mathfrak{a}\beta + \mathfrak{b}.</mrow>
                     </md>
@@ -1357,11 +1350,10 @@
                     <md>
                         <mrow>0 = \mathfrak{f}' + \mathfrak{g}'\beta \pm \frac{1}{2}\,\frac{\mathfrak{h}'\beta + \mathfrak{i}'\beta^2}{\sqrt{\mathfrak{h}\beta + \mathfrak{i}\beta^2}},</mrow>
                     </md>
-                    und es ist daher
+                    und es ist daher<fn xml:id="staeckel-1897-3-corrected-12">The original prints the second coefficient without a prime in the last bracket, an apparent typo.</fn>
                     <md>
-                        <mrow>0 = 4(\mathfrak{f}' + \mathfrak{g}'\beta)^2(\mathfrak{h}\beta + \mathfrak{i}\beta^2) - (\mathfrak{h}'\beta + \mathfrak{i}\beta^2)^2.</mrow>
+                        <mrow>0 = 4(\mathfrak{f}' + \mathfrak{g}'\beta)^2(\mathfrak{h}\beta + \mathfrak{i}\beta^2) - (\mathfrak{h}'\beta + \mathfrak{i}'\beta^2)^2.</mrow>
                     </md>
-                    <!-- The last bracket has "\mathfrak{i}\beta^2", without the prime on \mathfrak{i}, as printed (PDF 292). -->
                 </p>
                 <p>
                     Da diese ganze rationale Function vierten Grades von <m>\beta</m> identisch verschwinden muss, so ist zunächst
@@ -1430,7 +1422,7 @@
                         <mrow>\nu^2 = \frac{1}{\mathfrak{h}U^4U''^2};</mrow>
                     </md>
                     <!-- page 290 (PDF 294) -->
-                    wäre nämlich <m>\nu = 0</m>, so würde gegen die Voraussetzung <m>\mu U'^2 + \nu UU'</m> verschwinden. Setzt man diese Werthe von <m>\mu</m> und <m>\nu</m> in <xref ref="staeckel-1897-3-eq-51"/> und <xref ref="staeckel-1897-3-eq-53"/> ein, so ergeben sich für <m>U</m> die beiden Differentialgleichungen:
+                    wäre nämlich <m>\nu = 0</m>, so würde gegen die Voraussetzung <m>\mu U'^2 + \nu UU''</m><fn xml:id="staeckel-1897-3-corrected-13">The original prints <m>UU'</m>, an apparent misprint.</fn> verschwinden. Setzt man diese Werthe von <m>\mu</m> und <m>\nu</m> in <xref ref="staeckel-1897-3-eq-51"/> und <xref ref="staeckel-1897-3-eq-53"/> ein, so ergeben sich für <m>U</m> die beiden Differentialgleichungen:
                     <md>
                         <mrow xml:id="staeckel-1897-3-eq-51p">U^3\Big(\mathfrak{g} + \frac{1}{2}\mathfrak{h}U'^2\Big)U'' - 1 = 0, \tag{51'}</mrow>
                         <mrow xml:id="staeckel-1897-3-eq-53p">U\Big(\mathfrak{h} + \mathfrak{i}U^2 - \frac{1}{4}\mathfrak{h}^2U^2U'^4\Big)U'' + \mathfrak{h}U'^2 = 0. \tag{53'}</mrow>
@@ -1442,11 +1434,10 @@
                     und nunmehr zeigt eine einfache Rechnung die merkwürdige Thatsache, dass die beiden Differentialgleichungen zweiter Ordnung <xref ref="staeckel-1897-3-eq-51p" text="custom">(51')</xref> und <xref ref="staeckel-1897-3-eq-53p" text="custom">(53')</xref> eine Folge der Differentialgleichung erster Ordnung <xref ref="staeckel-1897-3-eq-55"/> sind.
                 </p>
                 <p>
-                    Man genügt also für <m>\mu = 0</m> der Gleichung <xref ref="staeckel-1897-3-eq-B" text="custom">(B.)</xref> durch:
+                    Man genügt also für <m>\mu = 0</m> der Gleichung <xref ref="staeckel-1897-3-eq-B" text="custom">(B.)</xref> durch:<fn xml:id="staeckel-1897-3-corrected-14">The original prints <m>\mathfrak{h}^4</m> in the first term of the second equation, an apparent misprint. Equation (55) has it.</fn>
                     <md>
-                        <mrow>\alpha = \mathfrak{g}\beta \pm \sqrt{\mathfrak{h}\beta + \mathfrak{i}\beta^2}, \qquad \frac{1}{4}\mathfrak{h}^4U^2U'^4 + \mathfrak{g}\mathfrak{h}U^2U'^2 + \mathfrak{i}U^2 + \mathfrak{h} = 0;</mrow>
+                        <mrow>\alpha = \mathfrak{g}\beta \pm \sqrt{\mathfrak{h}\beta + \mathfrak{i}\beta^2}, \qquad \frac{1}{4}\mathfrak{h}^2U^2U'^4 + \mathfrak{g}\mathfrak{h}U^2U'^2 + \mathfrak{i}U^2 + \mathfrak{h} = 0;</mrow>
                     </md>
-                    <!-- "\mathfrak{h}^4" in the second equation, against "\mathfrak{h}^2" in (55), as printed (PDF 294). -->
                     dabei sind <m>\mathfrak{g}, \mathfrak{h}, \mathfrak{i}</m> willkürliche Constanten.
                 </p>
                 <p>
@@ -1524,7 +1515,7 @@
                     zu setzen.
                 </p>
                 <p>
-                    Es ist leicht, die Constanten <m>\mathfrak{k}, \mathfrak{l}, \mathfrak{m}</m> durch <m>\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}, \mathfrak{e}</m> auszudrücken. Ist nämlich <m>\mu U'^2 + \mu UU'' = 0</m>, so zeigt <xref ref="staeckel-1897-3-eq-C" text="custom">(C.)</xref>, dass <m>\mathfrak{c} = 0</m> wird, sodass <xref ref="staeckel-1897-3-eq-D" text="custom">(D.)</xref> in die Gleichung:
+                    Es ist leicht, die Constanten <m>\mathfrak{k}, \mathfrak{l}, \mathfrak{m}</m> durch <m>\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}, \mathfrak{e}</m> auszudrücken. Ist nämlich <m>\mu U'^2 + \nu UU'' = 0</m><fn xml:id="staeckel-1897-3-corrected-15">The original prints <m>\mu</m>, an apparent misprint.</fn>, so zeigt <xref ref="staeckel-1897-3-eq-C" text="custom">(C.)</xref>, dass <m>\mathfrak{c} = 0</m> wird, sodass <xref ref="staeckel-1897-3-eq-D" text="custom">(D.)</xref> in die Gleichung:
                     <md>
                         <mrow xml:id="staeckel-1897-3-eq-Dp">0 = \mathfrak{a}^2 + 2\mathfrak{b}\beta + 2\mathfrak{d}\alpha\beta + \mathfrak{e}\beta^2 \tag{D'.}</mrow>
                     </md>
@@ -1971,11 +1962,10 @@
             <paragraphs xml:id="staeckel-1897-3-n36">
                 <title>36</title>
                 <p>
-                    Man kann nunmehr auf die Biegungsflächen <m>\Sigma_a</m> das Verfahren von Peterson anwenden, und hat dann von den Gleichungen:
+                    Man kann nunmehr auf die Biegungsflächen <m>\Sigma_a</m> das Verfahren von Peterson anwenden, und hat dann von den Gleichungen:<fn xml:id="staeckel-1897-3-corrected-16">The original prints no subscript in the second line, an apparent typo.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-Sa-bar">\left\{\begin{aligned} \bar{x}_a \amp = ap\cos\frac{q}{a} - \int\sin\frac{q}{a}\,.\,\mu(q)\,dq,\\ \bar{y} \amp = ap\sin\frac{q}{a} + \int\cos\frac{q}{a}\,.\,\mu(q)\,dq,\\ \bar{z}_a \amp = \int\sqrt{1 - a^2 + f'^2(p)}\,dp \end{aligned}\right. \tag{$\bar{S}_a$.}</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-Sa-bar">\left\{\begin{aligned} \bar{x}_a \amp = ap\cos\frac{q}{a} - \int\sin\frac{q}{a}\,.\,\mu(q)\,dq,\\ \bar{y}_a \amp = ap\sin\frac{q}{a} + \int\cos\frac{q}{a}\,.\,\mu(q)\,dq,\\ \bar{z}_a \amp = \int\sqrt{1 - a^2 + f'^2(p)}\,dp \end{aligned}\right. \tag{$\bar{S}_a$.}</mrow>
                     </md>
-                    <!-- "\bar{y}" without the subscript a, as printed (PDF 304). -->
                     auszugehen. Dabei ist
                     <md>
                         <mrow>d\bar{s}^2 = \big(1 + f'^2(p)\big)\,dp^2 + \big(p + \mu(q)\big)^2\,dq^2,</mrow>
@@ -2020,11 +2010,10 @@
                     <md>
                         <mrow>a^2 = 4(\varkappa^2 - b^2), \qquad U^2 = u, \qquad ds^2 = du^2 + u\,dv^2, \tag{45}</mrow>
                     </md>
-                    und es ergeben sich daher die Schraubenflächen:
+                    und es ergeben sich daher die Schraubenflächen:<fn xml:id="staeckel-1897-3-corrected-17">The original prints no factor 2 in the last denominator, in the second line, an apparent typo. The first line has it.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-S-I">\left\{\begin{aligned} x \amp = 2\sqrt{\varkappa^2 - b^2}\sqrt{u - b^2}\cos\frac{v - \varphi(u)}{2\sqrt{\varkappa^2 - b^2}},\\ y \amp = 2\sqrt{\varkappa^2 - b^2}\sqrt{u - b^2}\sin\frac{v - \varphi(u)}{\sqrt{\varkappa^2 - b^2}},\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{$\mathfrak{S}_I$.}</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-S-I">\left\{\begin{aligned} x \amp = 2\sqrt{\varkappa^2 - b^2}\sqrt{u - b^2}\cos\frac{v - \varphi(u)}{2\sqrt{\varkappa^2 - b^2}},\\ y \amp = 2\sqrt{\varkappa^2 - b^2}\sqrt{u - b^2}\sin\frac{v - \varphi(u)}{2\sqrt{\varkappa^2 - b^2}},\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{$\mathfrak{S}_I$.}</mrow>
                     </md>
-                    <!-- The denominator of the sine argument in the second line has no factor 2, as printed (PDF 305). -->
                     wo
                     <md>
                         <mrow>\varphi(u) = \int\sqrt{\frac{u - \varkappa^2}{u}}\cdot\frac{b\,du}{u - b^2}, \qquad \psi(u) = \int\sqrt{\frac{u - \varkappa^2}{u}}\,du</mrow>
@@ -2164,17 +2153,15 @@
                     <md>
                         <mrow>a^2 = \frac{b^2 - \varkappa^2}{1 - \varkappa^2}, \quad U^2 = u^2 + 1, \quad ds^2 = du^2 + (u^2 + 1)\,dv^2 \tag{46}</mrow>
                     </md>
-                    ergeben sich die Schraubenflächen:
+                    ergeben sich die Schraubenflächen:<fn xml:id="staeckel-1897-3-corrected-18">The original prints <m>u - \varphi(u)</m> in the second line, an apparent misprint.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-S-II">\left\{\begin{aligned} x \amp = a\sqrt{u^2 + 1 - b^2}\cdot\cos\frac{v - \varphi(u)}{a},\\ y \amp = a\sqrt{u^2 + 1 - b^2}\cdot\sin\frac{u - \varphi(u)}{a},\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{$\mathfrak{S}_{II}$.}</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-S-II">\left\{\begin{aligned} x \amp = a\sqrt{u^2 + 1 - b^2}\cdot\cos\frac{v - \varphi(u)}{a},\\ y \amp = a\sqrt{u^2 + 1 - b^2}\cdot\sin\frac{v - \varphi(u)}{a},\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{$\mathfrak{S}_{II}$.}</mrow>
                     </md>
-                    <!-- Second line of (S_II.): "u - \varphi(u)" in the sine, not "v - \varphi(u)", as printed (PDF 308). -->
-                    wo
+                    wo<fn xml:id="staeckel-1897-3-corrected-19">The original prints <m>u + b'^2</m> in the first denominator, an apparent misprint. It stands so in the special case that follows.</fn>
                     <md>
-                        <mrow>\varphi(u) \amp = bb'\int\sqrt{\frac{1 + \frac{u^2}{\varkappa'^2}}{1 + u^2}}\cdot\frac{du}{u + b'^2},</mrow>
+                        <mrow>\varphi(u) \amp = bb'\int\sqrt{\frac{1 + \frac{u^2}{\varkappa'^2}}{1 + u^2}}\cdot\frac{du}{u^2 + b'^2},</mrow>
                         <mrow>\psi(u) \amp = b'\int\sqrt{\frac{1 + \frac{u^2}{\varkappa'^2}}{1 + u^2}}\cdot du</mrow>
                     </md>
-                    <!-- "u + b'^2" in the first denominator, without a square on u, as printed (PDF 308, zoomed at 600 dpi). -->
                     und
                     <md>
                         <mrow>\varkappa'^2 = 1 - \varkappa^2, \qquad b'^2 = 1 - b^2</mrow>
@@ -2190,11 +2177,10 @@
                     <!-- The exponents of the catenary are tiny and blurred (PDF 308, 600 dpi); read as z, the axis variable of the surface above. -->
                     um ihre Axe, die <m>x</m>-Axe, erzeugt wird. Diese Fläche ist das aus der Theorie der Minimalflächen wohlbekannte <em>Catenoid.</em> Es liess sich voraussehen, dass es bei der vorliegenden Untersuchung eine Rolle spielen würde, denn die durch Biegung des Catenoids entstehenden <em>Minimalschraubenflächen</em><!-- Original: footnote *) --><fn xml:id="staeckel-1897-3-fn-catalan">Nach Bour sind diese Flächen zuerst von Catalan untersucht worden (a. a. O. S. 101).</fn> haben augenscheinlich die Eigenschaft mit Erhaltung eines conjugirten Systemes, nämlich des Systemes der
                     <!-- page 305 (PDF 309) -->
-                    erzeugenden Minimalcurven, in einander gebogen werden zu können. Sie werden erhalten, wenn man der Constanten <m>\varkappa</m> den ausgezeichneten Werth <m>\infty</m> beilegt. Ihre Gleichungen sind also:
+                    erzeugenden Minimalcurven, in einander gebogen werden zu können. Sie werden erhalten, wenn man der Constanten <m>\varkappa</m> den ausgezeichneten Werth <m>\infty</m> beilegt. Ihre Gleichungen sind also:<fn xml:id="staeckel-1897-3-corrected-20">The original prints <m>\cos</m> in the second line, an apparent misprint.</fn>
                     <md>
-                        <mrow xml:id="staeckel-1897-3-eq-M">\left\{\begin{aligned} x \amp = \sqrt{u^2 + b'^2}\cos\big(v - \varphi(u)\big),\\ y \amp = \sqrt{u^2 + b'^2}\cos\big(v - \varphi(u)\big),\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{M.}</mrow>
+                        <mrow xml:id="staeckel-1897-3-eq-M">\left\{\begin{aligned} x \amp = \sqrt{u^2 + b'^2}\cos\big(v - \varphi(u)\big),\\ y \amp = \sqrt{u^2 + b'^2}\sin\big(v - \varphi(u)\big),\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{M.}</mrow>
                     </md>
-                    <!-- Second line of (M.): "cos", not "sin", as printed (PDF 309). -->
                     wo
                     <md>
                         <mrow>\varphi(u) = bb'\int\frac{1}{\sqrt{u^2 + 1}}\,\frac{du}{u^2 + b'^2}, \qquad \psi(u) = b'\int\frac{du}{\sqrt{u^2 + 1}}</mrow>
@@ -2422,12 +2408,11 @@
                     ist, wo <m>c</m> eine willkürliche Constante bedeutet.
                 </p>
                 <p>
-                    In dem Falle der Gleichung <xref ref="staeckel-1897-3-eq-73"/> handelt es sich also um die Integration der linearen homogenen Differentialgleichungen zweiter Ordnung:
+                    In dem Falle der Gleichung <xref ref="staeckel-1897-3-eq-73"/> handelt es sich also um die Integration der linearen homogenen Differentialgleichungen zweiter Ordnung:<fn xml:id="staeckel-1897-3-corrected-21">The original prints <m>\sigma</m> twice in the second line, an apparent misprint.</fn><fn xml:id="staeckel-1897-3-corrected-22">The original prints one closing parenthesis too many in the first line, an apparent typo.</fn>
                     <md>
-                        <mrow>f''(\sigma) \amp = \big(2\varkappa^2\operatorname{sn}^2(p_1 + q_1) + c - 1)\big)\,f(\sigma),</mrow>
-                        <mrow>g''(\sigma) \amp = cg(\sigma).</mrow>
+                        <mrow>f''(\sigma) \amp = \big(2\varkappa^2\operatorname{sn}^2(p_1 + q_1) + c - 1\big)\,f(\sigma),</mrow>
+                        <mrow>g''(\tau) \amp = cg(\tau).</mrow>
                     </md>
-                    <!-- The first line has an extra closing bracket after "c - 1", and the second line has \sigma, not \tau, as printed (PDF 313). -->
                     Die zweite Gleichung lässt sich sofort integriren. Aber auch das allgemeine Integral der ersten ist bekannt, da die Lamé'sche Differentialgleichung:
                     <md>
                         <mrow>y'' = \big(n(n + 1)\varkappa^2\operatorname{sn}^2(x, \varkappa) + h\big)\,y</mrow>

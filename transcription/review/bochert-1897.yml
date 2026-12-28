@@ -27,4 +27,41 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page plainly prints 'multiplicirten', which is the period spelling. The 'multiplieirten' forms the check counted come from OCR damage in the text layer."
+  - pdf_page: 124
+    where: 'p. 120, the third item'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left[\frac{1}{2}(u - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right]'
+    corrected: '\left[\frac{1}{2}(n - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 130
+    where: 'p. 126, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'u_0'' \amp > 3(2^4 - 1) \amp\amp (\text{aus } u_0'''
+    corrected: 'u_0'' \amp > 3(2^1 - 1) \amp\amp (\text{aus } u_0'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 134
+    where: 'p. 130, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left[\frac{n - u_0}{h + 1}\right)!^{h+1},'
+    corrected: '\left[\frac{n - u_0}{h + 1}\right]!^{h+1},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 134
+    where: 'p. 130, the first inequality'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'v \geq \left[\frac{n}{h + 1}\right]^h!, \quad'
+    corrected: 'v \geq \left[\frac{n}{h + 1}\right]!^h, \quad'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four findings checked on the scan. Two were rejected: the part number 'III.' is kept in comments, and 'multiplicirten' is printed as transcribed. On the full-size photograph the p. 126 exponent is plainly a printed 4, now kept as printed (2^4) with a misprint comment. The faint first letter of the last exponent on p. 128 is still not settled (k or l); it stays a question and the text keeps k + k_0, which the mathematics requires."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

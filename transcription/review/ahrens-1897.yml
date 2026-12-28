@@ -42,4 +42,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints \"multiplicirt\". \"multiplieirt\" is an OCR error in the text layer."
+  - pdf_page: 319
+    where: 'p. 315'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'könuen'
+    corrected: 'können'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 316'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>K_2</m> uud <m>K''''</m> erhalten'
+    corrected: '<m>K_2</m> und <m>K''''</m> erhalten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 325
+    where: 'p. 321'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'vorkommen nnd man'
+    corrected: 'vorkommen und man'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real fix: \\geqq became \\geq by the book's convention (PDF 316). The determinant finding and the worker's spelling checks were false alarms. The archive's photograph of PDF 322 shows that the subscript under the second J is a printed 2, so no question is left open."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

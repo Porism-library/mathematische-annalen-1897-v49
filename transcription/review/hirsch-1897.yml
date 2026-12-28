@@ -14,4 +14,41 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "This is the flag conventions.md asks for while v/ν is unsettled. On the page the variation function v in (43)/(44) (PDF 69) is a lighter, rounder italic v. The index ν in 'ν < n' and in the display above (33) (PDF 66) is the heavier, pointed Greek form. The context agrees: v is paired with u, ν with λ and μ. The transcription's v/\\nu split matches the scan. The book-wide rule in conventions.md stays for a person to settle; it does not affect this entry's readings."
+  - pdf_page: 56
+    where: 'p. 52, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial f}{\partial y^k}\right).'
+    corrected: '\frac{\partial f}{\partial y^{(k)}}\right).'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 58
+    where: 'p. 54, the last equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta_{\mu\mu}\ 1, ='
+    corrected: '\delta_{\mu\mu}= 1,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 70
+    where: 'p. 66, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta F \amp \equiv F_z + F_p'
+    corrected: '\delta F \amp \equiv F_z \cdot u + F_p'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 70
+    where: 'p. 66, the first term of the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\amp = F_z - \frac{d}{dx} (F_p'
+    corrected: '<mrow>\amp = F_z \cdot u - \frac{d}{dx} (F_p'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Codex found nothing. Claude's v/ν flag and the checks' \\sim flag were both checked on the scan (PDF 54, 66, 69), and the transcription already matches, so nothing in the entry was changed."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -143,10 +143,9 @@
             <title>I</title>
             <statement>
                 <p>
-                    Wenn die Function <m>F(x, y, y', \ldots, y^{(2n)})</m> von der geraden Ordnung <m>2n</m> die Eigenschaft hat, dass der aus ihr abgeleitete lineare Differentialausdruck <m>\delta F = \displaystyle\sum_{k=0}^{2n} F_k \cdot u^{(k)}</m> zu sich selbst adjungirt ist, so lässt sich durch Quadraturen eine Function <m>f(x, y, y', \ldots, y^{(n)})</m> ermitteln, derart dass <m>F</m> mit Hülfe von <m>f</m> in der Form dargestellt werden kann:
-                    <!-- The denominator is printed "∂y^k", without the brackets of y^{(k)} used elsewhere. The final mark is printed as a raised dot, read as a full stop. -->
+                    Wenn die Function <m>F(x, y, y', \ldots, y^{(2n)})</m> von der geraden Ordnung <m>2n</m> die Eigenschaft hat, dass der aus ihr abgeleitete lineare Differentialausdruck <m>\delta F = \displaystyle\sum_{k=0}^{2n} F_k \cdot u^{(k)}</m> zu sich selbst adjungirt ist, so lässt sich durch Quadraturen eine Function <m>f(x, y, y', \ldots, y^{(n)})</m> ermitteln, derart dass <m>F</m> mit Hülfe von <m>f</m> in der Form dargestellt werden kann:<fn xml:id="hirsch-1897-corrected-1">The original prints <m>y^k</m> in the denominator, an apparent misprint.</fn>
                     <md>
-                        F = V(f) \equiv \sum_{k=0}^{n} (-1)^k \frac{d^k}{dx^k} \left(\frac{\partial f}{\partial y^k}\right).
+                        F = V(f) \equiv \sum_{k=0}^{n} (-1)^k \frac{d^k}{dx^k} \left(\frac{\partial f}{\partial y^{(k)}}\right).
                     </md>
                 </p>
                 <p>
@@ -271,10 +270,9 @@
                 <mrow xml:id="hirsch-1897-eq-9b">(2n)_\lambda\, p_{2n}^{(\lambda)} - (2n-1)_{\lambda-1}\, p_{2n-1}^{(\lambda-1)} + (2n-2)_{\lambda-2}\, p_{2n-2}^{(\lambda-2)} + \cdots \tag{9}</mrow>
                 <mrow>\qquad + (-1)^\lambda\, p_{2n-\lambda} = p_{2n-\lambda}.</mrow>
             </md>
-            Unterscheidet man zwischen den ungeraden und den geraden Werthen des Index <m>\lambda</m>, so erhält man mit Benutzung des Kronecker'schen Zeichens
-            <!-- As printed: "δ_{μμ} 1, =" (for "δ_{μμ} = 1,"). -->
+            Unterscheidet man zwischen den ungeraden und den geraden Werthen des Index <m>\lambda</m>, so erhält man mit Benutzung des Kronecker'schen Zeichens<fn xml:id="hirsch-1897-corrected-2">The original prints <q>1, =</q> in this order, in the last equation, an apparent typo.</fn>
             <md>
-                \delta_{\mu\nu} = 0, \quad \text{wenn} \quad \mu \neq \nu, \quad \delta_{\mu\mu}\ 1, =
+                \delta_{\mu\nu} = 0, \quad \text{wenn} \quad \mu \neq \nu, \quad \delta_{\mu\mu}= 1,
             </md>
             die beiden Systeme von Bedingungsgleichungen:
             <md xml:id="hirsch-1897-eq-9p">
@@ -836,11 +834,10 @@
         <title/>
 
         <p>
-            Wir wenden uns jetzt zur Untersuchung eines partiellen Differentialausdrucks <m>F(x, y, z, p, q, r, s, t)</m> der zweiten Ordnung mit zwei Argumenten <m>x, y</m>, in welchem <m>z</m> die von den letzteren abhängige Function, <m>p, q, r, s, t</m> ihre ersten und zweiten Differentialquotienten in der Euler'schen Bezeichnung bedeuten. Die Annahme, dass <m>\delta F</m> zu sich selbst adjungirt ist, drückt sich durch die Gleichung aus:
-            <!-- The first term is printed "F_z" (subscript doubtful between z and s) with no factor u, in both lines. -->
+            Wir wenden uns jetzt zur Untersuchung eines partiellen Differentialausdrucks <m>F(x, y, z, p, q, r, s, t)</m> der zweiten Ordnung mit zwei Argumenten <m>x, y</m>, in welchem <m>z</m> die von den letzteren abhängige Function, <m>p, q, r, s, t</m> ihre ersten und zweiten Differentialquotienten in der Euler'schen Bezeichnung bedeuten. Die Annahme, dass <m>\delta F</m> zu sich selbst adjungirt ist, drückt sich durch die Gleichung aus:<fn xml:id="hirsch-1897-corrected-3">The original prints <m>F_z</m> alone in the first term of the second line, an apparent misprint. <m>u</m> is the variation of <m>z</m>.</fn><fn xml:id="hirsch-1897-corrected-4">The original prints <m>F_z</m> alone in the first term, an apparent misprint. <m>u</m> is the variation of <m>z</m>.</fn>
             <md>
-                <mrow>\delta F \amp \equiv F_z + F_p \frac{\partial u}{\partial x} + F_q \frac{\partial u}{\partial y} + F_r \frac{\partial^2 u}{\partial x^2} + F_s \frac{\partial^2 u}{\partial x\, \partial y} + F_t \frac{\partial^2 u}{\partial y^2}</mrow>
-                <mrow>\amp = F_z - \frac{d}{dx} (F_p \cdot u) - \frac{d}{dy} (F_q \cdot u) + \frac{d^2}{dx^2} (F_r \cdot u) + \frac{d^2}{dx\, dy} (F_s \cdot u)</mrow>
+                <mrow>\delta F \amp \equiv F_z \cdot u + F_p \frac{\partial u}{\partial x} + F_q \frac{\partial u}{\partial y} + F_r \frac{\partial^2 u}{\partial x^2} + F_s \frac{\partial^2 u}{\partial x\, \partial y} + F_t \frac{\partial^2 u}{\partial y^2}</mrow>
+                <mrow>\amp = F_z \cdot u - \frac{d}{dx} (F_p \cdot u) - \frac{d}{dy} (F_q \cdot u) + \frac{d^2}{dx^2} (F_r \cdot u) + \frac{d^2}{dx\, dy} (F_s \cdot u)</mrow>
                 <mrow>\amp \qquad + \frac{d^2}{dy^2} (F_t \cdot u),</mrow>
             </md>
             welche sich in die zwei Relationen zerlegt:

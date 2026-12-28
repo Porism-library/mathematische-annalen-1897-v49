@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page does print the loop round 0 under the integral sign, joined to −∞. PreTeXt cannot put an image inside an md/mrow, so the drawing has to stand as a separate block after the paragraph (image is not allowed inside p). The XML comments on the display and above the figure already say where the original puts it and that it is unnumbered and uncaptioned. The figure's description names it as the path of that integral, so nothing is lost."
+  - pdf_page: 587
+    where: 'p. 583, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^{\pi} \cos^{c \cos \varphi}'
+    corrected: '\int_0^{\pi} e^{c \cos \varphi}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding (codex): the path drawing under the last integral is set as a figure after the paragraph. Rejected because PreTeXt cannot express it any other way, and the comments already record where the original prints it. The claude reviewer found nothing, and the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

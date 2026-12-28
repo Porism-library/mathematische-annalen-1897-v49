@@ -85,11 +85,10 @@
         </problem>
         <!-- page 104 (PDF 108) -->
         <p>
-            Für den Fall, dass <m>6m + 1</m> eine Primzahl (mit der primitiven Wurzel <m>g</m>) ist, hat Herr Netto (a. a. O. § 4)<!-- XREF: Netto, Math. Ann. Bd. 42 (1892), § 4, not in this book --> dieses Problem implicite gelöst durch die Anordnung der Differenzen
+            Für den Fall, dass <m>6m + 1</m> eine Primzahl (mit der primitiven Wurzel <m>g</m>) ist, hat Herr Netto (a. a. O. § 4)<!-- XREF: Netto, Math. Ann. Bd. 42 (1892), § 4, not in this book --> dieses Problem implicite gelöst durch die Anordnung der Differenzen<fn xml:id="heffter-1897-corrected-1">The original prints no minus sign in the last term, an apparent typo. The other terms in its place are negative.</fn>
             <!-- Original: (1) -->
-            <!-- The last term is printed g^{2m-1}, without the minus sign of the pattern (compare (14)). -->
             <md xml:id="heffter-1897-eq-1" number="yes">
-                g^0, g^m - g^0, -g^m;\ g^1, g^{m+1} - g^1, -g^{m+1};\ \ldots;\ g^{m-1}, g^{2m-1} - g^{m-1}, g^{2m-1}.
+                g^0, g^m - g^0, -g^m;\ g^1, g^{m+1} - g^1, -g^{m+1};\ \ldots;\ g^{m-1}, g^{2m-1} - g^{m-1}, -g^{2m-1}.
             </md>
             Eine zweite Lösung wäre
             <!-- Original: (2); printed on two lines, the break after "; . ." -->

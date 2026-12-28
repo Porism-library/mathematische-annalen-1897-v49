@@ -21,4 +21,95 @@ decisions:
     severity: minor
     verdict: question
     note: "conventions.md leaves x / ϰ unsettled and asks for each occurrence to be flagged. On the 400-dpi photograph of p. 506 (zooms p506-Fik-photo, p506-Rik-photo), F_iϰ, Φ_ϰ and R_iϰ all show the same glyph: a curl at the top left, a crossing stroke, and a tail turned up at the bottom right. That is the open ϰ shape, not two plain crossing arcs. The only italic x to compare with is x_1, x_2 on p. 503, which has no photograph. At 150 dpi it is too coarse to compare stroke by stroke (zooms p503-x1-compare, p503-x-max). So the photograph favours ϰ but does not prove it. The transcription keeps \\varkappa on the strength of the shape and of the context: i, ϰ is the usual German index pair. Someone must settle the x / ϰ rule for the whole book in conventions.md. Nothing changed in this entry."
+  - pdf_page: 514
+    where: 'p. 510'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{+F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_0}'
+    corrected: '\sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_0}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 528
+    where: 'p. 524'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>X_2''</m>, <m>X_3''''</m>, <m>X_1''''</m>'
+    corrected: '<m>X_2''</m>, <m>X_3''</m>, <m>X_1''''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 528
+    where: 'p. 524'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'abgesehen von den Falle'
+    corrected: 'abgesehen von dem Falle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 531
+    where: 'p. 527, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bigl\{ \mathfrak{A}_0 - \mathfrak{A}_1 - \mathfrak{A}_2'
+    corrected: '\bigl\{ (\mathfrak{A}_0 - \mathfrak{A}_1 - \mathfrak{A}_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 536
+    where: 'p. 532, the first equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'S J_1 = J_2 S'', \qquad'
+    corrected: 'S J_1 = J_2 S, \qquad'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 537
+    where: 'p. 533'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'reelle Punkte vorhanden sind (<m>F_{ii} \gt 0</m>)'
+    corrected: 'reelle Punkte vorhanden sind (<m>F_{ii} \lt 0</m>)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 541
+    where: 'p. 537'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Berührungkreise'
+    corrected: 'Berührungskreise'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 543
+    where: 'p. 539'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'au die Spitze'
+    corrected: 'an die Spitze'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 542
+    where: 'p. 538, the last bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left\{ \begin{matrix} Y_{31} \amp Y_{23} \\ Z_{31} \amp Z_{21} \end{matrix} \right\} Y_{30}'
+    corrected: '\left\{ \begin{matrix} Y_{31} \amp Y_{32} \\ Z_{31} \amp Z_{32} \end{matrix} \right\} Y_{30}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 519
+    where: 'p. 515, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{S}_\lambda \sigma_1 \mathfrak{S}_\mu'
+    corrected: '\mathfrak{S}_\lambda s_1 \mathfrak{S}_\mu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error fixed: the first row of determinant (40) prints the misprint \\sqrt{-F_41}, which the transcription had silently corrected to F_44. It is now kept as printed, with a comment. The ν and ϰ findings are left as questions because conventions.md leaves both glyph pairs open for a book-wide ruling. The transcription keeps \\nu and \\varkappa. The context supports both, and the 400-dpi photographs of pp. 506 and 509 favour both shapes without proving either."
+corrections: "2026-12-28: 10 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

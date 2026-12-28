@@ -42,4 +42,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Same ϰ glyph as above, and again a plane; \\varkappa is right."
+  - pdf_page: 594
+    where: 'p. 590'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'des quadratisches Complexes'
+    corrected: 'des quadratischen Complexes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 595
+    where: 'p. 591'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'die Eckpunkte <m>B</m>, <m>D</m>'
+    corrected: 'die Eckpunkte <m>C</m>, <m>D</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two real errors fixed: the printed misprint ∞⁸ on PDF 591 (silently corrected to ∞³) is now kept as printed with a comment, and the footnote on PDF 592 is split into its two printed paragraphs. The others were rejected: 'lieber' is right, a fn cannot hold the footnote's displays, and both ϰ readings match the page."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

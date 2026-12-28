@@ -25,4 +25,50 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed at 300 dpi, the small superscript digit in e^{-2πiλ₂-(λ₂+1)(log r-πi)} has exactly the same shape as the 2 in e^{-2πiλ₂} at the start of the line. In this font the superscript 2 has a rounded bowl. The mathematics also needs 2: with log x = log r - πi, the exponent equals -(λ₂+1)(log r+πi) + 2πi, which a 3 would not give."
+  - pdf_page: 466
+    where: 'p. 462'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>e^{ix} x^{\lambda_1}</m>'
+    corrected: '<m>e^{ix} x^{-\lambda_1 - 1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 467
+    where: 'p. 463'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Fig. 5</xref>) <m>\arg z = \omega</m>, <m>\arg (z + 2i) = \omega</m>'
+    corrected: 'Fig. 5</xref>) <m>\arg z = \omega</m>, <m>\arg (z - 2i) = \omega</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 467
+    where: 'p. 463, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^\nu \beta_n}{dx^n}'
+    corrected: '\frac{d^\nu \beta_n}{dx^\nu}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 474
+    where: 'p. 470, the last fraction of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\alpha_n}{x_n}\right)\\'
+    corrected: '\frac{\alpha_n}{x^n}\right)\\'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 474
+    where: 'p. 470, the last fraction of the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\beta_n}{x_n}\right)'
+    corrected: '\frac{\beta_n}{x^n}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "I made no changes to the transcription. The possible digit 3 on PDF 470 is the font's superscript 2, the same glyph as elsewhere on that line, and the mathematics needs 2. The 400-dpi photographs of PDF 465, 467 and 468 show the v/ν sign sharply and with the same shape in every place, but there is no Latin mathematical italic v to compare it with. It is kept as \\nu on context, and the three places stay open questions until conventions.md rules on v / ν. Codex reported nothing."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
