@@ -7,4 +7,23 @@ decisions:
     verdict: fixed
     cause: convention
     note: "The page prints the misprint 'Subsitutionen'. The text already kept it as printed but had no comment saying so; I added the XML comment the conventions require. The text itself is unchanged."
+  - pdf_page: 585
+    where: 'p. 581'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Subsitutionen'
+    corrected: 'Substitutionen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 586
+    where: 'p. 582, the first factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 's = (x_1 \alpha_{\alpha_2}) (x_i x_k)'
+    corrected: 's = (x_1 x_{\alpha_1}) (x_i x_k)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer reported no findings, and my own check of PDF 585–586 against the transcription agrees. The only change is a missing misprint comment on 'Subsitutionen' (PDF 585), now added."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

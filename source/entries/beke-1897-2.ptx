@@ -12,7 +12,7 @@
         <md>
             <mrow xml:id="beke-1897-2-eq-1" number="yes">x_1, x_2, \ldots, x_n, x_{n+1},</mrow>
         </md>
-        dann beweisen wir zuerst, dass, wenn die alternirende Gruppe dieser Elemente, welche wir mit <m>\Gamma_{n+1}</m> bezeichnen wollen, eine invariante Untergruppe <m>J</m> besitzt, <m>J</m> nur solche Substitutionen enthalten kann, welche sämmtliche Elemente <xref ref="beke-1897-2-eq-1"/> umsetzen. <mdash/> Denn wenn <m>s</m> und <m>t</m> solche Substitutionen sind, welche z. B. <m>x_{n+1}</m> nicht umsetzen, dann lässt auch <m>st</m> das Element <m>x_{n+1}</m> am Platze. Daraus folgt, dass diejenigen Subsitutionen<!-- Misprint kept as printed: "Subsitutionen" for "Substitutionen" (PDF 585). --> der Gruppe <m>J</m>, welche <m>x_{n+1}</m> nicht umsetzen, eine Gruppe <m>G</m> bilden. Diese Gruppe wäre aber in der alternirenden Gruppe <m>\Gamma_n</m> der <m>n</m> ersten Elemente als invariante Untergruppe enthalten; denn wenn <m>\sigma</m> eine Substitution von <m>\Gamma_n</m> bedeutet, dann enthielte die transformirte Gruppe
+        dann beweisen wir zuerst, dass, wenn die alternirende Gruppe dieser Elemente, welche wir mit <m>\Gamma_{n+1}</m> bezeichnen wollen, eine invariante Untergruppe <m>J</m> besitzt, <m>J</m> nur solche Substitutionen enthalten kann, welche sämmtliche Elemente <xref ref="beke-1897-2-eq-1"/> umsetzen. <mdash/> Denn wenn <m>s</m> und <m>t</m> solche Substitutionen sind, welche z. B. <m>x_{n+1}</m> nicht umsetzen, dann lässt auch <m>st</m> das Element <m>x_{n+1}</m> am Platze. Daraus folgt, dass diejenigen Substitutionen<fn xml:id="beke-1897-2-corrected-1">The original prints <q>Subsitutionen</q>, an apparent typo.</fn> der Gruppe <m>J</m>, welche <m>x_{n+1}</m> nicht umsetzen, eine Gruppe <m>G</m> bilden. Diese Gruppe wäre aber in der alternirenden Gruppe <m>\Gamma_n</m> der <m>n</m> ersten Elemente als invariante Untergruppe enthalten; denn wenn <m>\sigma</m> eine Substitution von <m>\Gamma_n</m> bedeutet, dann enthielte die transformirte Gruppe
         <md>
             <mrow>\sigma G \sigma^{-1}</mrow>
         </md>
@@ -42,10 +42,9 @@
         <md>
             <mrow>t = (x_{\alpha_1} x_1 \cdots) (\cdots) \cdots,</mrow>
         </md>
-        welche von <m>s</m> immer verschieden ist, ausgenommen den Fall, wo
+        welche von <m>s</m> immer verschieden ist, ausgenommen den Fall, wo<fn xml:id="beke-1897-2-corrected-2">The original prints <m>\alpha_{\alpha_2}</m> in the first factor, an apparent misprint. The two substitutions agree only in this case.</fn>
         <md>
-            <!-- As printed: the second letter is a Greek alpha (no hook, open bowl), not x, and its subscript's subscript looks like 2, not 1 (PDF 586). The sense suggests (x_1 x_{\alpha_1}); kept as printed. -->
-            <mrow>s = (x_1 \alpha_{\alpha_2}) (x_i x_k)</mrow>
+            <mrow>s = (x_1 x_{\alpha_1}) (x_i x_k)</mrow>
         </md>
         ist und die Anzahl der Elemente nicht grösser ist als 4.
     </p>

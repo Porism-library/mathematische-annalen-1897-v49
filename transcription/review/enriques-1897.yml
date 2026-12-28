@@ -63,4 +63,266 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "the page really prints 'd'nna'; the misprint is kept as printed"
+  - pdf_page: 6
+    where: 'p. 2'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'in uua medesima'
+    corrected: 'in una medesima'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 6
+    where: 'p. 2'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'permetteramo'
+    corrected: 'permetteranno'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 6
+    where: 'p. 2'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'appartengono alle medesima'
+    corrected: 'appartengono alla medesima'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 8
+    where: 'p. 4'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'alla studio'
+    corrected: 'allo studio'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 8
+    where: 'p. 4'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'piutosto'
+    corrected: 'piuttosto'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 9
+    where: 'p. 5'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'cone avverrebbe'
+    corrected: 'come avverrebbe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 9
+    where: 'p. 5'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'della spazio'
+    corrected: 'dello spazio'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 10
+    where: 'p. 6'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'della immagini'
+    corrected: 'delle immagini'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 10
+    where: 'p. 6'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'multipli propri su di esse'
+    corrected: 'multipli propri su di essa'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 18
+    where: 'p. 14'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'sopra di esse una rete'
+    corrected: 'sopra di essa una rete'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 11
+    where: 'p. 7'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'che le dimensione'
+    corrected: 'che la dimensione'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 12
+    where: 'p. 8'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'consideriano'
+    corrected: 'consideriamo'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 12
+    where: 'p. 8'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'è la stesso'
+    corrected: 'è lo stesso'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 13
+    where: 'p. 9'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'di cure di genere'
+    corrected: 'di curve di genere'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 16
+    where: 'p. 12'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dotota'
+    corrected: 'dotata'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 13
+    where: 'p. 9'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'superficie e sezioni razionali o ellittiche'
+    corrected: 'superficie a sezioni razionali o ellittiche'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. 13'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'nella <m>F_7</m> di <m>S_8</m>'
+    corrected: 'nella <m>F_7</m> di <m>S_7</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. 13'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2ª famiglio'
+    corrected: '2ª famiglia'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. 13'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'equazione dal 4º'
+    corrected: 'equazione del 4º'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. 13'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'le sezione hessiana'
+    corrected: 'la sezione hessiana'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. 13'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'dal quale le <m>F_9</m>'
+    corrected: 'dal quale la <m>F_9</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 18
+    where: 'p. 14'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Prendiano'
+    corrected: 'Prendiamo'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 18
+    where: 'p. 14'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'involuzione dal piano'
+    corrected: 'involuzione del piano'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 18
+    where: 'p. 14'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'qaadratici'
+    corrected: 'quadratici'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 20
+    where: 'p. 16'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'irriducibile ad abbia'
+    corrected: 'irriducibile ed abbia'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 20
+    where: 'p. 16'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'diramazione dal piano'
+    corrected: 'diramazione del piano'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 18
+    where: 'p. 14'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quindi sui fascio'
+    corrected: 'quindi sul fascio'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 25
+    where: 'p. 21'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'd''nna stella'
+    corrected: 'd''una stella'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 27
+    where: 'p. 23, the first argument'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>f(x, x_2, x_3,'
+    corrected: '<mrow>f(x_1, x_2, x_3,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "None of the findings needed a change to the transcription. The 'words' the checks flagged are either correct Italian or misprints that really are on the page; the quotation and byline markup are right under PreTeXt's rules; and the ν superscripts and ≥/≤ match the scan. Two book-wide rules were added to conventions.md: the ≥/≤ glyphs and the byline. The v / ν convention stays open."
+corrections: "2026-12-28: 29 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

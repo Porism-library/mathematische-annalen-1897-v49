@@ -28,4 +28,203 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "A constant serving as modulus of sn, cn, dn with ϰ'² = 1 − ϰ²; conventions say decide by context, and context gives ϰ. Reviewer claims no discrepancy."
+  - pdf_page: 261
+    where: 'p. 257, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ 2PQF\,dp\,dq + Q^2G\,dp^2,'
+    corrected: '+ 2PQF\,dp\,dq + Q^2G\,dq^2,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 269
+    where: 'p. 265, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'LN - M^2 = K(EG) - F^2),\\ \amp \frac{\partial L}{\partial q}'
+    corrected: 'LN - M^2 = K(EG - F^2),\\ \amp \frac{\partial L}{\partial q}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 269
+    where: 'p. 265, the last term of the third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial M}{\partial q} + \Chr{12}{1}M + \Chr{11}{2}N, \end'
+    corrected: '\frac{\partial M}{\partial q} + \Chr{12}{1}M + \Chr{12}{2}N, \end'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 274
+    where: 'p. 270, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial u}{dq}\frac{\partial v}{\partial p}\Big) + N_2'
+    corrected: '\frac{\partial u}{\partial q}\frac{\partial v}{\partial p}\Big) + N_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 277
+    where: 'p. 273'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'hat E. Bianchi diesen'
+    corrected: 'hat L. Bianchi diesen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 285
+    where: 'p. 281, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y \amp = a\sqrt{\mathfrak{U}^2 - b^2}\cdot\cos\frac'
+    corrected: 'y \amp = a\sqrt{\mathfrak{U}^2 - b^2}\cdot\sin\frac'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 287
+    where: 'p. 283, the last entry'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp b_2^2 - a_2^3U^3U'
+    corrected: '\amp b_2^2 - a_2^2U^3U'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 288
+    where: 'p. 284, the third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2(\mu - \nu)(\mu U''^2 + UU'''')\big)a\beta'
+    corrected: '2(\mu - \nu)(\mu U''^2 + \nu UU'''')\big)a\beta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 288
+    where: 'p. 284, the third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\big)a\beta + \big(\lambda^2 +'
+    corrected: '\big)\alpha\beta + \big(\lambda^2 +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 288
+    where: 'p. 284'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'müsen'
+    corrected: 'müssen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 289
+    where: 'p. 285'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'dass <m>\mu U''^2 + UU''</m> nicht'
+    corrected: 'dass <m>\mu U''^2 + \nu UU''''</m> nicht'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 294
+    where: 'p. 290'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Voraussetzung <m>\mu U''^2 + \nu UU''</m>'
+    corrected: 'Voraussetzung <m>\mu U''^2 + \nu UU''''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 292
+    where: 'p. 288, the last bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\mathfrak{h}''\beta + \mathfrak{i}\beta^2)^2'
+    corrected: '(\mathfrak{h}''\beta + \mathfrak{i}''\beta^2)^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 294
+    where: 'p. 290, the first term of the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{4}\mathfrak{h}^4U^2U''^4 + \mathfrak{g}\mathfrak{h}U^2U''^2 + \mathfrak{i}U^2 + \mathfrak{h} = 0;'
+    corrected: '\frac{1}{4}\mathfrak{h}^2U^2U''^4 + \mathfrak{g}\mathfrak{h}U^2U''^2 + \mathfrak{i}U^2 + \mathfrak{h} = 0;'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 295
+    where: 'p. 291, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'nämlich <m>\mu U''^2 + \mu UU'''' = 0</m>'
+    corrected: 'nämlich <m>\mu U''^2 + \nu UU'''' = 0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 304
+    where: 'p. 300, the second line'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\bar{y} \amp = ap\sin\frac{q}{a}'
+    corrected: '\bar{y}_a \amp = ap\sin\frac{q}{a}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 305
+    where: 'p. 301, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin\frac{v - \varphi(u)}{\sqrt{\varkappa^2 - b^2}},\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{$\mathfrak{S}_I$.}'
+    corrected: '\sin\frac{v - \varphi(u)}{2\sqrt{\varkappa^2 - b^2}},\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{$\mathfrak{S}_I$.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 308
+    where: 'p. 304, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cdot\sin\frac{u - \varphi(u)}{a},\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{$\mathfrak{S}_{II}$.}'
+    corrected: '\cdot\sin\frac{v - \varphi(u)}{a},\\ z \amp = \psi(u) + bv, \end{aligned}\right. \tag{$\mathfrak{S}_{II}$.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 308
+    where: 'p. 304, the first denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{du}{u + b''^2},</mrow>'
+    corrected: '\frac{du}{u^2 + b''^2},</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 309
+    where: 'p. 305, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y \amp = \sqrt{u^2 + b''^2}\cos\big(v'
+    corrected: 'y \amp = \sqrt{u^2 + b''^2}\sin\big(v'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 313
+    where: 'p. 309, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(p_1 + q_1) + c - 1)\big)\,f(\sigma)'
+    corrected: '(p_1 + q_1) + c - 1\big)\,f(\sigma)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 313
+    where: 'p. 309, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>g''''(\sigma) \amp = cg(\sigma).</mrow>'
+    corrected: '<mrow>g''''(\tau) \amp = cg(\tau).</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two real fixes: the closing quotation mark added by <q> on PDF 270 (now <lq/> alone), and the misprint 'aβ' in (C.) on PDF 288, which had been silently set right and is now kept as printed with a comment. The ν and ϰ flags were rejected because context settles both readings."
+corrections: "2026-12-28: 22 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

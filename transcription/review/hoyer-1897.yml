@@ -14,4 +14,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The exponent is the book's heavy v-shape, printed next to μ (μ − ν). That is Greek company, so it reads as ν. It is an arbitrary exponent name, so the reading does not change the mathematics. The conventions' open v/ν rule is about cases like this, and this one has no doubt."
+  - pdf_page: 45
+    where: 'p. 41'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Bedeutung is,'
+    corrected: 'Bedeutung ist,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 45
+    where: 'p. 41'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bigl(1, ((x_1 x_2)'
+    corrected: '\bigl(1, (x_1 x_2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 47
+    where: 'p. 43'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(x_1 x_4) (x_2 x_3), \; (x_1 x_4 x_2 x_3), \; (x_1 x_3) (x_2 x_4),</mrow>'
+    corrected: '(x_1 x_4) (x_2 x_3), \; (x_1 x_4 x_3 x_2), \; (x_1 x_3) (x_2 x_4),</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 49
+    where: 'p. 45'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>S_\beta^\delta</m> aus denen von <m>S_\beta</m>'
+    corrected: '<m>S_\gamma^\delta</m> aus denen von <m>S_\gamma</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 51
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>S \ldots S_{l+1}</m> bestehend'
+    corrected: '<m>S_1 \ldots S_{l+1}</m> bestehend'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 51
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'von <m>S</m> zwei (oder mehr)'
+    corrected: 'von <m>S_\beta</m> zwei (oder mehr)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 52
+    where: 'p. 48'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>S_\alpha'''' S_\beta'''' S_\gamma</m> ein'
+    corrected: '<m>S_\alpha'''' S_\beta'' S_\gamma</m> ein'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings, both on PDF 52, both rejected. The ν exponent is right as transcribed. The 400 dpi photograph shows that the worn subscripts in the closing four-group are 4s with a faint crossbar, as transcribed. The only change to the entry is the wording of the XML comment at that place."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -35,4 +35,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Zoomed: the page clearly prints \"citirten\", the period spelling. \"eitirten\" is the OCR misreading."
+  - pdf_page: 108
+    where: 'p. 104, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'g^{2m-1} - g^{m-1}, g^{2m-1}.'
+    corrected: 'g^{2m-1} - g^{m-1}, -g^{2m-1}.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "I fixed two minor footnote errors on PDF 105: the quotation marks around Netto's book title were missing, and the misprinted comma in \"S, 222ff.\" had been silently corrected. I rejected two requests for links to Bd. 38, which is outside this book, and the \"citirten\" flag, since that word is printed as transcribed."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

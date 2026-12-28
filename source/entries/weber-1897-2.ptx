@@ -43,14 +43,13 @@
                 <md>
                     <mrow>N = \mu n + \nu \quad (0 \leq \nu \leq n - 1;\ \ 1 \leq \mu \leq m - 1),</mrow>
                 </md>
-                <em>Es werde nun angenommen, dass die Gleichungen</em> (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) <em>sich in folgender Weise auflösen lassen:</em>
-                <!-- In the third column the page prints p (not \varphi) in "-p^b_\mu + p^b_\mu = 0", in all three rows; kept as printed.  The single centred dot between the second and third columns is as printed. -->
+                <em>Es werde nun angenommen, dass die Gleichungen</em> (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) <em>sich in folgender Weise auflösen lassen:</em><fn xml:id="weber-1897-2-corrected-1">The original prints <m>p_\mu^n</m> in the third column of the last row, an apparent misprint.</fn><fn xml:id="weber-1897-2-corrected-2">The original prints <m>p_\mu^2</m> in the third column of the second row, an apparent misprint.</fn><fn xml:id="weber-1897-2-corrected-3">The original prints <m>p_\mu^1</m> in the third column of the first row, an apparent misprint.</fn>
                 <md>
                     <mrow xml:id="weber-1897-2-eq-A1">\left\{\begin{array}{llll}
-                    -p_1^1 + \varphi_1^1 = 0, \amp -p_2^1 + \varphi_2^1 = 0 \cdot \amp -p_\mu^1 + p_\mu^1 = 0, \amp -p_{\mu+1}^1 + \varphi_{\mu+1}^1 = 0,\\
-                    -p_1^2 + \varphi_1^2 = 0, \amp -p_2^2 + \varphi_2^2 = 0 \cdot \amp -p_\mu^2 + p_\mu^2 = 0, \amp \qquad \cdot\\
+                    -p_1^1 + \varphi_1^1 = 0, \amp -p_2^1 + \varphi_2^1 = 0 \cdot \amp -p_\mu^1 + \varphi_\mu^1 = 0, \amp -p_{\mu+1}^1 + \varphi_{\mu+1}^1 = 0,\\
+                    -p_1^2 + \varphi_1^2 = 0, \amp -p_2^2 + \varphi_2^2 = 0 \cdot \amp -p_\mu^2 + \varphi_\mu^2 = 0, \amp \qquad \cdot\\
                     \qquad \cdot \amp \qquad \cdot \amp \quad \cdot \qquad \cdot \amp -p_{\mu+1}^\nu + \varphi_{\mu+1}^\nu = 0,\\
-                    -p_1^n + \varphi_1^n = 0, \amp -p_2^n + \varphi_2^n = 0 \cdot \amp -p_\mu^n + p_\mu^n = 0, \amp
+                    -p_1^n + \varphi_1^n = 0, \amp -p_2^n + \varphi_2^n = 0 \cdot \amp -p_\mu^n + \varphi_\mu^n = 0, \amp
                     \end{array}\right. \tag{A'}</mrow>
                 </md>
                 Hierin bedeuten die <m>\varphi_a^b</m> gewisse Functionen der Variabeln <m>x_i</m>, <m>z^k</m>, <m>p_{\mu+1}^{\nu+1} \cdot p_{\mu+1}^n</m>, <m>p_{\mu+2}^1 \dots p_m^n</m>. Der von den Herrn Méray und Riquier<fn xml:id="weber-1897-2-fn-4"><pubtitle>Ann. de l'Ec. Norm.</pubtitle> (3) VII (1890).</fn> eingeführten Terminologie folgend nennen wir die <m>N</m> Grössen <m>p_1^1 \dots p_1^n</m>, <m>p_2^1 \dots p_\mu^n</m>, <m>p_{\mu+1}^1 \dots p_{\mu+1}^\nu</m> <q><em>principale</em></q>, die übrigen <m>mn - N</m> Grössen <m>p_i^k</m> <q><em>parametrische</em></q> Ableitungen 1. O.; die ersteren werden im Folgenden generell mit <m>p_a^b</m>, die letzteren mit <m>p_g^h</m> bezeichnet. Dementsprechend
@@ -79,7 +78,7 @@
                 <md>
                     <mrow>r_{s,\mu+1}^t \quad (s = \mu + 2 \dots m,\ \ t = 1 \dots \nu)</mrow>
                 </md>
-                abhängen; ersetzen wir diese Grössen durch ihre vorhin gefundenen Werthe <m>\psi_{\mu+1,s}^t</m>, so sind schliesslich alle einfach principalen 2. Ableitungen <m>r_{al}^b</m> dargestellt durch ganze lineare Ausdrücke <m>\psi_{al}^b</m> in den parametrischen 2. Ableitungen; die Coefficienten der letzteren sind Functionen von <m>x</m>, <m>z</m>, <m>p_g^n</m><!-- Printed p_g^n, a misprint for p_g^h; kept as printed. -->.
+                abhängen; ersetzen wir diese Grössen durch ihre vorhin gefundenen Werthe <m>\psi_{\mu+1,s}^t</m>, so sind schliesslich alle einfach principalen 2. Ableitungen <m>r_{al}^b</m> dargestellt durch ganze lineare Ausdrücke <m>\psi_{al}^b</m> in den parametrischen 2. Ableitungen; die Coefficienten der letzteren sind Functionen von <m>x</m>, <m>z</m>, <m>p_g^h</m>.<fn xml:id="weber-1897-2-corrected-4">The original prints <m>p_g^n</m>, an apparent misprint.</fn>
             </p>
         </paragraphs>
 
@@ -216,16 +215,15 @@
                 Wir stellen in dieser Nr. einige der von Herrn Bourlet veröffentlichten Resultate und Bezeichnungen zusammen<fn xml:id="weber-1897-2-fn-8">Vgl. die Anmerkung <xref ref="weber-1897-2-fn-6" text="custom">pag. 547</xref>.</fn>.
             </p>
             <p>
-                Jedes System von linearen partiellen Differentialgleichungen in <m>m</m> unabhängigen Variabeln <m>x_1 \dots x_m</m> und <m>p</m> unbekannten Functionen <m>u_1 \dots u_p</m> kann durch Auflösung nach einer gewissen Zahl von Ableitungen <m>\frac{\partial u_i}{\partial x_k}</m> auf eine Form gebracht werden, in der es nur Gleichungen der folgenden Art enthält:
+                Jedes System von linearen partiellen Differentialgleichungen in <m>m</m> unabhängigen Variabeln <m>x_1 \dots x_m</m> und <m>p</m> unbekannten Functionen <m>u_1 \dots u_p</m> kann durch Auflösung nach einer gewissen Zahl von Ableitungen <m>\frac{\partial u_i}{\partial x_k}</m> auf eine Form gebracht werden, in der es nur Gleichungen der folgenden Art enthält:<fn xml:id="weber-1897-2-corrected-5">The original prints <m>x_k</m> in the last fraction, an apparent misprint. The sum runs over <m>h</m>.</fn>
                 <!-- page 549 (PDF 553) -->
-                <!-- The last fraction is printed \partial u_j / \partial x_k (subscript k, not h); kept as printed. -->
                 <md>
-                    <mrow xml:id="weber-1897-2-eq-I-4">\frac{\partial u_i}{\partial x_k} = a_{00}^{ik} + \sum_{j=i+1}^{p} a_{jk}^{ik} \frac{\partial u_j}{\partial x_k} + \sum_{j=1}^{p} \sum_{h=k+1}^{m} a_{jh}^{ik} \frac{\partial u_j}{\partial x_k}; \tag{4}</mrow>
+                    <mrow xml:id="weber-1897-2-eq-I-4">\frac{\partial u_i}{\partial x_k} = a_{00}^{ik} + \sum_{j=i+1}^{p} a_{jk}^{ik} \frac{\partial u_j}{\partial x_k} + \sum_{j=1}^{p} \sum_{h=k+1}^{m} a_{jh}^{ik} \frac{\partial u_j}{\partial x_h}; \tag{4}</mrow>
                 </md>
                 die Coefficienten <m>a_{rs}^{ik}</m> sind Functionen der <m>x</m> und <m>u</m>.
             </p>
             <p>
-                Ein solches System heisst <em>canonisch</em>; die Variable <m>x_k</m> heisst <q><em>principal</em></q> oder <q><em>parametrisch</em></q> <em>in Bezug auf</em> <m>u_i</m>, je nachdem <m>\frac{\partial u_i}{\partial x_k}</m> auf der linken Seite einer der Gleichungen (<xref ref="weber-1897-2-eq-I-4" text="custom">4</xref>) auftritt oder nicht, und entsprechend wird auch die Ableitung <m>\frac{\partial u_i}{\partial x_k}</m> principal oder parametrisch genannt; eine zweite Ableitung <m>\frac{\partial^2 u_i}{\partial x_k \, \partial u_l}</m><!-- The denominator is printed \partial x_k \, \partial u_l; kept as printed. --> wird parametrisch, einfach oder doppelt principal genannt, je nachdem keine, oder eine oder alle beide Variabeln <m>x_k</m>, <m>x_l</m> in Bezug auf <m>u_i</m> principal sind. Die einfach principalen 2. Ableitungen können mit Hülfe der Gleichungen, die aus (<xref ref="weber-1897-2-eq-I-3" text="custom">3</xref>) durch partielle Differentiation nach den <m>x</m> folgen, als Linearfunctionen der parametrischen 2. Ableitungen dargestellt werden, deren Coefficienten von den <m>x</m>, <m>u</m> und von parametrischen 1. Ableitungen abhängen. Für die doppelt principalen Derivirten erhält man dagegen im allgemeinen zwei verschiedene derartige Darstellungen; sind diese für alle Werthe der <m>x</m>, <m>u</m> und der 1. und 2. parametrischen Ableitungen identisch, so heisst das canonische System (<xref ref="weber-1897-2-eq-I-4" text="custom">4</xref>) <em>unbeschränkt integrabel</em>.
+                Ein solches System heisst <em>canonisch</em>; die Variable <m>x_k</m> heisst <q><em>principal</em></q> oder <q><em>parametrisch</em></q> <em>in Bezug auf</em> <m>u_i</m>, je nachdem <m>\frac{\partial u_i}{\partial x_k}</m> auf der linken Seite einer der Gleichungen (<xref ref="weber-1897-2-eq-I-4" text="custom">4</xref>) auftritt oder nicht, und entsprechend wird auch die Ableitung <m>\frac{\partial u_i}{\partial x_k}</m> principal oder parametrisch genannt; eine zweite Ableitung <m>\frac{\partial^2 u_i}{\partial x_k \, \partial x_l}</m><fn xml:id="weber-1897-2-corrected-6">The original prints <m>u_l</m>, an apparent misprint.</fn> wird parametrisch, einfach oder doppelt principal genannt, je nachdem keine, oder eine oder alle beide Variabeln <m>x_k</m>, <m>x_l</m> in Bezug auf <m>u_i</m> principal sind. Die einfach principalen 2. Ableitungen können mit Hülfe der Gleichungen, die aus (<xref ref="weber-1897-2-eq-I-3" text="custom">3</xref>) durch partielle Differentiation nach den <m>x</m> folgen, als Linearfunctionen der parametrischen 2. Ableitungen dargestellt werden, deren Coefficienten von den <m>x</m>, <m>u</m> und von parametrischen 1. Ableitungen abhängen. Für die doppelt principalen Derivirten erhält man dagegen im allgemeinen zwei verschiedene derartige Darstellungen; sind diese für alle Werthe der <m>x</m>, <m>u</m> und der 1. und 2. parametrischen Ableitungen identisch, so heisst das canonische System (<xref ref="weber-1897-2-eq-I-4" text="custom">4</xref>) <em>unbeschränkt integrabel</em>.
             </p>
             <!-- Set in italics in the original, without a heading. -->
             <theorem xml:id="weber-1897-2-thm-bourlet">
@@ -251,7 +249,7 @@
                 </md>
                 In diesen Gleichungen durchlaufen die Zahlenpaare <m>(a, b)</m> <m>(a' b)</m> alle Paare der 1. Classe; für jedes einzelne Werthsystem <m>(a, b)</m> ist
                 <!-- page 550 (PDF 554) -->
-                ferner <m>l</m> auf alle mögliche Arten so zu wählen, dass <m>(l, b)</m> der 2. Classe angehört. Die Zahlenpaare <m>(g, h)</m> <m>(g', h)</m> durchlaufen alle Paare der 2. Classe, und zwar so, dass stets <m>g' \lt g</m>; in den Ausdrücken <m>\varphi_{ij}^k</m><!-- Printed \varphi^k_{ij} (not \psi); kept as printed. --> endlich sind die parametrischen Ableitungen in der Form <m>\frac{\partial p_{g'}^b}{\partial x_g}</m> zu schreiben, wo <m>g' \leq g</m>.
+                ferner <m>l</m> auf alle mögliche Arten so zu wählen, dass <m>(l, b)</m> der 2. Classe angehört. Die Zahlenpaare <m>(g, h)</m> <m>(g', h)</m> durchlaufen alle Paare der 2. Classe, und zwar so, dass stets <m>g' \lt g</m>; in den Ausdrücken <m>\psi_{ij}^k</m> endlich<fn xml:id="weber-1897-2-corrected-7">The original prints <m>\varphi_{ij}^k</m>, an apparent misprint.</fn> sind die parametrischen Ableitungen in der Form <m>\frac{\partial p_{g'}^b}{\partial x_g}</m> zu schreiben, wo <m>g' \leq g</m>.
             </p>
             <p>
                 Bezeichnen wir nun die Grössen
@@ -345,10 +343,9 @@
                 definirt werden können, deren zugehörige Punktmannigfaltigkeit also ebenfalls <m>m - q</m>-fach ausgedehnt ist.
             </p>
             <p>
-                Eine Element-<m>M_{m-q}</m>, die den Gleichungen (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) identisch genügt, heisse eine <q><em>Integral-<m>M_{m-q}</m></em></q> von <m>J</m>. Unter Beibehaltung der Bezeichnungsweise der vorigen Nr. existirt eine und nur eine Integral-<m>M_{m-\mu}</m> von <m>J</m>, unter deren Definitionsgleichungen die folgenden enthalten sind:
-                <!-- The last subscript in the second equation is printed as \omega (or an italic w), where m is to be expected; kept as printed. -->
+                Eine Element-<m>M_{m-q}</m>, die den Gleichungen (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) identisch genügt, heisse eine <q><em>Integral-<m>M_{m-q}</m></em></q> von <m>J</m>. Unter Beibehaltung der Bezeichnungsweise der vorigen Nr. existirt eine und nur eine Integral-<m>M_{m-\mu}</m> von <m>J</m>, unter deren Definitionsgleichungen die folgenden enthalten sind:<fn xml:id="weber-1897-2-corrected-8">The original prints <m>x_\omega</m> in the last argument, an apparent misprint.</fn>
                 <md>
-                    <mrow xml:id="weber-1897-2-eq-I-8">x_s = \overline{x}_s\ (s = 1 \dots \mu); \quad z^k = \zeta^k(x_{\mu+1} \dots x_\omega)\ (k = \nu + 1 \dots n) \tag{8}</mrow>
+                    <mrow xml:id="weber-1897-2-eq-I-8">x_s = \overline{x}_s\ (s = 1 \dots \mu); \quad z^k = \zeta^k(x_{\mu+1} \dots x_m)\ (k = \nu + 1 \dots n) \tag{8}</mrow>
                 </md>
                 und welche der Bedingung genügt, dass sich die Ausdrücke von <m>z^1 \dots z^\nu</m> für <m>x_{\mu+1} = \overline{x}_{\mu+1}</m> bez. auf <m>\zeta^1 (x_{\mu+2} \dots x_m)</m>, <m>\zeta^2 \dots \zeta^\nu</m> reduciren. Denn das System von <m>\nu</m> Gleichungen in den abhängigen Variabeln <m>z^1 \dots z^\nu</m> und den Independenten <m>x_{\mu+1} \dots x_m</m>, das man erhält, wenn man in den Relationen
                 <md>
@@ -392,11 +389,10 @@
                 <md>
                     <mrow>\frac{\partial z^k}{\partial y_i} = q_i^k, \ \ \psi_a^b \equiv \varphi_a^b(\overline{x}_1 + y_1,\ \overline{x}_2 + y_1 y_2 \dots .\, z^1, \dots z^n, p_g^h)</mrow>
                 </md>
-                gesetzt, so geht das System (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) über in das folgende:
-                <!-- The superscript of the first \psi_1 is printed as t (beside the b of the following \psi^b_2), a misprint for b; kept as printed. -->
+                gesetzt, so geht das System (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) über in das folgende:<fn xml:id="weber-1897-2-corrected-9">The original prints <m>t</m> in the first superscript, an apparent misprint.</fn>
                 <md>
                     <mrow xml:id="weber-1897-2-eq-A2">\left\{\begin{array}{l}
-                    -q_1^b + \psi_1^t +y_2 \psi_2^b + \cdots y_\mu \psi_\mu^b = 0, \quad b = 1 \cdots n;\\
+                    -q_1^b + \psi_1^b +y_2 \psi_2^b + \cdots y_\mu \psi_\mu^b = 0, \quad b = 1 \cdots n;\\
                     -q_{\mu+1}^c + \psi_{\mu+1}^c = 0, \quad c = 1 \dots \nu;
                     \end{array}\right. \tag{A''}</mrow>
                     <mrow>\quad -q_k^b + y_k \psi_k^b = 0, \quad k = 2, 3 \dots \mu;\ b = 1 \dots n.</mrow>
@@ -464,11 +460,10 @@
                     <mrow xml:id="weber-1897-2-eq-D1">\left\| \begin{array}{l} L_1^{11} \dots L_1^{n1},\ L_2^{11} \dots L_\mu^{n1},\ L_{\mu+1}^{11} \dots L_{\mu+1}^{\nu 1}\\ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \ \ \ \cdot \\ L_1^{1n} \dots L_1^{nn},\ L_2^{1n} \dots L_\mu^{nn},\ L_{\mu+1}^{1n} \dots L_{\mu+1}^{\nu n} \end{array} \right\|, \tag{D'}</mrow>
                 </md>
                 <!-- page 555 (PDF 559) -->
-                worin gesetzt ist:
-                <!-- In the second line the superscript of P is printed l h (not b h); kept as printed. -->
+                worin gesetzt ist:<fn xml:id="weber-1897-2-corrected-10">The original prints the superscript <m>lh</m> in the second line, an apparent misprint.</fn>
                 <md>
                     <mrow>L_a^{bj} \equiv \lambda_a \delta_{bj} + \sum_{s=\mu+2}^{m} \lambda_s P_{as}^{bj}, \quad j = 1, 2 \dots \nu,</mrow>
-                    <mrow>L_a^{bh} \equiv \lambda_a \delta_{bh} + \sum_{s=\mu+2}^{m} \lambda_s P_{as}^{lh}, \quad h = \nu + 1 \dots n</mrow>
+                    <mrow>L_a^{bh} \equiv \lambda_a \delta_{bh} + \sum_{s=\mu+2}^{m} \lambda_s P_{as}^{bh}, \quad h = \nu + 1 \dots n</mrow>
                     <mrow>\qquad\qquad (\delta_{ik} = 0,\ \delta_{ii} = -1).</mrow>
                 </md>
                 Substituiren wir nun in die Relationen (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) für die <m>p_a^b</m> ihre aus (<xref ref="weber-1897-2-eq-A1" text="custom">A'</xref>) folgenden Werthe und differentiiren die erhaltenen Identitäten nach <m>p_g^h</m>, so kommt:
@@ -656,18 +651,17 @@
                 <md>
                     <mrow>-\lambda_1 : \lambda_j \cdots -\lambda_\mu : \lambda_j</mrow>
                 </md>
-                <em>resp. durch die Grössen</em> (<xref ref="weber-1897-2-eq-II-6b" text="custom">6</xref>) <em>ersetzt werden, vorausgesetzt, dass der Index</em> <m>(\varkappa)</m> <em>in allen Theilschematen gleich gewählt wird und der Reihe nach die Werthe</em> <m>1, 2, \dots n - \nu</m> <em>annimmt.</em> Durch diese Voraussetzung legen wir den Grössen <m>\mathsf{P}_{ij}^k</m> natürlich eine Serie neuer algebraischer Bedingungen auf. Sind diese erfüllt, <em>so zerfällt die Punktmannigfaltigkeit <m>\mathsf{M}</m> der Nr. 22<!-- Printed "Nr. 22"; the manifold M was introduced in the theorem of Nr. 12. Kept as printed, without a link. --> in <m>n - \nu</m> lineare <m>m - \mu - 1</m>-fach ausgedehnte Punktmannigfaltigkeiten</em>, die bez. durch die Gleichungen:
+                <em>resp. durch die Grössen</em> (<xref ref="weber-1897-2-eq-II-6b" text="custom">6</xref>) <em>ersetzt werden, vorausgesetzt, dass der Index</em> <m>(\varkappa)</m> <em>in allen Theilschematen gleich gewählt wird und der Reihe nach die Werthe</em> <m>1, 2, \dots n - \nu</m> <em>annimmt.</em> Durch diese Voraussetzung legen wir den Grössen <m>\mathsf{P}_{ij}^k</m> natürlich eine Serie neuer algebraischer Bedingungen auf. Sind diese erfüllt, <em>so zerfällt die Punktmannigfaltigkeit <m>\mathsf{M}</m> der Nr. 12 in <m>n - \nu</m> lineare <m>m - \mu - 1</m>-fach ausgedehnte Punktmannigfaltigkeiten</em><fn xml:id="weber-1897-2-corrected-11">The original prints <q>Nr. 22</q>, an apparent typo. The manifold is defined there.</fn>, die bez. durch die Gleichungen:
                 <md>
                     <mrow xml:id="weber-1897-2-eq-II-7b">\lambda_1 + \sum_{j=\mu+1}^{m} \Lambda_{1j}^{(\varkappa)} \lambda_j = 0 \cdots \lambda_\mu + \sum_{j=\mu+1}^{m} \Lambda_{\mu j}^{(\varkappa)} \lambda_j = 0; \quad \varkappa = 1 \cdots n - \nu \tag{7}</mrow>
                 </md>
-                definirt werden; in der That folgt aus unseren Voraussetzungen sofort, dass alle <m>n</m>-reihigen Determinanten von (<xref ref="weber-1897-2-eq-D" text="custom">D</xref>) für beliebige Werthe der Variabeln <m>\lambda_{\mu+1}, \lambda_{\mu+2} \dots \lambda_\mu</m><!-- Printed \lambda_\mu as the last term; kept as printed. --> verschwinden, wenn man für <m>\lambda_1, \dots \lambda_\mu</m> ihre aus (<xref ref="weber-1897-2-eq-II-7b" text="custom">7</xref>) hervorgehenden Werthe substituirt.<fn xml:id="weber-1897-2-fn-10">Das Theorem lässt sich nicht umkehren.</fn>
+                definirt werden; in der That folgt aus unseren Voraussetzungen sofort, dass alle <m>n</m>-reihigen Determinanten von (<xref ref="weber-1897-2-eq-D" text="custom">D</xref>) für beliebige Werthe der Variabeln <m>\lambda_{\mu+1}, \lambda_{\mu+2} \dots \lambda_m</m> ve<fn xml:id="weber-1897-2-corrected-12">The original prints <m>\lambda_\mu</m>, an apparent misprint.</fn>rschwinden, wenn man für <m>\lambda_1, \dots \lambda_\mu</m> ihre aus (<xref ref="weber-1897-2-eq-II-7b" text="custom">7</xref>) hervorgehenden Werthe substituirt.<fn xml:id="weber-1897-2-fn-10">Das Theorem lässt sich nicht umkehren.</fn>
             </p>
             <p>
-                Im Falle <m>\mu = 1</m> zerfällt also unter den gemachten Annahmen die charakteristische Form <m>K</m> in <m>n - \nu</m> lineare Factoren, d. h. man hat identisch:
-                <!-- The third term is printed \Lambda_3^{(\varkappa)} \lambda_2; kept as printed. -->
+                Im Falle <m>\mu = 1</m> zerfällt also unter den gemachten Annahmen die charakteristische Form <m>K</m> in <m>n - \nu</m> lineare Factoren, d. h. man hat identisch:<fn xml:id="weber-1897-2-corrected-13">The original prints <m>\lambda_2</m> in the third term, an apparent misprint.</fn>
                 <md>
                     <mrow>K \equiv \pm \Lambda_1 \Lambda_2 \dots \Lambda_{n-\nu},</mrow>
-                    <mrow>\Lambda_\varkappa \equiv \lambda_1 + \Lambda_2^{(\varkappa)} \lambda_2 + \Lambda_3^{(\varkappa)} \lambda_2 + \cdots + \Lambda_m^{(\varkappa)} \lambda_m;</mrow>
+                    <mrow>\Lambda_\varkappa \equiv \lambda_1 + \Lambda_2^{(\varkappa)} \lambda_2 + \Lambda_3^{(\varkappa)} \lambda_3 + \cdots + \Lambda_m^{(\varkappa)} \lambda_m;</mrow>
                 </md>
                 hierin bedeuten <m>\Lambda_s^{(1)} \dots \Lambda_s^{(n-\nu)}</m> die Werthe des Verhältnisses <m>-\lambda_1 : \lambda_s</m>, welche die Form <m>K</m> annulliren, nachdem man darin alle <m>\lambda_i</m> mit Ausnahme von <m>\lambda_1</m> und <m>\lambda_s</m> durch Null ersetzt hat.
             </p>
@@ -916,7 +910,7 @@
                 für alle Indices <m>\varkappa = 1, 2 \dots n - \nu</m> vermöge (<xref ref="weber-1897-2-eq-A" text="custom">A</xref>) Null sein.
             </p>
             <p>
-                Die charakteristische Form <m>K</m> zerfällt dann in <m>n - 1</m> Linearfactoren <m>\Lambda_1 \dots \Lambda_{n-\nu}</m>, <em>die wir fortab ausdrücklich als von einander verschieden voraussetzen wollen.</em> Dann ist klar, dass in keinem der <m>n - \nu</m> Schemata (<xref ref="weber-1897-2-eq-G" text="custom"><m>G_\varkappa</m></xref>) alle <m>n - 1</m>-reihigen Determinanten verschwinden können, da andernfalls der Factor <m>\Lambda_\varkappa</m> in <m>K</m> mehrfach auftreten würde.
+                Die charakteristische Form <m>K</m> zerfällt dann in <m>n - \nu</m> Linearfactoren<fn xml:id="weber-1897-2-corrected-14">The original prints <m>n - 1</m>, an apparent misprint.</fn> <m>\Lambda_1 \dots \Lambda_{n-\nu}</m>, <em>die wir fortab ausdrücklich als von einander verschieden voraussetzen wollen.</em> Dann ist klar, dass in keinem der <m>n - \nu</m> Schemata (<xref ref="weber-1897-2-eq-G" text="custom"><m>G_\varkappa</m></xref>) alle <m>n - 1</m>-reihigen Determinanten verschwinden können, da andernfalls der Factor <m>\Lambda_\varkappa</m> in <m>K</m> mehrfach auftreten würde.
             </p>
         </paragraphs>
 

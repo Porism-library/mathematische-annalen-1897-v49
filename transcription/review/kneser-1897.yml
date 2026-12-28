@@ -1,3 +1,85 @@
 entry: kneser-1897
-decisions: []
+decisions:
+  - pdf_page: 388
+    where: 'p. 384, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f(x) = a^2 + \frac{a_1}{x} + \frac{a^2}{x^2}'
+    corrected: 'f(x) = a^2 + \frac{a_1}{x} + \frac{a_2}{x^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 393
+    where: 'p. 389, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{a_1}{x} + \frac{a^2}{x^2} + \cdots\right) = y'
+    corrected: '\frac{a_1}{x} + \frac{a_2}{x^2} + \cdots\right) = y'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 393
+    where: 'p. 389, the second term'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'u'''' + \left(a + \frac{\varrho}{x}\right) u'' + u'
+    corrected: 'u'''' + 2\left(a + \frac{\varrho}{x}\right) u'' + u'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 394
+    where: 'p. 390, the last term on the left'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\alpha_n}{x_n}\right) = \frac{A_2}'
+    corrected: '\frac{\alpha_n}{x^n}\right) = \frac{A_2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 395
+    where: 'p. 391, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{b_1 + n(n+1)}{x^2} + \frac{b_3}{x^3} + \cdots\right)\Bigr]'
+    corrected: '\frac{b_2 + n(n+1)}{x^2} + \frac{b_3}{x^3} + \cdots\right)\Bigr]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 396
+    where: 'p. 392, the first integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_{x_0}^{x} \frac{S_3}{x^{n+2}}'
+    corrected: '\int_{x_0}^{x} \frac{S_2}{x^{n+2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 401
+    where: 'p. 397, the fourth term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\alpha_{a_1}}{x^{n_1}} + \frac{v_1}'
+    corrected: '\frac{\alpha_{n_1}}{x^{n_1}} + \frac{v_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 401
+    where: 'p. 397, the first fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-\frac{\alpha_1}{x^3} - \frac{2\alpha_2}'
+    corrected: '-\frac{\alpha_1}{x^2} - \frac{2\alpha_2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 402
+    where: 'p. 398, the first denominator in the second bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{R}'' - \left(\frac{b_2}{x} + \frac{b_3}{x^3}'
+    corrected: '\mathfrak{R}'' - \left(\frac{b_2}{x^2} + \frac{b_3}{x^3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Neither reviewer (claude, codex) reported a finding on PDF pages 387-403, and there was nothing to add; the transcription is unchanged."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

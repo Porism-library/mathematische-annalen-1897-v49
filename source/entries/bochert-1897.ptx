@@ -425,10 +425,9 @@
         in denen ja die entsprechenden bezüglich <m>h</m> für alle kleineren Werthe
         von <m>k</m> schon enthalten sind, zu einer Reihe von <m>k + 2</m> Zusammenstellungen
         der gesuchten Art aus den gegebenen <m>n</m> Buchstaben, mit
-        den Buchstabenzahlen
-        <!-- In the third item the page prints (u - u_0), with u for n; kept as printed. -->
+        den Buchstabenzahlen<fn xml:id="bochert-1897-corrected-1">The original prints <m>u - u_0</m> in the third item, an apparent misprint.</fn>
         <md>
-            <mrow>u_0,\ n - u_0 - \left[\frac{1}{2}(n - u_0)\right],\ \left[\frac{1}{2}(u - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right], \cdots</mrow>
+            <mrow>u_0,\ n - u_0 - \left[\frac{1}{2}(n - u_0)\right],\ \left[\frac{1}{2}(n - u_0)\right] - \left[\frac{1}{2^2}(n - u_0)\right], \cdots</mrow>
             <mrow>\cdots \left[\frac{1}{2^{k-2}}(n - u_0)\right] - \left[\frac{1}{2^{k-1}}(n - u_0)\right],</mrow>
             <mrow>x_k \ \text{und}\ \left[\frac{1}{2^{k-1}}(n - u_0)\right] - x_k - \left[\frac{1}{2}\left[\frac{1}{2^{k-1}}(n - u_0)\right] - \frac{1}{2} x_k\right], \quad \text{wenn } k > 1,</mrow>
         </md>
@@ -741,10 +740,9 @@
     <p>
         Ueberhaupt also, da die hierbei nach einander auftretenden Bedingungen
         sämmtlich in der jeweiligen letzten enthalten sind und in
-        die übereinstimmende Gestalt gebracht werden können:
-        <!-- Misprint kept as printed: the exponent in the first line is a 4 on the page; the run 2^1, 2^2, 2^3 and "aus u_0' > 3" require 1. -->
+        die übereinstimmende Gestalt gebracht werden können:<fn xml:id="bochert-1897-corrected-2">The original prints <m>2^4</m> in the first line, an apparent misprint. The next lines have <m>2^2</m> and <m>2^3</m>.</fn>
         <md>
-            <mrow>u_0' \amp > 3(2^4 - 1) \amp\amp (\text{aus } u_0' > 3),</mrow>
+            <mrow>u_0' \amp > 3(2^1 - 1) \amp\amp (\text{aus } u_0' > 3),</mrow>
             <mrow>u_0' \amp > 3(2^2 - 1) \amp\amp \left(\text{aus } \frac{1}{2} u_0' - \frac{3}{2} > 3 \text{ oder } u_0' > 2 \cdot 3 + 3\right),</mrow>
             <mrow>u_0' \amp > 3(2^3 - 1) \amp\amp \left(\text{aus } \frac{1}{2^2} u_0' - \frac{1}{2^2} 3 - \frac{1}{2} 3 > 3 \text{ oder } u_0' > 2^2 \cdot 3 + 2 \cdot 3 + 3\right)</mrow>
             <mrow>\amp \amp\amp \text{u. s. f.,}</mrow>
@@ -1015,10 +1013,9 @@
         <md>
             P \geq \left[\frac{n - u_0}{2}\right]!^2 \left[\frac{n - u_0}{3}\right]!^3 \cdots \left[\frac{n - u_0}{h + 1}\right]!^{h+1}
         </md>
-        und damit nach <xref ref="bochert-1897-eq-7" text="custom">(7)</xref>:
-        <!-- The last factor is closed with a round parenthesis after an opening square bracket, as printed. -->
+        und damit nach <xref ref="bochert-1897-eq-7" text="custom">(7)</xref>:<fn xml:id="bochert-1897-corrected-3">The original prints a round parenthesis at the end in the last factor, an apparent typo.</fn>
         <md>
-            v^{h+1} \geq u_0!^{h+1} \left[\frac{n - u_0}{2}\right]!^2 \left[\frac{n - u_0}{3}\right]!^3 \cdots \left[\frac{n - u_0}{h + 1}\right)!^{h+1},
+            v^{h+1} \geq u_0!^{h+1} \left[\frac{n - u_0}{2}\right]!^2 \left[\frac{n - u_0}{3}\right]!^3 \cdots \left[\frac{n - u_0}{h + 1}\right]!^{h+1},
         </md>
         eine Beziehung, die noch etwas höhere untere Grenzen für <m>v</m> giebt,
         als die vorher gefundenen.
@@ -1063,10 +1060,9 @@
                 identischen verschiedene gerade Substitution geändert, die nicht mehr als
                 <m>3(2^h - 1)</m> vertauscht, unter <m>h</m> eine positive ganze Zahl verstanden, so
                 ist, wenn <m>v</m> die Werthezahl der Function in den <m>n</m> Buchstaben bezeichnet,
-                und <m>[q]</m> die grösste ganze Zahl <m>\leq q</m>,
-                <!-- In the first inequality the exponent h stands before the "!", as printed. -->
+                und <m>[q]</m> die grösste ganze Zahl <m>\leq q</m>,<fn xml:id="bochert-1897-corrected-4">The original prints the exponent <m>h</m> before the factorial sign in the first inequality, an apparent misprint.</fn>
                 <md>
-                    v \geq \left[\frac{n}{h + 1}\right]^h!, \quad \text{und} \quad v^{h+1} \geq \left[\frac{n}{2}\right]!^2 \left[\frac{n}{3}\right]!^3 \cdots \left[\frac{n}{h + 1}\right]!^{h+1}.
+                    v \geq \left[\frac{n}{h + 1}\right]!^h, \quad \text{und} \quad v^{h+1} \geq \left[\frac{n}{2}\right]!^2 \left[\frac{n}{3}\right]!^3 \cdots \left[\frac{n}{h + 1}\right]!^{h+1}.
                 </md>
             </p>
         </statement>

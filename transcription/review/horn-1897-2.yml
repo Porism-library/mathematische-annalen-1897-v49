@@ -36,4 +36,149 @@ decisions:
     cause: glyph
     glyphs: ["\\zeta", "\\xi"]
     note: "Zoomed, the remainder letter has the notched, three-tiered form of this font's ξ (compare ξ' on PDF 481). It is unlike the smooth ζ of ζ(s) on PDF 493, and the OCR also reads ξ. Changed both occurrences to \\xi_n and added a comment. The letter is a local remainder name, so the mathematics is unaffected."
+  - pdf_page: 481
+    where: 'p. 477'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'zu bestimmende Wurzel <m>x_k</m>'
+    corrected: 'zu bestimmende Wurzel <m>X_k</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 482
+    where: 'p. 478'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'der innerhalb <m>\mathfrak{C}^k</m>'
+    corrected: 'der innerhalb <m>\mathfrak{C}_k</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 484
+    where: 'p. 480'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'dem Gebiet <m>- \omega \arg x \lt \omega</m>'
+    corrected: 'dem Gebiet <m>- \omega \lt \arg x \lt \omega</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 487
+    where: 'p. 483'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\alpha</m> und <m>\beta_n</m> convergiren'
+    corrected: '<m>\alpha_n</m> und <m>\beta_n</m> convergiren'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 487
+    where: 'p. 483, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\varrho_2 \bar{c}_2}{\varrho_2 \bar{c}_1}'
+    corrected: '\frac{\varrho_2 \bar{c}_2}{\varrho_1 \bar{c}_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 488
+    where: 'p. 484, the sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= 1 + \sum_{\nu = 1}^{\infty} t^{\nu + 1} (t + \xi)^\nu;'
+    corrected: '= 1 + \sum_{\nu = 1}^{\infty} K_\nu t^{\nu + 1} (1 + \xi)^\nu;'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 488
+    where: 'p. 484, the sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{p + q \geq n} \bar{L}'
+    corrected: '\sum_{p + q \leq n} \bar{L}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 489
+    where: 'p. 485'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= e^{-2\pi i \lambda_1} \bigl((c_1 - c_2 (e^{2\pi i \lambda_2} - 1)\bigr)\, \bar'
+    corrected: '= e^{-2\pi i \lambda_1} \bigl(c_1 - c_2 (e^{2\pi i \lambda_2} - 1)\bigr)\, \bar'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 489
+    where: 'p. 485, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\eta_2'' = \gamma \eta_1 + \beta \eta_2'
+    corrected: '\eta_2'' = \gamma \eta_1 + \delta \eta_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 490
+    where: 'p. 486, the first equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y = e^{- \frac{a_1}{2} x}, \qquad'
+    corrected: 'y = e^{- \frac{a_1}{2} x}\, \eta, \qquad'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 490
+    where: 'p. 486, the first term on the right'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\mathfrak{x} - q) \frac{d\mathfrak{y}}{dx}'
+    corrected: '(\mathfrak{x} - q) \frac{d\mathfrak{y}}{d\mathfrak{x}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 492
+    where: 'p. 488, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>|G_1(x) \amp \leq'
+    corrected: '<mrow>|G_1(x)| \amp \leq'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 493
+    where: 'p. 489, the base of the power'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y_2 = y^{-\lambda_1 - \lambda_2 - 1}'
+    corrected: 'y_2 = x^{-\lambda_1 - \lambda_2 - 1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 496
+    where: 'p. 492, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y = f(x) = c_1 \eta_1 + c_2 y_2'
+    corrected: 'y = f(x) = c_1 \eta_1 + c_2 \eta_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 497
+    where: 'p. 493, the last numerator'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\frac{\log c + k\pi}{c + k\pi}'
+    corrected: '\frac{\log (c + k\pi)}{c + k\pi}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 498
+    where: 'p. 494, the first power on the right'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'c^{i(c'' + k\pi)}'
+    corrected: 'e^{i(c'' + k\pi)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One fix: the remainder on PDF 499 is ξ_n, not ζ_n. The other four findings are rejected: ζ(s) on PDF 493 is correct, the blockquotes are PreTeXt's only way to set quotations that contain displays, and the ν and ϰ readings are confirmed on the page, although the book-wide v/ν and x/ϰ rules in conventions.md are still open for a person to settle."
+corrections: "2026-12-28: 16 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -278,12 +278,11 @@
         <!-- The subscript of the second Sigma is faint on the page (a blurred mark); read as z, as in the same expression in (9) and above (PDF 144). -->
         <md>
             <mrow>\Sigma_z m^2 = \Sigma_z\bigl(m(m - 1)\bigr) + \Sigma_z m = z\frac{u^2(u - 1)^2}{n(n - 1)} + z\frac{u^2}{n}</mrow>
-        </md>
+        </md><fn xml:id="bochert-1897-2-corrected-1">The original prints the denominator <m>n^2</m> in the second term of the first line, an apparent misprint. The next line follows only so.</fn>
         <!-- page 141 (PDF 145) -->
         <!-- The parenthesis "(wodurch ... wird)" is set with tall brackets around the three lines of the display, the text continuing after it. -->
-        <!-- First line: "+ z u^2/n^2" is as printed (the computation gives z u^2/n); kept (PDF 145). -->
         <md>
-            <mrow>\Biggl(\text{wodurch}\quad \Sigma_z m^2 - \frac{1}{z}(\Sigma_z m)^2 \amp = z\frac{u^2(u - 1)^2}{n(n - 1)} + z\frac{u^2}{n^2} - z\frac{u^4}{n^2}</mrow>
+            <mrow>\Biggl(\text{wodurch}\quad \Sigma_z m^2 - \frac{1}{z}(\Sigma_z m)^2 \amp = z\frac{u^2(u - 1)^2}{n(n - 1)} + z\frac{u^2}{n} - z\frac{u^4}{n^2}</mrow>
             <mrow>\amp = z\frac{u^2}{n^2(n - 1)}\bigl(n(u - 1)^2 + n(n - 1) - (n - 1)u^2\bigr)</mrow>
             <mrow>\amp = z\frac{u^2(n - u)^2}{n^2(n - 1)} \quad \text{wird}\Biggr),</mrow>
         </md>

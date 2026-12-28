@@ -35,4 +35,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints 'Discriminanten' with a capital D, three times. It is not OCR damage."
+  - pdf_page: 79
+    where: 'p. 75, the left side of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\omega_1 \amp = \omega_1 \cdot'
+    corrected: '<mrow>\overline{\omega}_1 \amp = \omega_1 \cdot'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 79
+    where: 'p. 75'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots, \overline{\omega}_\alpha</m>'
+    corrected: '\ldots, \overline{\omega}_n</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error was fixed: the misprinted exponent r_s+1-ρ on PDF 80 had been silently corrected and is now kept as printed, with a comment. The ϑ/δ finding and the other findings were rejected. The ν readings are confirmed, but conventions.md still lists v/ν as an open rule. Bash was not available, so all checks were made on the 150 dpi page images without zooming."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

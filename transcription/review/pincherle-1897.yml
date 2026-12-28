@@ -42,4 +42,419 @@ decisions:
     verdict: fixed
     cause: punctuation
     note: "The page has a semicolon after the closing bar of the n! determinant. It is now added after \\end{vmatrix}."
+  - pdf_page: 339
+    where: 'p. 335'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'la notation <m>V_r(\alpha_1, \alpha_2'
+    corrected: 'la notation <m>V_n(\alpha_1, \alpha_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 330
+    where: 'p. 326'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'de <m>y</m> eu une'
+    corrected: 'de <m>y</m> en une'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 338
+    where: 'p. 334'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>A^{-1}</m> et une'
+    corrected: '<m>A^{-1}</m> est une'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 338
+    where: 'p. 334'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>A</m> e <m>B</m> sont'
+    corrected: '<m>A</m> et <m>B</m> sont'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 339'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quisque'
+    corrected: 'puisque'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 339'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'costantes'
+    corrected: 'constantes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 339, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'c_2'' \lambda_2'' + \cdots'
+    corrected: 'c_2'' \lambda_2 + \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 340, the coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'c_{q+h} \alpha_1'''' + \cdots'
+    corrected: 'c_{q+1} \alpha_1'''' + \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 343'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\omega_1^{(p-1)}, \omega_2^{(p-2)}, \ldots \omega_{k_1}^{(p-1)})</m>'
+    corrected: '\omega_1^{(p-1)}, \omega_2^{(p-1)}, \ldots \omega_{k_1}^{(p-1)})</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 343'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots \omega_{k_1}^{(1)}, \omega_{k_2+1}^{(1)}, \ldots \omega_{k_1+k_2}^{(1)}, \ldots'
+    corrected: '\ldots \omega_{k_1}^{(1)}, \omega_{k_1+1}^{(1)}, \ldots \omega_{k_1+k_2}^{(1)}, \ldots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 349
+    where: 'p. 345'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'étant évidemment <m>(t - z)</m>'
+    corrected: 'étant évidemment <m>(t - z)^m</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 355
+    where: 'p. 351, the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'D^{-1}(x^n) = \frac{x^{n-1}}{n + 1}'
+    corrected: 'D^{-1}(x^n) = \frac{x^{n+1}}{n + 1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 358
+    where: 'p. 354, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'F = \alpha_0 D^m + \alpha_2 D^{m-1}'
+    corrected: 'F = \alpha_0 D^m + \alpha_1 D^{m-1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 359
+    where: 'p. 355, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- A''(\psi) D\psi'
+    corrected: '- A''(\varphi) D\psi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 364
+    where: 'p. 360'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha_n D_n \varphi. \tag{1}'
+    corrected: '\alpha_n D^n \varphi. \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 367
+    where: 'p. 363'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x| \leq \frac{r - 1}{2}'
+    corrected: '|x| \leq \frac{r - 1}{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 368
+    where: 'p. 364'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ou pourra toujours'
+    corrected: 'on pourra toujours'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 372
+    where: 'p. 368'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'valable sons les'
+    corrected: 'valable sous les'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 372
+    where: 'p. 368'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'maxima de <m>\alpha_r</m> en <m>(r_1)</m>, supposons'
+    corrected: 'maxima de <m>\alpha_n</m> en <m>(r_1)</m>, supposons'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 377
+    where: 'p. 373, the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'W(\alpha_0, \alpha_2, \ldots \alpha_{i-1}, \varphi)}'
+    corrected: 'W(\alpha_0, \alpha_1, \ldots \alpha_{i-1}, \varphi)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 377
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'soit par le système (36),'
+    corrected: 'soit par le système (26),'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 378
+    where: 'p. 374'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'où la fonctions <m>'
+    corrected: 'où les fonctions <m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 378
+    where: 'p. 374'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'sont les puissances <m>\alpha_i</m> de la variable'
+    corrected: 'sont les puissances <m>x^i</m> de la variable'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 379
+    where: 'p. 375, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'DX_1 H'' = s_1 X_1 H'
+    corrected: 'DX_1 H'' = s X_1 H'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 380
+    where: 'p. 376'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'la détermination de <m>D^n \alpha_0</m> en'
+    corrected: 'la détermination de <m>D^{-n} \alpha_0</m> en'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 383
+    where: 'p. 379'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'F^{-1}(\varphi) = -\frac{1}{\pi_0} D^{-m}'
+    corrected: 'F^{-1}(\varphi) = \frac{1}{\pi_0} D^{-m}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 384
+    where: 'p. 380, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{m + 1!} \Phi^{(m-1)}'
+    corrected: '\frac{1}{m - 1!} \Phi^{(m-1)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 385
+    where: 'p. 381'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(s = 0, 1, 2, \ldots n - 2)'
+    corrected: '(s = 0, 1, 2, \ldots m - 2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 329
+    where: 'p. 325'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'considerée'
+    corrected: 'considérée'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 332
+    where: 'p. 328'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'interessé'
+    corrected: 'intéressé'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 332
+    where: 'p. 328'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'celèbres'
+    corrected: 'célèbres'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 335
+    where: 'p. 331'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'definit'
+    corrected: 'définit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 336
+    where: 'p. 332'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'pénetrer'
+    corrected: 'pénétrer'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 336
+    where: 'p. 332'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'géneraliser'
+    corrected: 'généraliser'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 359
+    where: 'p. 355'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'completement'
+    corrected: 'complètement'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 365
+    where: 'p. 361'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'devéloppement'
+    corrected: 'développement'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 335
+    where: 'p. 331'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dérivation fonctionelle'
+    corrected: 'dérivation fonctionnelle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 335
+    where: 'p. 331'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'd''interpolation fonctionelle'
+    corrected: 'd''interpolation fonctionnelle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 337
+    where: 'p. 333'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'opérations fonctionelles distributives'
+    corrected: 'opérations fonctionnelles distributives'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 360
+    where: 'p. 356'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'opération fonctionelle distributive'
+    corrected: 'opération fonctionnelle distributive'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 361
+    where: 'p. 357'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'la dérivée fonctionelle de'
+    corrected: 'la dérivée fonctionnelle de'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 340
+    where: 'p. 336'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'variété a <m>n</m> dimensions'
+    corrected: 'variété à <m>n</m> dimensions'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 341
+    where: 'p. 337'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'excluerons'
+    corrected: 'exclurons'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 339'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Il en resulte'
+    corrected: 'Il en résulte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 360
+    where: 'p. 356'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'la concept'
+    corrected: 'le concept'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 358
+    where: 'p. 354'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'd''une siècle'
+    corrected: 'd''un siècle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two real faults are fixed: the supplied left bar on PDF 367 is gone, so the display matches the page with the misprint marked in a comment, and the dropped semicolon on PDF 374 is restored. Both checks findings are rejected because \"distinctes\" and \"restrictions\" are the right readings. The two v / ν findings stay open as minor questions. The full-size photographs of PDF 360 and 373 show the same letter shape in both places, so the print cannot separate v from ν, and the conventions leave that letter unsettled."
+corrections: "2026-12-28: 46 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

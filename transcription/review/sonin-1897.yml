@@ -35,4 +35,50 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "the same ν_i as the system on the page before, from which this line comes. ν is right."
+  - pdf_page: 441
+    where: 'p. 437, the third term of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial \Phi}{\partial z''''} z'''''' + \frac{\partial \Phi}{\partial z''_{\prime}} z''_{\prime} +'
+    corrected: '\frac{\partial \Phi}{\partial z''''} z'''''' + \frac{\partial \Phi}{\partial z''_{\prime}} z''''_{\prime} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 442
+    where: 'p. 438, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lambda(TR_1 - RT_1)) = 0.'
+    corrected: '\lambda(TR_1 - RT_1) = 0.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 446
+    where: 'p. 442, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp F_1 + \frac{\partial F}{\partial z^n} z_{\prime}^n'
+    corrected: '\amp F_{\prime} + \frac{\partial F}{\partial z^n} z_{\prime}^n'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 450
+    where: 'p. 446, the third term of the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial \Phi}{\partial z_{\prime}^{n-1}} z_{\prime}^{n-1} + \cdots'
+    corrected: '\frac{\partial \Phi}{\partial z_{\prime}^{n-1}} z_{\prime\prime}^{n-1} + \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 441, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z''_{n-1}, z_n) = \alpha.'
+    corrected: 'z''_{n-1}, z_n) = a.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error, fixed: the ')' of the footnote mark *) had been kept as punctuation at the end of display (19). The translator byline finding is settled by the conventions. The v / ν glyph in §§ 17 and 23 reads as Greek ν, both from its face and from the λ, μ, ν multipliers around it, so the transcription stands."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

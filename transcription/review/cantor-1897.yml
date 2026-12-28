@@ -90,4 +90,86 @@ decisions:
     verdict: rejected
     cause: settled
     note: "This is a printed misreference (Satz F of § 18 is meant). It is kept as printed, with a comment and no link, as on PDF 231."
+  - pdf_page: 213
+    where: 'p. 209'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'in einer wohlgeordnete Menge'
+    corrected: 'in einer wohlgeordneten Menge'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 213
+    where: 'p. 209'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'znsammengenommen'
+    corrected: 'zusammengenommen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 216
+    where: 'p. 212'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>F</m> uud <m>G</m>'
+    corrected: '<m>F</m> und <m>G</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 219
+    where: 'p. 215'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Abschnitt <m>B_1</m> von <m>B</m>'
+    corrected: 'Abschnitt <m>B_1</m> von <m>G</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 230
+    where: 'p. 226'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\alpha_{\varrho_{\nu+1}} = \alpha_{\nu+1}</m>'
+    corrected: '<m>\alpha_{\varrho_{\nu+1}}'' = \alpha_{\nu+1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 246
+    where: 'p. 242'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Fundamentalreihe <m>\{\gamma\ \}</m> durch'
+    corrected: 'Fundamentalreihe <m>\{\gamma_\nu\}</m> durch'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 231
+    where: 'p. 227'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'aus Satz H, § 14 hervor'
+    corrected: 'aus Satz H, § 15 hervor'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 232
+    where: 'p. 228'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Nach Satz C, § 14 würde'
+    corrected: 'Nach Satz C, § 15 würde'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 250
+    where: 'p. 246'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'nach Satz F, § 19'
+    corrected: 'nach Satz F, § 18'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two emphasis errors are fixed: 'höchstens einen' on PDF 217 and the italic 'Multiplication' removed on PDF 234. The exponent, dash, reference and ≃ findings are rejected after checking the zooms. Two questions stay open, the book-wide x/ϰ and v/ν rules; the entry keeps ϰ and ν, which the context supports."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
