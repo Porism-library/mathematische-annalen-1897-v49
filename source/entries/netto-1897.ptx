@@ -18,7 +18,7 @@
         <md>
             j + 2j' + 3\varkappa = \lambda + 2\lambda', \quad j' + 2j + 3\varkappa' = \lambda' + 2\lambda
         </md>
-        genügen. Ich hatte aber bereits die Vermuthung ausgesprochen, dass diese Zahl, nach Analogie etwa der Zahl <m>\binom{n+3}{3}</m> der linear-unabhängigen Flächen <m>n</m>. Ordnung im Raume, eine ganze Function der Charakteristiken sein möchte. Herr Netto hat nun die Freundlichkeit gehabt, mir den folgenden Werth der obigen Summe mitzutheilen, den ich mit seiner Erlaubniss veröffentliche:<fn xml:id="netto-1897-corrected-1">The original prints <m>247</m>, an apparent misprint. For <m>\lambda' = 0</m> the last line asks for it.</fn>
+        genügen. Ich hatte aber bereits die Vermuthung ausgesprochen, dass diese Zahl, nach Analogie etwa der Zahl <m>\binom{n+3}{3}</m> der linear-unabhängigen Flächen <m>n</m>. Ordnung im Raume, eine ganze Function der Charakteristiken sein möchte. Herr Netto hat nun die Freundlichkeit gehabt, mir den folgenden Werth der obigen Summe mitzutheilen, den ich mit seiner Erlaubniss veröffentliche:<fn xml:id="netto-1897-corrected-1">The original prints <m>247</m>, an apparent misprint for <m>274</m>. For <m>\lambda' = 0</m> the last line asks for it.</fn>
         <md>
             <mrow>120N = {} \amp (\lambda^5 + \lambda'^5) + 10(\lambda^4\lambda' + \lambda\lambda'^4) + 40(\lambda^3\lambda'^2 + \lambda^2\lambda'^3)</mrow>
             <mrow>\amp + 15(\lambda^4 + \lambda'^4) + 120(\lambda^3\lambda' + \lambda\lambda'^3) + 240\lambda^2\lambda'^2</mrow>

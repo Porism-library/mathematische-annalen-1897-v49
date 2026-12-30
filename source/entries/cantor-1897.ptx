@@ -163,13 +163,13 @@
             <title>E</title>
             <statement>
                 <p>
-                    <q>Werden in einer wohlgeordneten Menge <m>G</m> an Stelle ihrer Elemente <m>g</m> wohlgeordnete Mengen substituirt in dem Sinne, dass wenn <m>F_g</m> und <m>F_{g'}</m> die an Stelle der beiden Elemente <m>g</m> und <m>g'</m> tretenden wohlgeordneten Mengen sind und <m>g \prec g'</m>, alsdann auch <m>F_g \prec F_{g'}</m>, so ist die auf diese Weise durch Zusammensetzung aus den Elementen sämmtlicher Mengen <m>F_g</m> hervorgehende Menge <m>H</m> eine wohlgeordnete.</q><fn xml:id="cantor-1897-corrected-1">The original prints <q>wohlgeordnete</q>, an apparent typo.</fn>
+                    <q>Werden in einer wohlgeordneten Menge <m>G</m> an Stelle ihrer Elemente <m>g</m> wohlgeordnete Mengen substituirt in dem Sinne, dass wenn <m>F_g</m> und <m>F_{g'}</m> die an Stelle der beiden Elemente <m>g</m> und <m>g'</m> tretenden wohlgeordneten Mengen sind und <m>g \prec g'</m>, alsdann auch <m>F_g \prec F_{g'}</m>, so ist die auf diese Weise durch Zusammensetzung aus den Elementen sämmtlicher Mengen <m>F_g</m> hervorgehende Menge <m>H</m> eine wohlgeordnete.</q><fn xml:id="cantor-1897-corrected-1">The original prints <q>wohlgeordnete</q>, an apparent typo for <q>wohlgeordneten</q>.</fn>
                 </p>
             </statement>
         </theorem>
         <proof>
             <p>
-                Sowohl <m>H</m>, wie auch jede Theilmenge <m>H_1</m> von <m>H</m> haben ein niederstes Element, was nach Satz <xref ref="cantor-1897-s12-B" text="title"/> <m>H</m> als wohlgeordnete Menge kennzeichnet. Ist nämlich <m>g_1</m> das niederste Element von <m>G</m>, so ist das niederste Element von <m>F_{g_1}</m> zugleich niederstes Element von <m>H</m>. Hat man ferner eine Theilmenge <m>H_1</m> von <m>H</m>, so gehören ihre Elemente zu bestimmten Mengen <m>F_g</m>, die zusammengenommen<fn xml:id="cantor-1897-corrected-2">The original prints <q>znsammengenommen</q>, an apparent typo.</fn> eine Theilmenge der aus den Elementen <m>F_g</m> bestehenden, der Menge <m>G</m> ähnlichen wohlgeordneten Menge <m>\{F_g\}</m> bilden; ist etwa <m>F_{g_0}</m> das niederste Element dieser Theilmenge, so ist das niederste Element der in <m>F_{g_0}</m> enthaltenen Theilmenge von <m>H_1</m> zugleich niederstes Element von <m>H_1</m>.
+                Sowohl <m>H</m>, wie auch jede Theilmenge <m>H_1</m> von <m>H</m> haben ein niederstes Element, was nach Satz <xref ref="cantor-1897-s12-B" text="title"/> <m>H</m> als wohlgeordnete Menge kennzeichnet. Ist nämlich <m>g_1</m> das niederste Element von <m>G</m>, so ist das niederste Element von <m>F_{g_1}</m> zugleich niederstes Element von <m>H</m>. Hat man ferner eine Theilmenge <m>H_1</m> von <m>H</m>, so gehören ihre Elemente zu bestimmten Mengen <m>F_g</m>, die zusammengenommen<fn xml:id="cantor-1897-corrected-2">The original prints <q>znsammengenommen</q>, an apparent typo for <q>zusammengenommen</q>.</fn> eine Theilmenge der aus den Elementen <m>F_g</m> bestehenden, der Menge <m>G</m> ähnlichen wohlgeordneten Menge <m>\{F_g\}</m> bilden; ist etwa <m>F_{g_0}</m> das niederste Element dieser Theilmenge, so ist das niederste Element der in <m>F_{g_0}</m> enthaltenen Theilmenge von <m>H_1</m> zugleich niederstes Element von <m>H_1</m>.
             </p>
         </proof>
     </section>
@@ -373,7 +373,7 @@
             <title>E</title>
             <statement>
                 <p>
-                    <q>Zwei ähnliche wohlgeordnete Mengen <m>F</m> und <m>G</m> lassen sich nur auf eine <em>einzige</em> Weise auf einander abbilden.</q><fn xml:id="cantor-1897-corrected-3">The original prints <q>uud</q>, an apparent typo.</fn>
+                    <q>Zwei ähnliche wohlgeordnete Mengen <m>F</m> und <m>G</m> lassen sich nur auf eine <em>einzige</em> Weise auf einander abbilden.</q><fn xml:id="cantor-1897-corrected-3">The original prints <q>uud</q>, an apparent typo for <q>und</q>.</fn>
                 </p>
             </statement>
         </theorem>
@@ -556,7 +556,7 @@
                 <md>
                     F \simeq G.
                 </md>
-                Nach Satz <xref ref="cantor-1897-s13-L" text="title"/> giebt es im <em>zweiten</em> Falle einen bestimmten Abschnitt <m>B_1</m> von <m>G</m><fn xml:id="cantor-1897-corrected-4">The original prints <m>B</m>, an apparent misprint. <m>B_1</m> is a segment of <m>G</m>: it is similar to <m>F</m> in the second case.</fn>, so dass
+                Nach Satz <xref ref="cantor-1897-s13-L" text="title"/> giebt es im <em>zweiten</em> Falle einen bestimmten Abschnitt <m>B_1</m> von <m>G</m><fn xml:id="cantor-1897-corrected-4">The original prints <m>B</m>, an apparent misprint for <m>G</m>. <m>B_1</m> is a segment of <m>G</m>: it is similar to <m>F</m> in the second case.</fn>, so dass
                 <md>
                     B_1 \simeq F,
                 </md>
@@ -1420,7 +1420,7 @@
         </theorem>
         <proof>
             <p>
-                Verstehen wir unter <m>A_\alpha</m> die Gesammtheit aller Zahlen der <em>zweiten</em> Zahlenclasse, die kleiner sind als eine gegebene Zahl <m>\alpha</m>, in ihrer Grössenordnung, so ist <m>A_\alpha</m> eine wohlgeordnete Menge vom Typus <m>\alpha - \omega</m>. Dies geht aus Satz H, § 15 hervor<fn xml:id="cantor-1897-corrected-6">The original prints <q>§ 14</q>, an apparent typo. The theorem meant is H of § 15.</fn>. Die dort mit <m>\{\alpha'\}</m> bezeichnete Menge aller Zahlen <m>\alpha'</m> der <em>ersten</em> und <em>zweiten</em> Zahlenclasse ist aus <m>\{\nu\}</m> und <m>A_\alpha</m> zusammengesetzt, so dass
+                Verstehen wir unter <m>A_\alpha</m> die Gesammtheit aller Zahlen der <em>zweiten</em> Zahlenclasse, die kleiner sind als eine gegebene Zahl <m>\alpha</m>, in ihrer Grössenordnung, so ist <m>A_\alpha</m> eine wohlgeordnete Menge vom Typus <m>\alpha - \omega</m>. Dies geht aus Satz H, § 15 hervor<fn xml:id="cantor-1897-corrected-6">The original prints <q>§ 14</q>, an apparent typo for <q>§ 15</q>. The theorem meant is H of § 15.</fn>. Die dort mit <m>\{\alpha'\}</m> bezeichnete Menge aller Zahlen <m>\alpha'</m> der <em>ersten</em> und <em>zweiten</em> Zahlenclasse ist aus <m>\{\nu\}</m> und <m>A_\alpha</m> zusammengesetzt, so dass
                 <md>
                     \{\alpha'\} = (\{\nu\}, A_\alpha).
                 </md>
@@ -1501,7 +1501,7 @@
                     <mrow>\gamma_1 \lt \gamma_{\varrho_2} \lt \gamma_{\varrho_3} \cdots \gamma_{\varrho_\nu} \lt \gamma_{\varrho_{\nu+1}},</mrow>
                     <mrow>\gamma_\nu \leq \gamma_{\varrho_\nu}.</mrow>
                 </md>
-                Nach Satz C, § 15 würde<fn xml:id="cantor-1897-corrected-7">The original prints <q>§ 14</q>, an apparent typo. The theorem meant is C of § 15.</fn> es eine bestimmte Zahl <m>\delta</m> der zweiten Zahlenclasse geben, nämlich
+                Nach Satz C, § 15 würde<fn xml:id="cantor-1897-corrected-7">The original prints <q>§ 14</q>, an apparent typo for <q>§ 15</q>. The theorem meant is C of § 15.</fn> es eine bestimmte Zahl <m>\delta</m> der zweiten Zahlenclasse geben, nämlich
                 <md>
                     \delta = \Lim_\nu \gamma_{\varrho_\nu},
                 </md>
@@ -2673,7 +2673,7 @@
             <title>A</title>
             <statement>
                 <p>
-                    <lq/>Ist <m>\gamma</m> irgend eine, der Gleichung <xref ref="cantor-1897-s20-eq-2" text="custom">(2)</xref> nicht genügende Zahl der ersten oder zweiten Zahlenclasse, so bestimmt sie eine Fundamentalreihe <m>\{\gamma_\nu\}</m> durch<fn xml:id="cantor-1897-corrected-8">The original prints <m>\{\gamma\ \}</m> without a subscript, an apparent misprint.</fn> die Gleichungen
+                    <lq/>Ist <m>\gamma</m> irgend eine, der Gleichung <xref ref="cantor-1897-s20-eq-2" text="custom">(2)</xref> nicht genügende Zahl der ersten oder zweiten Zahlenclasse, so bestimmt sie eine Fundamentalreihe <m>\{\gamma_\nu\}</m> durch<fn xml:id="cantor-1897-corrected-8">The original prints <m>\{\gamma\ \}</m> without a subscript, an apparent misprint for <m>\{\gamma_\nu\}</m>.</fn> die Gleichungen
                     <md>
                         \gamma_1 = \omega^\gamma, \ \gamma_2 = \omega^{\gamma_1}, \cdots \gamma_\nu = \omega^{\gamma_{\nu-1}}, \ldots.
                     </md>
@@ -2970,7 +2970,7 @@
             </p>
             <!-- page 246 (PDF 250) -->
             <p>
-                Es ist nach Satz F, § 18<fn xml:id="cantor-1897-corrected-9">The original prints <q>§ 19</q>, an apparent typo. The theorem meant is F of § 18.</fn>
+                Es ist nach Satz F, § 18<fn xml:id="cantor-1897-corrected-9">The original prints <q>§ 19</q>, an apparent typo for <q>§ 18</q>. The theorem meant is F of § 18.</fn>
                 <md>
                     \omega^{\alpha_0 \beta} \geq \alpha_0 \beta,
                 </md>

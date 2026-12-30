@@ -39,7 +39,7 @@
             gelten. Ein ähnliches Resultat leite ich im folgenden ab, ohne das Integral <xref ref="kneser-1897-eq-2"/> als endlich vorauszusetzen.
         </p>
         <p>
-            Wird ferner die speciellere Voraussetzung eingeführt, es sei<fn xml:id="kneser-1897-corrected-1">The original prints <m>a^2</m> in the third term, an apparent misprint.</fn>
+            Wird ferner die speciellere Voraussetzung eingeführt, es sei<fn xml:id="kneser-1897-corrected-1">The original prints <m>a^2</m> in the third term, an apparent misprint for <m>a_2</m>.</fn>
             <md>
                 f(x) = a^2 + \frac{a_1}{x} + \frac{a_2}{x^2} + \cdots
             </md>
@@ -302,7 +302,7 @@
     <section xml:id="kneser-1897-section-2">
         <title>Asymptotische Darstellung durch semiconvergente Reihen</title>
         <p>
-            Unter die betrachteten Differentialgleichungen fällt speciell die folgende<fn xml:id="kneser-1897-corrected-2">The original prints <m>a^2</m> in the third term, an apparent misprint.</fn>
+            Unter die betrachteten Differentialgleichungen fällt speciell die folgende<fn xml:id="kneser-1897-corrected-2">The original prints <m>a^2</m> in the third term, an apparent misprint for <m>a_2</m>.</fn>
             <md>
                 <mrow xml:id="kneser-1897-eq-16" number="yes">y'' = y\left(a^2 + \frac{a_1}{x} + \frac{a_2}{x^2} + \cdots\right) = y\bigl(a^2 + \varphi(x)\bigr)</mrow>
             </md>
@@ -343,7 +343,7 @@
                 <mrow>A_n = b_2\alpha_{n-2} + b_3\alpha_{n-3} + \cdots + b_n\alpha_0 - 2[(n-1)a\alpha_{n-1} + (n-2)\varrho\alpha_{n-2}]</mrow>
                 <mrow>\quad + (n-1)(n-2)\alpha_{n-2}.</mrow>
             </md>
-            Hieraus ist ersichtlich, dass die Grössen <m>A_2, A_3, \ldots A_{n+1}</m> ungeändert bleiben, wenn man alle Grössen <m>\alpha</m>, deren Index grösser als <m>n</m> ist, gleich Null setzt. Bezeichnet man daher durch <m>\mathfrak{P}</m> fortan immer eine Potenzreihe des beigefügten Arguments, welche für von Null verschiedene Werthe desselben convergirt, so kann man setzen<fn xml:id="kneser-1897-corrected-4">The original prints <m>x_n</m> in the last term on the left, an apparent misprint.</fn>
+            Hieraus ist ersichtlich, dass die Grössen <m>A_2, A_3, \ldots A_{n+1}</m> ungeändert bleiben, wenn man alle Grössen <m>\alpha</m>, deren Index grösser als <m>n</m> ist, gleich Null setzt. Bezeichnet man daher durch <m>\mathfrak{P}</m> fortan immer eine Potenzreihe des beigefügten Arguments, welche für von Null verschiedene Werthe desselben convergirt, so kann man setzen<fn xml:id="kneser-1897-corrected-4">The original prints <m>x_n</m> in the last term on the left, an apparent misprint for <m>x^n</m>.</fn>
             <md>
                 <mrow xml:id="kneser-1897-eq-18" number="yes">\Theta\left(\alpha_0 + \frac{\alpha_1}{x} + \cdots + \frac{\alpha_n}{x^n}\right) = \frac{A_2}{x^2} + \frac{A_3}{x^3} + \cdots + \frac{A_{n+1}}{x^{n+1}} + \frac{1}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right).</mrow>
             </md>
@@ -385,7 +385,7 @@
             <md>
                 wx^n = v,
             </md>
-            so ergiebt sich leicht<fn xml:id="kneser-1897-corrected-5">The original prints <m>b_1</m> in the second line, an apparent misprint. <m>Q</m> below has it.</fn>
+            so ergiebt sich leicht<fn xml:id="kneser-1897-corrected-5">The original prints <m>b_1</m> in the second line, an apparent misprint for <m>b_2</m>. <m>Q</m> below has it.</fn>
             <md>
                 <mrow>\Theta(w) = \Theta\left(\frac{v}{x^n}\right) = \frac{1}{x^n}\Bigl[v'' + 2\left(a + \frac{\varrho - n}{x}\right) v'</mrow>
                 <mrow>\qquad + v\left(-\frac{2an}{x} + \frac{b_2 + n(n+1)}{x^2} + \frac{b_3}{x^3} + \cdots\right)\Bigr],</mrow>
@@ -460,7 +460,7 @@
             <md>
                 v = ze^{-ax} x^{n-\varrho},
             </md>
-            der sich nach Einführung der Grössen <m>S</m> folgendermassen gestaltet:<fn xml:id="kneser-1897-corrected-6">The original prints <m>S_3</m> in the first integral, an apparent misprint. The text and the next display have <m>S_2</m>.</fn>
+            der sich nach Einführung der Grössen <m>S</m> folgendermassen gestaltet:<fn xml:id="kneser-1897-corrected-6">The original prints <m>S_3</m> in the first integral, an apparent misprint for <m>S_2</m>. The text and the next display have <m>S_2</m>.</fn>
             <md>
                 <mrow>\pm v = -x^n S_1 \int_{x_0}^{x} \frac{S_2}{x^{n+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx + e^{-2ax} x^{n-2\varrho} S_2 \int_{x_1}^{x} \frac{e^{2ax} S_1}{x^{n-2\varrho+2}} \mathfrak{P}\left(\frac{1}{x}\right) dx</mrow>
                 <mrow>\quad + x^n\bigl(C_1 S_1 + C_2 e^{-2ax} x^{n-2\varrho} S_2\bigr).</mrow>
@@ -648,7 +648,7 @@
             <md>
                 C_0 = 1.
             </md>
-            Hat man nun <m>y_1</m> etwa aus der Gleichung <xref ref="kneser-1897-eq-37"/> erhalten, indem man <m>n = n_1</m> setzt, wobei <m>v = v_1</m> werde, so folgt<fn xml:id="kneser-1897-corrected-7">The original prints <m>\alpha_{a_1}</m> in the fourth term, an apparent misprint.</fn>
+            Hat man nun <m>y_1</m> etwa aus der Gleichung <xref ref="kneser-1897-eq-37"/> erhalten, indem man <m>n = n_1</m> setzt, wobei <m>v = v_1</m> werde, so folgt<fn xml:id="kneser-1897-corrected-7">The original prints <m>\alpha_{a_1}</m> in the fourth term, an apparent misprint for <m>\alpha_{n_1}</m>.</fn>
             <md>
                 y_1 + C\overline{y} = e^{ax} x^{\varrho} \left\{\alpha_0 + \frac{\alpha_1}{x} + \cdots + \frac{\alpha_{n_1}}{x^{n_1}} + \frac{v_1}{x^{n_1}} + Ce^{-2ax} x^{-2\varrho} \overline{u}\right\}
             </md>
@@ -661,7 +661,7 @@
             Die Reihe <m>\mathfrak{R}</m> stellt also, wenn <m>a \gt 0</m>, alle Integrale asymptotisch dar, welche zu einem bestimmten durch die Gleichung <xref ref="kneser-1897-eq-37"/> definirten in Verhältnissen stehen, die für <m>x = +\infty</m> der Einheit zustreben. Da man ferner das allgemeinste für <m>x = +\infty</m> unendlich werdende Integral erhält, indem man den Ausdruck <m>y_1 + C\overline{y}</m> mit einer von Null verschiedenen Constanten multiplicirt, so sieht man, dass jedes derartige Integral multiplicirt mit <m>e^{-ax} x^{-\varrho}</m> durch eine Reihe <m>\mathfrak{R}</m> asymptotisch dargestellt wird.
         </p>
         <p>
-            Eine interessante Folge der zweiten Gleichung <xref ref="kneser-1897-eq-36"/> erhält man, wenn man die Gleichung <xref ref="kneser-1897-eq-37"/> differenzirt:<fn xml:id="kneser-1897-corrected-8">The original prints <m>x^3</m> in the first fraction, an apparent misprint. The next display has it.</fn>
+            Eine interessante Folge der zweiten Gleichung <xref ref="kneser-1897-eq-36"/> erhält man, wenn man die Gleichung <xref ref="kneser-1897-eq-37"/> differenzirt:<fn xml:id="kneser-1897-corrected-8">The original prints <m>x^3</m> in the first fraction, an apparent misprint for <m>x^2</m>. The next display has it.</fn>
             <md>
                 (ye^{-ax} x^{-\varrho})' = u' = -\frac{\alpha_1}{x^2} - \frac{2\alpha_2}{x^3} - \cdots - \frac{n\alpha_n}{x^{n+1}} - \frac{nv}{x^{n+1}} + \frac{v'}{x^n},
             </md>
@@ -682,7 +682,7 @@
             <md>
                 u'' = -2\left(a + \frac{\varrho}{x}\right) u' - u\left(\frac{b_2}{x^2} + \frac{b_3}{x^3} + \cdots\right)
             </md>
-            asymptotisch dargestellt durch den rein formal gebildeten Ausdruck<fn xml:id="kneser-1897-corrected-9">The original prints <m>x</m> without an exponent in the first denominator in the second bracket, an apparent misprint.</fn>
+            asymptotisch dargestellt durch den rein formal gebildeten Ausdruck<fn xml:id="kneser-1897-corrected-9">The original prints <m>x</m> without an exponent in the first denominator in the second bracket, an apparent misprint for <m>x^2</m>.</fn>
             <md>
                 -2\left(a + \frac{\varrho}{x}\right) \mathfrak{R}' - \left(\frac{b_2}{x^2} + \frac{b_3}{x^3} + \cdots\right) \mathfrak{R}.
             </md>

@@ -278,7 +278,7 @@
         <!-- The subscript of the second Sigma is faint on the page (a blurred mark); read as z, as in the same expression in (9) and above (PDF 144). -->
         <md>
             <mrow>\Sigma_z m^2 = \Sigma_z\bigl(m(m - 1)\bigr) + \Sigma_z m = z\frac{u^2(u - 1)^2}{n(n - 1)} + z\frac{u^2}{n}</mrow>
-        </md><fn xml:id="bochert-1897-2-corrected-1">The original prints the denominator <m>n^2</m> in the second term of the first line, an apparent misprint. The next line follows only so.</fn>
+        </md><fn xml:id="bochert-1897-2-corrected-1">The original prints the denominator <m>n^2</m> in the second term of the first line, an apparent misprint for <m>n</m>. The next line follows only so.</fn>
         <!-- page 141 (PDF 145) -->
         <!-- The parenthesis "(wodurch ... wird)" is set with tall brackets around the three lines of the display, the text continuing after it. -->
         <md>

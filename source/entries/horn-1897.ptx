@@ -456,7 +456,7 @@
             dass für <m>|x| \gt R</m>, <m>-\pi + \delta \lt \arg x \lt 2\pi - \delta</m>
             <m>|\alpha_0| \lt \varepsilon</m>, also
             <m>|A_0 + \alpha_0| \gt |A_0| - |\alpha_0| \gt |A_0| - \varepsilon \gt 0</m> ist; da auch der
-            Factor <m>e^{ix} x^{-\lambda_1 - 1}</m><fn xml:id="horn-1897-corrected-1">The original prints <m>x^{\lambda_1}</m>, an apparent misprint. The formula just before has it.</fn>
+            Factor <m>e^{ix} x^{-\lambda_1 - 1}</m><fn xml:id="horn-1897-corrected-1">The original prints <m>x^{\lambda_1}</m>, an apparent misprint for <m>x^{-\lambda_1 - 1}</m>. The formula just before has it.</fn>
             für keinen endlichen Werth von <m>x</m> in dem angegebenen Gebiet verschwindet, so gilt
             das Gleiche für <m>\eta_1</m>.
         </p>
@@ -482,7 +482,7 @@
                 \eta_2 = e^{-ix} \int_l (z - 2i)^{\lambda_1} z^{\lambda_2} e^{zx} \, dz,
             </md>
             und zwar ist am Anfang des jetzt mit <m>l</m> bezeichneten Integrationsweges
-            (<xref ref="horn-1897-figure-5" text="custom">Fig. 5</xref>) <m>\arg z = \omega</m>, <m>\arg (z - 2i) = \omega</m><fn xml:id="horn-1897-corrected-2">The original prints <m>z + 2i</m>, an apparent misprint. The integral has <m>z - 2i</m>.</fn>
+            (<xref ref="horn-1897-figure-5" text="custom">Fig. 5</xref>) <m>\arg z = \omega</m>, <m>\arg (z - 2i) = \omega</m><fn xml:id="horn-1897-corrected-2">The original prints <m>z + 2i</m>, an apparent misprint for <m>z - 2i</m>. The integral has <m>z - 2i</m>.</fn>
             und in dem in der Nähe von 0 gelegenen Punkt <m>p</m> <m>\arg z = \omega</m>,
             <m>\arg (z - 2i)</m> nahezu gleich <m>\frac{3\pi}{2}</m>. Wir setzen
             <!-- The footnote mark *) stands inside the second line of the display, after the exponent λ_1; it is attached after the display. -->
@@ -511,7 +511,7 @@
             <md xml:id="horn-1897-eq-13" number="yes">
                 \eta_2 = e^{-ix} x^{-\lambda_2 - 1} \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\right),
             </md>
-            wo <m>\beta_n</m> sowie <m>x^\nu \frac{d^\nu \beta_n}{dx^\nu}</m><fn xml:id="horn-1897-corrected-3">The original prints <m>dx^n</m>, an apparent misprint.</fn>
+            wo <m>\beta_n</m> sowie <m>x^\nu \frac{d^\nu \beta_n}{dx^\nu}</m><fn xml:id="horn-1897-corrected-3">The original prints <m>dx^n</m>, an apparent misprint for <m>dx^\nu</m>.</fn>
             (<m>\nu = 1, 2, \ldots</m>) mit unendlich wachsendem <m>|x|</m> für alle Argumente von
             <m>x</m> zwischen <m>-2\pi + \delta</m> und <m>\pi - \delta</m> gleichmässig zur Grenze Null
             convergirt<!-- Original: footnote **) on page 463 --><fn>Die Function <m>\beta_n</m> ist in der oberen Halbebene zweideutig; man erhält <m>\beta_n'</m> oder <m>\beta_n''</m>, je nachdem man sich von der positiven reellen Axe aus in negativem oder positivem Sinn dreht.</fn>.
@@ -918,7 +918,7 @@
                 y_1 = (e^{2\pi i \lambda_2} - 1) e^{ix} x^{-\lambda_1 - 1} \amp \left(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\right)\\
                 - (e^{2\pi i \lambda_1} - 1) e^{-ix} x^{-\lambda_2 - 1} \amp \left(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\right),
                 \end{aligned}
-            </md><fn xml:id="horn-1897-corrected-4">The original prints <m>x_n</m> in the last fraction of the second line, an apparent misprint.</fn><fn xml:id="horn-1897-corrected-5">The original prints <m>x_n</m> in the last fraction of the first line, an apparent misprint.</fn>
+            </md><fn xml:id="horn-1897-corrected-4">The original prints <m>x_n</m> in the last fraction of the second line, an apparent misprint for <m>x^n</m>.</fn><fn xml:id="horn-1897-corrected-5">The original prints <m>x_n</m> in the last fraction of the first line, an apparent misprint for <m>x^n</m>.</fn>
             <!-- Original: (28) -->
             <md xml:id="horn-1897-eq-28" number="yes">
                 \begin{aligned}

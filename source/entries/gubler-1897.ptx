@@ -8,7 +8,7 @@
     <!-- Letter-spaced "Zürich" in the dateline is typography: plain text. -->
     <!-- The superscript n over J (Bessel function of order n) is written \overset{n}{J}, as printed. -->
     <p>
-        In seiner trefflichen Arbeit <articletitle>Recherches sur les fonctions cylindriques</articletitle> <pubtitle>Math. Annalen</pubtitle> Band XVI gelangt Sonine auf pag. 18<!-- XREF: Sonine, Recherches sur les fonctions cylindriques, Math. Annalen XVI, p. 18; not in this book --> zu folgender Gleichung<fn xml:id="gubler-1897-corrected-1">The original prints the letters <q>cos</q> as the base in the first line, an apparent typo. The second line has it.</fn>
+        In seiner trefflichen Arbeit <articletitle>Recherches sur les fonctions cylindriques</articletitle> <pubtitle>Math. Annalen</pubtitle> Band XVI gelangt Sonine auf pag. 18<!-- XREF: Sonine, Recherches sur les fonctions cylindriques, Math. Annalen XVI, p. 18; not in this book --> zu folgender Gleichung<fn xml:id="gubler-1897-corrected-1">The original prints the letters <q>cos</q> as the base in the first line, an apparent typo for the letter <m>e</m>. The second line has it.</fn>
         <md>
             <mrow>\overset{n}{J}(-ic) = \frac{(-i)^n}{\pi} \int_0^{\pi} e^{c \cos \varphi} \cos n \varphi \, d\varphi</mrow>
             <mrow>= \frac{(-i)^n}{\pi} \left\{ \int_0^{\frac{\pi}{2}} e^{c \cos \varphi} \cos n \varphi \, d\varphi + \int_1^{\infty} \sin \left[ \frac{c}{2} \left( s - \frac{1}{s} \right) - \frac{n\pi}{2} \right] s^{-n-1} \, ds \right\},</mrow>
