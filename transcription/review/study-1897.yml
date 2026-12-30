@@ -12,14 +12,18 @@ decisions:
     where: "index ν throughout (R_{νν}, F_{μν}, ω_ν, ε_ν, Ψ_ν, 𝔜_ν, ...)"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as transcribed. The type does not separate the two letters, and the mathematics is the same: a letter used beside Greek indices, degrees or numbers is read as Greek, and a letter the author's own notation makes Latin is read as Latin. Now a settled rule in conventions.md."
     note: "conventions.md leaves v / ν unsettled and asks for each occurrence to be flagged. On the 400-dpi photograph of p. 509 (zooms p509-RCD-photo, p509-Rnn-close2, p509-nu-max), the index of R_νν in (C) and (D) is a heavy left stroke and a thin right stroke that curves upward. The two meet at a pointed bottom, and there is no entry curl. The italic v of the running text on the same page looks different (zooms p509-italic-v-versagt, p509-italic-v-verschw: 'versagt', 'verschwindet'). It has a rounded bottom and a curled entry stroke at the top left. That v, however, is from the text italic, not the formula italic. No Latin v appears in a formula on the photographed pages, so the shapes favour ν but do not prove it against a formula v. The transcription keeps \\nu on the strength of the shape and of the context: the index always stands with λ and μ. Someone must settle the v / ν rule for the whole book in conventions.md. Nothing changed in this entry."
   - pdf_page: 506
     pdf_pages: [506, 512, 516, 519, 522, 524, 526, 540, 541]
     where: "index ϰ throughout (F_{iϰ}, R_{iϰ}, a_{iϰ}, P_{iϰ}, 2ϰπ, Y_ϰ, Φ_ϰ, ...)"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as transcribed. The type does not separate the two letters, and the mathematics is the same: a letter used beside Greek indices, degrees or numbers is read as Greek, and a letter the author's own notation makes Latin is read as Latin. Now a settled rule in conventions.md."
     note: "conventions.md leaves x / ϰ unsettled and asks for each occurrence to be flagged. On the 400-dpi photograph of p. 506 (zooms p506-Fik-photo, p506-Rik-photo), F_iϰ, Φ_ϰ and R_iϰ all show the same glyph: a curl at the top left, a crossing stroke, and a tail turned up at the bottom right. That is the open ϰ shape, not two plain crossing arcs. The only italic x to compare with is x_1, x_2 on p. 503, which has no photograph. At 150 dpi it is too coarse to compare stroke by stroke (zooms p503-x1-compare, p503-x-max). So the photograph favours ϰ but does not prove it. The transcription keeps \\varkappa on the strength of the shape and of the context: i, ϰ is the usual German index pair. Someone must settle the x / ϰ rule for the whole book in conventions.md. Nothing changed in this entry."
   - pdf_page: 514
     where: 'p. 510'

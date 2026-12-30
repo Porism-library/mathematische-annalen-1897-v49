@@ -20,7 +20,9 @@ decisions:
     where: "§ 66, \"μ, ν sont deux fonctions arbitraires, μA + νB\""
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as transcribed. The type does not separate the two letters, and the mathematics is the same: a letter used beside Greek indices, degrees or numbers is read as Greek, and a letter the author's own notation makes Latin is read as Latin. Now a settled rule in conventions.md."
     note: "Full-size photograph (zooms p360-mu-nu-2, p360-nu-close-2, p360-nuB-close): both letters, in \"μ, ν\" and in \"νB\", are the same sign. It enters with a curled stroke at the top left, has a rounded bottom, and its thin right stroke hooks back to the left at the top. The Latin italic v on PDF 373 (zooms p373-binom-v, p373-Dv-kv-2: the v in the binomial and in 2kv!) has the same shape at the same size. These pages carry no certain Greek ν to compare, so the print does not separate v from ν here. The text keeps \\nu, but only by the author's notation (functions are Greek letters, § 3, and the letter stands beside μ), not by anything the photograph shows. A person must still settle the book-wide v / ν rule in conventions.md. The mathematics is the same under either reading."
   - pdf_page: 367
     where: "§ 80, the display after \"on devra prendre\""
@@ -33,7 +35,9 @@ decisions:
     where: "§ 92, the summation index v in the double series for A(φψ) and all its later uses on the page"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as transcribed. The type does not separate the two letters, and the mathematics is the same: a letter used beside Greek indices, degrees or numbers is read as Greek, and a letter the author's own notation makes Latin is read as Latin. Now a settled rule in conventions.md."
     note: "Full-size photograph (zooms p373-sum-index-2, p373-binom-v, p373-Dv-kv-2): the index in the double sum, the binomial, the exponents and 2kv! is everywhere the same sign. It is the old-style italic v, with a curled entry stroke at the top left, a rounded bottom and a small hook at the top right. The letter on PDF 360 that the text reads as ν, beside μ (zoom p360-nu-close-2), has the same shape, and these pages carry no certain Greek ν to compare. So the print does not separate v from ν here. The text keeps Latin v, but only by the author's notation (numbers are Latin letters, § 3, and the index is a whole number, as in v!), not by anything the photograph shows. A person must still settle the book-wide v / ν rule in conventions.md. The mathematics is the same under either reading."
   - pdf_page: 374
     where: "§ 93, after the determinant multiplied by n!"

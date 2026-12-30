@@ -12,7 +12,9 @@ decisions:
     where: "§ 1, hypothesis 4 and following: the relative degree letter (v / ν), PDF 91–92"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as transcribed. The type does not separate the two letters, and the mathematics is the same: a letter used beside Greek indices, degrees or numbers is read as Greek, and a letter the author's own notation makes Latin is read as Latin. Now a settled rule in conventions.md."
     note: "The 400-dpi photograph (zooms p91-relativer-grad-nu, p91-pnu-genau-nu-b) shows the letter sharply and the same each time (\"Grad v\", \"genau v Factoren\"): heavy, with a curled entry stroke at the top left, a rounded base, and a right stroke that curls back at the top. Its weight and entry curl match the Latin math italic n and w′ on PDF 95 (p95-nu-tight, p95-2nu-n-tight), not the light Greek α and μ there (p95-alpha-nu-zahlen-b, p95-n-nu-2nu-c). But δ on PDF 95 is just as heavy, and no letter on these pages is certainly a Latin italic v or a Greek ν in this face, so the shapes do not decide. The mathematics does not decide either, since the letter only names the degree. ν is kept, following Weber's Greek degree letters (μ, μ′, μ″). That choice rests on convention, not on what the page shows. A person must settle the book-wide v / ν rule in conventions.md."
   - pdf_page: 94
     pdf_pages: [94, 101]
@@ -26,7 +28,9 @@ decisions:
     where: "§ 2, the unit-rank letter (v / ν), PDF 95–98"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as transcribed. The type does not separate the two letters, and the mathematics is the same: a letter used beside Greek indices, degrees or numbers is read as Greek, and a letter the author's own notation makes Latin is read as Latin. Now a settled rule in conventions.md."
     note: "The 400-dpi photograph shows the same glyph as on PDF 91 in \"n − ν\", \"2ν − n\", \"ν − 1\" (zooms p95-n-minus-nu, p95-nu-minus-1, p95-nu-tight, p95-2nu-n-tight), in display (3) and in the subscripts. It has a curled entry stroke at the top left and a rounded base, like the left half of the Latin italic w′ on the line below \"ν − 1\", and the same weight as the italic n. The sure Greek letters on the page differ among themselves: α and μ are light, δ is heavy. There is no certain Latin italic v or Greek ν in this face to compare with, so the photograph does not settle it. ν is kept, agreeing with α_ν, Ω_ν, δ_ν around it. That rests on consistency and convention, not on what the page shows, and the mathematics is the same either way. Settle with the book-wide v / ν rule."
   - pdf_page: 97
     where: "footnote *) on printed page 93, Dedekind's article title"

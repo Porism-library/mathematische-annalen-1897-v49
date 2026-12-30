@@ -4,7 +4,9 @@ decisions:
     where: "whole entry, every ν (indices and 'endlichen Zahlen ν')"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as transcribed. The type does not separate the two letters, and the mathematics is the same: a letter used beside Greek indices, degrees or numbers is read as Greek, and a letter the author's own notation makes Latin is read as Latin. Now a settled rule in conventions.md."
     note: "conventions.md leaves v/ν open and asks that it be flagged. Checked on the 400-dpi photograph (zooms p211-nu-zahlen2, p211-nu-close, p211-nu-exp3; p216-nu-F, p216-kappa3), against italic Latin v in 'von' on the same page (p211-italic-von-close, p211-italic-v-line). The 'Zahlen ν' letter has a heavy left stroke hooked at the top, a narrow, nearly pointed base and a thin right stroke curling over at the top. The text-italic v has the same hook and curl but a rounder base. The difference is slight, and the page has no Latin v in mathematics to compare like with like, so the photograph does not settle it. The entry keeps \\nu, and that rests on context (a finite number named beside μ, the Greek letter of § 6), not on the shape. A person has to settle the v/ν rule in conventions.md for the whole book. No change made."
   - pdf_page: 213
     where: "every \\simeq in the entry (first displayed on PDF 213, G' ≃ F')"
@@ -18,7 +20,9 @@ decisions:
     where: "every ϰ: § 13 rests (a_{ϰ+1}, ...), § 17 (8)-(9), § 19 throughout, proof of Satz K, end of § 19, § 20 (1)"
     reviewers: [claude, codex]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as transcribed. The type does not separate the two letters, and the mathematics is the same: a letter used beside Greek indices, degrees or numbers is read as Greek, and a letter the author's own notation makes Latin is read as Latin. Now a settled rule in conventions.md."
     note: "Photograph of PDF 216 (zooms p216-kappa-rests, p216-kappa-close, p216-kappa3, p216-kappa-max), compared with italic Latin x in 'existirt' on PDF 211 (p211-italic-x2, p211-italic-x-close). On 216 the letter only appears as a small subscript (a_{ϰ+1}, a_{ϰ+2}, a_{ϰ+ν}). It is an x shape with a heavy, nearly straight down-stroke and a thin cross-stroke with small curled ends. The text-italic x is built from two curved back-to-back arcs. The subscript looks straighter, but at that size, with no Latin x in mathematics nearby, the photograph does not separate x from ϰ. The reading kept rests on the mathematics (a finite index, Cantor's ϰ), not on the shape. conventions.md leaves x/ϰ open and asks that each occurrence be flagged. In every place the letter is a finite number (an index, a coefficient, or a finite factor), which is Cantor's ϰ, never a Latin variable x, so the entry keeps \\varkappa throughout. A person has to settle the x/ϰ rule in conventions.md. No change made."
   - pdf_page: 217
     where: "§ 13, Satz F, statement"
