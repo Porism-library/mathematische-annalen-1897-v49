@@ -10,7 +10,7 @@
     <paragraphs xml:id="basset-1897-art-1">
         <title>1</title>
         <p>
-            The object of this communication is to remove an objection to a theory of magnetic action upon light, which was first suggested by Prof. Rowland<fn xml:id="basset-1897-fn-1"><pubtitle>Phil. Mag.</pubtitle> April 1881, p. 254.</fn> of America in 1881, and afterwards fully developed by myself<fn xml:id="basset-1897-fn-2"><pubtitle>Phil Trans.</pubtitle> 1891, p. 371; Basset's. <pubtitle>Physical Optics</pubtitle>, Chapter XX.</fn> in 1890. The defect of this theory is that it makes the tangential component of the electromotive force <em>discontinuous</em> at the surface of separation of two different media; and I propose to show that the theory can be modified in such a manner as to get rid of this objection. The notation employed by Maxwell and other British mathematicians will be used throughout<fn xml:id="basset-1897-corrected-1">The original prints <q>through out</q>, an apparent typo.</fn>.
+            The object of this communication is to remove an objection to a theory of magnetic action upon light, which was first suggested by Prof. Rowland<fn xml:id="basset-1897-fn-1"><pubtitle>Phil. Mag.</pubtitle> April 1881, p. 254.</fn> of America in 1881, and afterwards fully developed by myself<fn xml:id="basset-1897-fn-2"><pubtitle>Phil Trans.</pubtitle> 1891, p. 371; Basset's. <pubtitle>Physical Optics</pubtitle>, Chapter XX.</fn> in 1890. The defect of this theory is that it makes the tangential component of the electromotive force <em>discontinuous</em> at the surface of separation of two different media; and I propose to show that the theory can be modified in such a manner as to get rid of this objection. The notation employed by Maxwell and other British mathematicians will be used throughout<fn xml:id="basset-1897-corrected-1">The original prints <q>through out</q>, an apparent typo for <q>throughout</q>.</fn>.
         </p>
         <p>
             It will be desirable to give a brief account of the principal Anglican theories on this subject.
@@ -26,7 +26,7 @@
         <p>
             In 1879, Prof Fitz Gerald of Dublin<fn xml:id="basset-1897-fn-4"><pubtitle>Phil. Trans.</pubtitle> 1880. p. 691.</fn> improved Maxwell's theory by establishing a connection between it and the electromagnetic theory of isotropic and doubly-refracting media. Fitz Gerald introduced a new vector <m>A</m>, whose time variation is the magnetic force; hence the curl of this vector is equal to the electric displacement multiplied by
             <!-- page 248 (PDF 252) -->
-            <m>4\pi</m>. Accordingly if <m>\xi, \eta, \zeta</m> be the components of <m>A</m>, the electrostatic energy per unity of volume is<fn xml:id="basset-1897-corrected-2">The original prints <m>\delta z</m> in the second fraction, an apparent misprint.</fn>
+            <m>4\pi</m>. Accordingly if <m>\xi, \eta, \zeta</m> be the components of <m>A</m>, the electrostatic energy per unity of volume is<fn xml:id="basset-1897-corrected-2">The original prints <m>\delta z</m> in the second fraction, an apparent misprint for <m>dz</m>.</fn>
             <!-- Original: (1). The denominator of the second fraction is printed "δz" (δ, not d): kept as printed. -->
             <md>
                 <mrow xml:id="basset-1897-eq-1" number="yes">\frac{2\pi}{K}(f^2 + g^2 + h^2) = \frac{1}{8\pi K}\left\{\left(\frac{d\zeta}{dy} - \frac{d\eta}{dz}\right)^2 + \left(\frac{d\xi}{dz} - \frac{d\zeta}{dx}\right)^2 + \left(\frac{d\eta}{dx} - \frac{d\xi}{dy}\right)^2\right\}</mrow>
@@ -71,7 +71,7 @@
     <paragraphs xml:id="basset-1897-art-3">
         <title>3</title>
         <p>
-            We must now consider these objections<fn xml:id="basset-1897-corrected-3">The original prints <q>there</q>, an apparent typo.</fn> in detail.
+            We must now consider these objections<fn xml:id="basset-1897-corrected-3">The original prints <q>there</q>, an apparent typo for <q>these</q>.</fn> in detail.
         </p>
         <p>
             The equations of motion obtained by Larmor (see, <pubtitle>Brit. Assoc. Rep.</pubtitle> 1893, p. 348) are
@@ -81,7 +81,7 @@
             </md>
         </p>
         <p>
-            With the exception of the term <m>d\lambda/dx</m>, these equations are of the same form as equations (10) of my paper in the <pubtitle>Phil. Trans.</pubtitle><fn xml:id="basset-1897-fn-7">See also, <pubtitle>Physical Optics</pubtitle> p. 394, equation (6).</fn> 1891. Moreover if we eliminate <m>\lambda</m>, we obtain three equations of electric displacement which are exactly the same as equations (12) of that paper; hence, <em>so far as the propagation of light is concerned</em>, the two theories are identical<fn xml:id="basset-1897-corrected-4">The original prints <q>an</q>, an apparent typo.</fn>. There is, however, an essential difference between them, owing to the introduction of the quantity <m>\lambda</m> which in Mr. Larmor's theory cannot be put equal to zero.
+            With the exception of the term <m>d\lambda/dx</m>, these equations are of the same form as equations (10) of my paper in the <pubtitle>Phil. Trans.</pubtitle><fn xml:id="basset-1897-fn-7">See also, <pubtitle>Physical Optics</pubtitle> p. 394, equation (6).</fn> 1891. Moreover if we eliminate <m>\lambda</m>, we obtain three equations of electric displacement which are exactly the same as equations (12) of that paper; hence, <em>so far as the propagation of light is concerned</em>, the two theories are identical<fn xml:id="basset-1897-corrected-4">The original prints <q>an</q>, an apparent typo for <q>are</q>.</fn>. There is, however, an essential difference between them, owing to the introduction of the quantity <m>\lambda</m> which in Mr. Larmor's theory cannot be put equal to zero.
         </p>
     </paragraphs>
 
@@ -121,7 +121,7 @@
             with two similar equations, where <m>p_1 = 32\pi^2 C\alpha_0</m> etc.
         </p>
         <p>
-            Substitute the value of <m>P</m> from <xref ref="basset-1897-eq-8"/> in <xref ref="basset-1897-eq-11"/>, differentiate the first of <xref ref="basset-1897-eq-11"/> with respect to <m>y</m><fn xml:id="basset-1897-corrected-5">The original prints <q>will</q>, an apparent typo.</fn> and the second with respect to <m>x</m> and subtract; then recollecting that <m>f</m>, <m>g</m>, <m>h</m> satisfy <xref ref="basset-1897-eq-5"/>, we shall obtain<fn xml:id="basset-1897-corrected-6">The original prints <m>\frac{d}{dx}</m> in the last term, an apparent misprint. The left side is the <m>z</m>-component.</fn>
+            Substitute the value of <m>P</m> from <xref ref="basset-1897-eq-8"/> in <xref ref="basset-1897-eq-11"/>, differentiate the first of <xref ref="basset-1897-eq-11"/> with respect to <m>y</m><fn xml:id="basset-1897-corrected-5">The original prints <q>will</q>, an apparent typo for <q>with</q>.</fn> and the second with respect to <m>x</m> and subtract; then recollecting that <m>f</m>, <m>g</m>, <m>h</m> satisfy <xref ref="basset-1897-eq-5"/>, we shall obtain<fn xml:id="basset-1897-corrected-6">The original prints <m>\frac{d}{dx}</m> in the last term, an apparent misprint for <m>\frac{d}{dz}</m>. The left side is the <m>z</m>-component.</fn>
             <!-- Original: (12) -->
             <md>
                 <mrow xml:id="basset-1897-eq-12" number="yes">\frac{dc}{dt} = \frac{4\pi}{K}\left(\frac{df}{dy} - \frac{dg}{dx}\right) - \frac{d\dot{h}}{d\varpi} + \frac{d}{dz}\left(\Phi + x\,\frac{d\Phi}{dx} + y\,\frac{d\Phi}{dy} + z\,\frac{d\Phi}{dz}\right).</mrow>
@@ -159,10 +159,10 @@
             should be continuous. In other words, <em>the tangential component of the electromotive force must be discontinuous at an interface.</em>
         </p>
         <p>
-            It thus appears that, so far from being<fn xml:id="basset-1897-corrected-7">The original prints <q>so for from being</q>, an apparent typo.</fn> any improvement on its predecessors, Mr. Larmor's theory is not only open to the original objection of making the electromotive force discontinuous at an interface<fn xml:id="basset-1897-corrected-8">The original prints <q>an interfaces</q>, an apparent typo.</fn>, but at the same time necessitates the introduction of a new quantity for which there is no justification whatever.
+            It thus appears that, so far from being<fn xml:id="basset-1897-corrected-7">The original prints <q>so for from being</q>, an apparent typo for <q>so far from being</q>.</fn> any improvement on its predecessors, Mr. Larmor's theory is not only open to the original objection of making the electromotive force discontinuous at an interface<fn xml:id="basset-1897-corrected-8">The original prints <q>an interfaces</q>, an apparent typo for <q>an interface</q>.</fn>, but at the same time necessitates the introduction of a new quantity for which there is no justification whatever.
         </p>
         <p>
-            Whether or not this theory is capable of accounting for the experiments of Kerr and Kundt on the reflection of light from magnetized substances is a question which it is unnecessary to discuss; since I shall now explain how the theory of Rowland and myself, which has already been shown to be capable of giving an explanation of this phenomenon<fn xml:id="basset-1897-fn-9"><articletitle>Provisional Theory of Kerr's Experiments</articletitle>. <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> vol. VIII p. 68. In this paper the results obtained in my paper in the Phil. Trans. 1891 are transformed by the method of Cauchy and Eisenlohr, by assuming that the refractive index for a metal is a complex quantity of the form <m>R\varepsilon^{\iota\alpha}</m>. The values of <m>R</m> and <m>\alpha</m> are obtained by means of the experimental values of the principal incidence and azimuth given by Jamin and Conroy, and the results agree very well with experiment.</fn>, can be modified so as to<fn xml:id="basset-1897-corrected-9">The original prints <q>modified to as to</q>, an apparent typo.</fn> remedy the objection to which it was originally subject.
+            Whether or not this theory is capable of accounting for the experiments of Kerr and Kundt on the reflection of light from magnetized substances is a question which it is unnecessary to discuss; since I shall now explain how the theory of Rowland and myself, which has already been shown to be capable of giving an explanation of this phenomenon<fn xml:id="basset-1897-fn-9"><articletitle>Provisional Theory of Kerr's Experiments</articletitle>. <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> vol. VIII p. 68. In this paper the results obtained in my paper in the Phil. Trans. 1891 are transformed by the method of Cauchy and Eisenlohr, by assuming that the refractive index for a metal is a complex quantity of the form <m>R\varepsilon^{\iota\alpha}</m>. The values of <m>R</m> and <m>\alpha</m> are obtained by means of the experimental values of the principal incidence and azimuth given by Jamin and Conroy, and the results agree very well with experiment.</fn>, can be modified so as to<fn xml:id="basset-1897-corrected-9">The original prints <q>modified to as to</q>, an apparent typo for <q>modified so as to</q>.</fn> remedy the objection to which it was originally subject.
         </p>
     </paragraphs>
 
@@ -186,7 +186,7 @@
             keeping <xref ref="basset-1897-eq-7"/>, <xref ref="basset-1897-eq-9"/> and <xref ref="basset-1897-eq-10"/> unchanged. This is the first hypothesis.
         </p>
         <p>
-            According to Maxwell<fn xml:id="basset-1897-corrected-10">The original prints <q>According of</q>, an apparent typo.</fn>'s theory, when electromotive force acts upon a dielectric it produces electric displacement; and the work done
+            According to Maxwell<fn xml:id="basset-1897-corrected-10">The original prints <q>According of</q>, an apparent typo for <q>According to</q>.</fn>'s theory, when electromotive force acts upon a dielectric it produces electric displacement; and the work done
             <!-- page 252 (PDF 256) -->
             is equal to half the product of the force into the electric displacement produced. Whence the electrostatic energy of the medium is equal to
             <!-- Original: (16) -->
@@ -211,7 +211,7 @@
             where <m>T</m> and <m>W</m> are the electrokinetic and electrostatic energies respectively.
         </p>
         <p>
-            Substituting in terms of <m>\xi, \eta, \zeta</m> the values of <m>T</m> from <xref ref="basset-1897-eq-2"/> and <m>W</m> from <xref ref="basset-1897-eq-16"/>, <xref ref="basset-1897-eq-15"/> and <xref ref="basset-1897-eq-17"/>, and working out the integral in <xref ref="basset-1897-eq-18"/> by the ordinary methods of the Calculus of Variations<fn xml:id="basset-1897-fn-11">In strictness, we ought to have introduced an indeterminate multiplier <m>\lambda</m>, as in <xref ref="basset-1897-art-2" text="custom">§ 2</xref>, but it will be found that <m>\lambda = 0</m>.</fn><fn xml:id="basset-1897-corrected-11">The original prints <q>indeterminante</q>, an apparent typo.</fn>, we shall find that the <em>non-magnetic</em> portion involving <m>\delta\xi</m> is
+            Substituting in terms of <m>\xi, \eta, \zeta</m> the values of <m>T</m> from <xref ref="basset-1897-eq-2"/> and <m>W</m> from <xref ref="basset-1897-eq-16"/>, <xref ref="basset-1897-eq-15"/> and <xref ref="basset-1897-eq-17"/>, and working out the integral in <xref ref="basset-1897-eq-18"/> by the ordinary methods of the Calculus of Variations<fn xml:id="basset-1897-fn-11">In strictness, we ought to have introduced an indeterminate multiplier <m>\lambda</m>, as in <xref ref="basset-1897-art-2" text="custom">§ 2</xref>, but it will be found that <m>\lambda = 0</m>.</fn><fn xml:id="basset-1897-corrected-11">The original prints <q>indeterminante</q>, an apparent typo for <q>indeterminate</q>.</fn>, we shall find that the <em>non-magnetic</em> portion involving <m>\delta\xi</m> is
             <!-- Original: (19) -->
             <md>
                 <mrow xml:id="basset-1897-eq-19" number="yes">\iiiint\left\{-\frac{\mu}{4\pi}\,\frac{d^2\xi}{dt^2} + \frac{1}{K}\left(\frac{dg}{dz} - \frac{dh}{dy}\right)\right\}\delta\xi\, dx\, dy\, dz\, dt</mrow>

@@ -891,7 +891,7 @@
     <section xml:id="sonin-1897-section-20">
         <title/>
         <p>
-            Wenn wir neben: <m>f = 0</m>, <m>F = a</m> unter <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> verstehen, so haben wir:<fn xml:id="sonin-1897-corrected-1">The original prints <m>z'_{\prime}</m> in the third term of the first line, an apparent misprint. Equations (36) and (37) have it.</fn>
+            Wenn wir neben: <m>f = 0</m>, <m>F = a</m> unter <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-35" text="custom">(35)</xref> verstehen, so haben wir:<fn xml:id="sonin-1897-corrected-1">The original prints <m>z'_{\prime}</m> in the third term of the first line, an apparent misprint for <m>z''_{\prime}</m>. Equations (36) and (37) have it.</fn>
             <!-- page 437 (PDF 441) -->
             <!-- Original: (51) -->
             <md xml:id="sonin-1897-eq-51" number="yes">
@@ -1055,7 +1055,7 @@
         </p>
         <!-- page 441 (PDF 445) -->
         <p>
-            Betrachten wir allgemein Integrale <m>n^{\text{ter}}</m> Ordnung:<fn xml:id="sonin-1897-corrected-3">The original prints <m>\alpha</m> in the right side, an apparent misprint. The other integrals have a Latin <m>a</m>.</fn>
+            Betrachten wir allgemein Integrale <m>n^{\text{ter}}</m> Ordnung:<fn xml:id="sonin-1897-corrected-3">The original prints <m>\alpha</m> in the right side, an apparent misprint for <m>a</m>. The other integrals have a Latin <m>a</m>.</fn>
             <md>
                 F(x, y, z, z', z_{\prime}, z'', \ldots, z^n, z_{\prime}^{n-1}, z_{\prime\prime}^{n-2}, \ldots, z''_{n-2}, z'_{n-1}, z_n) = a.
             </md>
@@ -1122,7 +1122,7 @@
     <section xml:id="sonin-1897-section-23">
         <title/>
         <p>
-            Indem wir uns zur Betrachtung der Integrale <m>n^{\text{ter}}</m> Ordnung: <m>F = a</m> wenden, bekommen wir zwei Gleichungen:<fn xml:id="sonin-1897-corrected-4">The original prints <m>F_1</m> in the second line, an apparent misprint.</fn>
+            Indem wir uns zur Betrachtung der Integrale <m>n^{\text{ter}}</m> Ordnung: <m>F = a</m> wenden, bekommen wir zwei Gleichungen:<fn xml:id="sonin-1897-corrected-4">The original prints <m>F_1</m> in the second line, an apparent misprint for <m>F_{\prime}</m>.</fn>
             <!-- Original: (58) -->
             <!-- Second line: the page prints F_1 (subscript one), where F with the lower stroke would be expected; kept as printed. -->
             <md xml:id="sonin-1897-eq-58" number="yes">
@@ -1283,7 +1283,7 @@
             Auf diese Weise können wir uns entweder überzeugen, dass es unmöglich ist <m>\varphi</m> zu finden und dass also keine Integrale <m>n^{\text{ter}}</m> Ordnung und erster Classe vorhanden sind, oder wir können einen Ausdruck für <m>\varphi</m> und folglich auch für das Integral <m>n^{\text{ter}}</m> Ordnung finden, der eine willkürliche Constante oder eine willkürliche Function enthält.
         </p>
         <p>
-            Sobald ein Integral erster Classe bekannt ist, bietet die fernere Lösung der Aufgabe keine Schwierigkeiten. Wenn wir mit: <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> bezeichnen, so ist es nicht schwer, eine lineare partielle Differentialgleichung erster Ordnung zu finden, der die Function <m>\Phi</m> genügt. Entsprechend den Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref> haben wir:<fn xml:id="sonin-1897-corrected-5">The original prints <m>z_{\prime}^{n-1}</m> in the third term of the second line, an apparent misprint. Equation (58) has it.</fn>
+            Sobald ein Integral erster Classe bekannt ist, bietet die fernere Lösung der Aufgabe keine Schwierigkeiten. Wenn wir mit: <m>\Phi = A</m> ein neues Integral des Systems <xref ref="sonin-1897-eq-55" text="custom">(55)</xref> bezeichnen, so ist es nicht schwer, eine lineare partielle Differentialgleichung erster Ordnung zu finden, der die Function <m>\Phi</m> genügt. Entsprechend den Gleichungen <xref ref="sonin-1897-eq-58" text="custom">(58)</xref> haben wir:<fn xml:id="sonin-1897-corrected-5">The original prints <m>z_{\prime}^{n-1}</m> in the third term of the second line, an apparent misprint for <m>z_{\prime\prime}^{n-1}</m>. Equation (58) has it.</fn>
             <!-- Original: (67) -->
             <!-- Second line, second term: the page prints z^{n-1} with one lower stroke, where the second line of (58) has two; kept as printed. A speck before the last "+" of that line, not transcribed. -->
             <md xml:id="sonin-1897-eq-67" number="yes">

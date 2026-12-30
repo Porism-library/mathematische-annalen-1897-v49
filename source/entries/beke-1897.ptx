@@ -295,7 +295,7 @@
             <md>
                 <mrow>\overline{R},\ \overline{R}',\ \ldots,\ \overline{R}^{(n^2-k-1)},\ \overline{S},\ \overline{S}',\ \ldots,\ \overline{S}^{(l)}</mrow>
             </md>
-            eliminirt werden, wodurch wir eine algebraische Gleichung zwischen diesen Grössen erhalten, in welcher <m>\overline{S}^{(l)}</m> nur im ersten<fn xml:id="beke-1897-corrected-1">The original prints <m>S^{(l)}</m> without a bar, an apparent misprint. The list just above has it with the bar.</fn> Grade vorkommt. Diese Resolvente ist, wie nach dem Vorgange des Herrn Vessiot zu beweisen ist, ebenfalls von den Lösungen <m>y_1, y_2, \ldots</m> der gegebenen linearen Differentialgleichung unabhängig, allein durch die Coefficienten der Gleichung ausdrückbar. <mdash/>
+            eliminirt werden, wodurch wir eine algebraische Gleichung zwischen diesen Grössen erhalten, in welcher <m>\overline{S}^{(l)}</m> nur im ersten<fn xml:id="beke-1897-corrected-1">The original prints <m>S^{(l)}</m> without a bar, an apparent misprint for <m>\overline{S}^{(l)}</m>. The list just above has it with the bar.</fn> Grade vorkommt. Diese Resolvente ist, wie nach dem Vorgange des Herrn Vessiot zu beweisen ist, ebenfalls von den Lösungen <m>y_1, y_2, \ldots</m> der gegebenen linearen Differentialgleichung unabhängig, allein durch die Coefficienten der Gleichung ausdrückbar. <mdash/>
         </p>
         <p>
             Budapest, im December 1896.

@@ -103,7 +103,7 @@
             <md>
                 r_1 \leq r_2 \leq \cdots \leq r_n
             </md>
-            ist. Jedenfalls gehören nun die Functionen<fn xml:id="baur-1897-corrected-1">The original prints <m>\omega_1</m> without a bar in the left side of the first line, an apparent misprint.</fn>
+            ist. Jedenfalls gehören nun die Functionen<fn xml:id="baur-1897-corrected-1">The original prints <m>\omega_1</m> without a bar in the left side of the first line, an apparent misprint for <m>\overline{\omega}_1</m>.</fn>
             <!-- page 75 (PDF 79) -->
             <md>
                 <mrow>\overline{\omega}_1 \amp = \omega_1 \cdot \bar{x}^{r_1} = 1,</mrow>
@@ -169,7 +169,7 @@
                 \lambda \cdot \bar{x}^\rho = \sum u_i \bar{x}^\rho \cdot \omega_i = \sum u_i x^{r_i - \rho} \cdot \overline{\omega}_i \qquad (i = 1, 2, \ldots, n)
             </md>
             und diese beiden Darstellungen müssen wegen der linearen Unabhängigkeit
-            der Functionen <m>\overline{\omega}_1, \overline{\omega}_2, \ldots, \overline{\omega}_n</m><fn xml:id="baur-1897-corrected-2">The original prints <m>\overline{\omega}_\alpha</m>, an apparent misprint. The display gives the functions up to <m>\overline{\omega}_n</m>.</fn> in ihren Coefficienten übereinstimmen,
+            der Functionen <m>\overline{\omega}_1, \overline{\omega}_2, \ldots, \overline{\omega}_n</m><fn xml:id="baur-1897-corrected-2">The original prints <m>\overline{\omega}_\alpha</m>, an apparent misprint for <m>\overline{\omega}_n</m>. The display gives the functions up to <m>\overline{\omega}_n</m>.</fn> in ihren Coefficienten übereinstimmen,
             d. h. es muss
             <!-- page 76 (PDF 80) -->
             <md>

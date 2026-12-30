@@ -201,7 +201,7 @@
             <md xml:id="horn-1897-2-eq-6" number="yes">
                 \Phi_k(x) = x + \mu \log x - c - k\pi - \sum_{\nu = 1}^{n} \frac{K_\nu}{x^\nu} = 0,
             </md>
-            welche, wenn <m>k</m> hinreichend gross angenommen wird, eine folgendermassen zu bestimmende Wurzel <m>X_k</m><fn xml:id="horn-1897-2-corrected-1">The original prints <m>x_k</m>, an apparent misprint. The next page calls the root of this equation <m>X_k</m>.</fn> besitzt.
+            welche, wenn <m>k</m> hinreichend gross angenommen wird, eine folgendermassen zu bestimmende Wurzel <m>X_k</m><fn xml:id="horn-1897-2-corrected-1">The original prints <m>x_k</m>, an apparent misprint for <m>X_k</m>. The next page calls the root of this equation <m>X_k</m>.</fn> besitzt.
         </p>
         <!-- page 478 (PDF 482) -->
         <p>
@@ -241,7 +241,7 @@
             <md>
                 \frac{1}{2\pi i} \int_{\mathfrak{C}_k} d \log \varphi_k(x), \quad \frac{1}{2\pi i} \int_{\mathfrak{C}_k} d \log \Phi_k(x)
             </md>
-            die Anzahl der innerhalb <m>\mathfrak{C}_k</m><fn xml:id="horn-1897-2-corrected-2">The original prints <m>\mathfrak{C}^k</m>, an apparent misprint.</fn> gelegenen Wurzeln der Gleichungen
+            die Anzahl der innerhalb <m>\mathfrak{C}_k</m><fn xml:id="horn-1897-2-corrected-2">The original prints <m>\mathfrak{C}^k</m>, an apparent misprint for <m>\mathfrak{C}_k</m>.</fn> gelegenen Wurzeln der Gleichungen
             <!-- page 479 (PDF 483) -->
             <m>\varphi_k(x) = 0</m> bezw. <m>\Phi_k(x) = 0</m> angeben, so brauchen wir nur nachzuweisen, dass
             <md>
@@ -290,7 +290,7 @@
                 <mrow>\varphi_k(x) = \Phi_k(x) - \frac{\varkappa_n}{x^n},</mrow>
                 <mrow>|k^n \varphi_k(x)| \gt |k^n \Phi_k(x)| - \Bigl|\frac{k^n}{x^n} \varkappa_n\Bigr|;</mrow>
             </md>
-            nun ist aber <m>\lim\limits_{k = \infty} \dfrac{X_k}{k} = \pi</m> und, wenn <m>x</m> auf <m>\mathfrak{C}_k</m> liegt, <m>\lim\limits_{k = \infty} \dfrac{x}{k} = \pi</m>; da auf <m>\mathfrak{C}_k</m> <m>|\varkappa_n|</m> beliebig klein wird<!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-gebiet">Wegen <m>\lim\limits_{k = \infty} \arg X_k = 0</m> gehört <m>\mathfrak{C}_k</m> dem Gebiet <m>- \omega \lt \arg x \lt \omega</m> an.</fn><fn xml:id="horn-1897-2-corrected-3">The original prints no sign before <m>\arg x</m>, an apparent misprint.</fn>, wenn man <m>k</m> hinreichend gross nimmt, so kann man erreichen, dass
+            nun ist aber <m>\lim\limits_{k = \infty} \dfrac{X_k}{k} = \pi</m> und, wenn <m>x</m> auf <m>\mathfrak{C}_k</m> liegt, <m>\lim\limits_{k = \infty} \dfrac{x}{k} = \pi</m>; da auf <m>\mathfrak{C}_k</m> <m>|\varkappa_n|</m> beliebig klein wird<!-- Original: footnote *) --><fn xml:id="horn-1897-2-fn-gebiet">Wegen <m>\lim\limits_{k = \infty} \arg X_k = 0</m> gehört <m>\mathfrak{C}_k</m> dem Gebiet <m>- \omega \lt \arg x \lt \omega</m> an.</fn><fn xml:id="horn-1897-2-corrected-3">The original prints no sign before <m>\arg x</m>, an apparent misprint: <m>\lt</m> is missing.</fn>, wenn man <m>k</m> hinreichend gross nimmt, so kann man erreichen, dass
             <md>
                 \Bigl|\frac{k^n}{x^n} \varkappa_n\Bigr| \lt \frac{\varepsilon}{4}
             </md>
@@ -416,7 +416,7 @@
                 <mrow>\bar{\eta}_1 = e^{ix}\, x^{\mu_1} \varrho_1 \Bigl(A_0 + \frac{A_1}{x} + \cdots + \frac{A_n}{x^n} + \frac{\alpha_n}{x^n}\Bigr),</mrow>
                 <mrow>\bar{\eta}_2 = e^{-ix} x^{\mu_2} \varrho_2 \Bigl(B_0 + \frac{B_1}{x} + \cdots + \frac{B_n}{x^n} + \frac{\beta_n}{x^n}\Bigr);</mrow>
             </md>
-            <m>\alpha_n</m> und <m>\beta_n</m> convergiren<fn xml:id="horn-1897-2-corrected-4">The original prints <m>\alpha</m> without a subscript, an apparent misprint.</fn> für <m>\lim |x| = \infty</m> zur Grenze Null und zwar gleichmässig für alle Argumente von <m>x</m> zwischen <m>\pi - \omega</m> und <m>\pi + \omega</m> (<m>\omega \lt \pi</m>).
+            <m>\alpha_n</m> und <m>\beta_n</m> convergiren<fn xml:id="horn-1897-2-corrected-4">The original prints <m>\alpha</m> without a subscript, an apparent misprint for <m>\alpha_n</m>.</fn> für <m>\lim |x| = \infty</m> zur Grenze Null und zwar gleichmässig für alle Argumente von <m>x</m> zwischen <m>\pi - \omega</m> und <m>\pi + \omega</m> (<m>\omega \lt \pi</m>).
         </p>
         <p>
             Um die Gleichung <m>\bar{f}(x) = 0</m> aufzulösen, haben wir an der Entwicklung von <xref ref="horn-1897-2-section-1" text="custom">§ 1</xref> nur einige Aenderungen anzubringen. Es sei
@@ -433,7 +433,7 @@
             <md>
                 x + \mu \log x = \bar{c} - k\pi + \sum_{\nu = 1}^{n} \frac{K_\nu}{x^\nu} + \frac{\varkappa_n}{x^n};
             </md>
-            <m>\log x</m> ist durch die Festsetzung <m>\pi - \omega \lt \arg x \lt \pi + \omega</m> bestimmt, <m>k</m> ist eine positive ganze Zahl, während in<fn xml:id="horn-1897-2-corrected-5">The original prints <m>\varrho_2</m> in the denominator, an apparent misprint.</fn>
+            <m>\log x</m> ist durch die Festsetzung <m>\pi - \omega \lt \arg x \lt \pi + \omega</m> bestimmt, <m>k</m> ist eine positive ganze Zahl, während in<fn xml:id="horn-1897-2-corrected-5">The original prints <m>\varrho_2</m> in the denominator, an apparent misprint for <m>\varrho_1</m>.</fn>
             <!-- Original: (10) -->
             <md xml:id="horn-1897-2-eq-10" number="yes">
                 \bar{c} = \frac{1}{2i} \log \Bigl(- \frac{\varrho_2 \bar{c}_2}{\varrho_1 \bar{c}_1} \frac{B_0}{A_0}\Bigr)
@@ -465,7 +465,7 @@
                 <mrow xml:id="horn-1897-2-eq-11" number="yes">\bar{x}_k = {}\amp \bar{c} - \mu \pi i - k\pi - \mu \log (k\pi - \bar{c})</mrow>
                 <mrow>\amp {} + \sum_{p + q \gt 0} \bar{L}_{pq} \Bigl(\frac{1}{k\pi - \bar{c}}\Bigr)^p \Bigl(\frac{\log (k\pi - \bar{c})}{k\pi - \bar{c}}\Bigr)^q</mrow>
             </md>
-            mit der Bedeutung<fn xml:id="horn-1897-2-corrected-7">The original prints the sign <m>\geq</m> in the sum, an apparent misprint. The remainder follows the terms up to <m>n</m>.</fn>
+            mit der Bedeutung<fn xml:id="horn-1897-2-corrected-7">The original prints the sign <m>\geq</m> in the sum, an apparent misprint for <m>\leq</m>. The remainder follows the terms up to <m>n</m>.</fn>
             <!-- Original: (12) -->
             <md>
                 <mrow xml:id="horn-1897-2-eq-12" number="yes">\bar{x}_k = {}\amp \bar{c} - \mu \pi i - k\pi - \mu \log (k\pi - \bar{c})</mrow>
@@ -506,7 +506,7 @@
             <md>
                 f_1(x) = c_1 \eta_1' + c_2 \eta_2'
             </md>
-            oder, da<fn xml:id="horn-1897-2-corrected-9">The original prints <m>\beta</m> in the second line, an apparent misprint. The next display has <m>\delta</m>.</fn>
+            oder, da<fn xml:id="horn-1897-2-corrected-9">The original prints <m>\beta</m> in the second line, an apparent misprint for <m>\delta</m>. The next display has <m>\delta</m>.</fn>
             <md>
                 <mrow>\eta_1' = \alpha \eta_1 + \beta \eta_2,</mrow>
                 <mrow>\eta_2' = \gamma \eta_1 + \delta \eta_2</mrow>
@@ -559,7 +559,7 @@
             <md>
                 y_1 = F_1(x), \qquad y_2 = x^{1 - b_1} F_2(x),
             </md>
-            wo <m>F_1(x)</m>, <m>F_2(x)</m> ganze transcendente Functionen sind, geht durch die Substitution<fn xml:id="horn-1897-2-corrected-10">The original prints nothing after the exponential in the first equation, an apparent typo. The new equation is for <m>\eta</m>.</fn>
+            wo <m>F_1(x)</m>, <m>F_2(x)</m> ganze transcendente Functionen sind, geht durch die Substitution<fn xml:id="horn-1897-2-corrected-10">The original prints nothing after the exponential in the first equation, an apparent typo: <m>\eta</m> is missing. The new equation is for <m>\eta</m>.</fn>
             <md>
                 y = e^{- \frac{a_1}{2} x}\, \eta, \qquad x = \frac{2 \xi}{\sqrt{4 a_2 - a_1^2}}
             </md>
@@ -579,7 +579,7 @@
             <md>
                 y = e^{\alpha x} \mathfrak{y}, \qquad x = - \frac{\mathfrak{x}}{2\alpha + a_1},
             </md>
-            wo <m>\alpha</m> eine der beiden (als verschieden vorausgesetzten) Wurzeln der quadratischen Gleichung <m>\alpha^2 + a_1 \alpha + a_2 = 0</m> darstellt, die Gleichung<fn xml:id="horn-1897-2-corrected-11">The original prints <m>dx</m> in the first term on the right, an apparent misprint.</fn>
+            wo <m>\alpha</m> eine der beiden (als verschieden vorausgesetzten) Wurzeln der quadratischen Gleichung <m>\alpha^2 + a_1 \alpha + a_2 = 0</m> darstellt, die Gleichung<fn xml:id="horn-1897-2-corrected-11">The original prints <m>dx</m> in the first term on the right, an apparent misprint for <m>d\mathfrak{x}</m>.</fn>
             <md>
                 \mathfrak{x} \frac{d^2 \mathfrak{y}}{d\mathfrak{x}^2} = (\mathfrak{x} - q) \frac{d\mathfrak{y}}{d\mathfrak{x}} + p \mathfrak{y}
             </md>
@@ -703,7 +703,7 @@
         <theorem xml:id="horn-1897-2-thm-genus">
             <statement>
                 <p>
-                    Die Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> besitzt die Integrale<fn xml:id="horn-1897-2-corrected-13">The original prints <m>y</m> in the base of the power, an apparent misprint.</fn>
+                    Die Differentialgleichung <xref ref="horn-1897-2-eq-A" text="custom">(A)</xref> besitzt die Integrale<fn xml:id="horn-1897-2-corrected-13">The original prints <m>y</m> in the base of the power, an apparent misprint for <m>x</m>.</fn>
                     <!-- page 489 (PDF 493) -->
                     <md>
                         y_1 = G_1(x), \qquad y_2 = x^{-\lambda_1 - \lambda_2 - 1} G_2(x),
@@ -864,7 +864,7 @@
                 <mrow>S_1 = e^{ix}\, x^{\mu_1} \Bigl(A_0 + \frac{A_1}{x} + \frac{A_2}{x^2} + \cdots\Bigr),</mrow>
                 <mrow>S_2 = e^{-ix} x^{\mu_2} \Bigl(B_0 + \frac{B_1}{x} + \frac{B_2}{x^2} + \cdots\Bigr)</mrow>
             </md>
-            asymptotisch dargestellt ist; die Coefficienten <m>A_n</m> und <m>B_n</m> sind conjugirt complex. Wenn die Constanten <m>c_1</m>, <m>c_2</m> conjugirt complex sind, stellt<fn xml:id="horn-1897-2-corrected-14">The original prints <m>y_2</m> in the second term, an apparent misprint.</fn>
+            asymptotisch dargestellt ist; die Coefficienten <m>A_n</m> und <m>B_n</m> sind conjugirt complex. Wenn die Constanten <m>c_1</m>, <m>c_2</m> conjugirt complex sind, stellt<fn xml:id="horn-1897-2-corrected-14">The original prints <m>y_2</m> in the second term, an apparent misprint for <m>\eta_2</m>.</fn>
             <md>
                 y = f(x) = c_1 \eta_1 + c_2 \eta_2
             </md>
@@ -956,7 +956,7 @@
             <md>
                 \frac{1}{c' + k\pi} = t, \quad \frac{\log (c' + k\pi)}{c' + k\pi} = z
             </md>
-            setzen,<fn xml:id="horn-1897-2-corrected-16">The original prints <m>c</m> as the base in the first power on the right, an apparent misprint.</fn>
+            setzen,<fn xml:id="horn-1897-2-corrected-16">The original prints <m>c</m> as the base in the first power on the right, an apparent misprint for <m>e</m>.</fn>
             <md>
                 <mrow>e^{i x_k'} = e^{i(c' + k\pi)} (c' + k\pi)^{-\mu i} \Bigl(1 + \sum_{(0 \lt p + q \leq n)} A_{pq} t^p z^q + \gamma_n t^n\Bigr),</mrow>
                 <mrow>\lim_{k = \infty} \gamma_n = 0,</mrow>

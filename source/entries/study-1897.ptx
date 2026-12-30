@@ -411,7 +411,7 @@
             </statement>
         </theorem>
         <p>
-            Behufs gleichzeitiger Lösung beider Aufgaben hat man also sechs Quadratwurzeln auszuziehen. Hierbei kann man in symmetrischer Weise vorgehen: Adjungirt man zunächst zwei unter den Wurzeln <m>\sqrt{-F_{\mu\mu}} \sqrt{-F_{\nu\nu}}</m> und zwei unter den Wurzeln <m>\sqrt{R_{\mu\mu}} \sqrt{R_{\nu\nu}}</m>, so genügt die Adjunction etwa von <m>\sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_0}</m><fn xml:id="study-1897-corrected-1">The original prints <m>+F_{11}</m>, an apparent misprint.</fn> zur Lösung des ersten, und die Adjunction von
+            Behufs gleichzeitiger Lösung beider Aufgaben hat man also sechs Quadratwurzeln auszuziehen. Hierbei kann man in symmetrischer Weise vorgehen: Adjungirt man zunächst zwei unter den Wurzeln <m>\sqrt{-F_{\mu\mu}} \sqrt{-F_{\nu\nu}}</m> und zwei unter den Wurzeln <m>\sqrt{R_{\mu\mu}} \sqrt{R_{\nu\nu}}</m>, so genügt die Adjunction etwa von <m>\sqrt{-F_{11}} \sqrt{-F_{22}} \sqrt{-F_{33}} \sqrt{R + \Delta_0}</m><fn xml:id="study-1897-corrected-1">The original prints <m>+F_{11}</m>, an apparent misprint for <m>-F_{11}</m>.</fn> zur Lösung des ersten, und die Adjunction von
             <md>
                 \sqrt{-R} \sqrt{R_{11}} \sqrt{R_{22}} \sqrt{R_{33}} \sqrt{R + \nabla_0}
             </md>
@@ -607,7 +607,7 @@
                     <md>
                         \omega_\lambda + \omega_\mu + \omega_\nu = 0, \quad s_1 + s_2 + s_3 = 0, \quad K_1 K_2 K_3 = 1
                     </md>
-                    stattfinden:<fn xml:id="study-1897-corrected-2">The original prints <m>\sigma_1</m> in the second line, an apparent misprint.</fn>
+                    stattfinden:<fn xml:id="study-1897-corrected-2">The original prints <m>\sigma_1</m> in the second line, an apparent misprint for <m>s_1</m>.</fn>
                     <!-- Original: (37), its label printed once on page 515 and again on page 516, against each part. The display is kept as one. -->
                     <md>
                         <mrow>\sqrt{P_1^+} \amp \backcong \pm \frac{K K_1 \cdot \mathfrak{S} s_1 \mathfrak{S}_\nu s_1}{(\varepsilon_\mu \sqrt{e_\mu - e_\lambda})^{-\frac{2}{3}} \sqrt[4]{\tau_\lambda(2 s_1)}},</mrow>
@@ -959,7 +959,7 @@
                 <p>
                     Die nothwendige und hinreichende Bedingung dafür, dass die Kette sich schliesst, besteht darin, dass der Winkel der Orthogonalkreise
                     <!-- page 524 (PDF 528) -->
-                    benachbarter Tripel <m>= \frac{m}{n} \pi</m> ist, wo <m>m</m> (<m>\neq 0</m>) und <m>n</m> (<m>\gt 2</m>) theilerfremde ganze Zahlen bedeuten. Die Kette besteht dann aus <m>2n</m> Gliedern.<!-- Original: footnote *) --><fn xml:id="study-1897-fn-26">Dabei ist abgesehen von dem Falle <m>n = 1</m>, also von der ganz speciellen, aus zwei zusammenfallenden Gliedern bestehenden Kette, die von drei einander unter rechten Winkeln schneidenden Kreisen gebildet wird. Dem Werthe <m>n = 2</m> entspricht überhaupt keine geschlossene Kette.</fn><fn xml:id="study-1897-corrected-3">The original prints <q>den</q>, an apparent typo.</fn>
+                    benachbarter Tripel <m>= \frac{m}{n} \pi</m> ist, wo <m>m</m> (<m>\neq 0</m>) und <m>n</m> (<m>\gt 2</m>) theilerfremde ganze Zahlen bedeuten. Die Kette besteht dann aus <m>2n</m> Gliedern.<!-- Original: footnote *) --><fn xml:id="study-1897-fn-26">Dabei ist abgesehen von dem Falle <m>n = 1</m>, also von der ganz speciellen, aus zwei zusammenfallenden Gliedern bestehenden Kette, die von drei einander unter rechten Winkeln schneidenden Kreisen gebildet wird. Dem Werthe <m>n = 2</m> entspricht überhaupt keine geschlossene Kette.</fn><fn xml:id="study-1897-corrected-3">The original prints <q>den</q>, an apparent typo for <q>dem</q>.</fn>
                 </p>
             </statement>
         </theorem>
@@ -972,7 +972,7 @@
             Der in <xref ref="study-1897-section-9" text="custom">§ 9</xref> aufgestellte und in <xref ref="study-1897-section-10" text="custom">§ 10</xref> umgekehrte Satz lässt sich noch auf eine andere Art betrachten. Wir brauchen dazu einen neuen Begriff, den des <q>begleitenden Sechsecks</q> eines Kreisbogendreiseits.
         </p>
         <p>
-            Wir denken uns die Schnittpunkte der Kreise <m>\Phi_\mu = 0</m>, <m>\Phi_\nu = 0</m> irgendwie mit <m>\Xi_{\mu\nu}^+</m>, <m>\Xi_{\mu\nu}^-</m> bezeichnet, und construiren hierauf, ausgehend von irgend einem Punkte <m>X_1</m> des Kreises <m>\Phi_1 = 0</m>, eine Reihe neuer Punkte <m>X_2</m>, <m>X_3</m>, <m>X_1'</m>, <m>X_2'</m>, <m>X_3'</m>, <m>X_1''</m><fn xml:id="study-1897-corrected-4">The original prints <m>X_3''</m>, an apparent misprint.</fn>, die der Reihe nach den Kreisen <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, <m>\Phi_1 = 0</m> angehören, und durch die Forderung näher bestimmt sind, zu zweien mit je zweien etwa der Punkte <m>\Xi_{\mu\nu}^+</m> auf einem Kreise zu liegen:
+            Wir denken uns die Schnittpunkte der Kreise <m>\Phi_\mu = 0</m>, <m>\Phi_\nu = 0</m> irgendwie mit <m>\Xi_{\mu\nu}^+</m>, <m>\Xi_{\mu\nu}^-</m> bezeichnet, und construiren hierauf, ausgehend von irgend einem Punkte <m>X_1</m> des Kreises <m>\Phi_1 = 0</m>, eine Reihe neuer Punkte <m>X_2</m>, <m>X_3</m>, <m>X_1'</m>, <m>X_2'</m>, <m>X_3'</m>, <m>X_1''</m><fn xml:id="study-1897-corrected-4">The original prints <m>X_3''</m>, an apparent misprint for <m>X_3'</m>.</fn>, die der Reihe nach den Kreisen <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, <m>\Phi_1 = 0</m> angehören, und durch die Forderung näher bestimmt sind, zu zweien mit je zweien etwa der Punkte <m>\Xi_{\mu\nu}^+</m> auf einem Kreise zu liegen:
             <md>
                 <mrow>(X_1 \, X_2 \, \Xi_{31}^+ \Xi_{23}^+) \amp = (X_2 \, X_3 \, \Xi_{12}^+ \Xi_{31}^+) = (X_3 \, X_1' \, \Xi_{23}^+ \Xi_{31}^+) =</mrow>
                 <mrow>\amp = (X_1' X_2' \, \Xi_{31}^+ \Xi_{23}^+) = (X_2' X_3' \, \Xi_{12}^+ \Xi_{31}^+) = (X_3' X_1'' \, \Xi_{23}^+ \Xi_{31}^+) = 0.</mrow>
@@ -1286,7 +1286,7 @@
             <md>
                 J_1 \{ S \} J_2, \qquad J_1 \{ S' \} J_2
             </md>
-            <em>oder</em><fn xml:id="study-1897-corrected-6">The original prints <m>S'</m> on the right in the first equation, an apparent misprint.</fn>
+            <em>oder</em><fn xml:id="study-1897-corrected-6">The original prints <m>S'</m> on the right in the first equation, an apparent misprint for <m>S</m>.</fn>
             <md>
                 S J_1 = J_2 S, \qquad S' J_1 = J_2 S'
             </md>
@@ -1331,7 +1331,7 @@
             </p>
         </blockquote>
         <p>
-            Einiges Gewicht möchten wir bei dieser Formulirung darauf legen, dass die gegebenen Kreise <em>nicht</em> als von vorn herein punktweise bekannt gelten; denn diese Annahme, die wohl in allen bis jetzt gelieferten Constructionen gemacht worden ist, enthält eine ungerechtfertigte <em>Specialisirung</em> des Problems. Aber allerdings ist, wenn die Aufgabe überhaupt reelle Lösungen zulassen soll, anzunehmen, dass bei allen drei Kreisen reelle Punkte vorhanden sind (<m>F_{ii} \lt 0</m>)<fn xml:id="study-1897-corrected-7">The original prints the sign <m>\gt</m>, an apparent misprint. The condition for real points has it before.</fn>, dass also die Punktepaare einer jeden der gegebenen Inversionen einander nicht trennen, und ausserdem noch, dass keiner der drei Kreise die beiden anderen trennt, dass die Invarianten <m>R_{ii}</m> und <m>F_{23} F_{31} F_{12}</m> nicht gleichzeitig negativ sind. Um uns kurz fassen zu können, wollen wir ferner noch voraussetzen, dass die Discriminante <m>D</m> unseres Problems von Null verschieden sei; wir bemerken aber, dass die anzugebende Construction, nach geringer Abänderung, auch auf alle Grenzfälle sich erstreckt.
+            Einiges Gewicht möchten wir bei dieser Formulirung darauf legen, dass die gegebenen Kreise <em>nicht</em> als von vorn herein punktweise bekannt gelten; denn diese Annahme, die wohl in allen bis jetzt gelieferten Constructionen gemacht worden ist, enthält eine ungerechtfertigte <em>Specialisirung</em> des Problems. Aber allerdings ist, wenn die Aufgabe überhaupt reelle Lösungen zulassen soll, anzunehmen, dass bei allen drei Kreisen reelle Punkte vorhanden sind (<m>F_{ii} \lt 0</m>)<fn xml:id="study-1897-corrected-7">The original prints the sign <m>\gt</m>, an apparent misprint for <m>\lt</m>. The condition for real points has it before.</fn>, dass also die Punktepaare einer jeden der gegebenen Inversionen einander nicht trennen, und ausserdem noch, dass keiner der drei Kreise die beiden anderen trennt, dass die Invarianten <m>R_{ii}</m> und <m>F_{23} F_{31} F_{12}</m> nicht gleichzeitig negativ sind. Um uns kurz fassen zu können, wollen wir ferner noch voraussetzen, dass die Discriminante <m>D</m> unseres Problems von Null verschieden sei; wir bemerken aber, dass die anzugebende Construction, nach geringer Abänderung, auch auf alle Grenzfälle sich erstreckt.
         </p>
         <p>
             Ausserdem sei hervorgehoben, dass alle reellen Lösungen auch durch wirklich ausführbare Constructionen ermittelt werden<!-- Original: footnote *) --><fn xml:id="study-1897-fn-30">Diese Eigenschaft fehlt einigen der bekannten geometrischen Lösungen, z. B. der nicht uninteressanten Laguerre'schen Construction.</fn>.
@@ -1505,7 +1505,7 @@
         <theorem xml:id="study-1897-theorem-32">
             <statement>
                 <p>
-                    Sind vorgelegt drei Kreise <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, und drei ihnen gemeinsame Berührungskreise, die zu verschiedenen copulirten Paaren gehören (also drei unabhängige Lösungen des Apollonischen Problems), so besteht zwischen beiden Figuren von je drei Kreisen eine bestimmte Zuordnung. Man kann daher die drei Berührungskreise<fn xml:id="study-1897-corrected-8">The original prints <q>Berührungkreise</q>, an apparent typo.</fn>, auf völlig bestimmte Weise, mit <m>\mathfrak{Y}_1 = 0</m>, <m>\mathfrak{Y}_2 = 0</m>, <m>\mathfrak{Y}_3 = 0</m> bezeichnen.
+                    Sind vorgelegt drei Kreise <m>\Phi_1 = 0</m>, <m>\Phi_2 = 0</m>, <m>\Phi_3 = 0</m>, und drei ihnen gemeinsame Berührungskreise, die zu verschiedenen copulirten Paaren gehören (also drei unabhängige Lösungen des Apollonischen Problems), so besteht zwischen beiden Figuren von je drei Kreisen eine bestimmte Zuordnung. Man kann daher die drei Berührungskreise<fn xml:id="study-1897-corrected-8">The original prints <q>Berührungkreise</q>, an apparent typo for <q>Berührungskreise</q>.</fn>, auf völlig bestimmte Weise, mit <m>\mathfrak{Y}_1 = 0</m>, <m>\mathfrak{Y}_2 = 0</m>, <m>\mathfrak{Y}_3 = 0</m> bezeichnen.
                 </p>
             </statement>
         </theorem>
@@ -1519,7 +1519,7 @@
                     Man bezeichne nun den Berührungspunkt der Kreise <m>\mathfrak{Y}_i = 0</m>, <m>\Phi_\varkappa = 0</m> mit <m>Y_{i\varkappa}</m>, und nenne <m>X_{i\varkappa}</m> sein Spiegelbild in Bezug auf den Orthogonalkreis der Kreise <m>\Phi_j = 0</m>, und <m>Z_{i\varkappa}</m> sein Spiegelbild in Bezug auf den Orthogonalkreis der Kreise <m>\mathfrak{Y}_j = 0</m>.
                 </p>
                 <p>
-                    Jetzt construire man sechs weitere Punkte <m>Y_{0i}</m>, <m>Y_{i0}</m> nach Anweisung der Formeln<fn xml:id="study-1897-corrected-9">The original prints <m>Y_{23}</m> and <m>Z_{21}</m> in the second column, in the last bracket, an apparent misprint. The other brackets run in this way.</fn>
+                    Jetzt construire man sechs weitere Punkte <m>Y_{0i}</m>, <m>Y_{i0}</m> nach Anweisung der Formeln<fn xml:id="study-1897-corrected-9">The original prints <m>Y_{23}</m> and <m>Z_{21}</m> in the second column, in the last bracket, an apparent misprint for <m>Y_{32}</m> and <m>Z_{32}</m>. The other brackets run in this way.</fn>
                     <!-- page 538 (PDF 542) -->
                     <!-- Original: (58), set against both lines. As printed, the last bracket of the second line has Y_31 Y_23 over Z_31 Z_21. -->
                     <md>
@@ -1559,7 +1559,7 @@
             Wenden wir uns nun noch einmal zurück zu den allgemeinen Ueberlegungen, mit denen wir diese Untersuchung eingeleitet haben. Denken wir uns die Punkte der Ebene, in der wir operiren, durch eine für Punkte allgemeiner Lage eindeutig umkehrbare Transformation den Punkten einer anderen rationalen zweifach ausgedehnten Mannigfaltigkeit zugeordnet, so erhalten wir statt der Gruppen <m>G_6</m> und <m>G_6</m>, <m>H_6</m> zwei neue Gruppen <m>G_6'</m> und <m>G_6'</m>, <m>H_6'</m>; und aus der Mannigfaltigkeit aller Kreise geht eine neue Mannigfaltigkeit von dreifach unendlich vielen Curven hervor, die eben die Gruppen <m>G_6'</m> und <m>G_6'</m>, <m>H_6'</m> definirt. Gleichzeitig verwandelt sich natürlich das Apollonische Problem in eine entsprechende Berührungsaufgabe. Es gehen nun aber auch die zu den Gruppen <m>G_6</m> und <m>G_6</m>, <m>H_6</m> gehörigen invarianten algebraischen Processe und geometrischen Constructionen über in Processe und Constructionen, die gegenüber den neuen Gruppen <m>G_6'</m> und <m>G_6'</m>, <m>H_6'</m> invariant sind<!-- Original: footnote *) --><fn xml:id="study-1897-fn-33">Entsprechendes gilt, wenn man<!-- A speck after "man" looks like an apostrophe; not read as a mark. --> eine eindeutige Berührungstransformation ausführt. (Die Lie'schen Kreistransformationen gehören nicht zu dieser Classe.)</fn>.
         </p>
         <p>
-            <em>Es folgt also, dass durch unsere Lösung des Apollonischen Problems <mdash/> nicht aber durch jede beliebige Art der Lösung <mdash/> alle im angegebenen Sinn äquivalenten Aufgaben zugleich erledigt sind</em><!-- Original: footnote **) --><fn xml:id="study-1897-fn-34">Diese Forderung ist also nur der Form nach allgemeiner als die von uns im <xref ref="study-1897-section-1" text="custom">§ 1</xref> an die Spitze gestellte. Sie fliesst aus jenem <em>Princip der Oeconomie des Denkens</em>, worin E. Mach das Wesen aller Wissenschaft überhaupt erblickt.</fn><fn xml:id="study-1897-corrected-10">The original prints <q>au</q>, an apparent typo.</fn>.
+            <em>Es folgt also, dass durch unsere Lösung des Apollonischen Problems <mdash/> nicht aber durch jede beliebige Art der Lösung <mdash/> alle im angegebenen Sinn äquivalenten Aufgaben zugleich erledigt sind</em><!-- Original: footnote **) --><fn xml:id="study-1897-fn-34">Diese Forderung ist also nur der Form nach allgemeiner als die von uns im <xref ref="study-1897-section-1" text="custom">§ 1</xref> an die Spitze gestellte. Sie fliesst aus jenem <em>Princip der Oeconomie des Denkens</em>, worin E. Mach das Wesen aller Wissenschaft überhaupt erblickt.</fn><fn xml:id="study-1897-corrected-10">The original prints <q>au</q>, an apparent typo for <q>an</q>.</fn>.
         </p>
         <p>
             Die nächstliegende und wichtigste Aufgabe dieser Art ist das Apollonische Problem bezogen auf Kreise einer Kugelfläche. Um diese Aufgabe zu lösen, haben wir weder in unseren Formeln noch in den Constructionen auch nur die geringste Aenderung anzubringen: Lediglich die Auffassung der Formeln ist ein wenig abzuändern. Man hat nämlich etwa nur die Gleichung <xref ref="study-1897-eq-2"/> als die Gleichung einer Kugel,

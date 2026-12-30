@@ -125,7 +125,7 @@
                 <mrow>\text{den Büschel erster Classe } K \text{ und den Büschel erster Classe } \underline{2'6'},</mrow>
                 <mrow>\text{den Büschel erster Classe } K \text{ und den Büschel erster Classe } \underline{6'7'}.</mrow>
             </md>
-            Die drei Polargeraden der drei betreffenden auf den Geraden <m>l</m> liegenden Punkte in Bezug auf diese drei degenerirten Büschel sind die drei Geraden, welche <m>K</m> verbinden mit den drei Durchschnittspunkten <m>\underline{1'2'}</m>, <m>\underline{2'6'}</m>, <m>\underline{6'7'}</m>. Diese drei Verbindungsgeraden weichen unendlich wenig von der Rückkehrtangente <m>k</m> der Curve <m>C^n</m><fn xml:id="bouwman-1897-corrected-1">The original prints <q>Classe</q>, an apparent typo.</fn> ab. Folglich erhält <m>\Delta</m> eine Spitze, die mit <m>K</m> zusammenfällt und <m>k</m> als Tangente hat.
+            Die drei Polargeraden der drei betreffenden auf den Geraden <m>l</m> liegenden Punkte in Bezug auf diese drei degenerirten Büschel sind die drei Geraden, welche <m>K</m> verbinden mit den drei Durchschnittspunkten <m>\underline{1'2'}</m>, <m>\underline{2'6'}</m>, <m>\underline{6'7'}</m>. Diese drei Verbindungsgeraden weichen unendlich wenig von der Rückkehrtangente <m>k</m> der Curve <m>C^n</m><fn xml:id="bouwman-1897-corrected-1">The original prints <q>Classe</q>, an apparent typo for <q>Curve</q>.</fn> ab. Folglich erhält <m>\Delta</m> eine Spitze, die mit <m>K</m> zusammenfällt und <m>k</m> als Tangente hat.
         </p>
         <!-- The original prints here a centred bold heading over articles 7 to 14; kept as a paragraph in its place, as heading A above. -->
         <p>
@@ -221,7 +221,7 @@
             Ordnung und Geschlecht bleiben unverändert. Mit Hilfe der Plücker'schen Formeln schliessen wir, dass die Zahl der Spitzen um eins wächst und die Zahl der Inflexionen um zwei abnimmt. Aus zwei Knotenspitzen erhalten wir also einen Punkt, der drei Spitzen und keine Inflexion enthält.
         </p>
         <p>
-            Die nachstehende Auseinandersetzung ergiebt denselben Erfolg. Vier auf einander folgende Kegelschnitte haben zwei Punkte oder die Tangente <m>l</m> und den Contactpunkt <m>R</m> gemein. Die vier betreffenden Pole fallen in <m>R</m> unbedingt zusammen. Durch den Zusammenfall von <m>R_1</m> und <m>R_2</m>, <m>R_2</m> und <m>R_3</m>, <m>R_3</m> und <m>R_4</m> enthält dieser Punkt drei Spitzen; durch den Zusammenfall<fn xml:id="bouwman-1897-corrected-2">The original prints <q>Zusamenfall</q>, an apparent typo.</fn> von <m>R_1</m> und <m>R_3</m>, <m>R_1</m> und <m>R_4</m>, <m>R_2</m> und <m>R_4</m> enthält derselbe drei Knoten.
+            Die nachstehende Auseinandersetzung ergiebt denselben Erfolg. Vier auf einander folgende Kegelschnitte haben zwei Punkte oder die Tangente <m>l</m> und den Contactpunkt <m>R</m> gemein. Die vier betreffenden Pole fallen in <m>R</m> unbedingt zusammen. Durch den Zusammenfall von <m>R_1</m> und <m>R_2</m>, <m>R_2</m> und <m>R_3</m>, <m>R_3</m> und <m>R_4</m> enthält dieser Punkt drei Spitzen; durch den Zusammenfall<fn xml:id="bouwman-1897-corrected-2">The original prints <q>Zusamenfall</q>, an apparent typo for <q>Zusammenfall</q>.</fn> von <m>R_1</m> und <m>R_3</m>, <m>R_1</m> und <m>R_4</m>, <m>R_2</m> und <m>R_4</m> enthält derselbe drei Knoten.
         </p>
         <!-- Original: Fig. 7a. and Fig. 7b. (PDF 34, side by side between "Durch den Zusammenfall von" and "R_1 und R_2"), set as one figure with two subfigures. -->
         <figure xml:id="bouwman-1897-figure-7">
@@ -579,13 +579,13 @@
             Jeder nicht auf <m>l_\infty</m> liegende sextactische Punkt von <m>C^n</m> verursacht eine Spitze von <m>D</m>.
         </p>
         <p>
-            Jeder gewöhnliche Durchschnittspunkt von <m>l_\infty</m> und <m>C^n</m> veranlasst<fn xml:id="bouwman-1897-corrected-4">The original prints <m>C_n</m>, an apparent misprint.</fn> eine Knotenspitze.
+            Jeder gewöhnliche Durchschnittspunkt von <m>l_\infty</m> und <m>C^n</m> veranlasst<fn xml:id="bouwman-1897-corrected-4">The original prints <m>C_n</m>, an apparent misprint for <m>C^n</m>.</fn> eine Knotenspitze.
         </p>
         <p>
             Aus einem sextactischen Durchschnittspunkt entsteht ein dreifacher Punkt, der zwei Spitzen, zwei Knoten, eine Inflexion und eine Doppeltangente enthält.
         </p>
         <p>
-            Aus einem gewöhnlichen Contactpunkt von <m>C^n</m> und <m>l_\infty</m> geht ein vierfacher Punkt hervor<fn xml:id="bouwman-1897-corrected-5">The original prints <q>einfacher</q>, an apparent typo. The section before has it, and so do the three cusps and three nodes.</fn>, der für drei Spitzen und drei Knoten gilt. Er fällt mit dem Contactpunkt zusammen und hat <m>l_\infty</m> als Tangente.
+            Aus einem gewöhnlichen Contactpunkt von <m>C^n</m> und <m>l_\infty</m> geht ein vierfacher Punkt hervor<fn xml:id="bouwman-1897-corrected-5">The original prints <q>einfacher</q>, an apparent typo for <q>vierfacher</q>. The section before has it, and so do the three cusps and three nodes.</fn>, der für drei Spitzen und drei Knoten gilt. Er fällt mit dem Contactpunkt zusammen und hat <m>l_\infty</m> als Tangente.
         </p>
         <p>
             Aus einem sextactischen Contactpunkt entsteht ein fünffacher Punkt, der vier Spitzen und sechs Knoten äquivalent ist.
@@ -596,7 +596,7 @@
     <section xml:id="bouwman-1897-section-23">
         <title/>
         <p>
-            Aus unseren Betrachtungen werden die nachstehenden Formeln leicht abgeleitet<fn xml:id="bouwman-1897-corrected-6">The original prints <m>2k</m> in the line for <m>N</m>, an apparent misprint.</fn>
+            Aus unseren Betrachtungen werden die nachstehenden Formeln leicht abgeleitet<fn xml:id="bouwman-1897-corrected-6">The original prints <m>2k</m> in the line for <m>N</m>, an apparent misprint for <m>2\varkappa</m>.</fn>
             <!-- Original: (11), one label for the five lines in a brace -->
             <md>
                 <mrow xml:id="bouwman-1897-equation-11" number="yes">\left\{\begin{aligned} G \amp = g,\\ K \amp = 2(m + 3n + 10g - 10) - (\beta - \rho + 2\varkappa + 3\beta' + 3\varkappa'),\\ B \amp = 2(m + g - 1) - (\beta + 2\rho + 2\varkappa + 3\beta' + 3\varkappa'),\\ N \amp = 2(m + 2n + 6g - 6) - (\beta + 2\varkappa + 3\beta' + 3\varkappa'),\\ M \amp = 2(m + 2n + 3g - 3) - (\beta + \rho + 2\varkappa + 3\beta' + 3\varkappa'). \end{aligned}\right.</mrow>
@@ -638,7 +638,7 @@
         </p>
         <p>
             <!-- A small mark like a full stop or comma follows "Bezug" on PDF 42, mid-sentence: not transcribed. -->
-            So lange also die unendlich weit entfernte Gerade<fn xml:id="bouwman-1897-corrected-7">The original prints <q>entfernten</q>, an apparent typo.</fn> in Bezug auf <m>C^n</m> keine besondere Lage hat, ist die Ordnung von <m>D</m>
+            So lange also die unendlich weit entfernte Gerade<fn xml:id="bouwman-1897-corrected-7">The original prints <q>entfernten</q>, an apparent typo for <q>entfernte</q>.</fn> in Bezug auf <m>C^n</m> keine besondere Lage hat, ist die Ordnung von <m>D</m>
             <md>
                 <mrow>N = 8m - 8n + 6k</mrow>
             </md>
