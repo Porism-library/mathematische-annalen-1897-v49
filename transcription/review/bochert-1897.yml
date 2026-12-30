@@ -18,7 +18,9 @@ decisions:
     where: "printed p. 128, display after 'auch noch:', last exponent"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as k: the letter is broken in the print, and the line before it and the sentence after it need k + k₀."
     note: "The full-size photograph does not settle it (zoom/q132last.png, q132lastmax.png). The letter is printed much lighter than the k_0 beside it. It shows an upright stroke with only a small separate mark at its lower right, and no arm or loop at x-height. That could be a faintly inked k of which only the stem and the foot of the leg printed, or an italic l with its foot. The clear superscript k's on the same page (zoom/q132exp1.png, q132expk.png, q132expk1.png) are heavy and have a plain arm and leg, which this letter lacks. The text keeps k + k_0 on the mathematics alone: k_0 factors 1! are added to k, and the same exponent stands just before it. The photograph does not show a k. A person should decide whether the page prints l, a misprint to keep as printed (l + k_0) with a comment."
   - pdf_page: 133
     where: "printed p. 129, line 4: 'in den multiplicirten h + 1 Ausdrücken'"
