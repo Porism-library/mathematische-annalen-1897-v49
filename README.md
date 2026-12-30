@@ -1,4 +1,4 @@
-# Mathematische Annalen, Band 49
+# Mathematische Annalen, Volume 49
 
 1897
 
